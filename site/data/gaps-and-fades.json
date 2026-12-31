@@ -9,7 +9,7 @@
   "Make all heads and tails after the last limiter, on the finished sound. Only the dither comes later.",
   "Start: 200 to 500 ms of silence before the first sound, then a fade in of 5 to 20 ms over the noise in front of it, never into the first hit.",
   "End without a fade: let the last sound ring until it is under -70 dBFS or reaches the noise. Then fade out over 0.5 to 2 s.",
-  "End with a fade: start it where a phrase begins, 2 to 5 s for an ending that is only tidied, 8 to 20 s for a repeated chorus. Reach silence before a new section would start.",
+  "End with a fade: start it where a phrase begins, 2 to 5 s for an ending that is only tidied, 8 to 15 s for a repeated chorus. Reach silence before a new section would start.",
   "Play from 30 to 60 s before the end of the song into the next. Never start 10 s before the end, or every gap comes out too short.",
   "Set the gap: begin with 2 s. Then count on in the tempo of the old song and let the new one start on a beat: one bar lasts 240 divided by the tempo in seconds, 2.0 s at 120.",
   "Move it by feel in steps of 0.25 s. After a loud ending into a soft song longer, between two related songs shorter.",
@@ -197,7 +197,7 @@
   "A gap counts from the last sound that you hear, not from the end of the file. After a reverb of 4 s even 0 s in the file can be plenty.",
   "Silence does not change the measured loudness of a song: the gate drops it. A long soft fade hardly changes it either.",
   "Services play some albums with their own crossfade or gap, depending on the listener's settings. You can't prevent it, so no join should rely on a single millisecond.",
-  "Changing a song by a fade of 10 s or more makes it another recording for the code, see tags-and-codes.",
+  "A fade that makes a song 10 s or more shorter or longer than before turns it into another recording for the code, see tags-and-codes.",
   "On vinyl the silence between songs is a visible band. Tell the cutter which gaps have to be silent and which must play through."
  ],
  "sources": [

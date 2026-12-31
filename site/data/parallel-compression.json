@@ -13,7 +13,7 @@
   "Mute the copy, then raise it from -30 dB until the space between the hits fills. Usually that is 20 to 14 dB under the dry one.",
   "Go 2 dB back from there.",
   "Lower the sum until its loudness is that of the dry mix. Compare within 0.2 dB, in the loud part and in the quietest one.",
-  "Read the true peak: up to 0.5 dB more at equal loudness is normal at 20 %.",
+  "Read the true peak (the highest point of the wave, also between the samples): up to 0.5 dB more at equal loudness is normal at 20 %.",
   "Check fades, breaths and gaps: noise there comes up more than anything else."
  ],
  "settings": [
@@ -21,8 +21,8 @@
    "name": "Copy under the dry sound",
    "sweet": "10 to 20 dB, start at 15",
    "range": "6 to 26 dB",
-   "below": "can't be told from off",
-   "above": "squeezed sound, room and breath in front",
+   "below": "less than 10 dB under: squeezed sound, room and breath in front",
+   "above": "more than 20 dB under: soon can't be told from off",
    "moves": "14 dB for punch, about 22 dB for density",
    "basis": "published"
   },
@@ -102,7 +102,7 @@
  "tests": [
   {
    "title": "What a squeezed copy adds",
-   "text": "Our dance test mix, 142 beats a minute. Copy at 4:1, attack 3 ms, release 80 ms, about 12 dB of reduction, brought to the loudness of the dry mix. The sums are compared at equal loudness. The copy keeps its fronts because the attack lets them pass, so peaks rise and no headroom is won.",
+   "text": "Our dance test mix, 142 beats a minute. Copy at 4:1, attack 3 ms, release 80 ms, about 12 dB of reduction, brought to the loudness of the dry mix. The sums are compared at equal loudness. The copy keeps its fronts because the attack lets them pass, so peaks rise and no headroom is won. The tone moves a little too: fewer lows, more middle.",
    "head": [
     "Share of the copy",
     "True peak",
@@ -197,7 +197,6 @@
  ],
  "notes": [
   "Two equal copies in step add 6 dB, one 14 dB lower adds up to 1.6 dB, one 20 dB lower up to 0.8 dB. That is the level you have to take back for a fair comparison.",
-  "In our test the squeezed copy did not save headroom. It moved the tone a little: at 20 % about 0.3 dB less at 60 to 120 Hz and 0.1 dB more in the middle.",
   "In a band split run each band fully wet. Parallel sound beside a split loses part of the crossing range.",
   "It stands in place of the bus compressor or before it, never after the limiter.",
   "The published blends run from 14 to 22 dB under the dry sound. They agree that it is a seasoning."

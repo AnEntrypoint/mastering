@@ -87,7 +87,7 @@
    "below": "noise of the chain comes up, meters hardly move",
    "above": "peaks run out of room",
    "moves": "near 0 VU when 0 VU is -18 dBFS",
-   "basis": "several"
+   "basis": "published"
   }
  ],
  "tests": [

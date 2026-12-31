@@ -14,7 +14,7 @@
   "Ask for each: which sound of mine lives there? If it is one sound and the mix is open, correct it there and measure again.",
   "If the whole range is off, copy the area by hand with one wide bell or shelf at a third to a half of the shown value, 2 dB at most.",
   "Turn the tool off. Measure again: it should have less to say. That is the proof that the work was right.",
-  "If you do apply the curve itself: strength 20 to 40 %, smoothing one octave, limits of plus and minus 2 dB, normal phase, then compare at equal loudness with it off."
+  "If you do apply the curve itself: strength 25 to 35 %, smoothing one octave, limits of plus and minus 2 dB, normal phase, then compare at equal loudness with it off."
  ],
  "settings": [
   {

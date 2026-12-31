@@ -13,7 +13,7 @@
     "lufs": -14.0,
     "tp": -4.0
    },
-   "text": "Snare already shaped in the mix, 10 dB between peak and loudness. The clipper works harder than in other styles, the limiter less. Loudness of the drop.",
+   "text": "Snare already shaped in the mix, 10 dB between peak and loudness. The clipper works harder than in other styles, the limiter less. Its release of 40 ms fits a lowest sub note of 50 Hz or higher, a note of 40 Hz needs 50 ms. Loudness of the drop. LUFS is the average loudness of the part, dBTP the highest point of the wave, also between the samples. Q tells how narrow an equaliser band is: 0.7 spans about two octaves, 1.4 about one. A detector cut means that the compressor does not react to anything below that frequency. The knee is how gradually a clipper sets in, and hard means none.",
    "stages": [
     {
      "name": "Level",
@@ -49,7 +49,7 @@
     },
     {
      "name": "Sub",
-     "set": "below 90 Hz, 2:1, 20 ms, 150 ms",
+     "set": "below 90 Hz, 2:1, attack 20 ms, release 150 ms",
      "does": "long notes at one height",
      "change": "1 dB at most",
      "lufs": -18.2,
@@ -108,7 +108,7 @@
     },
     {
      "name": "Glue",
-     "set": "2:1, 15 ms, 90 ms, detector cut below 120 Hz, output +0.9 dB",
+     "set": "2:1, attack 15 ms, release 90 ms, detector cut below 120 Hz, output +0.9 dB",
      "does": "break and pads breathe together",
      "change": "1.5 dB at most",
      "lufs": -18.1,
@@ -172,7 +172,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Ratio after limiting",
+   "name": "Peak to loudness ratio after limiting",
    "sweet": "6 to 7 dB",
    "range": "4.5 to 9 dB",
    "below": "only bass and hiss are left",
@@ -240,14 +240,14 @@
    "range": "0 to 3 dB",
    "below": "fine",
    "above": "it doubles the job of the limiter",
-   "moves": "15 ms and 90 ms to make a break pull",
+   "moves": "attack 15 ms and release 90 ms to make a break pull",
    "basis": "estimate"
   },
   {
    "name": "Sides start at",
    "sweet": "100 to 130 Hz",
    "range": "80 to 200 Hz",
-   "below": "reese basses hollow out in mono",
+   "below": "wide basses wander and lose their centre on a big system",
    "above": "the bass gets small",
    "moves": "move it by the widest bass",
    "basis": "estimate"
@@ -263,7 +263,7 @@
   {
    "hear": "The sub swallows after each snare",
    "cause": "limiter ducks to the snare",
-   "fix": "move 1 dB from limiter to clipper, release 40 ms, see clip-then-limit"
+   "fix": "move 1 dB from limiter to clipper, release 40 to 50 ms, see clip-then-limit"
   },
   {
    "hear": "Snare loud on the meter, weak in the room",
@@ -283,7 +283,7 @@
   {
    "hear": "Bass wide on headphones, gone on the system",
    "cause": "movement between left and right below 120 Hz",
-   "fix": "sides cut higher, 150 Hz. See mono-lows"
+   "fix": "one layer of the bass in the middle, in the mix. A cut of the sides at 150 Hz stops the wandering but adds no bass. See mono-lows"
   },
   {
    "hear": "Crackle on the bass drop",
@@ -318,7 +318,7 @@
   "Loudness in this style comes from arrangement: one bass at a time, short snare, no pads under the drop. A track with pads through the drop will never read -6 cleanly.",
   "The drop fills only a third to a half of a typical file, so the whole-file value lies 1 to 2 LU under it.",
   "A break from an old record carries hum, crackle and an offset in its slices. Clean the loop in the mix. On the master it moves with the pattern and can't be caught.",
-  "At -6 LUFS the coded peak rises most: in our tests with AAC by 1.6 dB at 256 kbit/s and 2.9 at 128. For streams keep -2 dBTP. See lossy-coding.",
+  "At -6 LUFS the coded peak rises most: in our tests with AAC by 1.6 dB at 256 kbit/s and 2.9 at 128. For streams take a ceiling of -2 dBTP and stay at about -8 LUFS, because at -6 a copy at 128 kbit/s goes over full scale even then. See lossy-coding.",
   "DJs in this style mix fast and with both basses in. A master with its sub 2 dB over its neighbours makes every blend muddy.",
   "In code: detect the snares as the onsets with the most energy at 180 to 250 Hz and above 2 kHz, then compare the level below 80 Hz in the 100 ms before and after each. More than 1.5 dB of loss is a gulp."
  ],

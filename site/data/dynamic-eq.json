@@ -124,7 +124,7 @@
   {
    "hear": "The voice lisps",
    "cause": "too deep or too low",
-   "fix": "2 dB less, centre up by 1 kHz"
+   "fix": "half the depth, centre up by 1 kHz"
   },
   {
    "hear": "The bass buzzes",
@@ -163,7 +163,7 @@
   },
   {
    "name": "Multiband compressor",
-   "change": "Fixed borders instead of bells and no gain at rest outside its bands. Better for a whole region such as everything below 120 Hz. See multiband-compression."
+   "change": "It splits the sound at fixed borders instead of using bells, and the split alone already changes the wave. Better for a whole region such as everything below 120 Hz. See multiband-compression."
   },
   {
    "name": "Short automation",

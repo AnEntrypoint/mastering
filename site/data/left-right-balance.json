@@ -9,7 +9,7 @@
   "Check the desk first. Play mono noise and measure both speakers at the seat: within 0.5 dB. Then swap the left and right of the file. If the lean moves with it, it is in the file. If it stays, it is in the room or in your ears.",
   "Look for plain faults: is one channel silent, are both the same, is one upside down (correlation near -1), is one late?",
   "Measure the loudness of each channel alone over the whole piece and over the loudest part, left minus right. Up to 0.5 dB needs no thought, over 1.5 dB look closer.",
-  "Measure the centre: cut the piece into windows of 0.2 s, take those in which the correlation from 200 Hz to 4 kHz is above 0.95, and compute left minus right in each. The median (the middle value of the sorted list) is the lean of the centre.",
+  "Measure the centre: cut the piece into windows of 0.2 s, take those in which the correlation (how alike both channels are, +1 at most) from 200 Hz to 4 kHz is above 0.95, and compute left minus right in each. The median (the middle value of the sorted list) is the lean of the centre.",
   "Do the same with the range under 120 Hz: kick and bass should show the same value. If they are at 0 and the voice is not, the balance knob is the wrong tool.",
   "Correct by the median: take half off the louder side and add half to the softer one, so the loudness stays. Under 0.3 dB leave it, over 1.5 dB go back to the mix.",
   "Listen to the voice or the snare alone in the centre with eyes closed, on speakers and on headphones. Swap the channels once more: the centre must not move.",

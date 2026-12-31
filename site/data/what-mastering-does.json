@@ -11,10 +11,10 @@
   "Load three finished pieces of the same style and turn them down to the loudness of the mix. They show what is normal, see reference-tracks.",
   "Mend what is broken: clicks, hum, an offset of the wave from the zero line, noise in the gaps. See cleaning-and-repair.",
   "Correct tone with one to four wide moves of 0.5 to 1 dB. See broad-eq.",
-  "If the loud parts fall apart or jump, bind them with 1 to 2 dB of slow compression. If they don't, leave it out. See bus-compression.",
-  "Raise the loudness with a clipper and a limiter until the limiter takes 1 to 3 dB at the loudest hits. See clip-then-limit.",
+  "If the loud parts fall apart or jump, bind them with 1 to 2 dB of slow compression: ratio 2:1, attack 30 ms, release 200 ms. If they don't, leave it out. See bus-compression.",
+  "Set the ceiling of the limiter, the highest peak it lets out, to -1 dBTP (true peak, the height of the wave between the samples too). Raise the loudness with a clipper and this limiter until the limiter takes 1 to 3 dB at the loudest hits. See clip-then-limit.",
   "Compare with the untouched mix at equal loudness, within 0.5 dB. Take out every stage that you can't defend. See equal-loudness.",
-  "Write the file in the format the outlet wants, measure the file itself, and play it from start to end. See quality-control."
+  "Write the file in the format the outlet wants, normally WAV at 24 bit and the rate of the mix. Measure the file itself, and play it from start to end. See quality-control."
  ],
  "settings": [
   {
@@ -77,7 +77,7 @@
    "range": "15 minutes to 3 hours",
    "below": "faults slip through",
    "above": "the ears adapt and moves get bigger",
-   "moves": "longer for the first song of an album, 20 to 30 minutes for the rest",
+   "moves": "longer for the first song of an album, 25 to 40 minutes for each of the rest",
    "basis": "estimate"
   },
   {
@@ -92,7 +92,7 @@
   {
    "name": "Loudness when done",
    "sweet": "as the style asks",
-   "range": "-24 LUFS (classical) to -4 LUFS (drum and bass)",
+   "range": "-24 LUFS (classical) to -3 LUFS (bass music)",
    "below": "seems weak where nothing evens out the level",
    "above": "peaks and punch are gone, services turn it down",
    "moves": "the table by style stands in how-loud",

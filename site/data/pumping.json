@@ -11,7 +11,7 @@
   "Limiter off, level matched. Movement gone: go to step 4. Still there: bus compressor off. Gone: go to step 5. Still there: look for a dynamic equaliser, a multiband or an automatic tone tool, see multiband-compression.",
   "Limiter: 2 dB less drive first. Then halve the release, but not under 40 ms, or take the automatic one. If one sound sets it off, find it with push-test.",
   "Compressor: is the depth over 2 dB? Go to 1 dB and listen again. Often this is all.",
-  "Compressor, detector: filter it at 100 Hz, lower the threshold until the depth is as before. If the movement is less, sub was steering. If nothing changes, the kick steers through its click and the filter is no help: go on.",
+  "Compressor, detector (the part that listens): filter it at 100 Hz, lower the threshold until the depth is as before. If the movement is less, sub was steering. If nothing changes, the kick steers through its click and the filter is no help: go on.",
   "Compressor, release: choose a side. For less movement go longer, 300 to 800 ms, so that the gain hardly comes back between hits. For movement that fits go to a third of the beat, 100 to 200 ms, so that it is back before the next kick. The short one makes the dip end sooner, not smaller.",
   "Still moving with 1 dB: use a compressor for the lows alone, or none. A mix with a loud kick may simply not want glue on the sum."
  ],

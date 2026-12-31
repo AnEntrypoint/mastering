@@ -12,7 +12,7 @@
   "Go back to the project and do only what is on the list. No new ideas. When the list is empty, the mix is done.",
   "Put a limiter on the output with its volume matched and drive it 6 to 10 dB too hard. Whatever chokes the rest is mended in its own channel. See push-test.",
   "Write the file again and open an empty session with only that file and three references. Don't master inside the full project: the temptation to turn single knobs never ends, and the computer needs its power for oversampling.",
-  "Make the master with the smallest chain that works: level, at most two equaliser moves, 0 to 1.5 dB of binding, clipper and limiter with 1 to 3 dB. If an equaliser move goes past 1 dB, change the mix in place of it.",
+  "Make the master with the smallest chain that works: level, at most two equaliser moves, 0 to 1.5 dB of binding (bus compressor at 2:1, attack 30 ms, release 200 ms), then clipper and limiter with 1 to 3 dB of reduction and a ceiling of -1 dBTP. If an equaliser move goes past 1 dB, change the mix in place of it.",
   "Compare mix, master and references at equal loudness, within 0.2 dB. Let one other person hear them without saying which is which.",
   "Leave it a night, play it on two other systems, then change one or two things or nothing. Keep the project, the mix file and the master settings together. See archive-and-recall."
  ],

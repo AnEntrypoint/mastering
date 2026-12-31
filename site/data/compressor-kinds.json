@@ -29,9 +29,9 @@
    "name": "VCA bus type, ratio",
    "sweet": "1.5:1 or 2:1",
    "range": "1.5:1 to 4:1",
-   "below": "older units start at 2:1 or 4:1, then only touch the peaks",
+   "below": "under 1.5:1 hardly any grip at this depth",
    "above": "4:1 with more than 2 dB is heard as grip",
-   "moves": "quick and even, joins kick and bass well",
+   "moves": "quick and even, joins kick and bass well. Older units start at 2:1 or 4:1: then set the threshold so high that only the loudest hits pass it",
    "basis": "published"
   },
   {

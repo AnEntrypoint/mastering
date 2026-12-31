@@ -13,7 +13,7 @@
   "Aim for 1 to 2 dB at the strongest hits. The gain has to be back at 0 before the next kick or at least by half.",
   "Bring the band back to its old level: same average below 120 Hz over the loud part, within 0.2 dB. In that way tails and soft notes come up a little.",
   "Turn the solo off. Move the level of the band by -1 to +1 dB to seat the bottom: this gain now works like a low shelf.",
-  "Compare with the stage off at equal loudness. Look at the true peak too: 0.3 to 0.5 dB more is normal.",
+  "Compare with the stage off at equal loudness. Look at the true peak (the highest point of the wave, also between the samples) too: 0.3 to 0.5 dB more is normal. If it is over 1 dB, the split is to blame: move the crossing by a third of an octave, then try linear phase.",
   "If you miss nothing when it is off, take it out."
  ],
  "settings": [
@@ -111,7 +111,7 @@
  "tests": [
   {
    "title": "How much a low band compressor evens the bottom",
-   "text": "Our dance test mix, 142 beats a minute, below 120 Hz only, 2:1, release 200 ms, level of the band given back. The distance between loud and quiet moments of the lows was 9.4 dB before. The whole mix peaked 0.35 to 0.5 dB higher at equal loudness in these runs, most of it from the split itself.",
+   "text": "Our dance test mix, 142 beats a minute, below 120 Hz only, 2:1, release 200 ms, level of the band given back. The distance between loud and quiet moments of the lows was 9.4 dB before. The whole mix peaked 0.35 to 0.5 dB higher at equal loudness in these runs, most of it from the split itself. So this stage evens the bottom, it wins no level.",
    "head": [
     "Reduction in the band",
     "Distance with 5 ms attack",
@@ -190,7 +190,7 @@
   },
   {
    "name": "Linear phase split",
-   "change": "Keeps the wave shape. It puts a faint ramp before each kick and costs delay. Try it if the normal split raises the peak by more than 1 dB. See filter-phase."
+   "change": "Keeps the wave shape while nothing is done. Once the band is moved it puts a faint ramp before each kick, and it costs delay. So at this low crossing start with the normal split, and take linear phase only if that raises the true peak by more than 1 dB. See filter-phase."
   },
   {
    "name": "Middle only",
@@ -202,7 +202,6 @@
   }
  ],
  "notes": [
-  "In our dance test, 3 dB of reduction with a 30 ms attack brought loud and quiet lows 0.7 dB nearer and raised the peak of the whole by up to 0.5 dB at equal loudness. It evens the bottom, it wins no level.",
   "For a single bass there is advice against any crossing below 400 to 500 Hz, since the turn of phase changes its wave even with nothing done. On a mix there is no way round it if only the lows should move. Weigh the fault against the cost, and take the shelf when in doubt.",
   "Do this before the bus compressor. Steadier lows then steer it less.",
   "Published advice names 70 to 100 ms of attack where the bass drives a compressor for the upper band, with the lows left alone. That is another job, see multiband-compression."

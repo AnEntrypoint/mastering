@@ -4,7 +4,7 @@
  "section": "delivery",
  "summary": "The codes that name a recording and a release, the text fields inside the files, and the file names. Small work, but a wrong digit sends the money and the plays to someone else.",
  "choose": "For every release, after the sound is approved and before anything is uploaded. For private listening copies a title and an artist are enough. Codes and credits are the job of the label or artist: ask for them early, and don't invent any. What a disc needs on top stands in cd-master, the names of the spare versions in alternate-versions.",
- "why": "A service doesn't recognise a song by its name. It uses the ISRC, a code for one recording, and counts plays and pays by it. The release as a product has another code, the UPC or EAN. The text fields in the file are a third thing: they serve players, DJ software and archives, and most services ignore them in favour of the upload form. Since each program reads and writes those fields a little differently, the same facts go into three places: the form, a list beside the audio, and the file. If they agree, a mistake in one can be found.",
+ "why": "A service doesn't recognise a song by its name. It uses the ISRC, a code for one recording, and counts plays and pays by it. The release as a product has another code, the UPC or EAN. The text fields in the file are a third thing: they serve players, DJ software and archives, while for a release the upload form is what counts. Since each program reads and writes those fields a little differently, the same facts go into three places: the form, a list beside the audio, and the file. If they agree, a mistake in one can be found.",
  "steps": [
   "Collect in one table: title, version, main and guest artists, remixer, writers, label, year, tempo, key, language of the words, ISRC, product code. One row per file. Let the owner of the music confirm it in writing.",
   "Check each ISRC: 12 characters, two letters, then three letters or digits, then seven digits, no hyphens. In a program: ^[A-Z]{2}[A-Z0-9]{3}[0-9]{7}$. No code twice in the table.",
@@ -42,7 +42,7 @@
    "range": "from 10 s",
    "below": "keep the old one",
    "above": "new code",
-   "moves": "radio edits and extended mixes are always new",
+   "moves": "radio edits and extended mixes mostly differ by more than that and are then new",
    "basis": "published"
   },
   {
@@ -174,7 +174,7 @@
  "variants": [
   {
    "name": "Audio without tags plus a table",
-   "change": "Clean files with good names and a list in CSV. What most distributors work with, and our pick for deliveries. Tags only for promos and direct sale."
+   "change": "Clean files with good names and a list in CSV. Our pick for deliveries, since the upload form asks for titles and codes anyway. Tags only for promos and direct sale."
   },
   {
    "name": "Broadcast WAV",

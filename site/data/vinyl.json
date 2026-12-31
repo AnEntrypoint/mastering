@@ -13,7 +13,7 @@
     "lufs": -19.7,
     "tp": -5.8
    },
-   "text": "The mix of a song, made ready for the cut. It is the digital chain without its last two stages. The gain at the end is plain and the same for the whole side, so the ratio of about 12 dB stays.",
+   "text": "The mix of a song, made ready for the cut. It is the digital chain without its last two stages. The gain at the end is plain and the same for the whole side, so the ratio of nearly 13 dB stays.",
    "stages": [
     {
      "name": "Level",
@@ -78,7 +78,7 @@
   "Settle the format with the plant first: 12, 10 or 7 inch, 33 or 45 turns a minute, longest side.",
   "Split the running order into sides. Add up songs and gaps for each side and stay under 18 minutes at 33, 12 at 45, for 12 inch. Loud and bright songs first on a side, calm ones last.",
   "Open the mastering session and take the last limiter and the clipper out. Tone, compression and colour stay. If a single peak sticks out, let a limiter take 1 to 2 dB off it and nothing else.",
-  "Check the lows of the side signal (left minus right). Under 150 Hz it should stay 15 dB or more under the middle and the correlation over 0.8. If a sound breaks this, narrow it, or cut the sides below 100 Hz, 12 dB per octave.",
+  "Check the lows of the side signal, half of left minus right, against the middle, half of left plus right. Under 150 Hz the sides should lie 15 dB or more below the middle, and the correlation (+1 alike, 0 unrelated, -1 opposite) should not fall under 0.8 at any moment. If a sound breaks this, narrow it, or cut the sides below 100 Hz, 12 dB per octave.",
   "Check the highs. Find the sharpest esses and hats at 5 to 9 kHz and take 1 to 3 dB off them only when they strike, with a dynamic equaliser. Leave the range above 10 kHz as it is or slightly lower.",
   "If there is rumble, cut below 20 to 30 Hz.",
   "Set the level between songs by ear, then turn everything on a side by the same gain until the highest true peak (the wave between the samples) reads about -3 dBTP.",
@@ -147,7 +147,7 @@
    "range": "0 to 3 dB",
    "below": "fine",
    "above": "each dB of limiting costs 1 to 1.5 dB of cutting level",
-   "moves": "clipping counts the same",
+   "moves": "we count clipping in the same way",
    "basis": "published"
   },
   {

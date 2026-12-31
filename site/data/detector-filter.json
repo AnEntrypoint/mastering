@@ -11,7 +11,7 @@
   "Set 100 Hz with 6 to 12 dB per octave. Take 60 to 80 Hz for songs and guitars, 120 Hz for very heavy sub.",
   "Lower the threshold until the reduction is as deep as before. Expect 1 to 3 dB. Without this step you only compare more with less compression.",
   "Compare filter on and off at equal reduction and equal loudness. Watch voice, pads and hats after each kick, not the kick.",
-  "If they still duck, the kick steers through its upper part. Raise the filter to 150 Hz for a test. If that changes nothing, set it back to 100 and go for less depth or a longer release.",
+  "If they still duck, the kick steers through its upper part. Raise the filter to 150 Hz for a test. If that changes nothing, set it back to 100 Hz and take 1 dB less depth, or a longer release of 300 ms and more, which makes the dip shallower.",
   "Check the lows over the whole piece: with a high filter the bass can grow against the rest from section to section. Compare the level below 120 Hz before and after, it should stay within 0.5 dB.",
   "In code: filter a copy of the signal with a second order high-pass, work out the gain from the copy, apply the gain to the unfiltered signal."
  ],

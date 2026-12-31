@@ -39,11 +39,11 @@
   {
    "name": "Working level",
    "sweet": "-18 LUFS in the loudest 3 seconds",
-   "range": "-23 to -16 LUFS",
+   "range": "-23 to -14 LUFS",
    "below": "colouring tools stay idle",
    "above": "they colour before you ask",
    "moves": "",
-   "basis": "once"
+   "basis": "published"
   },
   {
    "name": "Match between tracks to compare",
@@ -206,6 +206,11 @@
   {
    "name": "Apple Video and Audio Asset Guide: stereo delivery",
    "url": "https://help.apple.com/itc/videoaudioassetguide/en.lproj/static.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, December 2025: interview with a mastering engineer on levelling mixes to -18 LUFS first",
+   "url": "https://izotope.com/en/learn/joe-caithness",
    "read": "2026-12-31"
   }
  ],

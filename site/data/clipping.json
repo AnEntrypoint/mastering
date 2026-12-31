@@ -3,7 +3,7 @@
  "title": "Clipping",
  "section": "loud",
  "summary": "A clipper cuts the wave off at a set level. It has no attack and no release: what lies above the line is flattened, everything under it stays exactly as it was.",
- "choose": "Take it for short tips: kick clicks, snares, hats, percussion, and the few highest peaks of a dense mix. Leave it out when the limiter hardly moves, and on voices, piano, strings and held bass, where a flat top is heard as a rasp. A clipper is never the last stage, because the true peak rises again behind it: a limiter has to follow, see clip-then-limit. For colour instead of level see saturation.",
+ "choose": "Take it for short tips: kick clicks, snares, hats, percussion, and the few highest peaks of a dense mix. Leave it out when the limiter hardly moves, and on voices, piano, strings and held bass, where a flat top is heard as a rasp. A clipper is never the last stage, because the true peak (the highest point of the wave, also between the samples) rises again behind it: a limiter has to follow, see clip-then-limit. For colour instead of level see saturation.",
  "why": "Drum hits are noisy and short. Flattening their first fraction of a millisecond adds overtones, but these fall together with a burst of noise that hides them. On a held low note the flat top comes back with each wave, so the added overtones form a steady tone of their own. Because the gain never moves, nothing around the hit is ducked. That is why a clipper leaves the rest of the music alone where a limiter pulls it down.",
  "steps": [
   "Put the clipper after tone and compression, right before the limiter. Oversampling 4 to 8 times.",
@@ -12,7 +12,7 @@
   "Look at the wave. The body of kick and bass has to stay round, only the tips may be flat. Look at one channel, not at a drawing of both averaged.",
   "In code count samples in a row over the line, per channel. Under 48 in a row at 48 kHz is 1 ms. Longer runs belong to a bass note: go up with the ceiling.",
   "Listen to the difference between input and output at equal gain. Dry ticks are right. A tone or a word in there is too much.",
-  "Try the knee: hard for the cleanest cut, 2 to 3 dB of soft knee if the edge is heard. Give the soft one a line that is higher by the width of the knee.",
+  "Try the knee: hard for the cleanest cut, 2 to 3 dB of soft knee (the corner is rounded over that range) if the edge is heard. Give the soft one a line that is higher by the width of the knee.",
   "Compare on and off at equal loudness, first on drums, then on the quietest passage with a bass note.",
   "Read the true peak behind it. It lies over the line you set, and the limiter takes care of that."
  ],
@@ -77,7 +77,7 @@
    "range": "0 to 3 dB",
    "below": "no oversampling, false tones instead",
    "above": "nothing wrong, leave room for it",
-   "moves": "1.3 to 2 dB at 8 dB of drive",
+   "moves": "1.3 to 2 dB at 8 dB of drive, 2 to 2.9 at 12",
    "basis": "measured"
   },
   {

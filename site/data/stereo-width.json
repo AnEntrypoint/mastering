@@ -9,11 +9,11 @@
   "Turn 3 references and the mix to the same loudness. Listen to the loudest part of each, then to a break, and say in one word whether the mix is narrower, equal or wider.",
   "Measure: middle = (left + right) / 2, sides = (left - right) / 2, level of the sides minus level of the middle in dB over the loudest section, and the same in four ranges: under 120 Hz, 120 to 500 Hz, 500 Hz to 5 kHz, above. The references do the same. See width-meters for the reading.",
   "Decide which range differs. Under 2 dB of difference to the references do nothing.",
-  "Predict before you turn. Let r be 10 to the power of ((sides minus middle in dB + your change) / 10). With both channels equally loud the correlation afterwards is (1 - r) / (1 + r). It should stay above 0.6 in club music and pop, above 0.3 in open music.",
+  "Predict before you turn. Let r be 10 to the power of ((sides minus middle in dB + your change) / 10). With both channels equally loud the correlation (how alike the channels are: +1 the same, 0 unrelated, below 0 working against each other) is then (1 - r) / (1 + r). It should stay above 0.6 in club music and pop, above 0.3 in open music.",
   "Keep the range below 120 Hz out of it. Then change the sides: shelf from 7 or 8 kHz, +0.5 dB, up to 1. If the whole picture is too tight, raise the sides from 200 Hz up by 0.5 to 1.5 dB. Too wide: lower them by the same amounts.",
   "Match the loudness again, because more side level is also more level. Switch every 5 to 10 s and listen to voice, kick and snare in the centre, not to the edges.",
   "Fold to mono and measure the loss of loudness. If it grew by more than 0.5 LU, take half of the move back. See mono-check.",
-  "Read the true peak and set the limiter anew: it comes after all width moves and never before them."
+  "Read the true peak (the highest point of the wave, also between the samples) and set the limiter anew: it comes after all width moves and never before them."
  ],
  "settings": [
   {
@@ -211,7 +211,7 @@
     [
      "Sides cut below 100, 150 or 250 Hz",
      "0.0 to 0.14 LU less in stereo",
-     "the same or a little higher"
+     "the same, or up to 0.05 higher"
     ]
    ]
   }
@@ -255,7 +255,7 @@
   },
   {
    "hear": "Width collapses on every kick",
-   "cause": "the limiter or compressor turns middle and sides down together while the sides have less to give",
+   "cause": "the kick makes the limiter or compressor turn everything down for a moment: the sides dip, while the kick itself keeps the centre full",
    "fix": "less drive, or a detector filter on the compressor, see detector-filter"
   }
  ],

@@ -12,7 +12,7 @@
   "Set the output so that the loudness is the same on and off, within 0.2 dB. Without that every amount seems good.",
   "Raise the drive in steps of 1 dB, output down by the same, until you notice it in the loudest passage. Then go back 2 dB.",
   "Check the hard places: held bass with a voice over it, a piano chord, cymbals, the last chord. Haze or a rasp there: 2 dB less.",
-  "Read the change: true peak 1 to 2 dB lower at equal loudness, tops above 6 kHz not more than 0.3 dB lower.",
+  "Read the change: true peak (the highest point of the wave, also between the samples) 1 to 2 dB lower at equal loudness, tops above 6 kHz not more than 0.3 dB lower.",
   "If tops went dull, give 0.3 to 0.5 dB back with a wide shelf before the limiter, or saturate only below 5 kHz.",
   "Switch it off after a break of some minutes. If nothing is missing, leave it out."
  ],

@@ -13,7 +13,7 @@
     "lufs": -16.4,
     "tp": -6.8
    },
-   "text": "For a mix whose groups are controlled: 9.6 dB between peak and loudness. Order and size of the moves follow a taught psytrance master, the levels in between are ours. No clipper, since the limiter needs only about 3 dB. Values are for a full section, breaks left out.",
+   "text": "For a mix whose groups are controlled: 9.6 dB between peak and loudness. The order of the moves follows a taught psytrance master, the amounts and the levels in between are ours. No clipper, since the limiter needs only about 3 dB. Values are for a full section, breaks left out. Q tells how narrow an equaliser band is: 0.7 spans about two octaves, 1.4 about one. A detector cut means that the compressor does not react to anything below that frequency.",
    "stages": [
     {
      "name": "Level",
@@ -49,7 +49,7 @@
     },
     {
      "name": "Lows only",
-     "set": "below 120 Hz, 2:1, 30 ms, 120 ms, threshold between bass and kick peaks",
+     "set": "below 120 Hz, 2:1, attack 30 ms, release 120 ms, threshold between bass and kick peaks",
      "does": "brings bass notes up to the kick",
      "change": "1 dB at the kicks",
      "lufs": -18.4,
@@ -57,7 +57,7 @@
     },
     {
      "name": "Glue",
-     "set": "1.5:1, 30 ms, 150 ms, detector cut below 100 Hz, output +0.6 dB",
+     "set": "1.5:1, attack 30 ms, release 150 ms, detector cut below 100 Hz, output +0.6 dB",
      "does": "binds, hardly moves",
      "change": "0.5 dB at most",
      "lufs": -18.1,
@@ -131,7 +131,7 @@
     "lufs": -17.5,
     "tp": -6.5
    },
-   "text": "One long note between two kicks and few parts. The bass holds, so it is compressed a little more and clipped less. Ends below the zone on purpose: flutes and voices need the peaks.",
+   "text": "One long note between two kicks and few parts. The bass holds, so it is compressed a little more and clipped less. Ends below the zone on purpose: flutes and voices need the peaks. The knee is how gradually a clipper sets in, and hard means none.",
    "stages": [
     {
      "name": "Level",
@@ -159,7 +159,7 @@
     },
     {
      "name": "Glue",
-     "set": "2:1, 30 ms, 200 ms, detector cut below 80 Hz, output +0.8 dB",
+     "set": "2:1, attack 30 ms, release 200 ms, detector cut below 80 Hz, output +0.8 dB",
      "does": "lets the groove lean on the kick",
      "change": "1.2 dB at most",
      "lufs": -18.2,
@@ -213,7 +213,7 @@
    "below": "it was squashed already, do less",
    "above": "snares and leads eat the headroom",
    "moves": "this style arrives denser than most, since everything is synthetic and even",
-   "basis": "once"
+   "basis": "estimate"
   },
   {
    "name": "The same after limiting",
@@ -266,8 +266,8 @@
    "range": "0 to +2.5 dB",
    "below": "leave out when the sub is there",
    "above": "subs drive the limiter",
-   "moves": "only for mixes light at the bottom",
-   "basis": "once"
+   "moves": "only for mixes light at the bottom. The places are taught, the amounts are ours",
+   "basis": "estimate"
   },
   {
    "name": "Cut on the overtone of the bass",
@@ -275,8 +275,8 @@
    "range": "-0.5 to -2 dB",
    "below": "the bass covers the leads",
    "above": "the bass gets thin",
-   "moves": "at five times the root first, then at three times",
-   "basis": "once"
+   "moves": "at five times the root first, then at three times. The place is taught, the amount is ours",
+   "basis": "estimate"
   },
   {
    "name": "Glue",
@@ -284,8 +284,8 @@
    "range": "0 to 1.5 dB",
    "below": "none is right for clipped mixes",
    "above": "small changes in time spoil the roll",
-   "moves": "1 to 1.5 dB for progressive",
-   "basis": "once"
+   "moves": "1 to 1.5 dB for progressive. Taught is only that the needle hardly moves",
+   "basis": "estimate"
   },
   {
    "name": "Detector cut of the glue",
@@ -316,7 +316,7 @@
   {
    "hear": "The roll limps, the first note after the kick is weak",
    "cause": "limiter or glue lets go too late",
-   "fix": "release down to 40 or 50 ms, then 1 dB less drive. See limiter-timing"
+   "fix": "1 dB less drive first, then release down to 40 or 50 ms, so that the dip is over sooner. See limiter-timing"
   },
   {
    "hear": "The kick is weaker on every snare",
@@ -360,7 +360,7 @@
   },
   {
    "name": "Your own live set",
-   "change": "Stop at -10 to -9 LUFS with 10 dB of ratio. On a system with its own limiter it can be turned up to the same average level and the kick keeps its blow. Only when you hold the volume."
+   "change": "Stop at -10 to -9 LUFS with 10 dB between peak and loudness. On a system with its own limiter it can be turned up to the same average level and the kick keeps its blow. Only when you hold the volume."
   },
   {
    "name": "Middle and sides apart through the whole tone and glue part",

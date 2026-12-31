@@ -8,8 +8,8 @@
  "steps": [
   "Match the mix to three references at -18 LUFS short-term in the loudest section. Listen to breath, reverb tails and cymbals, not to hats alone.",
   "Look at the spectrum of the loudest 30 s above 8 kHz, and find out where it ends. A sudden edge at 16 to 18 kHz points to a coded source or a filter: nothing above can be lifted.",
-  "Lower the low mids by 0.5 dB for a test. If the top opens, stop here.",
-  "High shelf, corner at 10 kHz, soft slope, +0.5 dB. Compare in and out, then try 1 dB. For a dull mix with clean hats go up to 1.5 dB with the corner at 12 kHz.",
+  "For a test lower the low mids: a bell of -0.5 dB at 250 Hz, Q 0.7. If the top opens, stop here.",
+  "High shelf, corner at 10 kHz, soft slope (Q 0.5 to 0.7), +0.5 dB. Compare in and out, then try 1 dB. For a dull mix with clean hats go up to 1.5 dB with the corner at 12 kHz.",
   "If hats or esses come out before the air does, move the corner up to 12 to 16 kHz, or put a dynamic band of 1 to 2 dB at 6 to 8 kHz in front.",
   "Try the shelf on the sides alone, 0.5 to 1 dB from 8 kHz. It opens the picture and leaves voice and snare in the middle as they are.",
   "Read the true peak (the highest point of the wave, also between samples) before and after. Allow for up to 0.25 dB more with 1 dB from 8 kHz.",
@@ -93,8 +93,8 @@
    "name": "High cut on the master",
    "sweet": "none",
    "range": "18 to 20 kHz, 6 to 12 dB per octave",
-   "below": "the normal case, nothing is lost",
-   "above": "dull without gain",
+   "below": "a corner under 18 kHz dulls the master and wins nothing",
+   "above": "near 20 kHz it changes nothing for good or bad",
    "moves": "for vinyl the cutter may ask for 16 to 18 kHz",
    "basis": "estimate"
   }
@@ -145,7 +145,7 @@
  "variants": [
   {
    "name": "Parallel top",
-   "change": "A copy with everything below 8 kHz removed, lightly saturated, mixed 20 to 26 dB under the mix. Makes overtones where the file has none. Audible as grit if too loud. The filter turns the wave, so use linear phase here."
+   "change": "A copy with everything below 8 kHz removed, lightly saturated, mixed 20 to 26 dB under the mix. Makes overtones where the file has none. Audible as grit if too loud. The filter turns the wave, so use linear phase here and line both paths up to the sample."
   },
   {
    "name": "Take away below",
@@ -159,7 +159,7 @@
  "notes": [
   "The edge of the file tells its history: MP3 encoders cut at about 16 to 17 kHz at 128 kbit/s and near 20 kHz at 320. A studio file has no such step.",
   "At 44.1 and 48 kHz some equalisers squeeze their curve near the top end of the range, so a bell at 21 kHz can look quite different from tool to tool. Read its curve or measure it with noise.",
-  "Turn-up makes the top seem stronger, so does a small room with bare walls. Neither is in the file.",
+  "Playing louder makes the top seem stronger, and so does a small room with bare walls. Neither is in the file.",
   "Hearing above 14 kHz fades with age and with loud nights. Trust the comparison of spectra there more than a single pair of ears.",
   "Do the shelf before clipper and limiter. After them even half a dB breaks the ceiling, see order-of-the-chain."
  ],

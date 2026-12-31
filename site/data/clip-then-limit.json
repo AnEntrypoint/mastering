@@ -35,7 +35,7 @@
      "name": "Limiter",
      "set": "2.3 dB of drive, ceiling -0.3 dBTP, look-ahead 1.5 ms, release 60 ms",
      "does": "holds the ceiling and adds the last bit",
-     "change": "2.2 dB at the deepest, about 0.4 on average",
+     "change": "2.2 dB at the deepest, about 0.2 on average",
      "lufs": -10.2,
      "tp": -0.3
     }
@@ -70,7 +70,7 @@
      "name": "Limiter",
      "set": "1.5 dB of drive, ceiling -1 dBTP, look-ahead 2 ms, release 120 ms",
      "does": "holds the ceiling, keeps words even",
-     "change": "2.4 dB at the deepest, about 0.3 on average",
+     "change": "2.4 dB at the deepest, about 0.1 on average",
      "lufs": -11.8,
      "tp": -1.0
     }
@@ -78,9 +78,9 @@
   }
  ],
  "steps": [
-  "Set the limiter alone first: true peak detection on, the output at its final value (see ceiling), drive until the loudness is where you want it. Note its deepest dip.",
+  "Set the limiter alone first: true peak detection on (it also sees the wave between the samples), the output at its final value (see ceiling), drive until the loudness is where you want it. Note its deepest dip.",
   "Under 3 dB: stop, no clipper needed.",
-  "Switch the limiter off. Put the clipper before it, 4 to 8 times oversampled, hard or with 2 dB of knee.",
+  "Switch the limiter off. Put the clipper before it, 4 to 8 times oversampled, hard or with 2 dB of knee (a rounded corner).",
   "Drive the clipper until the highest hits lose 1 dB, at most 2. The body of the bass must stay round.",
   "Switch the limiter on again with the same total drive. Its deepest dip should now be 1 to 3 dB.",
   "Move 0.5 dB of the work from one to the other, both ways, and compare at equal loudness. More clipping if the kick has gone soft, more limiting if there is a rasp.",
@@ -255,7 +255,7 @@
   },
   {
    "name": "Clipper after the limiter",
-   "change": "Some chains for electronic music end that way, with the clipper at 0 dBFS as a stop. It gives a hard edge and is fine as a rough check while writing. We don't advise it for files: with oversampling the true peak stood 0.6 dB and more over the line, without it false tones come in."
+   "change": "Some chains for electronic music end that way, with the clipper at 0 dBFS as a stop. It gives a hard edge and is fine as a rough check while writing. We don't advise it for files: with oversampling the true peak stood 0.6 to 2.9 dB over the line, without it false tones come in."
   },
   {
    "name": "Clipping on the groups instead",
@@ -267,7 +267,7 @@
   }
  ],
  "notes": [
-  "The more drive, the more the pair wins over a limiter alone. At 2 dB in all there is nothing to win.",
+  "The more drive, the more the pair wins over a limiter alone. At 2 dB in all we expect nothing to win.",
   "Equal numbers for the change don't mean equal sound: the clipped part is new overtones, the limited part is movement of the level.",
   "Release and clipper work together. With the tips gone the limiter stays down for shorter times, so the release can be 20 to 30 % longer without pumping, which cleans up the bass."
  ],

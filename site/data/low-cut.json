@@ -8,10 +8,10 @@
  "steps": [
   "Compute the power below 25 Hz and from 25 to 120 Hz in the loudest 30 s. If the lower part lies more than 20 dB under the upper one, there is hardly anything to cut. Leave the filter out.",
   "Look at the quiet passages as well: a steady level below 25 Hz that goes on when kick and bass rest is rumble. Listen to it an octave or two higher by speeding a copy up, if you want to know what it is.",
-  "Find the lowest note of the piece. Kick or bass at 41 Hz is E, 37 D, 33 C, 31 B. The corner stays at or below 0.7 times that frequency, better 0.6: 25 to 29 Hz at most for a low E, 20 to 23 for a low C.",
-  "Set 12 dB per octave at 20 Hz, normal (minimum) phase, before the first compressor, clipper and limiter.",
-  "Read true peak and loudness in and out. Keep it if the peak falls or stays within 0.2 dB and the kick keeps its weight at equal loudness.",
-  "If the peak rises by more than 0.3 dB, move the corner by 3 to 5 Hz, take 6 dB per octave, or use linear phase for this one filter.",
+  "Find the lowest note of the piece. Kick or bass at 41 Hz is E, 37 D, 33 C, 31 B. The corner lies best at half that frequency, where the note loses 0.3 dB, and at most at 0.6 times, where it loses 0.5 dB. For a low E that is 20 and 25 Hz, for a low C 16 and 20 Hz.",
+  "Set 12 dB per octave at 20 Hz, or lower if step 3 says so, normal (minimum) phase, before the first compressor, clipper and limiter.",
+  "Read true peak (the highest point of the wave, also between the samples) and loudness in and out. Keep it if the peak falls or stays within 0.2 dB and the kick keeps its weight at equal loudness.",
+  "If the peak rises by more than 0.2 dB, move the corner by 3 to 5 Hz, take 6 dB per octave, or use linear phase for this one filter.",
   "Listen to kick and longest bass note, in and out, matched. If the note is softer or the kick later and rounder, go down with the corner.",
   "If the real aim was less boom, remove the cut and lower a shelf at 70 to 80 Hz by 0.5 to 1 dB.",
   "After the limiter measure once more: no filter may follow it."
@@ -32,7 +32,7 @@
    "range": "18 to 30 Hz, 40 for speech and thin acoustic music",
    "below": "no effect",
    "above": "low notes shrink, the kick turns round and late",
-   "moves": "at most 0.7 times the lowest note",
+   "moves": "half the lowest note, at most 0.6 times",
    "basis": "published"
   },
   {
@@ -156,7 +156,7 @@
   {
    "hear": "Low notes get weaker the lower they are",
    "cause": "corner in the range of the notes",
-   "fix": "0.6 to 0.7 times the lowest note at most"
+   "fix": "half the frequency of the lowest note, 0.6 times at most"
   },
   {
    "hear": "Rumble is still there",
@@ -196,7 +196,7 @@
   "Published advice disagrees: one engineer stays at 18 to 20 Hz with 6 dB per octave, others go to 30 to 40 Hz and tell you to leave it out for bass-heavy club music. We side with the low corner, because a cut at 30 Hz already takes 1 dB from a low E and more than 2 dB from a C.",
   "A gentle slope is not always the gentler choice. Worked out for 50 Hz: 6 dB per octave at 20 Hz takes 0.6 dB, 12 dB per octave 0.1. The steeper one turns the phase more, 34 degrees against 22.",
   "After a limiter the same filter was the worst offender in our test: a cut at 20 Hz lifted the peak from -1.0 to as much as +1.4 dBTP. The table is in order-of-the-chain.",
-  "A detector filter in a compressor often solves the pumping without touching the sound. See detector-filter.",
+  "If rumble or sub only makes the compressor pump, a filter in its detector (the part that measures the level) solves that without touching the sound. See detector-filter.",
   "A low cut is a repair. If you find it in your start-up template, take it out and add it when the figures ask for it."
  ],
  "sources": [

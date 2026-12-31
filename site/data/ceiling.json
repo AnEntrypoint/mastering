@@ -2,7 +2,7 @@
  "slug": "ceiling",
  "title": "The output ceiling",
  "section": "loud",
- "summary": "The highest true peak that the last limiter lets through. It decides how much room is left for coders, converters and rate changes that raise the peak once more after you.",
+ "summary": "The highest true peak (the highest point of the wave, also between the samples) that the last limiter lets through. It decides how much room is left for coders, converters and rate changes that raise the peak once more after you.",
  "choose": "Set it for the place where the file goes, before you set the drive. It is not a loudness control: 1 dB less costs 1 LU at the same reduction, and on a service that evens levels it costs nothing. For how the peak is measured see true-peak, for what each coder adds see lossy-coding, for how loud see how-loud.",
  "why": "Everything that redraws the wave after the limiter can lift its flat tops: lossy coding adds noise that lands on them, a rate change filters them, an equaliser turns their phase. A file at exactly 0 dBTP has nowhere to go, and the decoder or converter cuts the rest off. A margin of 1 to 2 dB takes most of that in. The denser the master, the more tops stand at the limit, and the more of them go over.",
  "steps": [

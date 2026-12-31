@@ -3,7 +3,7 @@
  "title": "Loudness across an album",
  "section": "album",
  "summary": "Setting the songs of an album or EP against each other so that nobody reaches for the volume knob. The loudest song sets the top, the voice or main part is the thread, and quiet songs stay quieter.",
- "choose": "For every release that is meant to be heard in one go. For singles without a common home master each by its own style, see how-loud. If the songs differ in tone rather than in level, settle that first, since a brighter song also seems louder: see album-tone. For a DJ mix or a live set in one piece see continuous-mix.",
+ "choose": "For every release that is meant to be heard in one go. For singles that belong to no album, master each by its own style, see how-loud. If the songs differ in tone rather than in level, settle that first, since a brighter song also seems louder: see album-tone. For a DJ mix or a live set in one piece see continuous-mix.",
  "why": "A meter measures energy, a listener follows a person or an instrument. A ballad with one voice and a guitar at the same LUFS as a full rock song has a voice that towers over the singer of the song before. When the voice stays equally loud from song to song, the arrangement around it may grow and shrink, and the numbers drift apart by several LU. That is right. Services know it: for an album played in order most of them move all songs by one gain, so your distances survive. In a mixed list each song is moved alone, and there the ballad comes up as far as its peaks allow.",
  "chains": [
   {
@@ -13,7 +13,7 @@
     "lufs": -19.5,
     "tp": -5.5
    },
-   "text": "A band song with a full last chorus. Its result is the ceiling for everything else on the album. The loudness is that of the whole song.",
+   "text": "A band song with a full last chorus. Its result is the ceiling for everything else on the album. The loudness is that of the whole song. A detector cut means that the compressor does not react to anything below that frequency.",
    "stages": [
     {
      "name": "Level",
@@ -33,7 +33,7 @@
     },
     {
      "name": "Compressor",
-     "set": "2:1, 30 ms, 200 ms, detector cut 100 Hz",
+     "set": "2:1, attack 30 ms, release 200 ms, detector cut 100 Hz",
      "does": "binds, 1.5 dB at the loudest",
      "change": "1 to 1.5 dB",
      "lufs": -20.9,
@@ -102,7 +102,7 @@
   }
  ],
  "steps": [
-  "Put all mixes in one session in the order of the album. Bring the loudest 3 s of each to -18 LUFS. That is only the way in, so that thresholds mean the same for all songs.",
+  "Put all mixes in one session in the order of the album. Bring the loudest 3 s of each to -18 LUFS (the average loudness that a meter gives), a soft song about 1 dB lower so that the compressor stays calm. That is only the way in, so that thresholds mean the same for all songs.",
   "Hear all once. Name the loudest and fullest song, and the one that stands for the sound of the album. They may be the same.",
   "Master the loudest one completely, to the lower half of the zone of its style. Note loudness, true peak and deepest reduction.",
   "Take the next song with the same chain and set only the gain between the stages. Compare the loudest parts of both, switching every 5 to 10 s, and match the voice or main part, not the whole.",

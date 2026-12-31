@@ -7,7 +7,7 @@
  "why": "A session is a set of instructions to programs that will change. In five years a plug-in may be gone, sound different or refuse to open. Audio files don't age that way: a WAV from thirty years ago still plays. So keep sound wherever a session keeps promises. The second danger is the disk itself, which fails without warning, and the third is yourself, who won't remember which of nine files was the right one. Files in several stages, a few copies and a note in plain words cover all three.",
  "steps": [
   "Make one folder: DATE_ARTIST_TITLE. Inside: 01_source, 02_session, 03_steps, 04_masters, 05_versions, 06_notes.",
-  "01_source: the mix files exactly as they came, never opened for writing. Note the checksum of each (sha256sum file.wav).",
+  "01_source: the mix files exactly as they came, never opened for writing. Note the checksum of each (sha256sum file.wav), a number that changes as soon as one bit of the file changes.",
   "03_steps: render the whole piece at 32 bit float after tone, after dynamics, and right before clipper and limiter. The last one is the most useful file of the archive: it lets you make any loudness later.",
   "04_masters: every delivered file, the image for CD, the sides for vinyl. The parent file is at the rate of the session, 32 bit float or 24 bit. All other formats are made from it.",
   "06_notes: a text file with each stage in order, program, version, all values, and the gain between stages. Pictures of the windows help where a value has no number.",

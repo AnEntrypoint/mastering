@@ -72,8 +72,8 @@
  "settings": [
   {
    "name": "Peak to loudness ratio of the master",
-   "sweet": "9 to 12 dB, club 7 to 9",
-   "range": "6 to 16 dB",
+   "sweet": "8 to 12 dB, club 6 to 8",
+   "range": "5 to 16 dB",
    "below": "fronts are gone, whatever the setting",
    "above": "loose, too quiet beside others",
    "moves": "listeners noticed heavy limiting by where this figure ended, not by the dB taken off",
@@ -100,8 +100,8 @@
   {
    "name": "Release",
    "sweet": "back at 0 before the next kick",
-   "range": "to a tenth of the beat before it",
-   "below": "bass roughens",
+   "range": "0 to 0.5 dB of reduction left when the next kick comes",
+   "below": "shorter than 60 ms the bass roughens",
    "above": "the second kick is smaller than the first",
    "moves": "100 to 150 ms over 130 beats a minute",
    "basis": "estimate"
@@ -191,8 +191,8 @@
   },
   {
    "hear": "Drums hit, music pumps",
-   "cause": "release too long or lows in the detector",
-   "fix": "see detector-filter"
+   "cause": "too much depth in the bus compressor, or lows in its detector",
+   "fix": "1 dB less reduction and a detector filter at 100 Hz, then the release. See pumping"
   }
  ],
  "variants": [

@@ -137,11 +137,11 @@
   "Listen to the whole piece and write down what each stage would have to do. A stage without a line in that list stays empty.",
   "Repair first, on the raw file: clicks, clipped peaks, hum, an offset from the zero line. Later stages would make each of them louder. See cleaning-and-repair.",
   "Set the level: bring the loudest 3 seconds to -18 LUFS short-term (the loudness over a sliding 3 seconds). A script takes the highest short-term value of the file and applies the difference as plain gain.",
-  "Tone: first the cuts of what is too much, then wide lifts. If middle and sides need different things, split into middle and sides here and join them again before the colour stage. See broad-eq and mid-side-eq.",
-  "Control what comes and goes: a dynamic equaliser for a tone that sticks out at times, low-band compression for an uneven bass. Skip it when nothing moves. See dynamic-eq.",
+  "Tone: first the cuts of what is too much, then wide lifts, each 0.5 to 1 dB with Q 0.5 to 1. If middle and sides need different things, split into middle and sides here and join them again before the colour stage. See broad-eq and mid-side-eq.",
+  "Control what comes and goes: a dynamic equaliser for a tone that sticks out at times, low-band compression (below 120 Hz, 2:1) for an uneven bass, 1 to 2 dB each. Skip it when nothing moves. See dynamic-eq.",
   "Bind: bus compressor at 1.5:1 to 2:1, 1 to 2 dB at the loudest. Read the loudness after it and give back what it took.",
   "Colour, if wanted, after the compressor and at matched level. See saturation.",
-  "Loudness: a clipper takes 0.5 to 2 dB off the shortest tips, then the limiter 1 to 3 dB and the ceiling. If the sample rate has to change, convert before this limiter.",
+  "Loudness: a clipper takes 0.5 to 2 dB off the shortest tips, then the limiter 1 to 3 dB. Its ceiling is -1 dBTP, or -0.3 dBTP for a lossless club file. If the sample rate has to change, convert before this limiter.",
   "After the limiter only a meter. If the file goes to 16 bit, dither (very quiet noise that keeps rounding from turning into distortion) is the very last act, once.",
   "Bypass each stage in turn at equal loudness, within 0.5 dB. What isn't missed comes out. Then bypass the whole chain and compare with the mix."
  ],
@@ -161,8 +161,8 @@
    "range": "-23 to -14 LUFS",
    "below": "modelled processors do nothing",
    "above": "they distort before they are asked to",
-   "moves": "clean digital processors don't care",
-   "basis": "once"
+   "moves": "clean digital equalisers don't react to level, compressors and clippers always do",
+   "basis": "published"
   },
   {
    "name": "Level brought back after each stage",
@@ -327,15 +327,15 @@
    "fix": "turn down the lows going into the compressor in place of another cut at the end"
   },
   {
-   "hear": "The fade ends in a step or gets brighter",
-   "cause": "the fade was made before the limiter",
+   "hear": "The fade hardly moves at first and then drops too fast",
+   "cause": "the fade was made before the compressor or limiter, which gives back level as the music gets softer",
    "fix": "draw it after the limiter. See gaps-and-fades"
   }
  ],
  "variants": [
   {
    "name": "Clipper last of all",
-   "change": "Some place a clipper at about 0 dB after the limiter as a final wall. It catches samples, but the true peak behind it isn't held: in our test it stood 0.6 to 2.5 dB over the clipper's setting. We keep the true peak limiter last."
+   "change": "Some place a clipper at about 0 dB after the limiter as a final wall. It catches samples, but the true peak behind it isn't held: in our test it stood 0.6 to 2.9 dB over the clipper's setting. We keep the true peak limiter last."
   },
   {
    "name": "Compressor before the equaliser",
@@ -349,7 +349,7 @@
  "notes": [
   "Set tone, then dynamics, then go back to tone once: compressors that add lows are answered by less low end going in. Endless circling means that a fault was put off.",
   "Judge tone with the limiter off or matched.",
-  "For a coding agent: build the chain as pure functions from audio to audio, log loudness and true peak after each, and stop with an error if anything but a meter follows the limiter."
+  "For a coding agent: build the chain as pure functions from audio to audio, log loudness and true peak after each, and stop with an error if anything but a fade, the dither or a meter follows the limiter."
  ],
  "sources": [
   {
@@ -375,6 +375,11 @@
   {
    "name": "iZotope: how loud should my master be (2021)",
    "url": "https://www.izotope.com/en/learn/how-loud-should-my-master-be",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, December 2025: interview with a mastering engineer on levelling mixes to -18 LUFS first",
+   "url": "https://izotope.com/en/learn/joe-caithness",
    "read": "2026-12-31"
   }
  ],

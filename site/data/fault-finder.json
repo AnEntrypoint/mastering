@@ -100,11 +100,11 @@
   },
   {
    "name": "Loudness lost in mono",
-   "sweet": "under 1 LU",
-   "range": "up to 2 LU",
+   "sweet": "under 0.5 LU for dance and pop, under 1 LU for open music",
+   "range": "up to 1.5 LU, up to 2.5 LU for ambient",
    "below": "fine",
    "above": "parts vanish on one speaker, see mono-check",
-   "moves": "ambient loses more",
+   "moves": "compare with a reference of the style",
    "basis": "estimate"
   },
   {

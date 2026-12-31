@@ -40,8 +40,8 @@
    "range": "-23 to -14 LUFS",
    "below": "fine",
    "above": "an equaliser lift may clip a fixed stage",
-   "moves": "",
-   "basis": "once"
+   "moves": "the lower half for very peaky mixes",
+   "basis": "published"
   },
   {
    "name": "Room before an equaliser",
@@ -156,6 +156,11 @@
   {
    "name": "Sound On Sound: the best way to downsample (2015)",
    "url": "https://www.soundonsound.com/sound-advice/q-whats-best-way-downsample",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, December 2025: interview with a mastering engineer on levelling mixes to -18 LUFS first",
+   "url": "https://izotope.com/en/learn/joe-caithness",
    "read": "2026-12-31"
   }
  ],

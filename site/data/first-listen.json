@@ -43,7 +43,7 @@
    "below": "bass and top seem missing",
    "above": "everything seems finished",
    "moves": "references at the same number",
-   "basis": "several"
+   "basis": "published"
   },
   {
    "name": "One loud first pass",
@@ -65,11 +65,11 @@
   },
   {
    "name": "Peak over loudness of the mix (PLR)",
-   "sweet": "12 to 16 dB",
-   "range": "10 to 20 dB",
+   "sweet": "10 to 14 dB",
+   "range": "8 to 18 dB",
    "below": "already limited or clipped, ask for the version without",
    "above": "single peaks are in the way, see tame-the-mix-first",
-   "moves": "lower is normal where groups were clipped on purpose",
+   "moves": "15 dB is normal for untreated drums and sub, 9 where groups were clipped on purpose",
    "basis": "estimate"
   },
   {
@@ -128,7 +128,7 @@
    "fix": "match both within 0.5 dB, see equal-loudness"
   },
   {
-   "hear": "A fault was heard once and can not be found again",
+   "hear": "A fault was heard once and can't be found again",
    "cause": "no time was written down, or it came from the player",
    "fix": "note times while listening, repeat in a second program"
   },
@@ -144,7 +144,7 @@
    "change": "Render the plain mix, turned to -18 LUFS, and hear it on a walk or in another room with the arrangement out of sight. Wins for your own mixes: without the possibility to edit you listen, and you can only write."
   },
   {
-   "name": "For a program that can not hear",
+   "name": "For a program that can't hear",
    "change": "Compute the list: loudness every 100 ms, true peak with its time, thirds spectrum of the loudest 30 s against the mean of three references on the same analysis, side against middle per band, runs of equal samples at the top. Report each value that lies more than 2 to 3 dB outside the references. It finds imbalance and damage, it does not find a wrong mood."
   },
   {

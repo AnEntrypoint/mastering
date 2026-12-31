@@ -3,20 +3,20 @@
  "title": "Immersive audio",
  "section": "outlets",
  "summary": "Music in Dolby Atmos is mixed from beds (fixed speaker layouts) and objects (single sounds with a place in the room), not from a stereo file. What a master means there, which limits hold, and how it has to fit the stereo release.",
- "choose": "When a label, a distributor or an artist asks for an immersive version and the multitrack or its stems exist. A stereo file alone is no basis: widening it by software is barred by the services and may be taken down. If nobody asked, put the time into the stereo master, which every listener gets. For the stereo level see streaming.",
- "why": "The file holds up to 128 separate signals and their positions. The player adds them up only at the listener's end, for headphones, a bar under the television or a room full of speakers. So there is no sum that you could press through an equaliser and a limiter. Each object can be clean and the sum still too high. Loudness is therefore held low by rule, and what mastering does here is trim all parts together, tame single peaks, even out the songs of an album and check that the version runs in step with the stereo one. The low level is also a chance: with 18 dB of room over the average, hits stay whole.",
+ "choose": "When a label, a distributor or an artist asks for an immersive version and the multitrack or its stems exist. A stereo file alone is no basis: widening it by software is barred by Apple's rules, and such a file may be taken down later. If nobody asked, put the time into the stereo master, which every listener gets. For the stereo level see streaming.",
+ "why": "The file holds up to 128 separate signals and their positions. The player adds them up only at the listener's end, for headphones, a bar under the television or a room full of speakers. So there is no sum that you could press through an equaliser and a limiter. Each object can be clean and the sum still too high. Loudness is therefore held low by rule, and what mastering does here is trim all parts together, tame single peaks, even out the songs of an album and check that the version runs in step with the stereo one. The low level is also a chance: with 17 dB between the average and the highest peak allowed, hits stay whole.",
  "steps": [
   "Finish and freeze the stereo master first: edits, fades, length, order. The immersive version follows it to the sample where possible.",
-  "Set up at 48 kHz, 24 bit or float, in a session with a renderer. Load the stereo master on its own output as a reference, turned down until both are equally loud, mostly by 8 to 10 dB.",
+  "Set up at 48 kHz, 24 bit or float, in a session with a renderer, the program that turns beds and objects into speakers or headphones. Load the stereo master on its own output as a reference, turned down until both are equally loud, mostly by 8 to 10 dB.",
   "Mix from the multitrack or from stems with beds up to 7.1.2 and objects. Keep kick, bass and lead voice in front, and put space and movement around them.",
-  "Send only lows to the LFE channel (the extra bass channel), under about 100 Hz. It isn't counted by the loudness meter and drops out in most headphone versions, so nothing important may live there alone.",
-  "Measure integrated loudness and true peak (the wave between the samples) of the rendered 5.1 fold-down over the whole song. At most -18 LKFS and -1 dBTP. LKFS is the same unit as LUFS.",
+  "Send only lows to the LFE channel (the extra bass channel), under about 100 Hz. It isn't counted by the loudness meter and is left out of the usual stereo fold-down, so nothing important may live there alone.",
+  "Measure integrated loudness and true peak (the wave between the samples) of the rendered 5.1 fold-down over the whole song. At most -18 LKFS and -1 dBTP. LKFS is the same unit as LUFS. The free tool ffmpeg reads both from the exported 5.1 file, see quality-control.",
   "Too loud: trim all beds and objects together by the difference. Peak too high: find the bed or object that causes it and take 1 to 3 dB off its tips with a limiter of its own.",
   "Do the tonal work the same way: a move of 0.5 to 1 dB on the bed that carries the fault, not on everything.",
   "Listen to the headphone version and to the stereo fold-down. Voice level and bass must hold in both, within 1 to 2 dB of the stereo master.",
   "Compare all songs of an album at one listening level and trim them against each other, as in stereo. See album-loudness.",
-  "Export one BWF ADM file per song: 24 bit, 48 kHz, same start, same length as the stereo file. Load it into an empty session once and play it through.",
-  "Order a second ISRC for it and hand both over together."
+  "Export one BWF ADM file per song, a WAV that also holds the positions: 24 bit, 48 kHz, same start, same length as the stereo file. Load it into an empty session once and play it through.",
+  "Order a second ISRC, the code that names a recording, for it and hand both over together."
  ],
  "settings": [
   {
@@ -114,7 +114,7 @@
    "sweet": "only below about 100 Hz, 6 to 12 dB under the main channels",
    "range": "nothing at all to 120 Hz",
    "below": "fine, bass still comes from the other channels",
-   "above": "mids from the bass speaker, or bass lost on headphones",
+   "above": "mids from the bass speaker, or bass lost in the fold-down",
    "moves": "a bonus, never a carrier",
    "basis": "estimate"
   }
@@ -177,7 +177,8 @@
   "The services' limit is a ceiling. A piano piece may sit at -24.",
   "Without level evening a listener who switches from a stereo master at -9 LUFS to the immersive version hears a drop of 9 dB. You can't cure that in the file.",
   "Mastering many songs from different mixers: bring them to one loudness first, then compare voice level, bass and the amount of room, in this order.",
-  "No test of ours stands behind this page. The limits are published, the working values are our judgement."
+  "No test of ours stands behind this page. The limits are published, the working values are our judgement.",
+  "Placing sounds needs a program with a renderer. A worker with file tools alone can measure the fold-down, compare lengths and starts and check the format, but can't make this mix."
  ],
  "sources": [
   {

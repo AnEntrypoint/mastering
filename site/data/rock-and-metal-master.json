@@ -13,7 +13,7 @@
     "lufs": -18.5,
     "tp": -6.5
    },
-   "text": "Guitars left and right, room microphones, a song that rises. Slow glue, a clipper that sees only the snare, a limiter slow enough for the crashes. For streams and CD in one.",
+   "text": "Guitars left and right, room microphones, a song that rises. Slow glue, a clipper that sees only the snare, a limiter slow enough for the crashes. For streams and CD in one. LUFS is the average loudness of the part, dBTP the highest point of the wave, also between the samples. Q tells how narrow an equaliser band is: 0.7 spans about two octaves, 1.4 about one. A detector cut means that the compressor does not react to anything below that frequency. The knee is how gradually a clipper sets in, and hard means none.",
    "stages": [
     {
      "name": "Level",
@@ -41,7 +41,7 @@
     },
     {
      "name": "Glue",
-     "set": "1.5:1, 40 ms, 150 ms, detector cut below 80 Hz, output +1 dB",
+     "set": "1.5:1, attack 40 ms, release 150 ms, detector cut below 80 Hz, output +1 dB",
      "does": "the kit pulls the band along",
      "change": "2 dB at most",
      "lufs": -18.5,
@@ -72,7 +72,7 @@
     "lufs": -14.0,
     "tp": -4.0
    },
-   "text": "Drums with samples, guitars tuned to B or lower. The burst of the palm mutes is caught by a dynamic band before anything else sees it. Ends between the two schools.",
+   "text": "Drums with samples, guitars tuned to B or lower. The burst of the palm mutes is caught by a dynamic band before anything else sees it. Ends between the two schools. A lossless file. For streams make a second one with a ceiling of -2 dBTP.",
    "stages": [
     {
      "name": "Level",
@@ -84,7 +84,7 @@
     },
     {
      "name": "Palm mutes",
-     "set": "dynamic band 80 to 200 Hz, 5 ms, 80 ms",
+     "set": "dynamic band 80 to 200 Hz, attack 5 ms, release 80 ms",
      "does": "bursts of low guitar at the height of the open chords",
      "change": "2 dB on the mutes",
      "lufs": -18.0,
@@ -108,7 +108,7 @@
     },
     {
      "name": "Glue",
-     "set": "2:1, 25 ms, 90 ms, detector cut below 85 Hz, output +0.8 dB",
+     "set": "2:1, attack 25 ms, release 90 ms, detector cut below 85 Hz, output +0.8 dB",
      "does": "tight, back before the next kick",
      "change": "1 dB at most",
      "lufs": -18.0,
@@ -165,7 +165,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Ratio after limiting",
+   "name": "Peak to loudness ratio after limiting",
    "sweet": "rock 8.5 to 11 dB, metal 7 to 8.5",
    "range": "6 to 12 dB",
    "below": "the kit is a layer of noise",
@@ -308,7 +308,7 @@
   },
   {
    "name": "Live recording",
-   "change": "Audience and spill make the ratio large. Rides between songs, one setting for the whole concert, -12 to -10 LUFS. See continuous-mix."
+   "change": "Audience and spill make the distance from peak to loudness large. Rides between songs, one setting for the whole concert, -12 to -10 LUFS. See continuous-mix."
   }
  ],
  "notes": [

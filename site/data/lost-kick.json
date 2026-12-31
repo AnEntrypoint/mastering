@@ -54,9 +54,9 @@
   },
   {
    "name": "Front won by that attack",
-   "sweet": "+0.7 to +0.85 dB at 2 dB of reduction",
-   "range": "0 to +0.9 dB",
-   "below": "at 0.3 ms nothing is won",
+   "sweet": "+0.8 to +0.85 dB at 2 dB of reduction",
+   "range": "0 to +0.85 dB",
+   "below": "at 10 ms it was 0.7 dB, at 0.3 ms nothing is won",
    "above": "the first hit after a pause jumps out",
    "moves": "table in bus-compression",
    "basis": "measured"

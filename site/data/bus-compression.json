@@ -52,7 +52,7 @@
  ],
  "steps": [
   "Bring the loudest section to -18 LUFS short-term, so that thresholds mean the same as on the last song. See levels-through-the-chain.",
-  "Set ratio 2:1 (1.5:1 for open music), attack 30 ms, soft knee about 6 dB, left and right linked, detector filter at 100 Hz. The detector is the part that listens and steers, the filter keeps the deepest lows from steering.",
+  "Set ratio 2:1 (1.5:1 for open music), attack 30 ms, soft knee of about 6 dB (the turning down sets in gradually over that range), left and right linked, detector filter at 100 Hz. The detector is the part that listens and steers, the filter keeps the deepest lows from steering.",
   "Set the release to about a third of a beat to a half: 20000 to 30000 divided by the tempo, in ms. At 142 beats a minute that is 140 to 210 ms.",
   "Lower the threshold until the strongest hits show 1 to 2 dB. A first guess: just above the steady level of the bass, so that only moments where hits meet go over it.",
   "To hear the times, exaggerate: 4:1 and 6 dB of reduction. Turn the release until the way back falls in with the groove, then the attack until the kick has its front. Then return to 2:1 and 1 to 2 dB.",
@@ -104,7 +104,7 @@
    "range": "50 to 800 ms",
    "below": "it follows the bass wave and roughens it",
    "above": "the next hit arrives while the gain is still down",
-   "moves": "shorter in fast music, about a third to a half of a beat",
+   "moves": "shorter in fast music, about a third to a half of a beat. Shorter makes the dip of the mix end sooner, not smaller: only from about 300 ms up did it shrink in our test, see compressor-timing",
    "basis": "estimate"
   },
   {
@@ -198,8 +198,8 @@
  "faults": [
   {
    "hear": "The whole mix breathes with the kick",
-   "cause": "sub in the detector, or a release close to the length of a beat",
-   "fix": "detector filter 100 Hz, release down to 100 to 150 ms. See pumping"
+   "cause": "too much depth, sub in the detector, or a gain that comes back where nothing covers it, in the gap between two kicks",
+   "fix": "1 dB less reduction first, and a detector filter at 100 Hz if sub is what steers. Then choose a side: 100 to 150 ms ends the dip sooner, but it stays as deep; 300 to 800 ms makes it shallower and costs loudness. See pumping"
   },
   {
    "hear": "The kick is duller than before",
@@ -256,9 +256,8 @@
  ],
  "notes": [
   "Published advice differs widely: attack from 5 to 150 ms, release from 50 to 800 ms. The short values come from electronic music and want movement, the long ones from songs and want level control. Our pick sits between them and leans on the tempo.",
-  "In our dance test the peak to loudness ratio even rose by 0.1 to 0.4 dB. Don't count on this stage for headroom.",
   "In a listening test with clips at equal loudness moderate compression was hardly rewarded or punished by listeners. So use it for a reason you can name.",
-  "Don't change times on a dense, steady dance mix once they fit. A shift of 20 ms there changes the feel of the groove.",
+  "Don't change times on a dense, steady dance mix once they fit. A shift of 20 ms there can change the feel of the groove.",
   "A curve inside the attack that lets still more of the hit through suits a single drum. On a mix it makes new peaks for the limiter.",
   "A compressor that adds low end by its own colour is answered by 0.5 dB less at 60 to 100 Hz before it, not by an equaliser behind."
  ],

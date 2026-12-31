@@ -3,13 +3,13 @@
  "title": "How loud to make it",
  "section": "loud",
  "summary": "The loudness that suits each style, as integrated values over the full parts, and how to pick your own number between the style, the place it plays and what the mix can bear.",
- "choose": "Decide this before you touch clipper or limiter, and treat it as a zone, not a duty. No outlet for stereo music demands a value. The -14 LUFS that several services name is the level they play at, no target: they turn louder files down, see streaming. Don't chase the table when the mix can't follow: if it takes more than 4 dB of limiting to get there, go to tame-the-mix-first or stay lower. For films, games and speech other rules hold, see speech-film-and-games.",
+ "choose": "Decide this before you touch clipper or limiter, and treat it as a zone, not a duty. No outlet for stereo music demands a value. The -14 LUFS that you read everywhere is the level at which many services play. Two of them advise it for the file as well, but none refuses a louder one: they only turn it down, see streaming. Don't chase the table when the mix can't follow: if it takes more than 4 dB of limiting to get there, go to tame-the-mix-first or stay lower. For films, games and speech other rules hold, see speech-film-and-games.",
  "why": "Loudness is bought with peaks. At a fixed ceiling each further LU comes out of the distance between hits and body, so the right amount depends on how much the music lives from its hits. A string quartet loses its shape at -12, a drum and bass drop is written to be dense and can still stand up at -7. The second half is the place. Where levels are evened out, extra loudness is taken back and only the missing peaks remain. Where files play as they are, in a DJ set or a download, a piece far under its neighbours seems weak.",
  "steps": [
   "Find the row of your style below. The sweet spot is the zone where such a master works everywhere, the range is the furthest that still makes sense.",
   "Name the main outlet. Mostly streaming: lower half of the zone. Mostly played by DJs from files: upper half. Your own sets: 1 to 3 dB under the zone, as you control the level.",
   "Measure three finished masters of the style over their full parts, integrated, with your own meter. If they agree within 2 LU, their middle outranks the table.",
-  "Measure your mix: true peak minus integrated loudness over the full part. A mix with 10 to 12 dB reaches the zone of most club and pop styles, one with 15 dB doesn't get there without damage.",
+  "Measure your mix: true peak (the highest point of the wave, also between the samples) minus integrated loudness over the full part. A mix with 10 to 12 dB reaches the zone of most club and pop styles, one with 15 dB doesn't get there without damage.",
   "Work out the easy maximum: ceiling, minus the ratio of the mix, plus 3. With -1 dBTP and 12 dB that is -10 LUFS. The 3 dB are what the first 4 dB past the ceiling gave in our tests, with moderate means.",
   "Take the lower of the two, the style zone or the easy maximum. If they lie more than 2 LU apart, repair the mix first.",
   "Set it with clip-then-limit, then listen at equal loudness against the mix and against the references.",
@@ -105,7 +105,7 @@
    "below": "hits harder, needs gain in a set",
    "above": "swing and hats flatten",
    "moves": "most published masters lie near -8. See techno-and-house-master",
-   "basis": "published"
+   "basis": "estimate"
   },
   {
    "name": "Techno",

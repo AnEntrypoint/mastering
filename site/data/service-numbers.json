@@ -31,7 +31,7 @@
    "range": "this one level or off",
    "below": "raised without limiting, as far as the peak allows",
    "above": "turned down in full",
-   "moves": "number measured by others in March 2022. Apple's own pages name none for music, only for podcasts, and say that an album can share one gain. Read 31 december 2026",
+   "moves": "number measured by others in March 2022. Apple's own pages name none for music, only for podcasts, and say that an album can share one gain. Read 31 December 2026",
    "basis": "published"
   },
   {
@@ -40,7 +40,7 @@
    "range": "this one level",
    "below": "played as it is, not raised",
    "above": "turned down in full",
-   "moves": "measured by others, no number from the service. A separate running level control is on by default for ordinary videos, off for official music videos. Read 31 december 2026",
+   "moves": "measured by others, no number from the service. A separate running level control is on by default for ordinary videos, off for official music videos. Read 31 December 2026",
    "basis": "published"
   },
   {
@@ -49,7 +49,7 @@
    "range": "this level, or a newer switch for even volume",
    "below": "played as it is",
    "above": "only what lies over -7 LUFS is taken off",
-   "moves": "measured by others in October 2023. The switch came in April 2025 and nobody has published its level. Read 31 december 2026",
+   "moves": "measured by others in October 2023. The switch came in April 2025 and nobody has published its level. Read 31 December 2026",
    "basis": "published"
   },
   {
@@ -58,7 +58,7 @@
    "range": "-14, for home systems -18 was proposed",
    "below": "played as it is",
    "above": "turned down by the album's gain",
-   "moves": "measured by others in 2016, and named in a study done with the service in 2019. Always one gain per album. Read 31 december 2026",
+   "moves": "measured by others in 2016, and named in a study done with the service in 2019. Always one gain per album. Read 31 December 2026",
    "basis": "published"
   },
   {
@@ -67,7 +67,7 @@
    "range": "this one level or off",
    "below": "played as it is",
    "above": "turned down, song by song",
-   "moves": "number from testers. The service only says that a switch exists in its phone apps. Read 31 december 2026",
+   "moves": "number from testers. The service only says that a switch exists in its phone apps. Read 31 December 2026",
    "basis": "published"
   },
   {
@@ -76,7 +76,7 @@
    "range": "this one level or off",
    "below": "played as it is, by one tester's table",
    "above": "turned down, song by song",
-   "moves": "passed on by the service's community lead in December 2019, with the remark that it may change. Read 31 december 2026",
+   "moves": "passed on by the service's community lead in December 2019, with the remark that it may change. Read 31 December 2026",
    "basis": "published"
   },
   {
@@ -85,7 +85,7 @@
    "range": "this one level",
    "below": "raised",
    "above": "turned down, song by song",
-   "moves": "one tester's table without a date. Read 31 december 2026",
+   "moves": "one tester's table without a date. Read 31 December 2026",
    "basis": "published"
   },
   {
@@ -94,7 +94,7 @@
    "range": "this one level",
    "below": "not said",
    "above": "turned down",
-   "moves": "stated by the service as its advice, together with -1 dBTP, or -2 for louder files. That it plays at this level follows from the text but isn't said outright. Read 31 december 2026",
+   "moves": "stated by the service as its advice, together with -1 dBTP, or -2 for louder files. That it plays at this level follows from the text but isn't said outright. Read 31 December 2026",
    "basis": "published"
   },
   {
@@ -103,7 +103,7 @@
    "range": "unknown",
    "below": "plays as it is",
    "above": "plays as it is",
-   "moves": "no page of the service names a level. Some players even it out with gain data per song. Read 31 december 2026",
+   "moves": "no page of the service names a level. Some players even it out with gain data per song. Read 31 December 2026",
    "basis": "estimate"
   },
   {
@@ -112,7 +112,7 @@
    "range": "unknown",
    "below": "plays as it is",
    "above": "plays as it is",
-   "moves": "its help pages say nothing about it, and nobody has proved it either way. Downloads are always the file you sent. Read 31 december 2026",
+   "moves": "its help pages say nothing about it, and nobody has proved it either way. Downloads are always the file you sent. Read 31 December 2026",
    "basis": "estimate"
   },
   {

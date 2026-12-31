@@ -7,7 +7,7 @@
  "why": "In a set nothing evens out the level but the DJ. The file runs at its own loudness into a mixer, together with a second one, and then into a sound system with its own limiter. Three things follow. A file 3 dB under its neighbours needs gain that the DJ may not have. Two loud files at once add 3 dB, or up to 6 where their kicks fall together, and drive the output into limiting. And the limiter of the system presses a dense master a second time: its hits are gone already, so it only gets duller. The aim is loud enough to sit beside others, with as much hit left as that allows. Large systems play the lows from one summed signal, so stereo down there is lost or cancels.",
  "steps": [
   "Fix the loudness: the zone of the style from how-loud, its upper half if others will play it. For your own sets stay 1 to 3 LU lower and keep the hits.",
-  "Check the lows: below 120 Hz left and right have to agree, correlation 0.95 or more. Fold to mono and measure: the loss should stay under 0.5 LU. See mono-check.",
+  "Check the lows: below 120 Hz left and right have to agree: correlation (+1 the same, 0 unrelated) of 0.95 or more. Fold to mono and measure: the loss should stay under 0.5 LU. See mono-check.",
   "Ceiling: -0.3 dBTP (true peak, the wave between the samples) if the file stays lossless, -1 dBTP if the shop also streams it or sells MP3.",
   "Convert to 44.1 kHz before the limiter if the session runs at another rate. It is the rate that every player and every shop takes. See sample-rate.",
   "Render WAV or AIFF with 24 bit, or 16 bit with dither where the shop asks for it.",

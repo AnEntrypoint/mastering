@@ -83,11 +83,11 @@
   {
    "name": "Working level",
    "sweet": "loudest 3 seconds at -18 LUFS",
-   "range": "-20 to -16 LUFS",
+   "range": "-23 to -14 LUFS",
    "below": "processors that imitate equipment stay idle",
    "above": "they colour early",
-   "moves": "",
-   "basis": "once"
+   "moves": "clean digital equalisers don't react to level, compressors and clippers always do",
+   "basis": "published"
   },
   {
    "name": "Equaliser moves",
@@ -131,7 +131,7 @@
    "range": "-2 to -0.3 dBTP",
    "below": "level given away",
    "above": "coding to small files clips",
-   "moves": "-2 dBTP if a loud master is only for streaming, see ceiling",
+   "moves": "-2 dBTP if the file is only for streaming and louder than about -11 LUFS, see ceiling",
    "basis": "published"
   },
   {
@@ -193,7 +193,7 @@
   {
    "hear": "The loud part sinks where the drums enter",
    "cause": "the compressor reacts to the kick",
-   "fix": "detector cut up to 120 Hz or 1 dB less reduction. See pumping"
+   "fix": "1 dB less reduction or a longer release. A detector cut up to 120 Hz helps only if the sub of the kick is what drives it. See pumping"
   },
   {
    "hear": "The master is louder and seems smaller than the references",
@@ -255,6 +255,11 @@
   {
    "name": "Sound On Sound: reference monitoring levels for project studios (2014)",
    "url": "https://www.soundonsound.com/techniques/establishing-project-studio-reference-monitoring-levels?page=3",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, December 2025: interview with a mastering engineer on levelling mixes to -18 LUFS first",
+   "url": "https://izotope.com/en/learn/joe-caithness",
    "read": "2026-12-31"
   }
  ],

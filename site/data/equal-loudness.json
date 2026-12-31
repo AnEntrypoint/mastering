@@ -4,7 +4,7 @@
  "section": "listen",
  "summary": "Before and after, version against version, master against reference: always turned to the same loudness first. Otherwise the louder one wins, whatever else was done to it.",
  "choose": "At every decision in a master, from the first equaliser to the choice of a limiter. The one exception is the last question, whether the file is loud enough beside others: there leave the levels as they are, see how-loud. For finding out whether you hear a change at all, go on to hearing-the-difference.",
- "why": "At a higher level the ear takes in more bass and more top, so louder seems fuller, clearer and closer. This starts at steps too small to be noticed as louder: at about half a decibel people say better, not louder. Nearly every stage of a master changes the level a little. A lift of 1 dB in the presence range, a compressor with make-up gain, sides raised by 4 dB, 6 dB into a limiter: each arrives with a bonus that has nothing to do with its worth.",
+ "why": "At a higher level the ear takes in more bass and more top, so louder seems fuller, clearer and closer. This starts at steps too small to be noticed as louder: at about half a decibel people often say better, not louder. Nearly every stage of a master changes the level a little. A lift of 1 dB in the presence range, a compressor with make-up gain, sides raised by 4 dB, 6 dB into a limiter: each arrives with a bonus that has nothing to do with its worth.",
  "steps": [
   "Choose the passage: 10 to 30 s of the loudest part. Use the same passage for both versions.",
   "Measure the integrated loudness of just this passage in both versions, by BS.1770. In a program with no such meter use the loudest 3 s.",
@@ -31,7 +31,7 @@
    "sweet": "0.1 to 0.2 dB",
    "range": "0 to 0.3 dB",
    "below": "no gain past the resolution of the meter",
-   "above": "a tone change of half a decibel can not be told from level",
+   "above": "a tone change of half a decibel can't be told from level",
    "moves": "always the finest for two limiters or two converters",
    "basis": "estimate"
   },
@@ -60,7 +60,7 @@
    "below": "the monitor has to go up, noise comes along",
    "above": "no room for peaks of the open mix",
    "moves": "the same number for months, so that the knob stays put",
-   "basis": "several"
+   "basis": "published"
   },
   {
    "name": "Make-up after a limiter",
@@ -84,7 +84,7 @@
    "name": "Versions in one comparison",
    "sweet": "2",
    "range": "2 to 3",
-   "below": "one alone can not be judged",
+   "below": "one alone can't be judged",
    "above": "the last one heard wins. With more than three play pairs, the winner stays",
    "moves": "more than three: play them as pairs, winner stays",
    "basis": "estimate"
@@ -124,8 +124,8 @@
   },
   {
    "hear": "The limited version seems flat and dull at once",
-   "cause": "you matched peaks, so it is now too loud or too soft",
-   "fix": "match loudness, peaks may lie anywhere"
+   "cause": "it was turned down by the whole drive or matched by its peaks, so the two are not equally loud",
+   "fix": "turn it down only by the loudness it gained. The peaks may then lie anywhere"
   },
   {
    "hear": "The choice changes with each round",

@@ -52,7 +52,7 @@
  ],
  "steps": [
   "Give it the same file you would give a person: 24 bit or float, no limiter on the sum, peaks under 0 dBFS. See file-for-mastering.",
-  "Pick the style or load two or three references. Set strength to 25 to 50 percent, and loudness to the lower of the choices.",
+  "Pick the style or load two or three references. Set strength to 25 to 50 percent, the ceiling to -1 dBTP, and loudness to the lower of the choices.",
   "If there is a range control, keep its equaliser off below 100 Hz and gentle above 8 kHz.",
   "Render, then measure the result yourself: integrated loudness, true peak, peak to loudness ratio. Don't trust the display.",
   "Lay mix, automatic master and a plain version (gain and limiter only, same loudness) side by side at equal loudness. The tool has to beat the plain version, not the quiet mix.",

@@ -147,8 +147,8 @@
   },
   {
    "hear": "Grit in the last seconds of a fade",
-   "cause": "rounding to 16 bit with no dither, or a fade before the limiter",
-   "fix": "see bit-depth-and-dither and gaps-and-fades"
+   "cause": "rounding to 16 bit with no dither",
+   "fix": "export again from the float file with triangular dither, see bit-depth-and-dither"
   },
   {
    "hear": "Harsh crackle over the whole loud part, also at low level",

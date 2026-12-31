@@ -55,7 +55,7 @@
   {
    "name": "Share of the energy below 60 Hz",
    "sweet": "within 3 dB of three references",
-   "range": "within 4 to 6 dB",
+   "range": "within 5 dB",
    "below": "thin on a big system",
    "above": "booms in cars, works limiters hard",
    "moves": "",
@@ -128,7 +128,7 @@
   {
    "hear": "Thin in the club, full at home",
    "cause": "the sides carry the lows, or a low cut set too high",
-   "fix": "lows to the middle, see mono-lows. Low cut off"
+   "fix": "a middle layer for the lows in the mix, since a cut of the sides adds none, see mono-lows. Low cut off"
   },
   {
    "hear": "Sharp on earphones",

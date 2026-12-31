@@ -13,7 +13,7 @@
     "lufs": -10.5,
     "tp": -2.5
    },
-   "text": "The mix was clipped in its groups and arrives with 8 dB of ratio. Two clippers with a different edge do more than the limiter. For lossless club files, loudness of the drop.",
+   "text": "The mix was clipped in its groups and arrives with 8 dB between peak and loudness. Two clippers with a different edge do more than the limiter. For lossless club files, loudness of the drop. LUFS is the average loudness of the part, dBTP the highest point of the wave, also between the samples. Q tells how narrow an equaliser band is: 0.7 spans about two octaves, 1.4 about one. A detector cut means that the compressor does not react to anything below that frequency. The knee is how gradually a clipper sets in, and hard means none.",
    "stages": [
     {
      "name": "Level",
@@ -41,7 +41,7 @@
     },
     {
      "name": "Sub",
-     "set": "below 70 Hz, 3:1, 10 ms, 200 ms",
+     "set": "below 70 Hz, 3:1, attack 10 ms, release 200 ms",
      "does": "no sub note stands over the others",
      "change": "1 dB at most",
      "lufs": -18.1,
@@ -108,7 +108,7 @@
     },
     {
      "name": "Glue",
-     "set": "2:1, 30 ms, 200 ms, detector cut below 100 Hz, output +0.6 dB",
+     "set": "2:1, attack 30 ms, release 200 ms, detector cut below 100 Hz, output +0.6 dB",
      "does": "the changing basses become one voice",
      "change": "1 dB at most",
      "lufs": -18.1,
@@ -155,7 +155,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Ratio of the drop as it arrives",
+   "name": "Peak to loudness ratio of the drop as it arrives",
    "sweet": "7 to 9 dB",
    "range": "6 to 11 dB",
    "below": "nothing left to do but level",
@@ -164,7 +164,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Ratio after limiting",
+   "name": "Peak to loudness ratio after limiting",
    "sweet": "5 to 6 dB",
    "range": "4 to 8 dB",
    "below": "all hits are equal",
@@ -205,7 +205,7 @@
    "range": "25 to 100 ms",
    "below": "bends the sub",
    "above": "runs into the gaps",
-   "moves": "80 ms at 100 beats a minute",
+   "moves": "80 ms at 100 beats a minute, and two waves of the lowest note where the gaps allow it: 60 ms at 33 Hz",
    "basis": "estimate"
   },
   {
@@ -268,8 +268,8 @@
   },
   {
    "hear": "Loud but lifeless",
-   "cause": "gaps are filled, ratio under 5 dB",
-   "fix": "2 dB less drive, shorter release"
+   "cause": "gaps are filled, less than 5 dB between peak and loudness",
+   "fix": "2 dB less drive, and look for sounds that fill every gap in the mix"
   },
   {
    "hear": "The snare is a dull thump",

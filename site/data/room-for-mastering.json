@@ -2,9 +2,9 @@
  "slug": "room-for-mastering",
  "title": "The room for mastering",
  "section": "listen",
- "summary": "What speakers, seat and walls have to do so that a move of half a decibel can be judged, how to measure it, and how to work when the room can not be put right.",
- "choose": "Work on the room before buying better speakers or converters. Without a room that holds the values below, keep to small moves, lean on reference-tracks and check on headphones, see headphones-for-mastering. If the low end can not be trusted at all, let somebody with a better room do the last pass.",
- "why": "A wall returns the sound a little later. At some low tones the return adds to the direct sound, at others it cancels it, and the difference between two seats 50 cm apart can be 10 dB and more. A master is made of moves of 0.5 to 1 dB, so an error of 6 dB at 80 Hz goes straight into every file with the opposite sign. Early returns in the middle and top blur the picture between the speakers. Absorbing them, and placing speakers and seat well, takes the error away. A correction filter can lower a peak, but it can not fill a hole where the wall cancels the sound.",
+ "summary": "What speakers, seat and walls have to do so that a move of half a decibel can be judged, how to measure it, and how to work when the room can't be put right.",
+ "choose": "Work on the room before buying better speakers or converters. Without a room that holds the values below, keep to small moves, lean on reference-tracks and check on headphones, see headphones-for-mastering. If the low end can't be trusted at all, let somebody with a better room do the last pass.",
+ "why": "A wall returns the sound a little later. At some low tones the return adds to the direct sound, at others it cancels it, and the difference between two seats 50 cm apart can be 10 dB and more. A master is made of moves of 0.5 to 1 dB, so an error of 6 dB at 80 Hz goes straight into every file with the opposite sign. Early returns in the middle and top blur the picture between the speakers. Absorbing them, and placing speakers and seat well, takes the error away. A correction filter can lower a peak, but it can't fill a hole where the wall cancels the sound.",
  "steps": [
   "Put the speakers along the short wall, alike to both side walls, and at the same distance from the back wall. Left and right should see the same surfaces.",
   "Set the triangle: speakers 2 to 3 m apart and the seat 2 m to 1.7 times that width away. In a small room 1.2 to 1.5 m for all three sides. Tweeters at ear height, aimed at the ears.",
@@ -77,7 +77,7 @@
    "sweet": "0.2 s in a room of 60 m3",
    "range": "0.15 to 0.4 s",
    "below": "dry, reverb is overdone",
-   "above": "tails and gaps can not be judged",
+   "above": "tails and gaps can't be judged",
    "moves": "0.25 s times the cube root of the volume over 100 m3",
    "basis": "published"
   },

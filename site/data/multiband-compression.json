@@ -9,7 +9,7 @@
   "Name the fault and the moment: what, where in the spectrum, in which bars. No name, no multiband.",
   "Try an equaliser on that moment. If the same cut also suits the rest of the song, keep the equaliser and stop.",
   "Set the crossings so that the fault lies in the middle of one band and no main sound is cut in two. A voice wants 250 Hz to 5 kHz in one band. Standard for a start: 120 Hz and 2.5 kHz.",
-  "Set all bands to 1:1 and compare with a true bypass at equal gain. Read the true peak. This is the cost of the split. If it is over 1 dB or is noticed, move a crossing or use linear phase.",
+  "Set all bands to 1:1 and compare with a true bypass at equal gain. Read the true peak (the highest point of the wave, also between the samples). This is the cost of the split. If it is over 1 dB or is noticed, move the lowest crossing by a third of an octave. If that doesn't help, use linear phase. With crossings above 200 Hz only, use linear phase from the start.",
   "Switch on only the band with the fault: 1.5:1, times from the settings below, threshold so that it moves 1 to 2 dB in the bad bars and rests elsewhere.",
   "Give no make-up, or give this band back only what it lost on average. Every band gets its own value: one common make-up would lift the untouched ones.",
   "Listen to that band alone for a moment for clicks and flutter, then always to the whole.",
@@ -77,7 +77,7 @@
    "range": "1 to 4 dB",
    "below": "S stays sharp",
    "above": "lisp, dull hats",
-   "moves": "high ratio, only the harsh tips over the threshold",
+   "moves": "high ratio, only the harsh tips over the threshold. The depth is our figure",
    "basis": "published"
   },
   {
@@ -103,7 +103,7 @@
    "sweet": "0.1 to 0.5 dB",
    "range": "0 to 1.4 dB",
    "below": "lucky phase, no cost",
-   "above": "move the crossing or use linear phase",
+   "above": "over 1 dB: move the crossing, then use linear phase",
    "moves": "differs from mix to mix",
    "basis": "measured"
   }
@@ -114,8 +114,8 @@
    "text": "Three test mixes of ours, split with 24 dB per octave and added again, no compression at all. The loudness stayed the same. Change of the true peak in dB. The next mix will give other values, so measure yours.",
    "head": [
     "Test mix",
-    "One split at 120 Hz",
-    "A second one at 2.5 kHz"
+    "One split, at 120 Hz",
+    "Two splits, at 120 Hz and 2.5 kHz"
    ],
    "rows": [
     [
@@ -156,7 +156,7 @@
   {
    "hear": "Kick has lost its punch although its band is off",
    "cause": "the split turns its phase",
-   "fix": "other crossing, linear phase, or a dynamic equaliser"
+   "fix": "a dynamic equaliser, another crossing, or linear phase if the peak rose by more than 1 dB"
   },
   {
    "hear": "Dull after cymbals",
@@ -193,7 +193,7 @@
   },
   {
    "name": "Linear phase split",
-   "change": "No change of the wave at rest, at the price of a faint ramp before hits and of delay. Suits material without hard drums. See filter-phase."
+   "change": "No change of the wave at rest, at the price of delay and of a faint ramp before hits in a band that is being moved. First choice when all crossings lie above about 200 Hz. With a crossing in the lows take it only when the normal split raises the true peak by more than 1 dB, and then listen for the ramp before the kick. See filter-phase."
   }
  ],
  "notes": [

@@ -4,7 +4,7 @@
  "section": "prep",
  "summary": "Loud masters are made before mastering. If each group gives up its own short peaks and the low end has the right size, the limiter finds an even block and has little to do.",
  "choose": "Do it when the forecast says more than 4 dB of limiting (see headroom), when a loud club master is wanted, or when the push test shows one sound that ducks the rest. Skip it for acoustic, classical and open music, and when the mix reaches its loudness with 1 to 3 dB of limiting anyway. If you have only a stereo file, use clip-then-limit and lower the target.",
- "why": "On the sum all peaks fall together: snare on kick, hat on snare, lead on both. The limiter must turn everything down to catch that one stack. If each sound loses its own tip on its own channel, only that sound is changed, and the stack never gets so high. Tips of a few thousandths of a second carry almost no loudness, so the balance stays. The same holds for the lows: a sub that is 3 dB too strong fills the peak room and gives hardly any loudness on the meter or in the ear.",
+ "why": "On the sum all peaks fall together: snare on kick, hat on snare, lead on both. The limiter must turn everything down to catch that one stack. If each sound loses its own tip on its own channel, only that sound is changed, and the stack never gets so high. Tips of a few thousandths of a second carry almost no loudness, so the balance stays. The same holds for the lows: a sub that is 3 dB too strong fills the peak room and adds hardly anything on the loudness meter or on small speakers.",
  "chains": [
   {
    "name": "A mix that was not ready: what it looks like in numbers",

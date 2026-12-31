@@ -9,13 +9,13 @@
   "Before the export switch off room and headphone correction, preview chains and any gain on the output. In one case such a tool had changed the level by 6.5 dB.",
   "Check the meter: a 997 Hz tone with its peak at -20 dBFS in both channels must read -20.0 LUFS.",
   "Read the format: ffprobe -v error -show_entries stream=codec_name,sample_rate,channels,bits_per_sample,bits_per_raw_sample,duration -of default=nw=1 file.wav. Compare with the order: rate, word length, two channels, length to the second.",
-  "Measure loudness and peak: ffmpeg -hide_banner -nostats -i file.wav -af ebur128=peak=true:framelog=quiet -f null - prints integrated loudness (I), loudness range (LRA) and true peak at the end. True peak at most 0.1 dB over the ceiling.",
-  "Look for damage: ffmpeg -hide_banner -nostats -i file.wav -af astats=measure_perchannel=none,silencedetect=n=-70dB:d=0.1 -f null - gives offset, peak, the bits in use, and every silence longer than 0.1 s with its time. Silence belongs at the ends only.",
+  "Measure loudness and peak: ffmpeg -hide_banner -nostats -i file.wav -af ebur128=peak=true:framelog=quiet -f null - prints integrated loudness (I), loudness range (LRA) and true peak at the end (the line Peak under True peak, which it labels dBFS). True peak at most 0.1 dB over the ceiling.",
+  "Look for damage: ffmpeg -hide_banner -nostats -i file.wav -af astats=measure_perchannel=none,silencedetect=n=-70dB:d=0.1 -f null - gives offset, peak, the bits in use, and every silence longer than 0.1 s with its time. Silence belongs at the ends and at planned stops only.",
   "In your own code count runs of equal samples at the highest value (more than three in a row means a clip), jumps from one sample to the next over half of full scale in soft passages, and drops to exact zero.",
   "Compare with the version before: line both up, turn to equal loudness, subtract. Only what was meant to change may be left.",
-  "Listen to the whole file on headphones, from the disk and not from the session, eyes off the screen. Note the time of each click, dropout, cut tail or odd pause. Then the first and last 20 s once more, 15 dB louder.",
+  "Listen to the whole file on headphones, from the disk and not from the session, eyes off the screen. Note the time of each click, dropout, cut tail or odd pause. Then once more the quiet moments before the first sound and after the last one, up to 15 dB louder. Turn back before the music gets loud.",
   "Do the same quickly with each other format, start, loudest part and end. Coded copies: see lossy-coding.",
-  "Copy the files to the hand-over folder, write a checksum list, load them up, load them down again, compare the checksums. Fill in the sheet: name, rate, bits, length, loudness, true peak, listener, date."
+  "Copy the files to the hand-over folder, write a list of checksums (numbers that change as soon as one bit of a file changes), load them up, load them down again, compare the checksums. Fill in the sheet: name, rate, bits, length, loudness, true peak, listener, date."
  ],
  "settings": [
   {
@@ -65,7 +65,7 @@
   },
   {
    "name": "Silence at the start",
-   "sweet": "0.1 to 0.5 s, 0 to 10 ms for DJ files",
+   "sweet": "0.2 to 0.5 s, 0 to 10 ms for DJ files",
    "range": "0 to 2 s",
    "below": "first hit is cut or clicks",
    "above": "seems broken",
@@ -114,7 +114,7 @@
    "range": "60 to 85 dB SPL",
    "below": "clicks stay hidden",
    "above": "tiring",
-   "moves": "ends of songs 15 dB louder",
+   "moves": "only the quiet ends up to 15 dB louder",
    "basis": "estimate"
   },
   {
@@ -167,8 +167,8 @@
   },
   {
    "hear": "Loudness of the instrumental is higher than that of the song",
-   "cause": "the limiter had more room, or its own gain",
-   "fix": "same settings for all versions, see alternate-versions"
+   "cause": "it was mastered on its own, or an automatic gain raised it. At the same fixed settings it reads 0.5 to 2 LU lower than the song, because the voice is missing",
+   "fix": "run it through the chain of the song with the same gain, threshold and ceiling, all automatic gain off, and leave it lower. See alternate-versions"
   }
  ],
  "variants": [
@@ -192,7 +192,7 @@
  "notes": [
   "The filter loudnorm of ffmpeg is a meter too: loudnorm=print_format=json lists input_i, input_tp and input_lra. Use only these. As a processor it changes level over time, also when it was asked for one plain gain and can't reach it, so it has no place on a master. To move a level use volume=-1dB.",
   "Plain header or extended: read bytes 20 and 21 of a common WAV file. 1 0 is plain PCM, 254 255 the extended kind, 3 0 float. ffmpeg writes the extended kind for 24 bit. Python's own wave module (3.12 and later) reads it and writes a plain one with the same samples.",
-  "To write fields: ffmpeg -i master.wav -metadata TITLE=Name -metadata ISRC=AA6Q72000047 master.flac. It fills the description of a WAV with -write_bext 1 -metadata description=text.",
+  "To write fields: ffmpeg -i master.wav -metadata TITLE=Name -metadata ISRC=AA6Q72000047 master.flac. It fills the description of a WAV with -c copy -write_bext 1 -metadata description=text. Never leave out -c copy there: without it ffmpeg writes the WAV anew at 16 bit.",
   "The bits in use tell the truth about a file. A 24 bit file that uses only 16 was padded.",
   "A spectrum that ends hard at 16 to 20 kHz in a WAV means that it once was a coded file.",
   "Meters may differ by 0.1 LU and 0.3 dB of true peak. State which one you used.",

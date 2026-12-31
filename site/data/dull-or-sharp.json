@@ -13,7 +13,7 @@
   "Still dull: look where the top ends. An edge at 16 to 18 kHz means a coded source or a filter, no shelf helps, ask for the original. Otherwise +0.5 dB, then +1 dB, with a high shelf from 10 kHz.",
   "Sharp: try +0.5 dB at 400 to 500 Hz, Q 0.7. If it calms down, the mix was thin.",
   "Still sharp: decide whether it is steady or comes and goes. Steady: -0.5 to -1 dB at 3 to 5 kHz, Q 0.7 to 1. Now and then: a dynamic band, 1 to 3 dB at most.",
-  "Fold to mono. If the top goes away, it lives in the sides and is made by a widener: 1 dB less side level above 6 kHz, see mono-check.",
+  "Fold to mono. If the top goes away, it lives in the sides and is made by a widener: ask for less of it in the mix. Less side level here only narrows the stereo version, it does not bring the top back in mono, see mono-check.",
   "Play it 5 dB louder for ten seconds, then 15 to 20 dB softer for a minute. It must not hurt in the first and must not vanish in the second. Decide finally the next morning."
  ],
  "settings": [

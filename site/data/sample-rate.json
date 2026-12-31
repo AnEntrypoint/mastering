@@ -169,7 +169,7 @@
   },
   {
    "name": "Let the outlet convert",
-   "change": "Deliver 24 bit at the session's rate with -1 dBTP. Large services use good converters in float. Wins for simplicity, costs a few tenths of safety."
+   "change": "Deliver 24 bit at the session's rate with a ceiling of -1 dBTP, or -2 dBTP when the master is louder than about -11 LUFS. Large services use good converters in float. Wins for simplicity, costs a few tenths of safety."
   },
   {
    "name": "Raise the session to 96 kHz for the work",

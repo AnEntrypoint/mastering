@@ -83,7 +83,7 @@
   },
   {
    "name": "Silence at the start",
-   "sweet": "0.1 to 0.5 s",
+   "sweet": "0.2 to 0.5 s",
    "range": "0 to 2 s",
    "below": "a fade-in by the player can shave the first hit",
    "above": "the song seems to hesitate, people skip",
@@ -205,7 +205,7 @@
  "variants": [
   {
    "name": "One file for everything",
-   "change": "-1 dBTP and -11 to -9 LUFS. Wins for songs, for small budgets and wherever nobody will keep track of two files."
+   "change": "-1 dBTP and -11 to -9 LUFS, with a coded copy checked if it is louder than -11, see lossy-coding. Wins for songs, for small budgets and wherever nobody will keep track of two files."
   },
   {
    "name": "A club file and a streaming file",

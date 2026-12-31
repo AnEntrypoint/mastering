@@ -13,7 +13,7 @@
     "lufs": -17.0,
     "tp": -5.5
    },
-   "text": "LUFS and true peak are those of the anthem, the loudest full section. The ride touches only the breakdown and so doesn't show in these numbers. Two limiters instead of one, because the chords betray a single deep one.",
+   "text": "LUFS and true peak are those of the anthem, the loudest full section. The ride touches only the breakdown and so doesn't show in these numbers. Two limiters instead of one, because the chords betray a single deep one. LUFS is the average loudness of the part, dBTP the highest point of the wave, also between the samples. Q tells how narrow an equaliser band is: 0.7 spans about two octaves, 1.4 about one. A detector cut means that the compressor does not react to anything below that frequency. The knee is how gradually a clipper sets in, and hard means none.",
    "stages": [
     {
      "name": "Level",
@@ -50,14 +50,14 @@
     {
      "name": "Sides",
      "set": "low cut at 150 Hz, -0.5 dB",
-     "does": "narrow bottom, width that survives mono",
+     "does": "narrow bottom, stereo and mono closer together",
      "change": "0.5 dB",
      "lufs": -18.5,
      "tp": -6.9
     },
     {
      "name": "Glue",
-     "set": "1.5:1, 40 ms, 200 ms, detector cut below 120 Hz, output +0.9 dB",
+     "set": "1.5:1, attack 40 ms, release 200 ms, detector cut below 120 Hz, output +0.9 dB",
      "does": "ties chords to the beat",
      "change": "1 dB at most",
      "lufs": -18.1,
@@ -96,7 +96,7 @@
     "lufs": -19.5,
     "tp": -7.5
    },
-   "text": "Around 130 beats a minute, softer lead, long build. Tape-like saturation instead of a clipper keeps pads smooth. Stays under the zone because it will mostly be played at a levelled volume. It is a little louder than -11, so try it through a coder before it goes out, see lossy-coding.",
+   "text": "Around 130 beats a minute, softer lead, long build. Tape-like saturation instead of a clipper keeps pads smooth. Stays under the zone because it will mostly be played at a levelled volume. It is a little louder than -11 LUFS. Make coded copies at 128 and 256 kbit/s first, see lossy-coding. If their decoded peak goes over 0 dBTP, export the stream file again with a ceiling of -2 dBTP.",
    "stages": [
     {
      "name": "Level",
@@ -116,7 +116,7 @@
     },
     {
      "name": "Glue",
-     "set": "2:1, 30 ms, 250 ms, detector cut below 100 Hz, output +0.8 dB",
+     "set": "2:1, attack 30 ms, release 250 ms, detector cut below 100 Hz, output +0.8 dB",
      "does": "slow, shared movement",
      "change": "1.5 dB at most",
      "lufs": -18.4,
@@ -144,7 +144,7 @@
  "steps": [
   "Measure three things: the anthem, the breakdown at its loudest 3 seconds, and the whole file. The anthem should lie 2 to 4 LU above the breakdown before you start.",
   "Draw the ride of the breakdown first. If a voice or piano opens it alone, leave these bars and lower only the part where the chords have swelled. See level-rides.",
-  "Fold the anthem to mono. The lead may lose up to 2 dB against kick and bass. If it loses more, turn the sides down by 0.5 to 1 dB or ask for a narrower stack. See mono-check.",
+  "Fold the anthem to mono. The lead may lose up to 2 dB against kick and bass. If it loses more, ask for a narrower stack or a layer of the lead in the middle. Turning the sides down here does not bring it back in mono, because mono is the middle alone. See mono-check.",
   "Clear 300 to 500 Hz, then listen to the saws at 2.5 to 4 kHz. Use a band that acts only on the full stack, since the same cut would dull the plucks in the first half.",
   "Glue with 40 ms attack. If the track already ducks its chords to the kick, stop at half a dB, or two movements fight each other.",
   "Clip at most 1 dB and only with a soft knee. Listen to a held chord while you do it. The first rasp is your limit.",
@@ -239,7 +239,7 @@
    "sweet": "0 to -1 dB, low cut at 120 to 150 Hz",
    "range": "-2 to +1 dB",
    "below": "narrow, small",
-   "above": "lead gone in mono",
+   "above": "hollow, and the lead shrinks when a system plays mono",
    "moves": "these mixes come wide enough, adding is rarely right",
    "basis": "estimate"
   },
@@ -278,7 +278,7 @@
   {
    "hear": "The melody disappears on a club system in mono",
    "cause": "width made by detuned copies left and right",
-   "fix": "sides -1 dB helps little, ask for a middle layer. See different-elsewhere"
+   "fix": "the master cannot bring it back, ask for a layer of the lead in the middle. See different-elsewhere"
   },
   {
    "hear": "Kick gone under the full stack",

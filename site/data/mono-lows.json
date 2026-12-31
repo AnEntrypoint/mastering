@@ -13,7 +13,7 @@
   "With only the stereo file: low cut on the sides, 100 Hz, 12 dB per octave. That leaves the middle untouched. Club: 90 to 120 Hz. Open music: 75 Hz or nothing.",
   "Compare at equal loudness. The bass must not get thinner. If it does, it was a stereo bass and lost its half: lower the corner to 75 Hz or go back to the mix.",
   "Measure again: under the corner the correlation should read 0.95 or more, and folding to mono should change the lows by less than 0.5 dB.",
-  "Place the filter before compressor and limiter. Read the true peak afterwards, since any filter can move it."
+  "Place the filter before compressor and limiter. Read the true peak (the highest point of the wave, also between the samples) afterwards, since any filter can move it."
  ],
  "settings": [
   {
@@ -45,7 +45,7 @@
   },
   {
    "name": "Corner for vinyl",
-   "sweet": "100 Hz, only where a fault is",
+   "sweet": "100 to 150 Hz, only where a fault is",
    "range": "none to 250 Hz",
    "below": "the cutter has to intervene",
    "above": "instruments change place",

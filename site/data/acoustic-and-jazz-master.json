@@ -13,7 +13,7 @@
     "lufs": -21.0,
     "tp": -4.5
    },
-   "text": "No compressor. A soft copy underneath lifts brushes and decays, and the limiter meets only a few rim shots. For all outlets, played back as it is on most services.",
+   "text": "No compressor. A soft copy underneath lifts brushes and decays, and the limiter meets only a few rim shots. For all outlets, played back as it is on most services. LUFS is the average loudness of the part, dBTP the highest point of the wave, also between the samples. Q tells how narrow an equaliser band is: 0.7 spans about two octaves, 1.4 about one.",
    "stages": [
     {
      "name": "Level",
@@ -84,7 +84,7 @@
     },
     {
      "name": "Hard notes",
-     "set": "dynamic band at 3 kHz, Q 1.2, 20 ms, 150 ms",
+     "set": "dynamic band at 3 kHz, Q 1.2, attack 20 ms, release 150 ms",
      "does": "loud notes and hard picking",
      "change": "1 dB at most",
      "lufs": -19.0,
@@ -92,7 +92,7 @@
     },
     {
      "name": "Compressor",
-     "set": "1.5:1, 40 ms, 300 ms, output +0.6 dB",
+     "set": "1.5:1, attack 40 ms, release 300 ms, output +0.6 dB",
      "does": "keeps the last chorus near",
      "change": "1 dB at most",
      "lufs": -18.9,
@@ -141,7 +141,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Ratio after mastering",
+   "name": "Peak to loudness ratio after mastering",
    "sweet": "jazz 13 to 16 dB, voice and guitar 11 to 13",
    "range": "10 to 20 dB",
    "below": "one flat plane",

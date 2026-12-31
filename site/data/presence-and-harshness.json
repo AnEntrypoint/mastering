@@ -6,7 +6,7 @@
  "choose": "Lift here when voice or lead stands behind the rest in every section and the mix is not already bright. Cut here when the piece gets unpleasant as you turn it up. When only esses, a crash or a sharp lead hurts, a fixed cut dulls everything for the sake of moments: use a dynamic band. When a single part is too loud, its fader is the tool. For the range above 8 kHz see air.",
  "why": "The ear canal rings at around 3 kHz, so little power there is heard as a lot. Pain, alarm and speech live there. Dense music fills it with leads, snares, voices and the overtones that clipping adds. As long as peaks are short they sound like attack. When the range is full without a pause, the ear tires. A limiter makes it worse, since it brings up what lies between the peaks.",
  "steps": [
-  "Set your normal level. Harshness judged too softly is missed: the ear's extra sensitivity here changes with level.",
+  "Set your normal level. At a low level harshness is missed, because it only tires the ear when the music has its real level.",
   "Give the fault its name. Short peaks at 2 to 4 kHz: snare, claps, plucks. A steady hardness near 3 kHz: voices, leads, guitars. A scratch at 5 to 6 kHz: esses, hats, distortion. A nagging tone near 1.2 kHz: telephone, horn.",
   "Check whether it is always there. Play three sections and note the time of each sore spot. Compute the 2 to 6 kHz level against the whole every 0.4 s: a steady high value calls for a fixed cut, single jumps of 3 dB or more for a dynamic one.",
   "Always there: bell at the named place, Q 0.7 to 1, -0.5 dB, then -1 dB. Match the loudness and stop at the first value where you want to turn up instead of down.",

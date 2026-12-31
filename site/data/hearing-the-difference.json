@@ -4,7 +4,7 @@
  "section": "listen",
  "summary": "How small a change can be heard at all, how to find out whether you hear it, and what to do if you do not. It keeps useless stages out of a master.",
  "choose": "When you are not sure that a move does anything, when two versions, limiters or converters seem alike, and before you argue about one. For large and plain faults it is a waste of time. The basis is a match in level, see equal-loudness: without it none of this means anything.",
- "why": "A master is made of moves near the edge of what can be heard. At this edge the eye decides: a knob turned, a curve bent, a new name on the screen. A wide change of tone is heard from a quarter of a decibel with noise in a laboratory, and from about 0.75 to 1 dB with music in a room. Half a decibel of level is enough to prefer the louder one without noticing why. Only a comparison in which you do not know which is which tells hearing from hoping. The other way in is to make the change much larger, learn its sound, and come back.",
+ "why": "A master is made of moves near the edge of what can be heard. At this edge the eye decides: a knob turned, a curve bent, a new name on the screen. A wide change of tone is heard from a quarter of a decibel with noise in a laboratory, and from about 0.75 to 1 dB with music in a room. Half a decibel of level can be enough to prefer the louder one without noticing why. Only a comparison in which you do not know which is which tells hearing from hoping. The other way in is to make the change much larger, learn its sound, and come back.",
  "steps": [
   "State what should be different, in one line: more front on the kick, softer s, closer voice.",
   "Render both versions of the same 10 to 20 s, matched to 0.1 or 0.2 dB, aligned to the sample.",
@@ -118,7 +118,7 @@
    "fix": "rest, run both again, count them together"
   },
   {
-   "hear": "You hear it but can not say which is better",
+   "hear": "You hear it but can't say which is better",
    "cause": "a matter of taste, or both are fine",
    "fix": "less processing wins, or ask one other person"
   },
@@ -158,7 +158,7 @@
   "In another test 43 listeners, at matched level, hardly rated moderate compression as better or worse. Only extreme settings moved the marks.",
   "So both hold: practised ears find small steps, and most listeners will not. Spend the effort on what is heard by both.",
   "Hearing no difference is a good result. For a limiter it is the aim.",
-  "Practice helps: ten minutes a day with known boosts and cuts in blind order bring the tone threshold down within weeks."
+  "Practice helps: try ten minutes a day with known boosts and cuts in blind order. We expect smaller steps to become clear within weeks, but have not tested it."
  ],
  "sources": [
   {

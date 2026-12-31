@@ -93,8 +93,8 @@
    "name": "Swing of the rest of the mix at 2 dB",
    "sweet": "1.2 to 1.5 dB",
    "range": "0.8 to 1.6 dB",
-   "below": "long release, steadier but quieter",
-   "above": "short release, more movement",
+   "below": "release over 300 ms, steadier but quieter",
+   "above": "release of 150 ms and less, the most movement",
    "moves": "measured with releases of 150 to 300 ms",
    "basis": "measured"
   }
@@ -102,7 +102,7 @@
  "tests": [
   {
    "title": "What the release does to everything but the kick",
-   "text": "Our dance test mix, 142 beats a minute. 2:1, attack 10 ms, detector cut below 100 Hz, threshold set each time for 2 dB at the deepest. Swing is the level difference of the other sounds between lightly and strongly reduced moments: more swing is more movement. Longer release: steadier, but the mix is held down for longer.",
+   "text": "Our dance test mix, 142 beats a minute. 2:1, attack 10 ms, detector cut below 100 Hz, threshold set each time for 2 dB at the deepest. Swing is the level difference of the other sounds between lightly and strongly reduced moments: more swing is more movement. From 30 to 150 ms the swing is the same: a shorter release makes the dip end sooner, not smaller. Only from 300 ms up does it shrink, and then the mix is held down for longer.",
    "head": [
     "Release",
     "Swing of the rest",
@@ -146,8 +146,8 @@
  "faults": [
   {
    "hear": "Everything sinks after the kick and swells before the next",
-   "cause": "release near the length of the beat",
-   "fix": "30 to 50 % shorter, or a filter in the detector. See pumping"
+   "cause": "the gain comes back in the gap between two kicks, where nothing covers it: too much depth, a release near the length of the beat, or sub in the detector",
+   "fix": "1 dB less depth first. Then either 30 to 50 % shorter, so that the dip is over sooner though just as deep, or 300 ms and longer, so that it gets shallower. A filter in the detector helps if sub steers. See pumping"
   },
   {
    "hear": "Bass growls",

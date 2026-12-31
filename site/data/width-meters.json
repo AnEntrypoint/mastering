@@ -57,17 +57,17 @@
    "range": "-20 to -5 dB",
    "below": "narrow",
    "above": "the centre gets weak, voice and kick step back",
-   "moves": "-14 dB goes with about +0.93, -8 dB with about +0.74, if both channels are equally loud",
+   "moves": "-14 dB goes with about +0.92, -8 dB with about +0.73, if both channels are equally loud",
    "basis": "estimate"
   },
   {
    "name": "Loudness lost in mono",
-   "sweet": "0.1 to 0.9 LU",
-   "range": "0 to 2 LU",
+   "sweet": "under 0.5 LU for dance and pop, under 1 LU for open music",
+   "range": "up to 1.5 LU, up to 2.5 LU for ambient",
    "below": "mono already",
    "above": "clearly quieter and other in tone on a phone or a mono system",
-   "moves": "see the figures in stereo-width",
-   "basis": "measured"
+   "moves": "our test mixes lost 0.1 to 0.85 LU, see stereo-width",
+   "basis": "estimate"
   },
   {
    "name": "Left against right over the piece",
@@ -121,9 +121,9 @@
    "fix": "check that the file wasn't folded down by mistake, then see stereo-width"
   },
   {
-   "hear": "After the limiter the picture is narrower",
-   "cause": "both sides are ducked in step while the middle is dense, or the sides are limited harder",
-   "fix": "less drive, link the channels. See limiter"
+   "hear": "After the limiter the picture is narrower, or sways",
+   "cause": "the two channels are limited separately: a hit on one side turns only that side down and pulls everything towards the other",
+   "fix": "link the channels, at least for the slow part of the release, and drive less. See limiter"
   }
  ],
  "variants": [

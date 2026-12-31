@@ -6,7 +6,7 @@
  "choose": "When a master, a mix or an edit goes to a broadcaster, a podcast feed, a book platform, a cinema or a game team. For a song that is released as a song none of this holds, even if it is later played on the radio: they turn it down themselves. For music services see service-numbers.",
  "why": "A viewer sets the volume once, by the voice, and expects news, film and advertising to follow at that level. So broadcasters agreed on one loudness for whole programmes and measure it with the same standard that music services use, BS.1770. The room above the voice is wide on purpose: -23 LUFS with peaks up to -1 dBTP leaves 22 dB for effects and music. A dense song at -8 LUFS that comes in there is turned down by 15 dB. Its flattened hits then stand far under those of an open one, and all the loudness work was for nothing. That is why such places want the least limited version.",
  "steps": [
-  "Ask for the delivery sheet and take its numbers before those below. Note loudness, tolerance, true peak (the wave between the samples), measuring method, rate, word length and layout.",
+  "Ask for the delivery sheet and take its numbers before those below. Note loudness, tolerance (in LU, one LU is one dB), true peak (the wave between the samples), measuring method, rate, word length and layout.",
   "Find out what is measured: the whole programme, the voice only, or plain RMS (an average without weighting).",
   "Take the mix before clipper and limiter, or a version with 1 to 2 dB of limiting. Not the album master.",
   "Measure the integrated loudness of the whole piece, start to end, with a BS.1770 meter.",
@@ -60,7 +60,7 @@
    "range": "-23 to -18 dB RMS",
    "below": "sent back",
    "above": "sent back",
-   "moves": "peaks at most -3 dB, noise at most -60 dB RMS, MP3 with 192 kbit/s or more at a constant rate",
+   "moves": "peaks at most -3 dB, noise at most -60 dB RMS, MP3 with 192 kbit/s or more at a constant rate, at most 120 minutes a file, 1 to 5 s of room tone at both ends",
    "basis": "published"
   },
   {
@@ -69,7 +69,7 @@
    "range": "under this value",
    "below": "fine",
    "above": "no certificate",
-   "moves": "bright, limited music eats it up quickest. Can't be read on a LUFS meter",
+   "moves": "this average counts the upper middle heavily, so bright, limited music uses it up quickest. Can't be read on a LUFS meter",
    "basis": "published"
   },
   {
@@ -136,7 +136,7 @@
  "faults": [
   {
    "hear": "Sent back: too loud",
-   "cause": "measured over a section, or with the pauses cut out",
+   "cause": "measured over a quiet section only, or by a program that averages left and right instead of adding them and so reads 3 dB too low",
    "fix": "measure the whole file, then lower it by gain"
   },
   {

@@ -4,7 +4,7 @@
  "section": "tone",
  "summary": "One narrow frequency that rings, whistles or drones through the piece. On a whole mix it is treated with a small narrow cut, or better at its source, since the cut hits every sound that passes there.",
  "choose": "When you can hear one tone that stays while the chords change: a room mode in a recording, a ringing snare, a whistling synth, a hum, a bass overtone. Not when the tone moves with the notes, for then the notch would stand in the wrong place most of the time. Not when you only see a peak: every note is a peak. If the project exists, cut it in the channel, see back-to-the-mix.",
- "why": "A resonance stores energy and gives it back late, so it draws the ear although it is weak. The ear also takes a narrow peak much more seriously than a narrow gap of the same size, which is why a small cut on the exact spot is enough and why a slightly wrong one is not missed but doesn't help either. A very narrow filter itself rings: the higher the Q, the longer. A cut takes ringing away if it sits exactly on the tone, beside it it adds some.",
+ "why": "A resonance stores energy and gives it back late, so it draws the ear although it is weak. The ear also takes a narrow peak much more seriously than a narrow gap of the same size, so a small cut on the exact spot is enough. A cut slightly beside it is hardly noticed, but doesn't help either. A very narrow filter itself rings: the higher the Q, the longer. A cut that sits exactly on the tone takes ringing away. One that sits beside it adds some of its own.",
  "steps": [
   "Listen for the tone at matched level against a reference. Hum it, and note where it is worst. If you can't hear it without help, there is nothing to do.",
   "Find the figure: a spectrum of 10 to 20 s with blocks of 32768 samples at 48 kHz. Look for a line that stands 6 dB or more over its neighbours in every chord. A program compares several sections and keeps lines that stay within 1 % of the same frequency.",
@@ -124,7 +124,7 @@
   {
    "hear": "Everything you search sounds bad",
    "cause": "search with a strong boost",
-   "fix": "stop, listen for five minutes to a reference, search with a cut"
+   "fix": "stop, listen for five minutes to a reference, then search with a cut. Keep any search boost to a few seconds, and check that the tone can be heard with the band off"
   },
   {
    "hear": "Drone only on your speakers",
@@ -161,7 +161,6 @@
   }
  ],
  "notes": [
-  "Finding a fault by sweeping a narrow boost has a trap: it makes any place ring. If you use it, keep it to seconds and check that the tone can be heard with the band off.",
   "Some low tones are the room of the recording. They sit in one instrument at one frequency through every chord. A cut on the sum helps there since the sum of other sounds at that place is small.",
   "Cutting a resonance before the compressor also stops it from driving the compressor. That gain is often larger than the change in tone.",
   "In electronic music with a fixed root a strong line at a multiple of the root is part of the sound. Ask what covers what before you cut.",

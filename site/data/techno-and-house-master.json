@@ -13,7 +13,7 @@
     "lufs": -15.5,
     "tp": -5.0
    },
-   "text": "Around 132 beats a minute, long rumble, few parts. Saturation takes the first peaks because it thickens the rumble instead of cutting it. Loudness over the full groove.",
+   "text": "Around 132 beats a minute, long rumble, few parts. Saturation takes the first peaks because it thickens the rumble instead of cutting it. Loudness over the full groove. LUFS is the average loudness of the part, dBTP the highest point of the wave, also between the samples. Q tells how narrow an equaliser band is: 0.7 spans about two octaves, 1.4 about one. A detector cut means that the compressor does not react to anything below that frequency. The knee is how gradually a clipper sets in, and hard means none.",
    "stages": [
     {
      "name": "Level",
@@ -41,7 +41,7 @@
     },
     {
      "name": "Low band",
-     "set": "50 to 120 Hz, 2:1, 20 ms, 150 ms",
+     "set": "50 to 120 Hz, 2:1, attack 20 ms, release 150 ms",
      "does": "holds the rumble under the kick",
      "change": "1.5 dB at most",
      "lufs": -18.4,
@@ -116,7 +116,7 @@
     },
     {
      "name": "Glue",
-     "set": "2:1, 30 ms, 180 ms, detector cut below 100 Hz, output +0.9 dB",
+     "set": "2:1, attack 30 ms, release 180 ms, detector cut below 100 Hz, output +0.9 dB",
      "does": "the swing moves as one",
      "change": "1.5 dB at most",
      "lufs": -18.3,
@@ -150,7 +150,7 @@
   "Clip next. In house watch claps, in techno the front of the kick. Stop when the body of the kick on a wave display gets corners.",
   "Limit to the zone. For techno play the last loud minute without a stop: if hats and noise swell between the kicks, take 1 dB back.",
   "Compare with three finished tracks from the same part of a night at equal loudness. Warm-up and peak-time records differ by 2 to 3 LU.",
-  "Render at -0.3 dBTP or lower for lossless club files, and at -1 dBTP or lower when a shop also sells MP3 or streams it. See club-and-dj-files."
+  "Render at -0.3 dBTP or lower for lossless club files, and at -1 dBTP or lower when a shop also sells MP3. For streams, where these masters are louder than -11 LUFS, take -2 dBTP. See club-and-dj-files."
  ],
  "settings": [
   {
@@ -159,8 +159,8 @@
    "range": "-12 to -6 LUFS",
    "below": "hits harder, needs gain in a set",
    "above": "swing and hats flatten",
-   "moves": "with a sung lead stay near -9",
-   "basis": "published"
+   "moves": "with a sung lead stay near -9. Most dance masters are put near -8 in print",
+   "basis": "estimate"
   },
   {
    "name": "Integrated loudness, techno",
@@ -172,7 +172,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Ratio after limiting",
+   "name": "Peak to loudness ratio after limiting",
    "sweet": "techno 7 to 8 dB, house 8 to 9",
    "range": "5.5 to 11 dB",
    "below": "flat",
@@ -223,7 +223,7 @@
    "below": "voice and bass collide",
    "above": "thin on small speakers",
    "moves": "choose by the root of the riff. The places are published, the amount is ours",
-   "basis": "published"
+   "basis": "estimate"
   },
   {
    "name": "Side cut for the voice",
@@ -238,7 +238,7 @@
    "name": "Sides start at",
    "sweet": "100 to 120 Hz",
    "range": "80 to 200 Hz",
-   "below": "rumble turns to mush in mono rooms",
+   "below": "rumble wanders and weakens on a big system",
    "above": "wide chords lose body",
    "moves": "rumble made with stereo reverb needs it most",
    "basis": "published"

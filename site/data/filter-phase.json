@@ -7,10 +7,10 @@
  "why": "A normal filter works only with the past, so it can't change level without a delay that differs by frequency. That is minimum phase: smallest possible delay, nothing before the hit, partials moved a little against each other. A linear phase filter delays all frequencies by the same time. The partials stay together, but the filter rings on both sides of a hit, also before it. The ear forgives sound after a hit easily and before it hardly. The deeper, steeper and narrower the filter, the more of either.",
  "steps": [
   "Start with minimum phase, also called normal or zero latency, for every bell and shelf.",
-  "Measure the true peak in and out for each filter with a slope of 12 dB per octave or more. Up to 0.3 dB is normal, more is a reason to look.",
+  "Measure the true peak (the highest point of the wave, also between the samples) in and out for each filter with a slope of 12 dB per octave or more. Up to 0.3 dB is normal, more is a reason to look.",
   "Peak rose by more than 0.3 dB on a low cut: try another corner, then 6 dB per octave, then linear phase.",
   "Splitting into bands: first ask if a bell or a shelf that follows the level can do it. These leave the wave alone while they rest.",
-  "If it has to be a split, use as few borders as possible. Bypass the bands and compare with the untouched mix at equal loudness: this is the price before anything is done.",
+  "If it has to be a split, use as few borders as possible, and choose the mode from the settings below. Bypass the bands and compare with the untouched mix at equal loudness: this is the price before anything is done.",
   "Two paths that are added again (parallel compression, a band treated apart, middle against sides): give both the same filters or use linear phase, and align them to the sample. Test: with no processing in one path the sum must be the original, 0 dB and no dips.",
   "Listen for ringing before the hits where linear phase is on: a dry kick or snare after silence. Exaggerate the gain by 12 dB for the test, then return.",
   "Put all filters in front of clipper and limiter. Then the last stage sees the final shape.",
@@ -28,11 +28,11 @@
   },
   {
    "name": "Mode for a band split on the whole mix",
-   "sweet": "linear phase with borders above about 200 Hz, minimum phase or no split below",
+   "sweet": "lowest border under about 200 Hz: minimum phase first, linear phase if the true peak then rises by more than 1 dB. All borders above 200 Hz: linear phase",
    "range": "either",
-   "below": "minimum phase: the peak moves by up to 1.4 dB",
-   "above": "linear phase: a soft swell before kicks",
-   "moves": "taught as linear throughout, see the notes",
+   "below": "minimum phase: the peak moved by up to 1.4 dB in our test",
+   "above": "linear phase: a soft swell before kicks as soon as the low band is moved",
+   "moves": "with nothing done in the bands a linear phase split adds up to the original again",
    "basis": "estimate"
   },
   {
@@ -105,7 +105,7 @@
   {
    "hear": "Kick soft and round after a multiband with nothing done",
    "cause": "the split at the bottom of the range",
-   "fix": "no split, or a dynamic shelf. See low-band-compression"
+   "fix": "no split but a dynamic shelf, or linear phase if the peak rose by more than 1 dB. See low-band-compression"
   },
   {
    "hear": "A breath or tone before each hit",
@@ -148,7 +148,7 @@
   }
  ],
  "notes": [
-  "Schools differ. A maker of equalisers says that normal phase suits most mastering moves and linear phase is for special problems. Producers teach linear phase for splits on the whole mix, as a split otherwise spreads the wave. Both are right for their case: we use normal phase for equalisers and linear phase for splits, except at the very bottom.",
+  "Schools differ. A maker of equalisers says that normal phase suits most mastering moves and linear phase is for special problems. Producers teach linear phase for splits on the whole mix, as a split otherwise spreads the wave. Both are right for their case: we use normal phase for equalisers and linear phase for splits above about 200 Hz. For a split lower down we start with normal phase, since a ramp before each kick is worse there than a small turn, and change to linear phase only if the peak rises by more than 1 dB.",
   "In our test a split at 120 Hz with 24 dB per octave, summed again with nothing done, raised the true peak by 0.3 dB on the dance mix and 1.35 dB on the song, at the same loudness. The table stands in multiband-compression.",
   "Worked out for that split: 50 Hz comes out about 4 ms later than 500 Hz. That is a fifth of its own cycle.",
   "On bass sounds alone, borders between 100 and 400 Hz were found to alter the wave most, above 450 Hz hardly. On a master that is another reason to leave the low mids in one piece with the bass.",

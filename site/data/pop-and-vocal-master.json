@@ -13,7 +13,7 @@
     "lufs": -15.5,
     "tp": -4.0
    },
-   "text": "Around 110 beats a minute, one file for all outlets with a coding check. Four small steps of level instead of one large one, so that the voice shows none of them.",
+   "text": "Around 110 beats a minute, one file for all outlets, louder than -11 LUFS. Make coded copies at 128 and 256 kbit/s first, see lossy-coding. If their decoded peak goes over 0 dBTP, export the stream file again with a ceiling of -2 dBTP. Four small steps of level instead of one large one, so that the voice shows none of them. LUFS is the average loudness of the part, dBTP the highest point of the wave, also between the samples. Q tells how narrow an equaliser band is: 0.7 spans about two octaves, 1.4 about one. A detector cut means that the compressor does not react to anything below that frequency. The knee is how gradually a clipper sets in, and hard means none.",
    "stages": [
     {
      "name": "Level",
@@ -33,7 +33,7 @@
     },
     {
      "name": "Esses",
-     "set": "dynamic band at 6.5 kHz on the middle, 2 ms, 25 ms",
+     "set": "dynamic band at 6.5 kHz on the middle, attack 2 ms, release 25 ms",
      "does": "only the sharp consonants",
      "change": "1.5 dB on esses",
      "lufs": -18.3,
@@ -49,7 +49,7 @@
     },
     {
      "name": "Glue",
-     "set": "1.5:1, 30 ms, 150 ms, detector cut below 100 Hz, output +0.6 dB",
+     "set": "1.5:1, attack 30 ms, release 150 ms, detector cut below 100 Hz, output +0.6 dB",
      "does": "band and voice move together",
      "change": "1 dB at most",
      "lufs": -18.3,
@@ -95,7 +95,7 @@
      "set": "verses +1 dB, last chorus -0.5 dB, ramps in the breaths",
      "does": "the song fits a living room without losing its rise",
      "change": "up to 1 dB",
-     "lufs": -19.8,
+     "lufs": -20.2,
      "tp": -7.0
     },
     {
@@ -103,23 +103,23 @@
      "set": "-0.7 dB at 300 Hz, Q 0.7, +1 dB shelf from 10 kHz",
      "does": "piano and chest of the voice clear up",
      "change": "up to 1 dB",
-     "lufs": -20.0,
+     "lufs": -20.4,
      "tp": -6.9
     },
     {
      "name": "Presence held",
-     "set": "dynamic band at 3 kHz, Q 1, 30 ms, 150 ms",
+     "set": "dynamic band at 3 kHz, Q 1, attack 30 ms, release 150 ms",
      "does": "belted notes don't get hard",
      "change": "1 dB on loud notes",
-     "lufs": -20.0,
+     "lufs": -20.4,
      "tp": -7.0
     },
     {
      "name": "Slow compressor",
-     "set": "1.25:1, 40 ms, 500 ms, output +0.5 dB",
+     "set": "1.25:1, attack 40 ms, release 500 ms, output +0.5 dB",
      "does": "holds long lines",
      "change": "1 dB at most",
-     "lufs": -20.0,
+     "lufs": -20.4,
      "tp": -6.9
     },
     {
@@ -127,7 +127,7 @@
      "set": "+8.3 dB, ceiling -1 dBTP, release 200 ms",
      "does": "level, and the drums of the last chorus",
      "change": "2.4 dB at the loudest hits",
-     "lufs": -12.0,
+     "lufs": -12.4,
      "tp": -1.0
     }
    ]
@@ -174,7 +174,7 @@
    "basis": "published"
   },
   {
-   "name": "Ratio after limiting",
+   "name": "Peak to loudness ratio after limiting",
    "sweet": "8 to 9 dB, ballad 10 to 12",
    "range": "7 to 13 dB",
    "below": "snare without a front",
@@ -202,7 +202,7 @@
   },
   {
    "name": "Ess control",
-   "sweet": "1 to 2 dB at 5 to 8 kHz, 1 to 5 ms, about 25 ms",
+   "sweet": "1 to 2 dB at 5 to 8 kHz, attack 1 to 5 ms, release about 25 ms",
    "range": "0 to 4 dB",
    "below": "coders and small speakers spit",
    "above": "lisp",
@@ -224,8 +224,8 @@
    "range": "0 to -1.5 dB",
    "below": "band and voice collide",
    "above": "band sounds hollow",
-   "moves": "clears the words without touching the voice",
-   "basis": "published"
+   "moves": "clears the words without touching the voice. The place is published, the amount is ours",
+   "basis": "estimate"
   },
   {
    "name": "Limiter, each of two",
@@ -301,7 +301,7 @@
  "variants": [
   {
    "name": "Voice too loud or uneven in places",
-   "change": "One band from 250 Hz to 5 kHz at 1.5:1, 40 ms, 150 ms, up to 2 dB in loud lines. It takes the snare along. A stem of the voice is cleaner."
+   "change": "One band from 250 Hz to 5 kHz at 1.5:1, attack 40 ms, release 150 ms, up to 2 dB in loud lines. It takes the snare along. A stem of the voice is cleaner."
   },
   {
    "name": "Voice and instrumental as two files",

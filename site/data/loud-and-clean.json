@@ -59,7 +59,7 @@
      "name": "Limiter",
      "set": "1.7 dB of drive, ceiling -0.3 dBTP, look-ahead 1.5 ms, release 60 ms",
      "does": "last dB and ceiling",
-     "change": "2.5 dB at the deepest, 0.6 on average",
+     "change": "2.5 dB at the deepest, about 0.3 on average",
      "lufs": -8.6,
      "tp": -0.3
     }
@@ -67,13 +67,13 @@
   }
  ],
  "steps": [
-  "Measure the mix over its loudest 30 s: loudness, true peak, and the difference. Write down the goal and the ratio that goes with it, for example -9 LUFS at -0.3 dBTP means 8.7 dB.",
+  "Measure the mix over its loudest 30 s: loudness, true peak (the highest point of the wave, also between the samples), and the difference. Write down the goal and the ratio that goes with it, for example -9 LUFS at -0.3 dBTP means 8.7 dB.",
   "Subtract. Mix 12, goal 8.7: 3.3 dB have to go. Over 5 dB, return to the mix.",
   "Remove waste first: lows under 25 to 30 Hz if there are any, a stray peak by hand, sub that is 1 dB too strong with a wide shelf. Look at the true peak after each, a filter can also raise it. See low-cut.",
   "Hand out the rest: about 1 dB to soft saturation, 1 to 2 dB to the clipper, 1 to 2.5 dB to the limiter. Deepest dips add up to a little more than the ratio falls.",
   "Set the stages in that order, each at equal loudness on and off. Each alone should be hard to hear.",
   "Raise one gain in front of the clipper in steps of 1 dB and write down the loudness after the limiter. The first steps give 0.8 to 0.9 LU each.",
-  "Stop at the step that gives less than 0.5 LU. That is the end of what this mix gives, whatever the goal says.",
+  "Stop at the step that gives less than 0.5 LU. That is the end of what this mix gives, whatever the goal says. For how the gain shrank from step to step in our two test mixes see limiter.",
   "Drive 3 dB further for a moment, hear which sound breaks first, and mend that one in the mix or with a dynamic equaliser. Then go back.",
   "Compare the result with the mix at equal loudness, once at low volume. If the mix wins, take 1.5 dB back and compare again.",
   "Render, measure, listen to a coded copy."
@@ -229,9 +229,8 @@
  "notes": [
   "Fewer sounds at the same time leave more level for each. An arrangement in which kick, bass and lead take turns gets loud almost by itself.",
   "The gain per step is a better guide than any reduction meter, because it holds for every limiter and every mix. A program can find it with ten renders of 30 s.",
-  "Between 10 and 14 dB past the ceiling our song won 0.6 LU for 4 dB more drive.",
   "A bus compressor didn't win room in our tests: the peak ratio even rose by 0.1 to 0.4 dB. Don't count it as a stage for loudness.",
-  "Half a dB less on each of three stages is heard as better sound, and costs 1 LU at most."
+  "Half a dB less on each of three stages mostly sounds cleaner, and costs 1.5 LU at most."
  ],
  "sources": [
   {

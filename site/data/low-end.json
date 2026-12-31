@@ -73,8 +73,8 @@
   },
   {
    "name": "Shelf corner",
-   "sweet": "70 to 100 Hz",
-   "range": "50 to 150 Hz",
+   "sweet": "60 to 100 Hz",
+   "range": "40 to 150 Hz",
    "below": "only sub, small systems never show it",
    "above": "mud comes up too",
    "moves": "near the lower edge for low keys",
@@ -189,7 +189,7 @@
  "right": [
   "With only the range under 120 Hz playing you can still tap to the groove.",
   "Kick and bass can be told apart at a low volume.",
-  "The lows are the highest part of the curve, and no other tone rises above them.",
+  "On an analyser without tilt the lows are the highest part of the curve, and no other tone rises above them.",
   "The limiter shows its deepest dips on the kick and returns to 0 before the next one."
  ],
  "faults": [
@@ -219,7 +219,7 @@
    "fix": "no shelf, cut at 160 to 200 Hz instead, or go back to the mix"
   },
   {
-   "hear": "The bass covers all else in a sad key",
+   "hear": "The bass covers everything else in a minor key",
    "cause": "one overtone of the bass, often at 200 to 300 Hz",
    "fix": "-1 to -2 dB on that overtone, see low-mids"
   },

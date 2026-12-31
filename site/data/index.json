@@ -310,7 +310,7 @@
    "section": "listen",
    "page": "listen/room-for-mastering.html",
    "data": "data/room-for-mastering.json",
-   "summary": "What speakers, seat and walls have to do so that a move of half a decibel can be judged, how to measure it, and how to work when the room can not be put right.",
+   "summary": "What speakers, seat and walls have to do so that a move of half a decibel can be judged, how to measure it, and how to work when the room can't be put right.",
    "chains": 0,
    "terms": [
     "acoustics",
@@ -1152,7 +1152,7 @@
    "section": "loud",
    "page": "loud/ceiling.html",
    "data": "data/ceiling.json",
-   "summary": "The highest true peak that the last limiter lets through. It decides how much room is left for coders, converters and rate changes that raise the peak once more after you.",
+   "summary": "The highest true peak (the highest point of the wave, also between the samples) that the last limiter lets through. It decides how much room is left for coders, converters and rate changes that raise the peak once more after you.",
    "chains": 0,
    "terms": [
     "output ceiling",
@@ -1261,7 +1261,7 @@
    "section": "outlets",
    "page": "outlets/lossy-coding.html",
    "data": "data/lossy-coding.json",
-   "summary": "AAC, MP3, Vorbis and Opus throw away what the ear should miss, so that a stream needs a tenth to a fifth of the data. The decoded wave is no longer the one you limited: its peaks can stand 1 to 3 dB higher. How to test that and leave room for it.",
+   "summary": "AAC, MP3, Vorbis and Opus throw away what the ear should miss, so that a stream needs a tenth to a fifth of the data. The decoded wave is no longer the one you limited: its peaks can stand up to 3 dB higher. How to test that and leave room for it.",
    "chains": 0,
    "terms": [
     "codec",

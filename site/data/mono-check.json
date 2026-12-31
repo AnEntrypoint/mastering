@@ -13,7 +13,7 @@
   "Listen: switch between stereo and mono every 5 to 10 s, level left as it is. Follow one part per round: bass, kick, voice or lead, snare, pads.",
   "Then listen to the difference alone (half of left minus half of right). Hear which parts are only there. Voice, kick or the bass line should be nearly missing in it.",
   "Go through the whole piece, breaks and intro too. Wide pads and stereo effects stand alone there, and the loss is largest.",
-  "If a part fades: cure it in the mix by less widening on this one part. In the master: lower the sides 0.5 to 1.5 dB in the range of that part, or cut them below 100 to 120 Hz when it is the lows.",
+  "If a part fades, cure it in the mix: less widening on this one part, or one of its sides turned over if the polarity is reversed. Lowering the sides in the master does not bring it back, because mono is the middle alone and the middle stays as it was. It only makes the stereo version narrower, so that the two lie closer together: 0.5 to 1.5 dB in the range of the part. If the part is also in the middle, +0.5 to 1 dB on the middle in its range helps in mono too. For lows, cut the sides below 100 to 120 Hz.",
   "Repeat the measurement. Then play it on one real small speaker."
  ],
  "settings": [
@@ -68,7 +68,7 @@
    "range": "up to 3 dB",
    "below": "no change to hear",
    "above": "the picture falls in, voice and kick become too loud",
-   "moves": "better only in the range of the fault",
+   "moves": "it narrows the stereo version, the mono version stays the same. Better only in the range of the fault",
    "basis": "estimate"
   },
   {
@@ -77,7 +77,7 @@
    "range": "5 to 25 %",
    "below": "no change to hear",
    "above": "narrow",
-   "moves": "a cure for the whole range at once",
+   "moves": "for a picture that is too wide, over the whole range at once. It does not bring back a part that is missing in mono",
    "basis": "published"
   },
   {
@@ -110,7 +110,7 @@
   {
    "hear": "Bass gets weaker or swings in level",
    "cause": "a stereo bass, a chorus or atmospheres with lows in the sides",
-   "fix": "cut the sides below 100 to 120 Hz, or clean the parts that carry the lows. See mono-lows"
+   "fix": "use one middle layer for the lowest octave in the mix, and clean the lows out of the parts around it. In the master a cut of the sides below 100 to 120 Hz makes stereo and mono agree but adds no bass. See mono-lows"
   },
   {
    "hear": "The voice jumps forward in mono",
@@ -120,7 +120,7 @@
   {
    "hear": "The hats are gone",
    "cause": "wide noise in opposite phase",
-   "fix": "less widening above 6 kHz, side shelf 1 dB down"
+   "fix": "less widening above 6 kHz in the mix. A lower side shelf in the master does not bring them back"
   },
   {
    "hear": "In mono it is fine, on one phone it is not",

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The output ceiling | mastering</title>
-<meta name="description" content="The highest true peak that the last limiter lets through. It decides how much room is left for coders, converters and rate changes that raise the peak once more after you.">
+<meta name="description" content="The highest true peak (the highest point of the wave, also between the samples) that the last limiter lets through. It decides how much room is left for coders, converters and rate changes that raise the peak once more after you.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../icon.svg">
 <link rel="stylesheet" href="../style.css">
@@ -14,7 +14,7 @@
 <main>
 <p class="crumb"><a href="../index.html#loud">Loudness</a></p>
 <h1>The output ceiling</h1>
-<p class="lead">The highest true peak that the last limiter lets through. It decides how much room is left for coders, converters and rate changes that raise the peak once more after you.</p>
+<p class="lead">The highest true peak (the highest point of the wave, also between the samples) that the last limiter lets through. It decides how much room is left for coders, converters and rate changes that raise the peak once more after you.</p>
 <h2 id="choose">When to use it</h2><p>Set it for the place where the file goes, before you set the drive. It is not a loudness control: 1 dB less costs 1 LU at the same reduction, and on a service that evens levels it costs nothing. For how the peak is measured see <a href="../measure/true-peak.html">True peak</a>, for what each coder adds see <a href="../outlets/lossy-coding.html">Lossy coding</a>, for how loud see <a href="../loud/how-loud.html">How loud to make it</a>.</p>
 <h2 id="steps">Do it</h2><ol><li>List where the file goes: streaming, shop for lossless files, disc, film, a cutting room.</li><li>Lossy streaming or MP3 on the list: ceiling -1 dBTP. Master louder than -14 LUFS and you want to follow the services: -2 dBTP.</li><li>Lossless only, for club players or CD: -0.3 to -0.1 dBTP.</li><li>Set the value at the output of the last limiter with true peak detection on. Then set the drive.</li><li>Do the rate conversion before the limiter. If it has to come after, leave 0.3 dB more and measure again.</li><li>Render, then measure the file with a second meter. It may read 0.1 dB over the ceiling and no more.</li><li>Encode a test copy: AAC 256 and 128 kbit/s, or what the outlet uses. Decode to float, read the true peak.</li><li>If the decoded copy is over 0 dBTP by more than 0.5 dB, lower the ceiling by the excess and render again. Under that, listen for crackle on the loudest hits before you give away level.</li></ol>
 

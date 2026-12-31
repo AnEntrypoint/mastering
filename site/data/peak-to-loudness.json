@@ -9,7 +9,7 @@
   "Measure the integrated loudness and the highest true peak of the file. Subtract: -1.0 dBTP minus -9.0 LUFS gives 8.0 dB. This is the value for the whole piece, called PLR.",
   "Do the same on the mix before any processing, over its loudest 30 s. Note both numbers.",
   "Plan with it. Highest usable loudness is about ceiling minus the ratio you want to keep. With 10 dB to keep and a ceiling of -1 dBTP the master ends at -11 LUFS.",
-  "Subtract the ratio you want from the ratio you have. That many dB must be taken off the peaks by all stages together. Up to 5 dB is ordinary mastering, from 7 dB on go back to the groups first, see tame-the-mix-first.",
+  "Subtract the ratio you want from the ratio you have. That many dB must be taken off the peaks by all stages together. Up to 3 dB a limiter can do alone. From 3 to 5 dB share it between clipper and limiter, see clip-then-limit. Above 5 dB go back to the groups first, see tame-the-mix-first. The limiter meter will show more than this figure, because the loudness also drops while it works, see headroom.",
   "Measure the ratio after every stage. An equaliser or a gentle compressor should move it by less than 1 dB, a clipper by 1 to 3, the limiter by 1 to 4.",
   "For the running value take windows of 3 s: highest true peak minus short-term loudness in the same window (called PSR). Look at the lowest one, it marks where the limiter is busiest.",
   "Compare with references measured in the same way, at the same kind of section."
@@ -17,11 +17,11 @@
  "settings": [
   {
    "name": "Mix before mastering",
-   "sweet": "11 to 15 dB",
-   "range": "9 to 18 dB",
+   "sweet": "10 to 14 dB",
+   "range": "8 to 18 dB",
    "below": "already limited, ask for a version without it",
    "above": "single peaks are far out, tame them in the mix",
-   "moves": "sparse drums over soft sounds read high",
+   "moves": "15 dB is normal for untreated drums and sub",
    "basis": "estimate"
   },
   {
@@ -67,7 +67,7 @@
    "below": "peak room stays empty during playback",
    "above": "can't be brought up to -14 without a limiter, plays quieter",
    "moves": "15 dB at a service that plays at -16",
-   "basis": "published"
+   "basis": "estimate"
   },
   {
    "name": "Lowest running value over 3 s",
@@ -124,7 +124,7 @@
  "variants": [
   {
    "name": "Crest factor",
-   "change": "Peak minus RMS, the plain average power, without ear weighting. In bass-heavy music it reads lower than this ratio, because the lows count fully. Use one of them throughout and never mix the two."
+   "change": "Peak minus RMS, the plain average power, without ear weighting. It can lie a few dB to either side of this ratio: the lows count fully in it, which lowers it, and RMS is often taken per channel while loudness adds both, which raises it. Use one of them throughout and never mix the two."
   },
   {
    "name": "Dynamic range score",

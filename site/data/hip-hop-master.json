@@ -13,7 +13,7 @@
     "lufs": -14.5,
     "tp": -3.0
    },
-   "text": "One file at -1 dBTP, louder than -11, so try it through a coder before it goes out, see lossy-coding. The 808 is levelled by itself with a very slow release, a little saturation gives it overtones that a phone can play.",
+   "text": "One file at -1 dBTP, louder than -11 LUFS. Make coded copies at 128 and 256 kbit/s first, see lossy-coding. If their decoded peak goes over 0 dBTP, export the stream file again with a ceiling of -2 dBTP. The 808 is levelled by itself with a very slow release, a little saturation gives it overtones that a phone can play. LUFS is the average loudness of the part, dBTP the highest point of the wave, also between the samples. Q tells how narrow an equaliser band is: 0.7 spans about two octaves, 1.4 about one. A detector cut means that the compressor does not react to anything below that frequency. The knee is how gradually a clipper sets in, and hard means none.",
    "stages": [
     {
      "name": "Level",
@@ -33,7 +33,7 @@
     },
     {
      "name": "808 by itself",
-     "set": "below 100 Hz, 2:1, 40 ms, 430 ms",
+     "set": "below 100 Hz, 2:1, attack 40 ms, release 430 ms",
      "does": "notes of different pitch at one height",
      "change": "1.5 dB at most",
      "lufs": -18.4,
@@ -41,7 +41,7 @@
     },
     {
      "name": "Esses",
-     "set": "dynamic band at 7 kHz, Q 1.5, 2 ms, 30 ms",
+     "set": "dynamic band at 7 kHz, Q 1.5, attack 2 ms, release 30 ms",
      "does": "voice and hats share this place",
      "change": "1 dB on esses",
      "lufs": -18.4,
@@ -100,7 +100,7 @@
     },
     {
      "name": "Glue",
-     "set": "2:1, 30 ms, 230 ms, detector cut below 60 Hz, output +1.2 dB",
+     "set": "2:1, attack 30 ms, release 230 ms, detector cut below 60 Hz, output +1.2 dB",
      "does": "the whole beat nods to the kick",
      "change": "2.5 dB at most",
      "lufs": -18.2,
@@ -148,7 +148,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Ratio after limiting",
+   "name": "Peak to loudness ratio after limiting",
    "sweet": "8 to 9 dB, sampled 9 to 11",
    "range": "6.5 to 12 dB",
    "below": "kick and voice on one level",

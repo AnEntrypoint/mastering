@@ -61,7 +61,7 @@
    "below": "you reach for the knob",
    "above": "peaks of an open mix pass full scale",
    "moves": "within 1 dB for all pieces and references",
-   "basis": "several"
+   "basis": "published"
   },
   {
    "name": "Second mark for finished masters",
@@ -206,6 +206,11 @@
   {
    "name": "Digital Domain, December 2020: monitor level in rooms of different size",
    "url": "https://www.digido.com/?p=3245",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, December 2025: interview with a mastering engineer on levelling mixes to -18 LUFS first",
+   "url": "https://izotope.com/en/learn/joe-caithness",
    "read": "2026-12-31"
   }
  ],

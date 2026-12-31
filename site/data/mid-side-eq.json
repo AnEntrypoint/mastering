@@ -15,7 +15,7 @@
   "Hard centre: bell on the middle at the sore place, -0.5 to -1 dB.",
   "Join again: left = middle + sides, right = middle - sides. Check that with all bands at 0 the output equals the input.",
   "Compare at equal loudness in stereo, then in mono. The mono version may change by the middle's own moves only. Read the correlation (how alike left and right are, +1 to -1): it should stay above 0.3 in the full parts.",
-  "Read the true peak: more side level can raise it."
+  "Read the true peak (the highest point of the wave, also between the samples): more side level can raise it."
  ],
  "settings": [
   {

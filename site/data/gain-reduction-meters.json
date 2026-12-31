@@ -73,7 +73,7 @@
   {
    "name": "Sum over all stages, deepest",
    "sweet": "4 to 7 dB",
-   "range": "0 to 10 dB",
+   "range": "0 to 8 dB",
    "below": "quiet, open master",
    "above": "damage that no single stage shows",
    "moves": "less for a mix that already has little peak",
