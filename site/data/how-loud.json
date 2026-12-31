@@ -261,6 +261,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "handover/loudness-while-mixing",
+   "title": "Loudness while mixing"
+  },
+  {
+   "guide": "mixing",
+   "page": "handover/mixes-for-club-and-stream",
+   "title": "Mixes for club and stream"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/levels-and-loudness",
    "title": "Levels and loudness"

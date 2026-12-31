@@ -246,6 +246,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "dynamics/clipping",
+   "title": "Clipping"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/group-clipping",
    "title": "Clipping on groups"

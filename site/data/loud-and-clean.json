@@ -256,6 +256,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "dynamics/clip-to-zero",
+   "title": "Clip to zero"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/group-clipping",
    "title": "Clipping on groups"

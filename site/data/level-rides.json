@@ -201,6 +201,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "balance/level-automation",
+   "title": "Level automation"
+  },
+  {
+   "guide": "mixing",
+   "page": "balance/levels-across-sections",
+   "title": "Levels across sections"
+  },
+  {
    "guide": "arrangement",
    "page": "form/energy-curve",
    "title": "How energy moves over a track"

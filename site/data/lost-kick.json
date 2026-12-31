@@ -213,6 +213,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "faults/lost-kick",
+   "title": "Lost kick"
+  },
+  {
    "guide": "sounddesign",
    "page": "drums/kick-click-and-punch",
    "title": "Kick click and punch"

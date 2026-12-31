@@ -273,6 +273,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "handover/mixes-for-club-and-stream",
+   "title": "Mixes for club and stream"
+  },
+  {
    "guide": "sounddesign",
    "page": "work/streaming-a-set",
    "title": "Streaming a set"

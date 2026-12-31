@@ -177,6 +177,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "listening/translation",
+   "title": "Translation: sounding right everywhere"
+  },
+  {
+   "guide": "mixing",
+   "page": "listening/small-speaker-check",
+   "title": "Small speaker check"
+  },
+  {
    "guide": "arrangement",
    "page": "work/listening-pass",
    "title": "The listening pass"

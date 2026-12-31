@@ -166,6 +166,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "listening/meters-and-analysers",
+   "title": "Meters and analysers"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/stereo-width",
    "title": "Stereo width"

@@ -182,6 +182,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "eq/mud-and-boxiness",
+   "title": "Mud and boxiness"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/eq-and-masking",
    "title": "EQ and masking"

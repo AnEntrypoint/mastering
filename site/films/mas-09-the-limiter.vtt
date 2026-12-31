@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:16.570 --> 00:00:18.216
+Limited by 2 decibels.
+
+00:00:18.236 --> 00:00:18.871
+By 6.
+
+00:00:18.891 --> 00:00:19.823
+And by 14.
+
+00:00:19.843 --> 00:00:24.048
+All three at the same loudness,
+so that you hear only the damage.
+
+00:00:24.588 --> 00:00:27.064
+A limiter looks ahead a few milliseconds.
+
+00:00:27.084 --> 00:00:31.260
+When a peak would pass the ceiling,
+it turns the gain down, just in time,
+
+00:00:31.280 --> 00:00:32.534
+and lets go again.
+
+00:00:32.554 --> 00:00:35.084
+Between the peaks, everything can come up.
+
+00:00:35.624 --> 00:00:37.364
+At first it’s a bargain.
+
+00:00:37.384 --> 00:00:41.295
+Two decibels past the ceiling
+made our song 1.8 louder.
+
+00:00:41.315 --> 00:00:45.930
+But from 10 to 14, those 4 decibels
+brought little more than half of one.
+
+00:00:46.470 --> 00:00:50.376
+So raise the drive until the
+strongest hits show 1 to 3 decibels.
+
+00:00:50.396 --> 00:00:53.252
+Match the output to the
+input while you do it,
+
+00:00:53.272 --> 00:00:55.353
+or loudness will decide for you.
+
+00:00:55.893 --> 00:00:59.300
+Too short, and the gain
+follows the bass wave itself.
+
+00:00:59.320 --> 00:01:00.229
+It growls.
+
+00:01:00.249 --> 00:01:01.855
+That’s 4 milliseconds.
+
+00:01:01.875 --> 00:01:02.610
+Now 60.
+
+00:01:02.630 --> 00:01:05.920
+As a rule, stay above two
+waves of the lowest note.
+
+00:01:20.831 --> 00:01:24.420
+The ceiling: minus 1 decibel
+true peak for streaming.
+
+00:01:24.440 --> 00:01:28.457
+Coding pushes peaks up again,
+and they need somewhere to go.
+
+00:01:28.477 --> 00:01:32.249
+Only for a lossless club
+file, go up to minus 0.3.
+
+00:01:32.789 --> 00:01:35.217
+If 3 decibels aren’t
+enough, don’t push harder.
+
+00:01:35.237 --> 00:01:36.187
+Share the work.
+
+00:01:36.207 --> 00:01:37.019
+That’s next.

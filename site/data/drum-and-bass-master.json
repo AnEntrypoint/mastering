@@ -351,6 +351,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "styles/drum-and-bass",
+   "title": "Drum and bass"
+  },
+  {
    "guide": "arrangement",
    "page": "styles/breakbeat-and-jungle",
    "title": "Breakbeat, jungle and drum and bass"

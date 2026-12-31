@@ -117,7 +117,7 @@ def page(p, pages):
     if p.get('notes'): b.append(f'<h2 id="notes">Further notes</h2>{listed(p["notes"])}')
     rel = [r for r in p['related'] if r in pages and r != p['slug']]
     if rel: b.append('<h2 id="related">Related</h2><p class="rel">' + ' '.join(f'<a href="../{WHERE[r]}/{r}.html">{e(pages[r]["title"])}</a>' for r in rel) + '</p>')
-    if p.get('sister'): b.append('<h2 id="sister">In the sister guides</h2><p class="rel">' + ' '.join(f'<a href="../../{e(q["guide"])}/{e(q["page"])}.html">{e(q["title"])}</a>' for q in p['sister']) + '</p>')
+    if p.get('sister'): b.append('<h2 id="sister">In the sister guides</h2><p class="rel">' + ' '.join(f'<a href="../../{e(q["guide"])}/{e(q["page"])}.html">{e(q["title"])} ({e({"sounddesign": "sound design"}.get(q["guide"], q["guide"]))})</a>' for q in p['sister']) + '</p>')
     if p.get('sources'): b.append('<h2 id="sources">Sources</h2><ul class="src">' + ''.join(f'<li><a href="{e(q["url"])}" rel="noopener">{e(q["name"])}</a>{", read " + e(q["read"]) if q.get("read") else ""}</li>' for q in p['sources']) + '</ul>')
     b.append(f'<p class="raw"><a href="../data/{p["slug"]}.json">This page as JSON</a></p>')
     return shell(p['title'] + ' | mastering', '\n'.join(b), '../', p['summary'])
@@ -128,7 +128,7 @@ def films():
         for end in ('mp4', 'vtt', 'webp'):
             if not (ROOT / 'films' / f'{f["file"]}.{end}').is_file(): print('FAIL films/' + f'{f["file"]}.{end}', 'is missing'); sys.exit(1)
         out.append(f'<li class="film" id="lesson-{i}"><h2>{i}. {e(f["title"])}</h2><p>{e(f["says"])} {f["seconds"] // 60}:{f["seconds"] % 60:02d}</p><video controls preload="none" width="1920" height="1080" poster="films/{f["file"]}.webp" src="films/{f["file"]}.mp4" aria-label="{e(f["title"])}"><track kind="captions" srclang="en" label="English" src="films/{f["file"]}.vtt"></video></li>')
-    return '<h1>Videos</h1><p class="lead">Twelve short lessons, in order. They take one mix from the file as it comes to a finished master.</p><p class="key">Before and after are played at the same loudness unless the picture says otherwise. The words are in the picture too. For small text, use the full-screen button.</p><ol class="films">' + ''.join(out) + '</ol><script src="films.js" defer></script>'
+    return '<h1>Videos</h1><p class="lead">Twelve short lessons, in order. They go from the file as it comes to a finished master.</p><p class="key">Before and after are played at the same loudness unless the picture says otherwise. The words are in the picture too. For small text, use the full-screen button.</p><ol class="films">' + ''.join(out) + '</ol><script src="films.js" defer></script>'
 
 def main():
     pages, bad = load()
@@ -159,7 +159,7 @@ def main():
         body.append('</ul></section>')
     body.append('<p id="none" hidden>Nothing here holds all of these words. Try one word.</p><h2>For programs</h2><p><a href="data/index.json">data/index.json</a> lists every page with its search words, <a href="llms.txt">llms.txt</a> says how to read them, and each page has a JSON file of the same content.</p>')
     (ROOT / 'index.html').write_text(shell('Mastering', '\n'.join(body), '', 'How to master a finished mix: sweet spots, ranges, faults, loudness by outlet and worked chains by style.', True))
-    (ROOT / 'videos.html').write_text(shell('Videos | mastering', films(), '', 'Twelve short lessons, in order. They take one mix from the file as it comes to a finished master.')) if FILMS else None
+    (ROOT / 'videos.html').write_text(shell('Videos | mastering', films(), '', 'Twelve short lessons, in order. They go from the file as it comes to a finished master.')) if FILMS else None
     (DATA / 'index.json').write_text(json.dumps({'basis': BASIS, 'pages': index}, ensure_ascii=False, indent=1) + '\n')
     (ROOT / 'llms.txt').write_text('# mastering\n\nGuide to mastering finished mixes. Fetch data/index.json, pick pages by title and terms, then read data/<slug>.json.\nIn `settings`, `sweet` is the value to start from, `range` the furthest usable ends (our estimate), `below` and `above` what goes wrong past them, `basis` what the sweet spot rests on (' + ', '.join(f'{k}: {v}' for k, v in BASIS.items()) + ').\nIn `chains`, `stages` run in order; `lufs` and `tp` are integrated loudness and true peak (dBTP) after each stage, `start` before the first. `tests` are our own measurements. `sources` give the published pages.\nStart a job at order-of-the-chain, one-hour-master and fault-finder.\n\n' + '\n'.join(f'- [{i["title"]}]({i["page"]}): {i["summary"]}' for i in index) + '\n')
     todo = [s for s in WHERE if s not in pages]

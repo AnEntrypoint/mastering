@@ -355,6 +355,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "styles/hip-hop-and-trap",
+   "title": "Hip hop and trap"
+  },
+  {
+   "guide": "mixing",
+   "page": "styles/lo-fi",
+   "title": "Lo fi"
+  },
+  {
    "guide": "arrangement",
    "page": "styles/lo-fi-beat",
    "title": "Lo-fi and hip-hop beats"

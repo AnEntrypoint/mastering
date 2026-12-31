@@ -295,6 +295,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "bus/mix-bus-chain",
+   "title": "Mix bus chain"
+  },
+  {
+   "guide": "mixing",
+   "page": "dynamics/group-compression",
+   "title": "Group compression"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/compression-and-transients",
    "title": "Compression and transients"

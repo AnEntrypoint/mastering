@@ -192,6 +192,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "faults/boomy-mix",
+   "title": "Boomy mix"
+  },
+  {
+   "guide": "mixing",
+   "page": "faults/thin-mix",
+   "title": "Thin mix"
+  },
+  {
    "guide": "sounddesign",
    "page": "drums/kick-tail-and-tuning",
    "title": "Kick tail and tuning"

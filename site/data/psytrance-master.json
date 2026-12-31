@@ -400,6 +400,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "styles/full-on-psytrance",
+   "title": "Full on psytrance"
+  },
+  {
+   "guide": "mixing",
+   "page": "styles/progressive-psytrance",
+   "title": "Progressive psytrance"
+  },
+  {
    "guide": "arrangement",
    "page": "styles/full-on-psytrance",
    "title": "Full-on psytrance"

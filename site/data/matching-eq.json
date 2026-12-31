@@ -179,6 +179,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "eq/matching-and-automatic-eq",
+   "title": "Matching and automatic EQ"
+  },
+  {
    "guide": "sounddesign",
    "page": "work/reference-listening",
    "title": "Reference listening"

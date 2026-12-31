@@ -211,6 +211,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "stereo/middle-and-sides",
+   "title": "Middle and sides"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/middle-and-sides",
    "title": "Treating middle and sides apart"

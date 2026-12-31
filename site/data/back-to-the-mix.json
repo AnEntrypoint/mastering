@@ -195,6 +195,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "handover/what-mastering-can-fix",
+   "title": "What mastering can fix"
+  },
+  {
+   "guide": "mixing",
+   "page": "bus/final-checks",
+   "title": "Final checks"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/eq-and-masking",
    "title": "EQ and masking"

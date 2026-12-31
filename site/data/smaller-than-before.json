@@ -191,6 +191,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "faults/flat-mix",
+   "title": "Flat mix"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/group-clipping",
    "title": "Peak control group by group"

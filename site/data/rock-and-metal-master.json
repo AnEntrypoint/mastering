@@ -368,6 +368,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "styles/rock",
+   "title": "Rock"
+  },
+  {
+   "guide": "mixing",
+   "page": "styles/metal",
+   "title": "Metal"
+  },
+  {
    "guide": "sounddesign",
    "page": "leads/synth-guitar",
    "title": "Synth guitar"

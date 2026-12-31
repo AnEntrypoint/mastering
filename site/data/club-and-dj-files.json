@@ -230,6 +230,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "handover/mixes-for-club-and-stream",
+   "title": "Mixes for club and stream"
+  },
+  {
+   "guide": "mixing",
+   "page": "stage/dj-levels",
+   "title": "Dj levels"
+  },
+  {
    "guide": "arrangement",
    "page": "live/dj-friendly-tracks",
    "title": "Tracks a DJ can use"

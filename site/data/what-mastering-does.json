@@ -201,6 +201,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "handover/what-mastering-can-fix",
+   "title": "What mastering can fix"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/mix-bus-and-mastering",
    "title": "Mastering a track"

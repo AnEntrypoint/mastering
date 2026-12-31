@@ -171,6 +171,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "dynamics/compressor-types",
+   "title": "Compressor types"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/compressor-types",
    "title": "Compressor types"

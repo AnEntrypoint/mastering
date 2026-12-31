@@ -183,6 +183,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "eq/tonal-balance",
+   "title": "Tonal balance"
+  },
+  {
+   "guide": "mixing",
+   "page": "listening/meters-and-analysers",
+   "title": "Meters and analysers"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/eq-and-masking",
    "title": "Equalising and masking"

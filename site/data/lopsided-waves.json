@@ -201,6 +201,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "basics/phase-and-polarity",
+   "title": "Phase and polarity"
+  },
+  {
    "guide": "sounddesign",
    "page": "synthesis/all-pass-dispersion",
    "title": "All-pass dispersion"

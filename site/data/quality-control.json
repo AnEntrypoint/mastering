@@ -250,5 +250,12 @@
   "DC offset",
   "WAV header",
   "delivery"
+ ],
+ "sister": [
+  {
+   "guide": "mixing",
+   "page": "bus/final-checks",
+   "title": "Final checks"
+  }
  ]
 }

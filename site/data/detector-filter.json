@@ -170,6 +170,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "dynamics/detector-filters",
+   "title": "Detector filters"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/sidechain-trigger",
    "title": "Trigger and detector for ducking"

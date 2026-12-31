@@ -308,6 +308,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "eq/eq-shapes",
+   "title": "EQ shapes: bell, shelf, filter, notch"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/eq-and-masking",
    "title": "EQ and masking"

@@ -253,5 +253,12 @@
   "drive",
   "threshold",
   "peak"
+ ],
+ "sister": [
+  {
+   "guide": "mixing",
+   "page": "dynamics/limiting",
+   "title": "Limiting"
+  }
  ]
 }

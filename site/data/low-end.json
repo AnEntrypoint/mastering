@@ -283,6 +283,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "lowend/kick-and-bass",
+   "title": "Kick and bass"
+  },
+  {
+   "guide": "mixing",
+   "page": "lowend/sub-level",
+   "title": "Sub level"
+  },
+  {
    "guide": "sounddesign",
    "page": "bass/kick-and-bass-fit",
    "title": "Kick and bass fit"

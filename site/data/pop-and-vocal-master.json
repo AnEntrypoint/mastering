@@ -372,6 +372,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "styles/pop",
+   "title": "Pop"
+  },
+  {
    "guide": "arrangement",
    "page": "parts/voices-and-samples",
    "title": "Voices and samples"

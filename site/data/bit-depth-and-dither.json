@@ -262,5 +262,12 @@
   "bit depth",
   "ffmpeg",
   "rounding"
+ ],
+ "sister": [
+  {
+   "guide": "mixing",
+   "page": "basics/sample-rate-and-bit-depth",
+   "title": "Sample rate and bit depth"
+  }
  ]
 }

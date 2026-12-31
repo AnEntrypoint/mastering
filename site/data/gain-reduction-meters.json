@@ -182,6 +182,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "dynamics/hearing-compression",
+   "title": "Hearing compression"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/compression-and-transients",
    "title": "Compression and transients"

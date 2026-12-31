@@ -236,6 +236,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "bus/stem-mixing",
+   "title": "Stem mixing"
+  },
+  {
+   "guide": "mixing",
+   "page": "handover/exporting-the-mix",
+   "title": "Exporting the mix"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/mix-from-stems",
    "title": "The last mix from stems"

@@ -216,6 +216,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "bus/revisions-and-recall",
+   "title": "Revisions and recall"
+  },
+  {
    "guide": "sounddesign",
    "page": "work/collaboration",
    "title": "Working together"

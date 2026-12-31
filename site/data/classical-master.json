@@ -336,6 +336,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "styles/orchestral-and-score",
+   "title": "Orchestral and score"
+  },
+  {
    "guide": "arrangement",
    "page": "styles/orchestral-writing",
    "title": "Orchestral writing"

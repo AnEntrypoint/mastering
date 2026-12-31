@@ -189,6 +189,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "eq/resonances",
+   "title": "Resonances and ringing tones"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/repair-eq",
    "title": "Repair EQ: finding bad tones"

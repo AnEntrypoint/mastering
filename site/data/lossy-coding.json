@@ -9,7 +9,7 @@
   "Render the master: 24 bit, limited with true peak detection (the wave between the samples counts), ceiling -1 dBTP.",
   "Encode it with the kinds your outlets use, at a high and a low rate. With the free tool ffmpeg: ffmpeg -i master.wav -c:a aac -b:a 256k test256.m4a, the same with 128k, then -c:a libmp3lame -b:a 320k test.mp3 and -c:a libvorbis -b:a 160k test.ogg.",
   "Read the peak of the decoded copy without letting anything clip: ffmpeg -hide_banner -nostats -i test128.m4a -af ebur128=peak=true:framelog=quiet -f null - prints loudness and true peak at the end. Its decoders for these four kinds give float, so values over 0 stay readable.",
-  "Take the difference to the master's own true peak. That is the rise. In our tests it was -0.2 to +1.5 dB for masters up to -8 LUFS, and up to 2.9 dB at -6.",
+  "Take the difference to the master's own true peak. That is the rise. In our tests it was -0.2 to +1.5 dB for masters up to -8 LUFS, and up to 2.9 dB at -6. A bright top does the same at lower loudness: one song at -12.5 LUFS rose by 1.7 dB at 128 kbit/s, and by 2.9 dB with a shelf of +2 dB from 10 kHz.",
   "Copy at or under 0 dBTP: done. Up to +0.5 dBTP: listen to the loudest hits, most of it is over in a few samples.",
   "More than +0.5 dBTP: lower the ceiling by the excess and render again. If the ceiling would have to go under -2 dBTP, take 1 to 2 dB off the drive instead: density is the cause.",
   "Decode the lowest rate to WAV and play it beside the master at the same level. Go to the hats and crashes, to long reverb tails, to wide pads and to a lone voice.",
@@ -41,7 +41,7 @@
    "range": "0.3 to 5 dB",
    "below": "open music",
    "above": "dense masters, joint stereo MP3 of older make",
-   "moves": "in our tests up to 2.9 dB, at -6 LUFS. Published for hot CDs: 3 to 5.3 dB",
+   "moves": "in our tests up to 2.9 dB, at -6 LUFS or with a bright top at -12.5. Published for hot CDs: 3 to 5.3 dB",
    "basis": "measured"
   },
   {

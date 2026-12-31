@@ -220,6 +220,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "colour/saturation",
+   "title": "Saturation"
+  },
+  {
+   "guide": "mixing",
+   "page": "colour/tape-and-console-colour",
+   "title": "Tape and console colour"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/saturation-and-clipping",
    "title": "Saturation and clipping"

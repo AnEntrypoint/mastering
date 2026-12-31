@@ -210,6 +210,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "faults/dull-mix",
+   "title": "Dull mix"
+  },
+  {
+   "guide": "mixing",
+   "page": "faults/harsh-mix",
+   "title": "Harsh mix"
+  },
+  {
    "guide": "sounddesign",
    "page": "drums/hi-hats-and-noise",
    "title": "Hi-hats and noise"

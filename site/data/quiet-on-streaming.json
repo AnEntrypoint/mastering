@@ -225,5 +225,12 @@
   "YouTube",
   "volume",
   "playlist"
+ ],
+ "sister": [
+  {
+   "guide": "mixing",
+   "page": "faults/quiet-mix",
+   "title": "Quiet mix"
+  }
  ]
 }

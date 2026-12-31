@@ -211,6 +211,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "eq/dynamic-eq",
+   "title": "Dynamic EQ"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/dynamic-eq",
    "title": "EQ that follows: harsh sweeps and hiss"

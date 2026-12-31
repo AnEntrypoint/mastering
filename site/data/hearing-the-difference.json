@@ -194,6 +194,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "listening/ear-training",
+   "title": "Ear training for mixing"
+  },
+  {
    "guide": "sounddesign",
    "page": "work/ear-training",
    "title": "Training the ear"

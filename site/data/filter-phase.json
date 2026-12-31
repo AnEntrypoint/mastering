@@ -185,6 +185,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "eq/linear-phase-eq",
+   "title": "Linear phase EQ"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/band-splits-and-phase",
    "title": "Band splits and phase"

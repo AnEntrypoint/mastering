@@ -210,6 +210,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "faults/pumping-and-breathing",
+   "title": "Pumping and breathing"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/sidechain-and-pumping",
    "title": "Sidechain and pumping"

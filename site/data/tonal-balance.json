@@ -217,6 +217,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "eq/tonal-balance",
+   "title": "Tonal balance"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/eq-and-masking",
    "title": "EQ and masking"

@@ -189,5 +189,12 @@
   "punch",
   "headroom",
   "micro-dynamics"
+ ],
+ "sister": [
+  {
+   "guide": "mixing",
+   "page": "basics/peaks-and-average-level",
+   "title": "Peaks and average level"
+  }
  ]
 }

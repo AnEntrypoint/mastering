@@ -259,6 +259,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "dynamics/transient-shaping",
+   "title": "Transient shaping"
+  },
+  {
    "guide": "sounddesign",
    "page": "drums/kick-click-and-punch",
    "title": "Kick click and punch"

@@ -1,1 +1,74 @@
-[]
+[
+ {
+  "file": "mas-01-what-a-master-can-do",
+  "title": "What a master can do",
+  "says": "The same mix before and after, first as it is, then at equal loudness.",
+  "seconds": 104
+ },
+ {
+  "file": "mas-02-get-the-mix-ready",
+  "title": "Get the mix ready",
+  "says": "What to hand over, and why taming single tracks saves the limiter.",
+  "seconds": 111
+ },
+ {
+  "file": "mas-03-compare-fairly",
+  "title": "Compare fairly",
+  "says": "Louder seems better. How to take that out of every decision.",
+  "seconds": 108
+ },
+ {
+  "file": "mas-04-three-numbers",
+  "title": "Three numbers",
+  "says": "Loudness, true peak, and the distance between them.",
+  "seconds": 117
+ },
+ {
+  "file": "mas-05-tone-in-wide-strokes",
+  "title": "Tone in wide strokes",
+  "says": "Finding the one decibel that matters, by going too far first.",
+  "seconds": 132
+ },
+ {
+  "file": "mas-06-the-low-end",
+  "title": "The low end",
+  "says": "Weight, a low cut that backfires, and lows in the middle.",
+  "seconds": 102
+ },
+ {
+  "file": "mas-07-glue",
+  "title": "Glue",
+  "says": "Setting a bus compressor by overdoing it, then taking it back.",
+  "seconds": 115
+ },
+ {
+  "file": "mas-08-colour-and-width",
+  "title": "Colour and width",
+  "says": "Saturation that you barely notice, and width that survives in mono.",
+  "seconds": 136
+ },
+ {
+  "file": "mas-09-the-limiter",
+  "title": "The limiter",
+  "says": "Two, six and fourteen decibels, heard at the same loudness.",
+  "seconds": 104
+ },
+ {
+  "file": "mas-10-clip-then-limit",
+  "title": "Clip, then limit",
+  "says": "Why two gentle tools beat one hard one.",
+  "seconds": 116
+ },
+ {
+  "file": "mas-11-how-loud",
+  "title": "How loud?",
+  "says": "What streaming does to a loud master, and what a club wants.",
+  "seconds": 117
+ },
+ {
+  "file": "mas-12-out-of-the-door",
+  "title": "Out of the door",
+  "says": "Dither, a coded copy, the last listen, and the whole way once more.",
+  "seconds": 146
+ }
+]

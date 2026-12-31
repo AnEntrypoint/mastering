@@ -214,6 +214,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "stereo/low-end-in-mono",
+   "title": "Low end in mono"
+  },
+  {
    "guide": "sounddesign",
    "page": "bass/kick-and-bass-fit",
    "title": "Fitting kick and bass"

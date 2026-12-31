@@ -1,0 +1,84 @@
+WEBVTT
+
+00:00:14.841 --> 00:00:18.355
+These two mixes have the same
+parts and the same loudness.
+
+00:00:18.375 --> 00:00:21.779
+One of them will cost the
+limiter 3 decibels less later.
+
+00:00:21.799 --> 00:00:25.368
+The difference was made before
+mastering, on single tracks.
+
+00:00:25.908 --> 00:00:28.771
+A kick, a snare and a
+lead often hit together.
+
+00:00:28.791 --> 00:00:31.377
+Their tips add up for a few milliseconds.
+
+00:00:31.397 --> 00:00:35.701
+That adds very little loudness, but
+the limiter has to take it all away.
+
+00:00:36.241 --> 00:00:41.332
+So in mix two, each group has its own
+clipper: about 4 dB off the kick,
+
+00:00:41.352 --> 00:00:46.197
+6 off the snare, 5 off the hats, 4 off
+the lead, and only 2 off the bass.
+
+00:00:46.217 --> 00:00:48.414
+Each one hides its own damage.
+
+00:00:48.954 --> 00:00:52.836
+Both are now limited to the
+same loudness, minus 10 LUFS.
+
+00:00:52.856 --> 00:00:56.676
+The first needed 12.5
+decibels at the hardest hits.
+
+00:00:56.696 --> 00:00:58.749
+The second needed 9.5.
+
+00:00:58.769 --> 00:01:00.333
+Listen for the kick.
+
+00:01:15.245 --> 00:01:17.791
+Nine decibels is still far too much.
+
+00:01:17.811 --> 00:01:20.235
+This mix isn’t meant for minus 10.
+
+00:01:20.255 --> 00:01:23.412
+Its peaks stand 14 decibels
+over its loudness,
+
+00:01:23.432 --> 00:01:27.506
+and about 10 to 12 is what a
+loud master wants to start from.
+
+00:01:28.046 --> 00:01:32.231
+Hand over a 24 bit or float
+file, at the rate you worked in.
+
+00:01:32.251 --> 00:01:34.698
+Take the loudness limiter off the sum.
+
+00:01:34.718 --> 00:01:37.558
+Leave the glue on, if
+it’s part of the sound.
+
+00:01:37.578 --> 00:01:41.820
+Peaks around minus 6 are comfortable,
+but anything under zero will do.
+
+00:01:42.360 --> 00:01:44.355
+Next, the trick that fools everyone.
+
+00:01:44.375 --> 00:01:45.075
+Loudness.

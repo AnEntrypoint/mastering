@@ -197,6 +197,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "listening/level-matched-comparison",
+   "title": "Comparing at matched level"
+  },
+  {
    "guide": "sounddesign",
    "page": "work/reference-listening",
    "title": "Reference listening"

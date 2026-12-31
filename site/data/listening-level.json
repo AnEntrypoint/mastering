@@ -226,6 +226,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "listening/monitoring-level",
+   "title": "Monitoring level"
+  },
+  {
    "guide": "sounddesign",
    "page": "work/room-and-monitoring",
    "title": "Room, headphones and listening path"

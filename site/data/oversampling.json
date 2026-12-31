@@ -223,6 +223,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "basics/aliasing-and-oversampling",
+   "title": "Aliasing and oversampling"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/saturation-and-clipping",
    "title": "Saturation and clipping"

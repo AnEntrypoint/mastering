@@ -366,6 +366,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "styles/techno",
+   "title": "Techno"
+  },
+  {
+   "guide": "mixing",
+   "page": "styles/house-and-garage",
+   "title": "House and garage"
+  },
+  {
    "guide": "arrangement",
    "page": "styles/techno",
    "title": "Techno"

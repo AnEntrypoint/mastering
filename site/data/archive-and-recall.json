@@ -201,6 +201,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "bus/revisions-and-recall",
+   "title": "Revisions and recall"
+  },
+  {
    "guide": "sounddesign",
    "page": "work/project-organisation",
    "title": "Projects, templates and your own library"

@@ -197,6 +197,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "listening/room-modes",
+   "title": "Room modes and bass in a small room"
+  },
+  {
+   "guide": "mixing",
+   "page": "listening/room-treatment",
+   "title": "Room treatment"
+  },
+  {
    "guide": "sounddesign",
    "page": "work/room-treatment",
    "title": "Treating a room"

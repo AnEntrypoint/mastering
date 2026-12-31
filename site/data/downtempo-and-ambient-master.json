@@ -314,6 +314,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "styles/psydub-and-dub",
+   "title": "Psydub and dub"
+  },
+  {
+   "guide": "mixing",
+   "page": "styles/ambient",
+   "title": "Ambient"
+  },
+  {
    "guide": "arrangement",
    "page": "styles/psydub-and-psybient",
    "title": "Psydub and psybient"

@@ -269,6 +269,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "prepare/gain-staging",
+   "title": "Gain staging"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/levels-and-loudness",
    "title": "Levels and loudness"

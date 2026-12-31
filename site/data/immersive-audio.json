@@ -226,5 +226,12 @@
   "LFE",
   "renderer",
   "-18 LKFS"
+ ],
+ "sister": [
+  {
+   "guide": "mixing",
+   "page": "stereo/immersive-and-binaural",
+   "title": "Immersive and binaural"
+  }
  ]
 }

@@ -250,6 +250,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "voice/spoken-word",
+   "title": "Spoken word"
+  },
+  {
+   "guide": "mixing",
+   "page": "styles/game-audio",
+   "title": "Game audio"
+  },
+  {
    "guide": "arrangement",
    "page": "styles/game-music",
    "title": "Game music"

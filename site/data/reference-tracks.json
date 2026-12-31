@@ -198,6 +198,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "listening/reference-tracks",
+   "title": "Reference tracks"
+  },
+  {
    "guide": "sounddesign",
    "page": "work/reference-listening",
    "title": "Reference listening"

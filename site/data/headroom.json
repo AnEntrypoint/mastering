@@ -175,6 +175,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "prepare/gain-staging",
+   "title": "Gain staging"
+  },
+  {
+   "guide": "mixing",
+   "page": "basics/peaks-and-average-level",
+   "title": "Peaks and average level"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/levels-and-loudness",
    "title": "Levels and loudness"

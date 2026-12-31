@@ -199,6 +199,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "bus/final-checks",
+   "title": "Final checks"
+  },
+  {
    "guide": "arrangement",
    "page": "work/listening-pass",
    "title": "The listening pass"

@@ -212,5 +212,12 @@
   "overs",
   "clipping converter",
   "4x oversampling"
+ ],
+ "sister": [
+  {
+   "guide": "mixing",
+   "page": "basics/aliasing-and-oversampling",
+   "title": "Aliasing and oversampling"
+  }
  ]
 }

@@ -191,6 +191,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "bus/mixing-into-a-chain",
+   "title": "Mixing into a chain"
+  },
+  {
+   "guide": "mixing",
+   "page": "handover/preparing-for-mastering",
+   "title": "Preparing for mastering"
+  },
+  {
    "guide": "arrangement",
    "page": "work/listening-pass",
    "title": "The listening pass"

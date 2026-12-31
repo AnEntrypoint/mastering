@@ -225,6 +225,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "dynamics/parallel-compression",
+   "title": "Parallel compression"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/compression-and-transients",
    "title": "Compression and transients"

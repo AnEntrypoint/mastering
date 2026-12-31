@@ -205,6 +205,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "listening/translation",
+   "title": "Translation: sounding right everywhere"
+  },
+  {
    "guide": "sounddesign",
    "page": "work/room-and-monitoring",
    "title": "Room and monitoring"

@@ -201,6 +201,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "eq/harshness",
+   "title": "Harshness"
+  },
+  {
+   "guide": "mixing",
+   "page": "dynamics/de-essing",
+   "title": "De essing"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/dynamic-eq",
    "title": "EQ that follows: harsh sweeps and hiss"

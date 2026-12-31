@@ -238,6 +238,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "eq/high-pass-filters",
+   "title": "High-pass filters (low cuts)"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/band-splits-and-phase",
    "title": "Band splits and phase"

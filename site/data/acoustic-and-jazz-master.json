@@ -353,6 +353,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "styles/acoustic-and-folk",
+   "title": "Acoustic and folk"
+  },
+  {
+   "guide": "mixing",
+   "page": "styles/jazz",
+   "title": "Jazz"
+  },
+  {
    "guide": "sounddesign",
    "page": "space/plucked-strings",
    "title": "Plucked strings"

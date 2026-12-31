@@ -324,6 +324,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "stereo/stereo-width",
+   "title": "Stereo width"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/stereo-width",
    "title": "Stereo width"

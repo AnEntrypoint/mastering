@@ -251,6 +251,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "dynamics/clip-to-zero",
+   "title": "Clip to zero"
+  },
+  {
+   "guide": "mixing",
+   "page": "dynamics/group-compression",
+   "title": "Group compression"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/group-clipping",
    "title": "Peak control group by group"

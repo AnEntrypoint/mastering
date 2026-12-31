@@ -243,6 +243,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "basics/hearing-and-loudness",
+   "title": "How the ear hears level and tone"
+  },
+  {
+   "guide": "mixing",
+   "page": "handover/loudness-while-mixing",
+   "title": "Loudness while mixing"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/levels-and-loudness",
    "title": "Levels and loudness"

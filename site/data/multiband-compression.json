@@ -232,6 +232,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "dynamics/multiband-compression",
+   "title": "Multiband compression"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/band-splits-and-phase",
    "title": "Band splits and phase"

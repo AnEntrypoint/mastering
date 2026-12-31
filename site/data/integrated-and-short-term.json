@@ -236,5 +236,12 @@
   "LRA",
   "programme loudness",
   "BS.1770"
+ ],
+ "sister": [
+  {
+   "guide": "mixing",
+   "page": "handover/loudness-while-mixing",
+   "title": "Loudness while mixing"
+  }
  ]
 }

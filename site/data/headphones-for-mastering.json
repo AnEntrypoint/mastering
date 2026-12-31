@@ -192,6 +192,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "listening/headphone-mixing",
+   "title": "Mixing on headphones"
+  },
+  {
    "guide": "sounddesign",
    "page": "work/room-and-monitoring",
    "title": "Room, headphones and listening path"

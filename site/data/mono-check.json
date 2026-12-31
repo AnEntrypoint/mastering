@@ -178,6 +178,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "stereo/mono-compatibility",
+   "title": "Mono compatibility"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/stereo-width",
    "title": "Stereo width"

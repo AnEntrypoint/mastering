@@ -169,6 +169,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "faults/quiet-mix",
+   "title": "Quiet mix"
+  },
+  {
+   "guide": "mixing",
+   "page": "dynamics/clip-to-zero",
+   "title": "Clip to zero"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/group-clipping",
    "title": "Peak control group by group"

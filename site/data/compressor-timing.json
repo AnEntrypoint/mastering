@@ -226,6 +226,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "dynamics/attack-and-release",
+   "title": "Attack and release"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/compression-and-transients",
    "title": "Compression and transients"

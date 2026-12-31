@@ -222,6 +222,16 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "prepare/noise-and-hum",
+   "title": "Noise and hum"
+  },
+  {
+   "guide": "mixing",
+   "page": "prepare/clean-up-and-editing",
+   "title": "Clean-up and editing"
+  },
+  {
    "guide": "sounddesign",
    "page": "work/audio-editing",
    "title": "Editing audio"

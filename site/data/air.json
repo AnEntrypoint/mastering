@@ -197,6 +197,11 @@
  ],
  "sister": [
   {
+   "guide": "mixing",
+   "page": "eq/air-and-brightness",
+   "title": "Air and brightness"
+  },
+  {
    "guide": "sounddesign",
    "page": "mix/eq-and-masking",
    "title": "EQ and masking"
