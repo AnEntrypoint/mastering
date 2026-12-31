@@ -1,0 +1,381 @@
+{
+ "slug": "drum-and-bass-master",
+ "title": "Mastering drum and bass",
+ "section": "styles",
+ "summary": "At 170 to 176 beats a minute the snare is the loudest thing, the sub holds long notes under it, and the drums run twice as fast as the bass. The master has to press hard without the snare punching holes into the sub.",
+ "choose": "The first chain is for modern, dense club material, the second for liquid and jungle, where a recorded break leads and its cymbals and room must survive. For half-speed drops with growling basses take bass-music-master. If the snare stands more than 4 dB over the kick on a peak meter in your mix, tame it on its own channel before anything else.",
+ "why": "Kick and snare share the bar with only two or three strong hits each, about 345 ms apart, and long sub notes lie under both. When the limiter goes down for the snare, the sub goes down with it, and it is the only sound there that has no rests. The ear follows a held low note closely, so it hears a gulp after every snare. A clipper doesn't do that: it flattens a few milliseconds of the snare and leaves the sub at that moment nearly as it was. So in this style the clipper takes the greater part and the limiter the smaller, the reverse of songs.",
+ "chains": [
+  {
+   "name": "Dense club track, 174 beats a minute",
+   "basis": "estimate",
+   "start": {
+    "lufs": -14.0,
+    "tp": -4.0
+   },
+   "text": "Snare already shaped in the mix, 10 dB between peak and loudness. The clipper works harder than in other styles, the limiter less. Loudness of the drop.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds near -17.5 LUFS",
+     "does": "starting point",
+     "change": "-3.8 dB",
+     "lufs": -17.8,
+     "tp": -7.8
+    },
+    {
+     "name": "Room between bass and snare",
+     "set": "-1 dB at 350 Hz, Q 0.8",
+     "does": "the upper bass covers the body of the snare",
+     "change": "1 dB",
+     "lufs": -18.1,
+     "tp": -8.0
+    },
+    {
+     "name": "Top",
+     "set": "-0.5 dB shelf from 9 kHz",
+     "does": "sixteenth hats at this tempo never pause",
+     "change": "0.5 dB",
+     "lufs": -18.2,
+     "tp": -8.1
+    },
+    {
+     "name": "Sides",
+     "set": "low cut at 120 Hz",
+     "does": "wide basses keep a firm centre",
+     "change": "hardly any",
+     "lufs": -18.2,
+     "tp": -8.2
+    },
+    {
+     "name": "Sub",
+     "set": "below 90 Hz, 2:1, 20 ms, 150 ms",
+     "does": "long notes at one height",
+     "change": "1 dB at most",
+     "lufs": -18.2,
+     "tp": -8.0
+    },
+    {
+     "name": "Clipper",
+     "set": "+9.5 dB of gain into it, hard, 8 times oversampled",
+     "does": "snare and kick fronts",
+     "change": "3 dB off the tips",
+     "lufs": -9.0,
+     "tp": -1.1
+    },
+    {
+     "name": "Limiter",
+     "set": "+2.7 dB, ceiling -0.3 dBTP, release 40 ms, look-ahead 1 ms",
+     "does": "holds the ceiling, no more",
+     "change": "1.9 dB at the loudest hits",
+     "lufs": -6.7,
+     "tp": -0.3
+    }
+   ]
+  },
+  {
+   "name": "Liquid or jungle with a recorded break",
+   "basis": "estimate",
+   "start": {
+    "lufs": -17.5,
+    "tp": -5.0
+   },
+   "text": "The break is a performance with room and cymbals. A quicker compressor lets the drums pull at the music, saturation takes tips in place of the clipper. Ends under the usual zone, by intention.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds near -18 LUFS",
+     "does": "starting point",
+     "change": "-0.7 dB",
+     "lufs": -18.2,
+     "tp": -5.7
+    },
+    {
+     "name": "Body",
+     "set": "+0.7 dB at 200 Hz, Q 0.8",
+     "does": "old breaks are thin once their lows are cut",
+     "change": "0.7 dB",
+     "lufs": -18.0,
+     "tp": -5.7
+    },
+    {
+     "name": "Cymbal wash",
+     "set": "-0.8 dB shelf from 7 kHz",
+     "does": "repitched breaks have a gritty top",
+     "change": "0.8 dB",
+     "lufs": -18.1,
+     "tp": -5.9
+    },
+    {
+     "name": "Glue",
+     "set": "2:1, 15 ms, 90 ms, detector cut below 120 Hz, output +0.9 dB",
+     "does": "break and pads breathe together",
+     "change": "1.5 dB at most",
+     "lufs": -18.1,
+     "tp": -5.4
+    },
+    {
+     "name": "Colour",
+     "set": "soft saturation, output matched",
+     "does": "rounds snare tips",
+     "change": "1.2 dB off the peaks",
+     "lufs": -18.1,
+     "tp": -6.6
+    },
+    {
+     "name": "Clipper",
+     "set": "+7 dB of gain into it, 3 dB knee, 8 times oversampled",
+     "does": "the loudest snares",
+     "change": "1.2 dB off the tips",
+     "lufs": -11.2,
+     "tp": -0.5
+    },
+    {
+     "name": "Limiter",
+     "set": "+2.3 dB, ceiling -0.3 dBTP, release 60 ms",
+     "does": "last level and the ceiling",
+     "change": "2.1 dB at the loudest hits",
+     "lufs": -9.3,
+     "tp": -0.3
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Measure the drop, not the file: 32 bars last only 45 s at 170. Note integrated loudness, true peak, and which hit makes the highest peak.",
+  "Print the peak of each snare over 16 bars. If they differ by more than 2 dB, even them by hand or in the mix. One loud snare in eight decides the level of the track.",
+  "Find the lowest sub note and compute the length of two of its waves, 2000 divided by its frequency, in ms: 50 ms at 40 Hz. No release goes under that.",
+  "Make room at 250 to 450 Hz for the snare's body before you lift the snare itself, whose own tone lies near 180 to 220 Hz.",
+  "Even out the sub with 1 dB below 90 Hz only if notes differ. A sliding bass needs it, a held one doesn't.",
+  "Clip until snare and kick have the same height on a peak meter. This is usually 2 to 3 dB off the snare and 0 to 1 off the kick.",
+  "Set the limiter to 2 dB or less with a short release, then listen to nothing but the sub on headphones. Any gulp after beats 2 and 4 means: more clipper, less limiter.",
+  "Play the quiet intro and the breakdown. Fast hats alone may now seem sharper than in the drop. Lower that section, don't darken the whole.",
+  "Compare with two finished tracks at equal loudness, then as they are. If yours is 2 LU under them with the same snare, leave it."
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness, drop sections",
+   "sweet": "-8 to -6 LUFS",
+   "range": "-10 to -4 LUFS",
+   "below": "weak between other tracks",
+   "above": "snare turns to paper",
+   "moves": "liquid and jungle -9.5 to -8. The one published extreme is about -3",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudest 3 seconds",
+   "sweet": "-6 to -5 LUFS",
+   "range": "-8 to -3.5 LUFS",
+   "below": "fine for liquid",
+   "above": "distortion leads",
+   "moves": "drops of released tracks are put at -5 to -4 in print, we stop a little earlier",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio after limiting",
+   "sweet": "6 to 7 dB",
+   "range": "4.5 to 9 dB",
+   "below": "only bass and hiss are left",
+   "above": "soft in a set",
+   "moves": "8 to 9 for breaks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clipper",
+   "sweet": "2 to 3 dB off the snare",
+   "range": "0 to 4 dB",
+   "below": "the limiter makes holes in the sub",
+   "above": "paper snare, splashing hats",
+   "moves": "the largest dose among the drum styles, since the hits are short. For breaks 1 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter at the loudest hits",
+   "sweet": "1.5 to 2.5 dB",
+   "range": "0.5 to 4 dB",
+   "below": "fine",
+   "above": "sub gulps after the snare",
+   "moves": "smaller than the clipper's share",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter release",
+   "sweet": "40 to 60 ms",
+   "range": "30 to 90 ms",
+   "below": "sub growls",
+   "above": "the next kick is late to come up",
+   "moves": "two waves of the lowest note at least",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cut for the snare",
+   "sweet": "-0.5 to -1 dB at 250 to 450 Hz",
+   "range": "0 to -2 dB",
+   "below": "snare is all noise",
+   "above": "bass loses its voice on small speakers",
+   "moves": "wide basses: cut the sides only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Top",
+   "sweet": "0 to -1 dB from 8 to 9 kHz",
+   "range": "-2 to +1 dB",
+   "below": "dull next to others",
+   "above": "fast hats sting within minutes",
+   "moves": "often a cut, where other styles lift",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sub control below 90 Hz",
+   "sweet": "0 to 1 dB",
+   "range": "0 to 2 dB",
+   "below": "sliding notes jump",
+   "above": "sub stops talking",
+   "moves": "attack 20 ms, release 150 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Glue",
+   "sweet": "none on dense tracks, 1 to 1.5 dB on breaks",
+   "range": "0 to 3 dB",
+   "below": "fine",
+   "above": "it doubles the job of the limiter",
+   "moves": "15 ms and 90 ms to make a break pull",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sides start at",
+   "sweet": "100 to 130 Hz",
+   "range": "80 to 200 Hz",
+   "below": "reese basses hollow out in mono",
+   "above": "the bass gets small",
+   "moves": "move it by the widest bass",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With a high cut at 80 Hz the sub is one even line under the drums, without dents after the snare.",
+  "Snare and kick peak within 1 dB of each other in the finished file.",
+  "Ghost notes of the break can still be told from hats.",
+  "After 5 minutes at normal level the hats are no nuisance."
+ ],
+ "faults": [
+  {
+   "hear": "The sub swallows after each snare",
+   "cause": "limiter ducks to the snare",
+   "fix": "move 1 dB from limiter to clipper, release 40 ms, see clip-then-limit"
+  },
+  {
+   "hear": "Snare loud on the meter, weak in the room",
+   "cause": "only its crack is left, the body at 200 Hz is covered or clipped away",
+   "fix": "cut 350 Hz, 0.5 dB less clipping"
+  },
+  {
+   "hear": "Everything hisses",
+   "cause": "hats and break cymbals raised by limiting",
+   "fix": "shelf of -0.5 to -1 dB from 9 kHz before the clipper"
+  },
+  {
+   "hear": "The break has lost its human touch",
+   "cause": "soft hits came up too far",
+   "fix": "no clipper, 1 dB of glue at 15 ms, 1.5 LU less"
+  },
+  {
+   "hear": "Bass wide on headphones, gone on the system",
+   "cause": "movement between left and right below 120 Hz",
+   "fix": "sides cut higher, 150 Hz. See mono-lows"
+  },
+  {
+   "hear": "Crackle on the bass drop",
+   "cause": "a clean sine under the bass is clipped together with the snare",
+   "fix": "1 dB less into the clipper, knee 2 dB. See crackle-and-distortion"
+  },
+  {
+   "hear": "Second drop seems weaker",
+   "cause": "the ear is used to it, or a new bass has less middle",
+   "fix": "+0.5 dB on that section before the chain, or leave it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two clippers",
+   "change": "The first soft with 1 dB, the second hard with 1.5 dB, tone correction between them. Wins on neuro-type basses with much middle, where one hard edge starts to rasp."
+  },
+  {
+   "name": "Snare lifted out",
+   "change": "With a drum stem: clip and limit the drums to their final height, put bass and music under them, then 1 dB over all. The sub never meets the snare in a deep limiter. See stem-mastering."
+  },
+  {
+   "name": "Breakbeat at 125 to 135",
+   "change": "Half the hits per second, so the dips have time. House-like settings: glue 1.5 dB, clipper 1.5, limiter 2.5 with 80 ms, -9 to -8 LUFS."
+  },
+  {
+   "name": "Vinyl or cassette of jungle",
+   "change": "Take the master before clipper and limiter, tame hats by 1 to 2 dB at 8 to 10 kHz, lows in the middle. See vinyl."
+  }
+ ],
+ "notes": [
+  "Loudness in this style comes from arrangement: one bass at a time, short snare, no pads under the drop. A track with pads through the drop will never read -6 cleanly.",
+  "The drop fills only a third to a half of a typical file, so the whole-file value lies 1 to 2 LU under it.",
+  "A break from an old record carries hum, crackle and an offset in its slices. Clean the loop in the mix. On the master it moves with the pattern and can't be caught.",
+  "At -6 LUFS the coded peak rises most: in our tests with AAC by 1.6 dB at 256 kbit/s and 2.9 at 128. For streams keep -2 dBTP. See lossy-coding.",
+  "DJs in this style mix fast and with both basses in. A master with its sub 2 dB over its neighbours makes every blend muddy.",
+  "In code: detect the snares as the onsets with the most energy at 180 to 250 Hz and above 2 kHz, then compare the level below 80 Hz in the 100 ms before and after each. More than 1.5 dB of loss is a gulp."
+ ],
+ "sources": [
+  {
+   "name": "Native Instruments: Nihil Young on mastering",
+   "url": "https://blog.native-instruments.com/mastering-with-nihil-young/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Mastering The Mix (2024): how releases stand out",
+   "url": "https://www.masteringthemix.com/blogs/learn/secrets-to-making-your-music-stand-out",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Mastering The Mix (2026): how loud should you master",
+   "url": "https://www.masteringthemix.com/pages/how-loud-should-you-master",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "how-loud",
+  "clipping",
+  "clip-then-limit",
+  "bass-music-master",
+  "lost-kick",
+  "oversampling",
+  "lossy-coding",
+  "punch"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "styles/breakbeat-and-jungle",
+   "title": "Breakbeat, jungle and drum and bass"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "drums/breakbeats",
+   "title": "Breakbeats"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "bass/reese-and-wobble",
+   "title": "Reese and wobble"
+  }
+ ],
+ "terms": [
+  "drum and bass",
+  "dnb",
+  "jungle",
+  "liquid",
+  "neuro",
+  "breakbeat",
+  "snare",
+  "reese",
+  "174 bpm",
+  "amen"
+ ]
+}

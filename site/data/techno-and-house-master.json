@@ -1,0 +1,398 @@
+{
+ "slug": "techno-and-house-master",
+ "title": "Mastering techno and house",
+ "section": "styles",
+ "summary": "Two kinds of club music with a kick on every beat and opposite needs. Techno is a wall of kick and rumble in the middle and is held level. House lives from swing, claps and often a voice, and has to keep the air between its hits.",
+ "choose": "Take the techno chain when the low end sounds on between the kicks and hardly a tune is there. Take the house chain when there are a bass riff with rests, chords, claps and a voice. Sparse, dry minimal follows the house chain with less loudness. For sixteenths in the bass at 140 and up see psytrance-master, for chords and a big breakdown trance-master. If your techno mix has no gap at all under 150 Hz, shorten the rumble before you master.",
+ "why": "In techno the kick is followed by its own low reverb, the rumble. That fills the space between the hits, so the distance between peak and loudness is small from the start, and the limiter has no quiet place to recover in. More drive soon turns kick and rumble into one tone. In house the same range is empty between bass notes, and the claps on 2 and 4 stand highest. There the limiter has time, but whatever it does to the off-beat hat and the late sixteenths changes the swing. So techno is limited by its lows and house by its groove.",
+ "chains": [
+  {
+   "name": "Peak-time techno for clubs",
+   "basis": "estimate",
+   "start": {
+    "lufs": -15.5,
+    "tp": -5.0
+   },
+   "text": "Around 132 beats a minute, long rumble, few parts. Saturation takes the first peaks because it thickens the rumble instead of cutting it. Loudness over the full groove.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds near -18 LUFS",
+     "does": "starting point",
+     "change": "-2.5 dB",
+     "lufs": -18.0,
+     "tp": -7.5
+    },
+    {
+     "name": "Box",
+     "set": "-1 dB at 300 Hz, Q 0.7",
+     "does": "empties the space where rumble, toms and stabs meet",
+     "change": "1 dB",
+     "lufs": -18.3,
+     "tp": -7.7
+    },
+    {
+     "name": "Sides",
+     "set": "low cut at 120 Hz",
+     "does": "keeps the rumble in the middle",
+     "change": "hardly any",
+     "lufs": -18.3,
+     "tp": -7.8
+    },
+    {
+     "name": "Low band",
+     "set": "50 to 120 Hz, 2:1, 20 ms, 150 ms",
+     "does": "holds the rumble under the kick",
+     "change": "1.5 dB at most",
+     "lufs": -18.4,
+     "tp": -7.6
+    },
+    {
+     "name": "Colour",
+     "set": "soft saturation, output matched",
+     "does": "rounds the kick, adds overtones for small systems",
+     "change": "1 dB off the peaks",
+     "lufs": -18.4,
+     "tp": -8.6
+    },
+    {
+     "name": "Clipper",
+     "set": "+8.7 dB of gain into it, hard, 8 times oversampled",
+     "does": "front of the kick, hats",
+     "change": "1.5 dB off the tips",
+     "lufs": -9.9,
+     "tp": -1.0
+    },
+    {
+     "name": "Limiter",
+     "set": "+2.8 dB, ceiling -0.3 dBTP, release 60 ms, look-ahead 1 ms",
+     "does": "last level and the ceiling",
+     "change": "2.1 dB at the loudest hits",
+     "lufs": -7.5,
+     "tp": -0.3
+    }
+   ]
+  },
+  {
+   "name": "House with voice and claps",
+   "basis": "estimate",
+   "start": {
+    "lufs": -19.0,
+    "tp": -7.5
+   },
+   "text": "Around 124 beats a minute. The sides are opened a little so that the voice gets the middle, and the claps go to the clipper so that the limiter leaves the swing alone.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds near -18 LUFS",
+     "does": "starting point",
+     "change": "+0.8 dB",
+     "lufs": -18.2,
+     "tp": -6.7
+    },
+    {
+     "name": "Bass tidied",
+     "set": "-0.8 dB at 160 Hz, Q 1",
+     "does": "bass riff and voice stop covering each other",
+     "change": "0.8 dB",
+     "lufs": -18.4,
+     "tp": -6.8
+    },
+    {
+     "name": "Kick definition",
+     "set": "+0.5 dB at 3 kHz, Q 0.8",
+     "does": "beater of the kick, consonants",
+     "change": "0.5 dB",
+     "lufs": -18.3,
+     "tp": -6.7
+    },
+    {
+     "name": "Sides",
+     "set": "low cut at 100 Hz, -1 dB at 2.2 kHz, +0.7 dB shelf from 7 kHz",
+     "does": "chords step aside for the voice, top opens",
+     "change": "up to 1 dB",
+     "lufs": -18.3,
+     "tp": -6.6
+    },
+    {
+     "name": "Glue",
+     "set": "2:1, 30 ms, 180 ms, detector cut below 100 Hz, output +0.9 dB",
+     "does": "the swing moves as one",
+     "change": "1.5 dB at most",
+     "lufs": -18.3,
+     "tp": -6.2
+    },
+    {
+     "name": "Clipper",
+     "set": "+7.5 dB of gain into it, 2 dB knee, 8 times oversampled",
+     "does": "claps and rim shots",
+     "change": "2 dB off the tips",
+     "lufs": -11.0,
+     "tp": -0.3
+    },
+    {
+     "name": "Limiter",
+     "set": "+2.9 dB, ceiling -0.3 dBTP, release 100 ms",
+     "does": "last level and the ceiling",
+     "change": "2.9 dB at the loudest hits",
+     "lufs": -8.7,
+     "tp": -0.3
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Decide which of the two it is: compute the level below 120 Hz in the last quarter of each beat against the first quarter. Less than 6 dB lower: rumble, take the techno chain. More than 12 dB lower: rests, take the house chain. In between: techno with less low-band work.",
+  "Measure true peak and integrated loudness of 32 bars of full groove. Techno should arrive with 9 to 11 dB between them, house with 11 to 12.5.",
+  "Techno: listen through a high cut at 100 Hz. The kick must stand out from its rumble by at least 3 dB on a peak meter. House: listen with the same filter for the rests, they should be silent.",
+  "House with a voice: find where the voice is covered. Try the sides first, -0.5 to -1 dB at 1.8 to 2.5 kHz, before you lift the middle.",
+  "Set the glue. House: turn the release until the off-beat hat keeps its place, start with 40 % of a beat, 24000 divided by the tempo. Techno: skip it when the track was made around one big ducking movement.",
+  "Clip next. In house watch claps, in techno the front of the kick. Stop when the body of the kick on a wave display gets corners.",
+  "Limit to the zone. For techno play the last loud minute without a stop: if hats and noise swell between the kicks, take 1 dB back.",
+  "Compare with three finished tracks from the same part of a night at equal loudness. Warm-up and peak-time records differ by 2 to 3 LU.",
+  "Render at -0.3 dBTP or lower for lossless club files, and at -1 dBTP or lower when a shop also sells MP3 or streams it. See club-and-dj-files."
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness, house",
+   "sweet": "-9 to -7 LUFS",
+   "range": "-12 to -6 LUFS",
+   "below": "hits harder, needs gain in a set",
+   "above": "swing and hats flatten",
+   "moves": "with a sung lead stay near -9",
+   "basis": "published"
+  },
+  {
+   "name": "Integrated loudness, techno",
+   "sweet": "-9 to -7 LUFS",
+   "range": "-12 to -5 LUFS",
+   "below": "right for deep and dub kinds",
+   "above": "kick and rumble become one block",
+   "moves": "melodic about -7, one peak-time record in print measures -5.4",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio after limiting",
+   "sweet": "techno 7 to 8 dB, house 8 to 9",
+   "range": "5.5 to 11 dB",
+   "below": "flat",
+   "above": "soft in a set",
+   "moves": "minimal 9 to 10",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-band compression, 50 to 120 Hz",
+   "sweet": "techno 1 to 2 dB, house none",
+   "range": "0 to 3 dB",
+   "below": "rumble swells between kicks",
+   "above": "the low end stands still",
+   "moves": "the range is published, the amount is ours",
+   "basis": "estimate"
+  },
+  {
+   "name": "Glue",
+   "sweet": "house 1 to 1.5 dB, techno 0 to 1",
+   "range": "0 to 3 dB",
+   "below": "parts stay separate",
+   "above": "a second pump against the built-in one",
+   "moves": "leave out when ducking is part of the track",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release of the glue in house",
+   "sweet": "about 40 % of a beat, 180 to 200 ms",
+   "range": "100 to 300 ms",
+   "below": "nervous",
+   "above": "the off-beat hat is held down",
+   "moves": "shorter with more swing",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clipper",
+   "sweet": "1 to 2 dB off the tips",
+   "range": "0 to 3 dB",
+   "below": "claps drive the limiter",
+   "above": "sandy hats, thick bass",
+   "moves": "one engineer in print stops at 1 to 2",
+   "basis": "published"
+  },
+  {
+   "name": "Tidying the bass in house",
+   "sweet": "-0.5 to -1 dB at 160 or 320 Hz",
+   "range": "-0.5 to -2 dB",
+   "below": "voice and bass collide",
+   "above": "thin on small speakers",
+   "moves": "choose by the root of the riff. The places are published, the amount is ours",
+   "basis": "published"
+  },
+  {
+   "name": "Side cut for the voice",
+   "sweet": "-0.5 to -1 dB at 1.8 to 2.5 kHz",
+   "range": "0 to -2 dB",
+   "below": "chords cover the words",
+   "above": "chords sound hollow",
+   "moves": "skip in instrumentals. The range is published, the amount is ours",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sides start at",
+   "sweet": "100 to 120 Hz",
+   "range": "80 to 200 Hz",
+   "below": "rumble turns to mush in mono rooms",
+   "above": "wide chords lose body",
+   "moves": "rumble made with stereo reverb needs it most",
+   "basis": "published"
+  },
+  {
+   "name": "Limiter at the loudest hits",
+   "sweet": "2 to 3 dB",
+   "range": "1 to 4 dB",
+   "below": "fine",
+   "above": "techno: rumble pumps. House: hats lose their steps",
+   "moves": "less with a voice",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Techno: the reduction falls back between the kicks at least halfway. House: it returns to 0.",
+  "In mono the kick, the bass and the clap are as strong as in stereo.",
+  "House: nod to the off-beat hat with the master on and off at equal loudness, the pull is the same.",
+  "A blend with a finished record works without touching gain or the low knob."
+ ],
+ "faults": [
+  {
+   "hear": "Kick and rumble are one long tone",
+   "cause": "rumble too loud, or limited with the same strength as the kick",
+   "fix": "2:1 on 50 to 120 Hz, 1 to 2 dB, then 1 dB less drive. Best: a shorter rumble in the mix"
+  },
+  {
+   "hear": "Hats swell between the kicks",
+   "cause": "the limiter lets go inside the gap",
+   "fix": "shorter release so that it happens faster than the sixteenth, or 1 dB less. See pumping"
+  },
+  {
+   "hear": "The swing has become stiff",
+   "cause": "late, soft hits came up to the level of the strong ones",
+   "fix": "1 dB less glue, more clipping on claps instead"
+  },
+  {
+   "hear": "Voice behind the chords",
+   "cause": "wide chords at 2 kHz",
+   "fix": "the side cut above, or an instrumental and a voice stem, see stem-mastering"
+  },
+  {
+   "hear": "Clap turns to cardboard",
+   "cause": "more than 2 dB clipped off it",
+   "fix": "split it: 1 dB clipper, 1 dB limiter, or ask for a softer clap"
+  },
+  {
+   "hear": "Acid line whistles at one setting of its filter",
+   "cause": "a moving resonance",
+   "fix": "a dynamic band of 1 to 2 dB in its range, no fixed cut. See dynamic-eq"
+  },
+  {
+   "hear": "Long track, tired ears in minute five",
+   "cause": "nothing changes and 2 to 5 kHz stays full",
+   "fix": "-0.5 dB wide at 3 kHz, checked over the whole length"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Deep, dub and warm-up",
+   "change": "-12 to -10 LUFS, no clipper, limiter 1 to 2 dB with release 150 ms, echoes and chords keep their tails. Wins when the record is played early or at home."
+  },
+  {
+   "name": "Melodic techno",
+   "change": "Put at about -7 LUFS in print. Between the two chains: the techno low end, plus a shelf of +0.5 to 1 dB from 9 kHz and two limiters of 1.5 dB each, since pads show the limiter sooner than drums."
+  },
+  {
+   "name": "Sampled and disco house",
+   "change": "The loop was mastered once before. No glue, no saturation, cut hiss and rumble in the loop only, aim at -10 to -9. The old record inside is dense and turns harsh when limited a second time."
+  },
+  {
+   "name": "Speed garage",
+   "change": "Bass weight on beat 2 and quick hats at 130 to 135. House chain with a release of 120 ms on the glue, and 1 dB of low-band compression for the bent bass notes."
+  }
+ ],
+ "notes": [
+  "Two numbers in print for the same field, -8 for most dance masters and -5.4 for a hard techno record, are no contradiction: one is a middle, the other an edge.",
+  "Tracks for DJs have long beginnings with drums alone. They measure low and need no correction.",
+  "Rumble costs level twice: it sets the limiter in motion, and the meter counts little of it. Halving its length wins more loudness than any stage here.",
+  "House with a sampled soul voice may peak on one shout. Lower that shout by hand, 1 to 2 dB, before the chain. See level-rides.",
+  "Hats in techno often come from machines with much at 8 to 10 kHz. Check at club level, or 3 dB louder than usual, for a minute only.",
+  "Vocal dance hits in the charts of 2025 averaged -8.3 LUFS, so the upper half of the house zone serves radio and club alike."
+ ],
+ "sources": [
+  {
+   "name": "Sage Audio: mastering dance music",
+   "url": "https://sageaudio.com/articles/mastering-for-dance-music",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "UJAM with Mastering The Mix (2021): mastering house music",
+   "url": "https://www.ujam.com/tutorials/tips-for-mastering-house-music/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Native Instruments: Nihil Young on mastering",
+   "url": "https://blog.native-instruments.com/mastering-with-nihil-young/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "EDMProd (2025): getting loud tracks",
+   "url": "https://www.edmprod.com/lufs/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Ian Stewart (2025): loudness and tone of ten charting dance songs",
+   "url": "https://www.izotope.com/en/learn/dance-electronic-analysis",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Mastering The Mix (2026): how loud should you master",
+   "url": "https://www.masteringthemix.com/pages/how-loud-should-you-master",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "how-loud",
+  "clip-then-limit",
+  "low-band-compression",
+  "mid-side-eq",
+  "compressor-timing",
+  "club-and-dj-files",
+  "pumping",
+  "psytrance-master"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "styles/techno",
+   "title": "Techno"
+  },
+  {
+   "guide": "arrangement",
+   "page": "styles/garage-and-house",
+   "title": "Garage and house"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "drums/techno-kick-and-rumble",
+   "title": "Techno kick and rumble"
+  }
+ ],
+ "terms": [
+  "techno",
+  "house",
+  "tech house",
+  "minimal",
+  "deep house",
+  "rumble",
+  "four to the floor",
+  "swing",
+  "claps",
+  "club master",
+  "melodic techno",
+  "garage"
+ ]
+}

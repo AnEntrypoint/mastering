@@ -1,0 +1,266 @@
+{
+ "slug": "bit-depth-and-dither",
+ "title": "Bit depth and dither",
+ "section": "delivery",
+ "summary": "Bit depth is how finely each sample is stored. Going down to 16 bit leaves rounding errors that follow the music as distortion. Dither, a little noise added first, turns them into an even, very soft hiss. When you need it, how much, and when not.",
+ "choose": "Dither once, at the very end, when a file goes from float or 24 bit to 16. That is the case for the disc, for some shops and for some cassette and upload forms. For a 24 bit delivery it is not needed and does no harm. A 32 bit float file gets none. If the outlet takes 24 bit, send 24 bit and the question is gone. For the other conversion, the number of samples a second, see sample-rate.",
+ "why": "A 16 bit sample knows 65,536 steps. A loud passage uses thousands of them and the error is lost. A reverb tail at -80 dBFS uses six steps: the smooth curve turns into stairs, and the stairs repeat with the tone, so the ear hears overtones and not hiss. Random noise of about two steps in width makes the rounding fall now up, now down. On average the true value comes out, the error no longer knows the music, and the tail sinks smoothly into a hiss at about -96 dBFS, far under the noise of any room. The noise has to have a triangular spread, made of two random numbers. With a single one the hiss still breathes with the music. The price is 4.8 dB more noise than plain rounding.",
+ "steps": [
+  "Work in 32 bit float from the mix to the last limiter. Between the steps no level is lost and nothing over 0 dBFS is cut.",
+  "Finish everything that changes the wave: rate conversion, limiter, fades, trims. After the dither nothing may follow, not even a gain of 0.1 dB.",
+  "Bring the true peak (the wave between the samples) to the ceiling, at most -0.1 dBTP. Dither adds two steps of 16 bit, which is nothing beside that, but at exactly 0 it could clip.",
+  "For 24 bit: export without dither, or with triangular if the program insists.",
+  "For 16 bit: switch on triangular dither (TPDF), 2 steps peak to peak, no noise shaping, no automatic muting. Only in one place: in the export dialogue or in the limiter, not in both.",
+  "With the free tool ffmpeg: ffmpeg -i master_float.wav -af aresample=osf=s16:dither_method=triangular -c:a pcm_s16le master_16.wav. Without the filter it only rounds.",
+  "In your own code: y = round(x * 32767 + r1 - r2), with r1 and r2 two fresh random numbers from 0 to 1 for every sample and channel. Then limit y to -32768 and 32767 and store.",
+  "Check the file: it says 16 bit, and in a passage of digital silence before the first sound the values jump between -1, 0 and 1. All zeros means there was no dither, or it was muted.",
+  "Listen once to the last 10 seconds of a fade with 40 dB more gain on headphones, then turn the gain off. You should hear even hiss and a clean tail, no grit.",
+  "Keep the 24 bit or float file as the parent. The next version is made from it, never from the 16 bit file."
+ ],
+ "settings": [
+  {
+   "name": "Word length while you work",
+   "sweet": "32 bit float",
+   "range": "24 bit to 64 bit float",
+   "below": "rounding piles up, overs are lost",
+   "above": "only larger files",
+   "moves": "the session's setting, not the plug-ins'",
+   "basis": "published"
+  },
+  {
+   "name": "Word length of the master you deliver",
+   "sweet": "24 bit",
+   "range": "16 to 24 bit",
+   "below": "16 bit where 24 is taken gives detail away",
+   "above": "32 bit float is refused by some outlets",
+   "moves": "16 for discs and where a sheet asks for it",
+   "basis": "published"
+  },
+  {
+   "name": "Kind of dither",
+   "sweet": "triangular (TPDF), flat",
+   "range": "triangular or shaped",
+   "below": "none at 16 bit: distortion on quiet tails",
+   "above": "shaped noise that is processed again becomes audible",
+   "moves": "the safe choice for everything",
+   "basis": "published"
+  },
+  {
+   "name": "Amount",
+   "sweet": "2 steps peak to peak",
+   "range": "2 steps, no other",
+   "below": "1 step: noise that pumps with the music",
+   "above": "more hiss for nothing",
+   "moves": "a step is the smallest unit of the target word length",
+   "basis": "published"
+  },
+  {
+   "name": "How often",
+   "sweet": "once",
+   "range": "0 to 1 time",
+   "below": "grit at 16 bit, nothing at 24",
+   "above": "each pass adds 3 dB or so of hiss",
+   "moves": "a 16 bit file that has to be changed again needs it anew",
+   "basis": "published"
+  },
+  {
+   "name": "Noise that it leaves at 16 bit",
+   "sweet": "-96 dBFS as an average, flat",
+   "range": "-96 to -90 dBFS",
+   "below": "not possible with proper dither",
+   "above": "a second pass or shaped noise",
+   "moves": "93 dB under a full-scale tone",
+   "basis": "measured"
+  },
+  {
+   "name": "Noise at 24 bit",
+   "sweet": "-144 dBFS",
+   "range": "-144 to -139 dBFS",
+   "below": "nothing",
+   "above": "nothing",
+   "moves": "no converter gets under about -130, so it can't be heard",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shaped noise",
+   "sweet": "only for 16 bit files of quiet music",
+   "range": "moderate to strong kinds",
+   "below": "flat dither does it",
+   "above": "much energy above 10 kHz, and higher peaks",
+   "moves": "the strong kind wins about 20 dB at 2 to 4 kHz",
+   "basis": "published"
+  },
+  {
+   "name": "Loudness from which the kind of dither stops mattering",
+   "sweet": "-14 LUFS and up",
+   "range": "-20 LUFS and up",
+   "below": "classical, ambient, long fades: take care",
+   "above": "loud music covers it all",
+   "moves": "our guess for listening at normal level",
+   "basis": "estimate"
+  },
+  {
+   "name": "Automatic muting of dither in silence",
+   "sweet": "off",
+   "range": "off, or on for long digital silence",
+   "below": "fine",
+   "above": "the hiss switches off and on in fades",
+   "moves": "some converters offer it",
+   "basis": "estimate"
+  }
+ ],
+ "tests": [
+  {
+   "title": "A soft tone, rounded with and without dither",
+   "text": "A tone of 997 Hz of ours at falling levels, brought to 16 bit. The table gives the noise as an average and the strongest overtone against the tone. At -93 dBFS the rounded tone is mostly distortion. With dither the overtones vanish in the noise at every level.",
+   "head": [
+    "Tone and file",
+    "Noise",
+    "Strongest overtone"
+   ],
+   "rows": [
+    [
+     "-60 dBFS, 16 bit, no dither",
+     "-101 dBFS",
+     "60 dB under the tone"
+    ],
+    [
+     "-80 dBFS, 16 bit, no dither",
+     "-101 dBFS",
+     "31 dB under the tone"
+    ],
+    [
+     "-93 dBFS, 16 bit, no dither",
+     "-101 dBFS",
+     "9 dB under the tone"
+    ],
+    [
+     "any level, 16 bit, triangular dither",
+     "-96.3 dBFS",
+     "none above the noise"
+    ],
+    [
+     "-60 dBFS, 24 bit, no dither",
+     "-147 dBFS",
+     "125 dB under the tone"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "The file is 16 bit and its silence holds small random values.",
+  "With 40 dB of gain the end of a fade is smooth.",
+  "Dither is on in one place only, and it is the last one.",
+  "The loudness and the peaks are the same as before, within 0.05 dB."
+ ],
+ "faults": [
+  {
+   "hear": "Grit or buzz at the end of fades and reverbs",
+   "cause": "16 bit without dither",
+   "fix": "export again from the float session with triangular dither"
+  },
+  {
+   "hear": "Hiss in quiet music at normal volume",
+   "cause": "dithered several times, or a 16 bit source that was raised a lot",
+   "fix": "go back to the float version. For 16 bit take shaped noise"
+  },
+  {
+   "hear": "Hiss that comes and goes with the notes",
+   "cause": "dither with one random number (rectangular), or muting in silence",
+   "fix": "triangular, muting off"
+  },
+  {
+   "hear": "Clicks at full level after export",
+   "cause": "float peaks over 0 dBFS were cut",
+   "fix": "turn the float file down or limit it, then export"
+  },
+  {
+   "hear": "The file for the disc reads 24 bit",
+   "cause": "the export kept the session's word length",
+   "fix": "check the header before sending, see quality-control"
+  },
+  {
+   "hear": "Shaped noise got loud after a rate change",
+   "cause": "shaped first, converted later",
+   "fix": "dither is the last step of all"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Shaped noise",
+   "change": "The noise is moved from 2 to 5 kHz, where the ear is keenest, to above 10 kHz. The middle kind wins 5 to 10 dB there, the strong one about 20. Wins for classical, solo piano and ambient at 16 bit. Never before further work, and not for files that will be coded."
+  },
+  {
+   "name": "No dither at 24 bit",
+   "change": "Rounding at 24 bit lies near -147 dBFS. In our test its strongest overtone stood 125 dB under a tone at -60 dBFS. Leave it out without a second thought."
+  },
+  {
+   "name": "Leave it to the outlet",
+   "change": "Deliver 24 bit and let the shop or service make its own versions. Large ones convert in float with good tools. Wins whenever 24 bit is taken."
+  }
+ ],
+ "notes": [
+  "Dither belongs to the step down, not to the file. Whoever makes the 16 bit version adds it. If a file goes to someone who will work on it, it gets none.",
+  "The program that exports usually does it well. Then the switch in the limiter stays off.",
+  "Two scales are in use. A full-scale tone averages -3 dBFS, so noise at -96 dBFS average is 93 dB under the tone. Both are the same noise.",
+  "Word length has nothing to do with loudness or with punch. On a dense master nobody will tell 16 from 24 bit at normal level. The reason for 24 is that others work on.",
+  "A 16 bit file stored as 24 bit gains nothing, and one large service bars such files. To find them, look whether the lowest 8 bits are always 0.",
+  "Our own test of the command above on digital silence gave the values -1, 0 and 1 and a noise of -96.3 dBFS, which is what theory asks for."
+ ],
+ "sources": [
+  {
+   "name": "Lipshitz, Wannamaker, Vanderkooy (1992): theory of quantisation and dither",
+   "url": "https://hajim.rochester.edu/ece/sites/zduan/teaching/ece472/reading/Lipshitz_1992.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "DPA Microphones: 32 bit float and other word lengths",
+   "url": "https://www.dpamicrophones.com/mic-university/technology/32-bit-floating-point-and-other-conversions/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Apple, Logic Pro help: dithering kinds",
+   "url": "https://help.apple.com/logicpro/mac/10.4/en.lproj/lgcp44da971f.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Apple: file rules for stereo and hi-res music",
+   "url": "https://help.apple.com/itc/videoaudioassetguide/en.lproj/static.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Bandcamp Help Center: uploading higher resolution audio",
+   "url": "https://get.bandcamp.help/en/articles/15263308-can-i-upload-higher-resolution-audio",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (April 2015): the best way to downsample",
+   "url": "https://www.soundonsound.com/sound-advice/q-whats-best-way-downsample",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "sample-rate",
+  "cd-master",
+  "quality-control",
+  "file-for-mastering",
+  "order-of-the-chain",
+  "archive-and-recall",
+  "classical-master"
+ ],
+ "terms": [
+  "dither",
+  "TPDF",
+  "16 bit",
+  "24 bit",
+  "32 bit float",
+  "noise shaping",
+  "quantisation",
+  "quantization",
+  "word length",
+  "truncation",
+  "bit depth",
+  "ffmpeg",
+  "rounding"
+ ]
+}

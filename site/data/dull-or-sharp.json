@@ -1,0 +1,236 @@
+{
+ "slug": "dull-or-sharp",
+ "title": "Dull or sharp",
+ "section": "faults",
+ "summary": "The top of a master is veiled, or it bites and tires. Often the cause sits lower down, in the low mids or in too much limiting. This page tests that first and turns the treble last.",
+ "choose": "When a master is too dark or too bright beside finished ones at equal loudness. If only esses, one lead or one hat hurts, go straight to presence-and-harshness. If it crackles as well see crackle-and-distortion. For adding gloss to a sound that is already right see air. If it is sharp on one pair of headphones only, see different-elsewhere.",
+ "why": "The ear hears the balance and not the range. Too much at 250 Hz makes a full top seem dull. Too little at 400 to 500 Hz makes a normal top seem hard. Sensitivity peaks near 3 to 4 kHz, so small excess there is felt as pain long before it reads as bright. Clippers and limiters add overtones and raise all that lies between the hits, hats included, so a mix that was right can turn sharp by drive alone.",
+ "steps": [
+  "Match loudness with two or three finished masters. The louder one always seems brighter. Rest 10 minutes if you have worked for an hour: tired ears hear dull.",
+  "Compute the fullest 30 seconds for mix, master and references: 250 to 500, 500 to 2000, 2000 to 6000 and 6000 to 16000 Hz against the whole. Note which band is off by more than 1.5 dB. Often it is not the one you suspected.",
+  "Limiter and clipper off, loudness matched. If the sharpness goes, take 1 to 2 dB off the drive. If it was dull with them on and is clear without, a soft clipper or saturator took the top: 3 dB less into it.",
+  "Dull: try -0.5 dB at 250 Hz, Q 0.7. If the top opens, you are done.",
+  "Still dull: look where the top ends. An edge at 16 to 18 kHz means a coded source or a filter, no shelf helps, ask for the original. Otherwise +0.5 dB, then +1 dB, with a high shelf from 10 kHz.",
+  "Sharp: try +0.5 dB at 400 to 500 Hz, Q 0.7. If it calms down, the mix was thin.",
+  "Still sharp: decide whether it is steady or comes and goes. Steady: -0.5 to -1 dB at 3 to 5 kHz, Q 0.7 to 1. Now and then: a dynamic band, 1 to 3 dB at most.",
+  "Fold to mono. If the top goes away, it lives in the sides and is made by a widener: 1 dB less side level above 6 kHz, see mono-check.",
+  "Play it 5 dB louder for ten seconds, then 15 to 20 dB softer for a minute. It must not hurt in the first and must not vanish in the second. Decide finally the next morning."
+ ],
+ "settings": [
+  {
+   "name": "First test for a dull master",
+   "sweet": "-0.5 dB at 250 Hz, Q 0.7",
+   "range": "-0.25 to -1.5 dB, 200 to 350 Hz",
+   "below": "no change to hear",
+   "above": "thin",
+   "moves": "before any shelf",
+   "basis": "estimate"
+  },
+  {
+   "name": "First test for a sharp master",
+   "sweet": "+0.5 dB at 400 to 500 Hz, Q 0.7",
+   "range": "+0.25 to +1 dB",
+   "below": "no change to hear",
+   "above": "boxy",
+   "moves": "only when that band reads low",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift for a dull one",
+   "sweet": "+0.5 to +1 dB, shelf from 10 kHz",
+   "range": "+0.25 to +2 dB, from 8 to 15 kHz",
+   "below": "no change",
+   "above": "hiss, esses, more true peak",
+   "moves": "corner up to 12 kHz when hats come first",
+   "basis": "published"
+  },
+  {
+   "name": "Cut for a hard one",
+   "sweet": "-0.5 to -1 dB at 3 to 5 kHz",
+   "range": "-0.25 to -2 dB, 2 to 8 kHz",
+   "below": "no change to hear",
+   "above": "far away, voice without words",
+   "moves": "move to 6 to 8 kHz when it is the hats",
+   "basis": "published"
+  },
+  {
+   "name": "Deviation that counts, 2 to 6 and 6 to 16 kHz",
+   "sweet": "1.5 dB against three references",
+   "range": "1 to 2.5 dB",
+   "below": "taste",
+   "above": "a real fault, find the sound",
+   "moves": "the same analyser for all",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive taken off when limiting made it sharp",
+   "sweet": "1 to 2 dB",
+   "range": "0.5 to 4 dB",
+   "below": "the bite stays",
+   "above": "level given away, the sharpness has another cause",
+   "moves": "before any equaliser move",
+   "basis": "estimate"
+  },
+  {
+   "name": "Top lost in a soft saturator",
+   "sweet": "0.15 to 0.3 dB above 6 kHz",
+   "range": "up to 1 dB",
+   "below": "nothing lost",
+   "above": "veil",
+   "moves": "peaks 3 dB under or right at the end of the curve",
+   "basis": "measured"
+  },
+  {
+   "name": "Moves needed",
+   "sweet": "1, at most 2",
+   "range": "1 to 3",
+   "below": "fine, it was only level",
+   "above": "you are chasing your ears",
+   "moves": "one low-mid move counts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side level above 6 kHz",
+   "sweet": "as in the mix",
+   "range": "-2 to +1 dB",
+   "below": "narrow, the top closes",
+   "above": "hats like foil at the edges",
+   "moves": "see mid-side-eq",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pause before the last decision",
+   "sweet": "one night",
+   "range": "20 minutes to 2 days",
+   "below": "you trust tired ears",
+   "above": "nothing lost but time",
+   "moves": "references first thing in the morning",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Changing to a reference at equal loudness, you turn neither up nor down.",
+  "You can turn it up by 5 dB with no wish to turn it back.",
+  "Breath, room and cymbal tails are there without the hats being in front.",
+  "It seems right in the morning as well."
+ ],
+ "faults": [
+  {
+   "hear": "Dull, words hard to follow",
+   "cause": "200 to 350 Hz covers 2 to 4 kHz",
+   "fix": "-0.5 to -1 dB at 250 Hz, then listen again"
+  },
+  {
+   "hear": "Dull though the hats are loud",
+   "cause": "a hole at 3 to 5 kHz",
+   "fix": "+0.5 dB at 3 to 4 kHz, no shelf"
+  },
+  {
+   "hear": "Dull since the limiter is on",
+   "cause": "deep reduction on each hit, soft fronts",
+   "fix": "less drive, look-ahead 1 to 2 ms, see lost-kick"
+  },
+  {
+   "hear": "Sharp and thin",
+   "cause": "no body",
+   "fix": "+0.5 dB at 400 to 500 Hz or -0.5 dB from 8 kHz, not both at once"
+  },
+  {
+   "hear": "Sharp only when loud parts play",
+   "cause": "clipper overtones, or a lead that joins there",
+   "fix": "clipper off for a test. Else a dynamic band, see dynamic-eq"
+  },
+  {
+   "hear": "Fine at first, tiring after ten minutes",
+   "cause": "a steady excess of 1 to 2 dB near 3 kHz",
+   "fix": "-0.5 dB wide, see presence-and-harshness"
+  },
+  {
+   "hear": "Bright at the desk, dull in every other place",
+   "cause": "bright speakers or bare walls near you",
+   "fix": "references on your system, then a fixed habit of +0.5 dB, see room-for-mastering"
+  },
+  {
+   "hear": "Dull on the radio",
+   "cause": "FM limits treble peaks before it sends",
+   "fix": "less above 8 kHz in the master, not more"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Tilt the whole",
+   "change": "Dull and boomy together, or sharp and thin together: one tilt of 0.5 dB each way, turning at about 800 Hz."
+  },
+  {
+   "name": "Only the sides",
+   "change": "Dull but with a voice that is right: +0.5 to +1 dB from 8 kHz on the sides. The middle stays as it is. Check in mono."
+  },
+  {
+   "name": "Overtones in place of a shelf",
+   "change": "When nothing lies above 10 kHz, a lift brings only hiss. A little saturation of the range over 3 kHz makes new top. Use 8 times oversampling and keep it under what you notice."
+  },
+  {
+   "name": "Mend the source",
+   "change": "A hat 1 dB down, a dip of 2 dB at 7 kHz on the kick alone or a softer lead cures a sharp mix with no loss for the voice. Ask for it when the mix is still open."
+  }
+ ],
+ "notes": [
+  "A lift of the neighbours can replace a cut. Sharp at 6 to 8 kHz can be read as too little at 4 to 6. We take the cut first since it costs no peak.",
+  "The loudness meter counts 2 kHz and everything above it 2.4 to 3.3 dB stronger than 1 kHz. A bright master therefore reads louder and is turned down further by a service, so brightness wins no level there.",
+  "Broadcast on FM holds treble peaks to about -10 dBTP because highs are boosted before sending. Very bright masters come out duller there than round ones.",
+  "A habit is easy to subtract. If three masters in a row had to be made darker the day after, take 0.5 dB off the next one before you begin to listen.",
+  "High frequency hearing fades with age and after loud nights. For the range above 12 kHz trust the comparison of curves with references."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "B and H Explora: four tips for EQ in mastering",
+   "url": "https://www.bhphotovideo.com/explora/node/47371",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "EBU Tech 3344, version 2.1 (2016): peak limits, FM included",
+   "url": "https://tech.ebu.ch/docs/tech/tech3344.pdf",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "presence-and-harshness",
+  "air",
+  "low-mids",
+  "tonal-balance",
+  "boomy-or-thin",
+  "tonal-curve",
+  "listening-level",
+  "loud-and-clean"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "drums/hi-hats-and-noise",
+   "title": "Hi-hats and noise"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/eq-and-masking",
+   "title": "EQ and masking"
+  }
+ ],
+ "terms": [
+  "harsh",
+  "bright",
+  "dark",
+  "veiled",
+  "muffled",
+  "brittle",
+  "shrill",
+  "too much treble",
+  "no treble",
+  "lifeless top",
+  "fatigue"
+ ]
+}

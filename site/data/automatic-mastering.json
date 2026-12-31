@@ -1,0 +1,230 @@
+{
+ "slug": "automatic-mastering",
+ "title": "Automatic mastering",
+ "section": "basics",
+ "summary": "Services, plug-ins and scripts that analyse a mix and set equaliser, compression and loudness by themselves. Good as a quick preview and as an adviser that shows what a mix lacks, weaker as the last word.",
+ "choose": "Use it for sketches, for a fair preview of loudness, for background music in quantity, and to find faults in your own mix. Don't leave a release to it unheard, and don't use it on sub-heavy dance music, very quiet music or anything with a deliberate odd balance: the machine steers towards the average and will correct exactly that. If you have an hour, one-hour-master gives you more control. For copying the tone of one reference see matching-eq.",
+ "why": "Such a tool measures the spectrum, loudness and range, compares them with a stored average and closes part of the gap. This works because finished music resembles itself: the average curve falls in much the same way in most styles. It fails where the difference is on purpose. It can't know whether a missing top is a fault or a mood, and it sees the sum only, so one sharp hat makes it darken everything. Tools with many moving bands also react from moment to moment, and that movement can be noticed as pumping.",
+ "chains": [
+  {
+   "name": "A small automatic master with hard limits",
+   "basis": "estimate",
+   "start": {
+    "lufs": -16,
+    "tp": -3
+   },
+   "text": "How a script should behave when the mix doesn't fit the target. The target was -11 LUFS. The rule of 3 dB for the limiter stops it earlier, and it reports the gap in place of closing it by force.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds to -18 LUFS",
+     "does": "same start for each file",
+     "change": "-1.3 dB",
+     "lufs": -17.3,
+     "tp": -4.3
+    },
+    {
+     "name": "Equaliser",
+     "set": "half of the difference to the references, at most 1.5 dB, nothing below 100 Hz",
+     "does": "tone towards the middle of the style",
+     "change": "-1 dB at 300 Hz, +1 dB from 9 kHz",
+     "lufs": -17.5,
+     "tp": -4.2
+    },
+    {
+     "name": "Compressor",
+     "set": "1.5:1, 40 ms, 200 ms, detector cut below 100 Hz",
+     "does": "binds",
+     "change": "1 dB at the 99th percentile",
+     "lufs": -18,
+     "tp": -4.6
+    },
+    {
+     "name": "Limiter",
+     "set": "+6.6 dB, ceiling -1 dBTP, automatic release",
+     "does": "loudness up to the stop rule",
+     "change": "3 dB at the highest peak",
+     "lufs": -11.8,
+     "tp": -1
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Give it the same file you would give a person: 24 bit or float, no limiter on the sum, peaks under 0 dBFS. See file-for-mastering.",
+  "Pick the style or load two or three references. Set strength to 25 to 50 percent, and loudness to the lower of the choices.",
+  "If there is a range control, keep its equaliser off below 100 Hz and gentle above 8 kHz.",
+  "Render, then measure the result yourself: integrated loudness, true peak, peak to loudness ratio. Don't trust the display.",
+  "Lay mix, automatic master and a plain version (gain and limiter only, same loudness) side by side at equal loudness. The tool has to beat the plain version, not the quiet mix.",
+  "Listen to the first hit after a break, to the lowest notes, to the voice or lead, and to the quietest passage for lifted noise.",
+  "Read what it did: which ranges went up or down by how much. Repair these in the mix, on the channels that cause them, and run it again. It should now do less.",
+  "Decide: keep it, use its tone at half strength in your own chain, or keep only the list of repairs."
+ ],
+ "settings": [
+  {
+   "name": "Strength of the tone correction",
+   "sweet": "25 to 50 percent",
+   "range": "10 to 70 percent",
+   "below": "hardly any change",
+   "above": "the average of the style replaces your mix",
+   "moves": "turn it down on the sum more than on groups",
+   "basis": "estimate"
+  },
+  {
+   "name": "Largest change in any band",
+   "sweet": "1 to 1.5 dB",
+   "range": "0.5 to 3 dB",
+   "below": "not noticed",
+   "above": "the mix is off, repair it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lowest frequency it may touch",
+   "sweet": "100 Hz",
+   "range": "60 to 150 Hz",
+   "below": "kick and bass drift against each other",
+   "above": "boom isn't seen",
+   "moves": "the target curves are rarely made for sub-heavy music",
+   "basis": "once"
+  },
+  {
+   "name": "Top range above 8 kHz",
+   "sweet": "at most half the strength of the middle",
+   "range": "0 to full",
+   "below": "the top stays as it was, often right",
+   "above": "hiss and sharpness, soon noticed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speed of moving bands",
+   "sweet": "slow: 200 ms and more in the top, 500 ms in the lows",
+   "range": "50 ms to static",
+   "below": "it pumps with the beat",
+   "above": "behaves like a fixed equaliser, which is often better",
+   "moves": "slower for fast music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness choice",
+   "sweet": "lowest or middle step",
+   "range": "-16 to -8 LUFS",
+   "below": "quieter than the style, easily raised later",
+   "above": "reduction past 4 dB",
+   "moves": "cap the limiter at 3 dB and take the loudness that gives",
+   "basis": "estimate"
+  },
+  {
+   "name": "Use as an adviser",
+   "sweet": "read it, repair the mix, switch it off",
+   "range": "leave it on at 25 percent",
+   "below": "you miss a free second opinion",
+   "above": "it covers a fault you could mend",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Rounds of repair and test",
+   "sweet": "2",
+   "range": "1 to 4",
+   "below": "you never learn whether the repair worked",
+   "above": "you mix towards an average",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At equal loudness it is preferred to a plain limiter with the same loudness.",
+  "On the second run, after repairs in the mix, its corrections are at least a third smaller.",
+  "The intro and the break keep their character: a dark intro stays dark.",
+  "Your own meter confirms the ceiling and the loudness.",
+  "Running the same file twice gives the same result, or you know why not."
+ ],
+ "faults": [
+  {
+   "hear": "Impressive at first, tiring after a minute",
+   "cause": "louder and brighter than the mix",
+   "fix": "match the loudness, halve the strength"
+  },
+  {
+   "hear": "Intro and break lose their mood",
+   "cause": "the tool fills up every range in every section",
+   "fix": "one static setting taken from the fullest part, not a moving one"
+  },
+  {
+   "hear": "The sub is thin, or too fat",
+   "cause": "its target doesn't suit the style",
+   "fix": "correction off below 100 Hz, set the lows by a reference. See low-end"
+  },
+  {
+   "hear": "Pumping without a compressor in sight",
+   "cause": "moving bands follow the kick",
+   "fix": "slower times, or the static mode. See pumping"
+  },
+  {
+   "hear": "Noise in quiet places",
+   "cause": "upward compression lifts everything soft",
+   "fix": "switch that part off, or strength under 10 percent"
+  },
+  {
+   "hear": "Percussion or voice without lows gets a rumble",
+   "cause": "the target expects a full spectrum",
+   "fix": "limit the range to where the sound has something"
+  },
+  {
+   "hear": "Songs of an album don't fit together",
+   "cause": "each was judged alone",
+   "fix": "one setting for all, levels by ear. See album-loudness"
+  }
+ ],
+ "variants": [
+  {
+   "name": "For a coding agent: rules in place of a model",
+   "change": "Compute third-octave levels of the loudest 30 seconds for the mix and three references, all at the same loudness. Smooth to one octave. Correct only where the difference passes 2 dB, by half, at most 1.5 dB, between 100 Hz and 12 kHz, with at most four wide bands. Compress to 1 dB at the 99th percentile. Raise the limiter until the loudness of the style or 3 dB of reduction. Report all values, and what was left undone."
+  },
+  {
+   "name": "Preview only",
+   "change": "Automatic chain on the output for two minutes at matched level, then off. Shows how the mix will react to loudness."
+  },
+  {
+   "name": "Machine first, hand after",
+   "change": "Take its equaliser curve as a start, round it to two or three moves of 0.5 dB steps in your own equaliser, and set the dynamics yourself."
+  },
+  {
+   "name": "Whole catalogue",
+   "change": "Hundreds of short pieces for games or film: fixed target such as -16 LUFS and -1 dBTP, correction at 25 percent, a person hears every twentieth and each one that hit a stop rule."
+  }
+ ],
+ "notes": [
+  "A machine is most useful where it finds little to do. If it wants 3 dB somewhere, look at the mix before you believe it, then at the style that was chosen.",
+  "Its curve always tends to go further than needed. Use the picture to find the range, then set the amount by reference.",
+  "It has no opinion about clicks, a cut-off tail, a wrong version or a missing first beat. Those checks stay with you, see quality-control.",
+  "We found no public test with numbers that sets such services against engineers, and we have made none ourselves. The advice here comes from how they work.",
+  "Read the terms before you upload unreleased music to a service."
+ ],
+ "related": [
+  "matching-eq",
+  "one-hour-master",
+  "push-test",
+  "tonal-curve",
+  "equal-loudness",
+  "mastering-your-own-mix",
+  "quality-control"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/mix-bus-and-mastering",
+   "title": "Mastering a track"
+  }
+ ],
+ "terms": [
+  "AI mastering",
+  "online mastering",
+  "assistant",
+  "auto EQ",
+  "spectral balancing",
+  "loudness maximiser"
+ ]
+}

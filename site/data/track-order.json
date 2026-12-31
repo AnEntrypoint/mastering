@@ -1,0 +1,244 @@
+{
+ "slug": "track-order",
+ "title": "The order of the songs",
+ "section": "album",
+ "summary": "Putting the songs of an album or EP into a sequence that starts well, breathes and ends on purpose, and that suits the sides of a record. Plus a way to find it in an hour.",
+ "choose": "Before mastering starts, as soon as the mixes are known. Each later change moves gaps, levels and codes and costs work. A club EP of 2 to 4 tracks for DJs needs little of it: strongest track first and done. For a mix that runs through, tempo and key decide more than here, see continuous-mix.",
+ "why": "A listener never hears a song alone on an album but after another one. A song at 120 beats a minute seems slow after 140 and quick after 90. A soft one opens the ear for the next loud one, and the third loud one in a row has lost its effect. So order is dynamics on the largest scale, without a processor. A new key a fifth away seems like the same house, a semitone higher seems like a lift, a tritone like another film. On vinyl physics joins in: the groove runs slower towards the label, so the last song of each side has less top and more distortion.",
+ "steps": [
+  "Make a card for each song: length, tempo, key, loudness of the full part, energy from 1 to 5, line-up, first sound, last sound. A program can measure all but the energy.",
+  "Fix three places first: the opening, the end, and the single or strongest song. The strongest usually goes to place 1, 2 or 3.",
+  "Choose the end: the calmest or the largest song, one after which nothing can follow.",
+  "Fill between in groups of 3 or 4 songs. Each group rises and comes to rest with a calmer song. An album has one, two or three such groups.",
+  "Look at neighbours: no more than two songs in a row of the same tempo, key and energy. Tempo steps either under 3 % or over 8 %, since a little off seems like a mistake.",
+  "Build the joins only: last 30 s and first 30 s of each pair, one after the other, in one file. Ten minutes show whether the order works.",
+  "Try the two or three joins that disturb you with other neighbours. Change one place at a time and keep the old list.",
+  "For vinyl split into sides now: equal length within 2 minutes, loud and bright songs outside, calm ones towards the label, under 18 minutes a side at 33.",
+  "Listen to the whole once, away from the desk, on a walk or in the car, and note where your thoughts wander. Then freeze the list with numbers and give it to everyone."
+ ],
+ "settings": [
+  {
+   "name": "When to fix the order",
+   "sweet": "before mastering",
+   "range": "before the gaps are set, at the latest",
+   "below": "no harm",
+   "above": "new gaps, new levels, new cost",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Songs in a group",
+   "sweet": "3 or 4",
+   "range": "2 to 5",
+   "below": "restless",
+   "above": "one long plain",
+   "moves": "ends with a calmer one",
+   "basis": "published"
+  },
+  {
+   "name": "Groups on an album",
+   "sweet": "2 or 3",
+   "range": "1 to 4",
+   "below": "one arc, good up to 35 minutes",
+   "above": "falls apart",
+   "moves": "like sets of a concert",
+   "basis": "published"
+  },
+  {
+   "name": "Place of the strongest song",
+   "sweet": "1 to 3",
+   "range": "1 to 5",
+   "below": "the first song already has to be the peak",
+   "above": "many never get that far",
+   "moves": "on vinyl the outer edge of side A or B",
+   "basis": "estimate"
+  },
+  {
+   "name": "Songs of like energy in a row",
+   "sweet": "2",
+   "range": "1 to 3",
+   "below": "jumps about",
+   "above": "effect wears off",
+   "moves": "dance albums may take 3",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tempo step between songs",
+   "sweet": "under 3 % or over 8 %",
+   "range": "any, if the gap is longer than 3 s",
+   "below": "flows",
+   "above": "a fresh start, no harm",
+   "moves": "3 to 8 % seems like a mistake at short gaps",
+   "basis": "estimate"
+  },
+  {
+   "name": "Key step without a gap",
+   "sweet": "same key, a fifth up or down, or minor and its major",
+   "range": "any with a gap over 2 s",
+   "below": "calm",
+   "above": "rubs in the first second",
+   "moves": "a semitone or whole tone up lifts, down lowers the light",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of an album",
+   "sweet": "35 to 50 minutes",
+   "range": "25 to 74 minutes",
+   "below": "an EP",
+   "above": "few hear it to the end",
+   "moves": "74 is the safe limit for a CD",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side of a 12 inch at 33",
+   "sweet": "18 minutes",
+   "range": "8 to 22 minutes",
+   "below": "fine",
+   "above": "quiet and near the crackle",
+   "moves": "see vinyl for 45 turns",
+   "basis": "published"
+  },
+  {
+   "name": "Difference between two sides",
+   "sweet": "under 2 minutes",
+   "range": "up to 4 minutes",
+   "below": "even, ideal",
+   "above": "one side is cut quieter than the other",
+   "moves": "for cassettes within seconds",
+   "basis": "estimate"
+  },
+  {
+   "name": "Trials",
+   "sweet": "3 orders",
+   "range": "2 to 6",
+   "below": "the first idea stays untested",
+   "above": "nobody can judge any more",
+   "moves": "a night in between",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The first 30 s say what kind of album it is.",
+  "You can tell the songs apart by their place: \"the one after the quiet one\".",
+  "No join makes you look at the player.",
+  "After the last song you do not wait for another.",
+  "On vinyl no side ends with its loudest or sharpest song."
+ ],
+ "faults": [
+  {
+   "hear": "The album sags in the middle",
+   "cause": "three calm songs in a row, or the strong ones all in front",
+   "fix": "move one strong song to the start of the second half"
+  },
+  {
+   "hear": "The second song seems weak",
+   "cause": "it follows the strongest at the same tempo and key",
+   "fix": "another tempo, or a calm start after it"
+  },
+  {
+   "hear": "A song seems too slow though it stands alone well",
+   "cause": "the one before is 10 to 20 % faster",
+   "fix": "a calm piece between, or a longer gap"
+  },
+  {
+   "hear": "A wrong note seems to hang at the join",
+   "cause": "keys a semitone or tritone apart with a short gap",
+   "fix": "gap over 2 s, or swap"
+  },
+  {
+   "hear": "All songs start alike",
+   "cause": "the same drum fill or pad at every start",
+   "fix": "order by first sounds, cut one intro shorter"
+  },
+  {
+   "hear": "Last song of a side is dull and spits",
+   "cause": "slow groove near the label, about 3 dB less at 15 kHz",
+   "fix": "calm song there, or a shorter side"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Curve on paper",
+   "change": "Draw energy over running time. A good start is two hills, the second higher, with a low point at 55 to 65 % and an end that is either the peak or a slow descent. Then place the songs under the curve."
+  },
+  {
+   "name": "Story or journey",
+   "change": "Order by mood, day to night, slow to fast and back. For ambient and film music: tempo and loudness may drift evenly over the whole length."
+  },
+  {
+   "name": "For streaming",
+   "change": "Strong songs first, short intro on song one, no silence of more than 0.5 s at the start. Long experiments to the end. The order still matters for those who play the album."
+  },
+  {
+   "name": "Side by side",
+   "change": "Vinyl and stream may differ in order. Then make two lists with separate gaps and tell everyone. Codes of the songs stay the same."
+  },
+  {
+   "name": "By program",
+   "change": "Give each pair a cost: energy step over 2 counts 2, tempo step of 3 to 8 % counts 2, foreign key with a short gap 1, same line-up and energy for the third time 2. With up to 9 songs try all orders with fixed first and last song. Take the best five to a person: the numbers only remove the bad ones."
+  }
+ ],
+ "notes": [
+  "An EP of 3 to 5 songs: strongest first, the odd one third, a calm or long one last. For DJs put the tool version at the end.",
+  "Two songs with the same key and tempo side by side can be turned into one long piece, see gaps-and-fades for the overlap.",
+  "The groove passes the needle at about 50 cm a second at the edge and 21 near the label at 33 turns. That is why the first song of a side is the best place for hats and voices with sharp s sounds.",
+  "Song numbers go into file names from the start, with two digits: 01, 02. Change them all at once when the order changes.",
+  "Ask two people who don't know the songs to put them in order from 30 s clips. Where both agree, they are right."
+ ],
+ "sources": [
+  {
+   "name": "Envato Tuts+ (2017): fades, order and spacing of an album",
+   "url": "https://music.tutsplus.com/the-art-of-fades-sequencing-spacing-an-album--cms-29381t",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Ian Stewart (2024): how to master an album",
+   "url": "https://www.izotope.com/en/learn/how-to-master-an-album",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Kindercore: a guide to mastering for vinyl",
+   "url": "https://www.kindercore.com/frequently-asked-questions/a-guide-to-mastering-for-vinyl",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Replicat: how to prepare a master for vinyl",
+   "url": "https://replicat.com.au/pages/master-preparation-guidelines",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "gaps-and-fades",
+  "album-loudness",
+  "album-tone",
+  "continuous-mix",
+  "vinyl",
+  "cd-master",
+  "revisions-and-briefs",
+  "tags-and-codes"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "live/energy-of-a-set",
+   "title": "The energy of a set"
+  },
+  {
+   "guide": "arrangement",
+   "page": "form/contrast",
+   "title": "Contrast"
+  }
+ ],
+ "terms": [
+  "sequence",
+  "sequencing",
+  "running order",
+  "tracklist",
+  "album flow",
+  "sides",
+  "opener",
+  "closer",
+  "key",
+  "tempo"
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "slug": "left-right-balance",
+ "title": "Left and right in balance",
+ "section": "colour",
+ "summary": "Finding out whether a mix leans to one side, whether the lean is a fault or a choice, and setting it right with a few tenths of a dB on one channel.",
+ "choose": "When the centre of the mix, such as voice, kick or bass, does not sit in the middle. Check the speakers and your ears first: a lean that you see at the desk is more often in the room than in the file. A louder guitar on one side is no fault as long as the voice stands in the centre. If only one instrument is off, it is a matter of its pan knob, see back-to-the-mix. For the size of the picture see stereo-width.",
+ "why": "A sound that both speakers play equally loud seems to float between them. If one side is 1 dB louder, this image moves by about 2 of the 30 degrees to that side, at 3 dB by about 6. All central parts move together, so the error hits exactly what matters most. The sum of each channel, on the other hand, says little: a hat on the left and a guitar on the right may add up to equal numbers with a shifted voice, or to unequal numbers with a perfect centre. So measure the centre and not the total.",
+ "steps": [
+  "Check the desk first. Play mono noise and measure both speakers at the seat: within 0.5 dB. Then swap the left and right of the file. If the lean moves with it, it is in the file. If it stays, it is in the room or in your ears.",
+  "Look for plain faults: is one channel silent, are both the same, is one upside down (correlation near -1), is one late?",
+  "Measure the loudness of each channel alone over the whole piece and over the loudest part, left minus right. Up to 0.5 dB needs no thought, over 1.5 dB look closer.",
+  "Measure the centre: cut the piece into windows of 0.2 s, take those in which the correlation from 200 Hz to 4 kHz is above 0.95, and compute left minus right in each. The median (the middle value of the sorted list) is the lean of the centre.",
+  "Do the same with the range under 120 Hz: kick and bass should show the same value. If they are at 0 and the voice is not, the balance knob is the wrong tool.",
+  "Correct by the median: take half off the louder side and add half to the softer one, so the loudness stays. Under 0.3 dB leave it, over 1.5 dB go back to the mix.",
+  "Listen to the voice or the snare alone in the centre with eyes closed, on speakers and on headphones. Swap the channels once more: the centre must not move.",
+  "Do it before compressor and limiter, so that both channels reach them equally. Read the balance of the finished file again."
+ ],
+ "settings": [
+  {
+   "name": "Lean of the centre",
+   "sweet": "under 0.2 dB",
+   "range": "up to 0.5 dB",
+   "below": "perfect, no need",
+   "above": "voice and kick stand beside the middle",
+   "moves": "0.5 dB is where a shift begins to be noticed",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speakers against each other at the seat",
+   "sweet": "within 0.5 dB",
+   "range": "within 1 dB",
+   "below": "perfect",
+   "above": "you correct your room in the file",
+   "moves": "measure with the same noise, one after the other",
+   "basis": "published"
+  },
+  {
+   "name": "Loudness of left against right, whole piece",
+   "sweet": "within 0.5 dB",
+   "range": "within 1.5 dB",
+   "below": "no need for more",
+   "above": "look whether the centre is off too",
+   "moves": "live recordings and duos may differ by more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correction on the channels",
+   "sweet": "0.3 to 1 dB between them",
+   "range": "0.2 to 1.5 dB",
+   "below": "not noticed",
+   "above": "edges get lopsided while the centre is right",
+   "moves": "more than that is a mistake in the mix or in a cable",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time between the channels",
+   "sweet": "0",
+   "range": "up to 0.02 ms, one sample at 48 kHz",
+   "below": "perfect",
+   "above": "top dulls in mono: 0.1 ms cancels at 5 kHz",
+   "moves": "only tape, discs and long cables of old transfers",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tone correction on one channel",
+   "sweet": "0.5 dB, one wide band",
+   "range": "0.25 to 1.5 dB",
+   "below": "not noticed",
+   "above": "central sounds smear, since each side gets another tone",
+   "moves": "only when one side is dull throughout",
+   "basis": "estimate"
+  },
+  {
+   "name": "Windows for the median",
+   "sweet": "0.2 s, only where the correlation is over 0.95",
+   "range": "0.1 to 0.4 s, over 0.9",
+   "below": "jumps with each sound",
+   "above": "side parts creep into the centre value",
+   "moves": "at least 100 of them",
+   "basis": "estimate"
+  },
+  {
+   "name": "Link of compressor and limiter",
+   "sweet": "100 %",
+   "range": "50 to 100 %",
+   "below": "the image leans on loud hits at one side",
+   "above": "a hit on one side ducks the other",
+   "moves": "see limiter for the fast stage",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lean of a single section",
+   "sweet": "under 1 dB",
+   "range": "up to 3 dB",
+   "below": "even",
+   "above": "the whole song seems to tip",
+   "moves": "a solo at one side may do so",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Mono noise, the voice and the kick seem to come from the same point.",
+  "The picture does not tip when the channels are swapped, it only turns around.",
+  "Median of the centre under 0.2 dB, in the lows as well as in the range of the voice.",
+  "You have found the cause: tape, a send, a limiter or an uneven speaker."
+ ],
+ "faults": [
+  {
+   "hear": "Everything leans left, with every record",
+   "cause": "speaker level, distance, a wall on one side only, or one ear",
+   "fix": "measure at the seat, move or trim the speaker, see room-for-mastering. Do not touch the file"
+  },
+  {
+   "hear": "The voice is right, yet the piece seems to lean",
+   "cause": "a bright part such as a hat or shaker is on one side only",
+   "fix": "bring it further in or give the other side an answer in the mix. On the master at most 0.5 dB on the sides in that range"
+  },
+  {
+   "hear": "Voice central, bass to one side",
+   "cause": "a stereo bass or a stereo effect on it",
+   "fix": "make the lows equal, see mono-lows"
+  },
+  {
+   "hear": "The centre jumps to one side on loud hits",
+   "cause": "compressor or limiter works on each channel alone",
+   "fix": "link the channels, at least for the slow stage"
+  },
+  {
+   "hear": "Thin, no centre at all, strange in mono",
+   "cause": "one channel has its polarity reversed",
+   "fix": "multiply this channel by -1 and measure the correlation again"
+  },
+  {
+   "hear": "One side sounds duller",
+   "cause": "tape head out of line, an old cable, or a microphone further away",
+   "fix": "shift the late channel first, then a shelf of 0.5 to 1 dB on the dull side"
+  },
+  {
+   "hear": "Numbers are equal, the voice is beside the centre",
+   "cause": "side parts hide the error in the sum",
+   "fix": "use the median of the central windows and not the total"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One knob",
+   "change": "Turn only the louder side down by the whole difference. Costs a few tenths of loudness and cannot raise a peak. The safe way before a limiter that is already set."
+  },
+  {
+   "name": "Turn the picture",
+   "change": "Mix a little of the middle into the sides: with 6 % of the middle the centre moves by about 1 dB. Sounds at the edges then change their level only half as much as with a balance knob. For recordings with two microphones where the whole stage is turned."
+  },
+  {
+   "name": "Each channel free in the compressor",
+   "change": "With much independent sound left and right and at most 1 dB of reduction, unlinked channels let a loud part on one side duck only itself. It evens a mix whose sides take turns. Watch the centre."
+  },
+  {
+   "name": "Section by section",
+   "change": "When takes or joined recordings lean differently, correct each part and join at a pause or a hit with a crossfade of 10 to 20 ms."
+  }
+ ],
+ "notes": [
+  "Arithmetic for the image: with speakers 30 degrees left and right the angle follows from the difference of both levels divided by their sum. 0.5 dB gives 1 degree, 1 dB 2, 2 dB 4, 3 dB 6, 6 dB 11.",
+  "A central tone with 1 dB of error leaves a rest in the sides 25 dB under it, with 0.5 dB 31 dB. So a mono voice that can be followed clearly in the side signal shows a lean or an effect on it.",
+  "Formal listening rooms are allowed 1 dB between the two speakers from 250 Hz to 2 kHz, and 2 dB between the left and right response at the seat. Trust your own ear for the centre no further than that.",
+  "Hearing is rarely equal on both sides, and a cold is enough to shift it for days. The swap in step 1 finds this out.",
+  "A constant offset from the zero line in one channel is not a lean of the music, though it unbalances the limiter. See lopsided-waves.",
+  "Do not even out a duo or a live stage by force. Listeners take the voice as the centre and accept the rest."
+ ],
+ "sources": [
+  {
+   "name": "Sound On Sound (2014): monitoring levels for small studios",
+   "url": "https://www.soundonsound.com/techniques/establishing-project-studio-reference-monitoring-levels?page=3",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "ITU-R BS.1116-3 (2015): listening tests, room and speakers",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1116-3-201502-I!!PDF-E.pdf",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "stereo-width",
+  "mono-check",
+  "width-meters",
+  "mono-lows",
+  "listening-level",
+  "room-for-mastering",
+  "quality-control",
+  "lopsided-waves"
+ ],
+ "terms": [
+  "balance",
+  "pan",
+  "panning",
+  "lean",
+  "centre",
+  "phantom centre",
+  "channel level",
+  "left right",
+  "azimuth",
+  "polarity"
+ ]
+}

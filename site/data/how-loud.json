@@ -1,0 +1,280 @@
+{
+ "slug": "how-loud",
+ "title": "How loud to make it",
+ "section": "loud",
+ "summary": "The loudness that suits each style, as integrated values over the full parts, and how to pick your own number between the style, the place it plays and what the mix can bear.",
+ "choose": "Decide this before you touch clipper or limiter, and treat it as a zone, not a duty. No outlet for stereo music demands a value. The -14 LUFS that several services name is the level they play at, no target: they turn louder files down, see streaming. Don't chase the table when the mix can't follow: if it takes more than 4 dB of limiting to get there, go to tame-the-mix-first or stay lower. For films, games and speech other rules hold, see speech-film-and-games.",
+ "why": "Loudness is bought with peaks. At a fixed ceiling each further LU comes out of the distance between hits and body, so the right amount depends on how much the music lives from its hits. A string quartet loses its shape at -12, a drum and bass drop is written to be dense and can still stand up at -7. The second half is the place. Where levels are evened out, extra loudness is taken back and only the missing peaks remain. Where files play as they are, in a DJ set or a download, a piece far under its neighbours seems weak.",
+ "steps": [
+  "Find the row of your style below. The sweet spot is the zone where such a master works everywhere, the range is the furthest that still makes sense.",
+  "Name the main outlet. Mostly streaming: lower half of the zone. Mostly played by DJs from files: upper half. Your own sets: 1 to 3 dB under the zone, as you control the level.",
+  "Measure three finished masters of the style over their full parts, integrated, with your own meter. If they agree within 2 LU, their middle outranks the table.",
+  "Measure your mix: true peak minus integrated loudness over the full part. A mix with 10 to 12 dB reaches the zone of most club and pop styles, one with 15 dB doesn't get there without damage.",
+  "Work out the easy maximum: ceiling, minus the ratio of the mix, plus 3. With -1 dBTP and 12 dB that is -10 LUFS. The 3 dB are what the first 4 dB past the ceiling gave in our tests, with moderate means.",
+  "Take the lower of the two, the style zone or the easy maximum. If they lie more than 2 LU apart, repair the mix first.",
+  "Set it with clip-then-limit, then listen at equal loudness against the mix and against the references.",
+  "Make a second render 1.5 LU lower. If you can't say at equal loudness why the louder one is better, deliver the lower one.",
+  "Read the loudest 3 seconds too. Where they stand 5 LU or more over the integrated value, judge by them."
+ ],
+ "settings": [
+  {
+   "name": "Classical, orchestra, chamber",
+   "sweet": "-20 to -16 LUFS",
+   "range": "-24 to -14 LUFS",
+   "below": "soft passages drown in room noise",
+   "above": "climaxes flatten, the hall comes forward",
+   "moves": "chamber and piano nearer to -16. See classical-master",
+   "basis": "published"
+  },
+  {
+   "name": "Ambient, drone",
+   "sweet": "-18 to -14 LUFS",
+   "range": "-22 to -10 LUFS",
+   "below": "hard to hear on the move",
+   "above": "swells turn into a wall",
+   "moves": "-20 with wide swells, -12 with a beat. See downtempo-and-ambient-master",
+   "basis": "estimate"
+  },
+  {
+   "name": "Jazz, acoustic, folk",
+   "sweet": "-16 to -12 LUFS",
+   "range": "-20 to -10 LUFS",
+   "below": "needs a turn of the volume knob",
+   "above": "brushes, strings and room lose their depth",
+   "moves": "fusion and folk with a band in the upper half. See acoustic-and-jazz-master",
+   "basis": "estimate"
+  },
+  {
+   "name": "Singer-songwriter",
+   "sweet": "-14 to -11 LUFS",
+   "range": "-16 to -9 LUFS",
+   "below": "small beside other songs",
+   "above": "breath and guitar noise come up, the voice gets hard",
+   "moves": "the voice decides, not the number",
+   "basis": "estimate"
+  },
+  {
+   "name": "Downtempo, chill-out, psydub",
+   "sweet": "-13 to -10 LUFS",
+   "range": "-16 to -8 LUFS",
+   "below": "thin in a mixed list",
+   "above": "deep bass and echo tails pump",
+   "moves": "-10 for the danceable end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pop",
+   "sweet": "-11 to -8 LUFS",
+   "range": "-14 to -7 LUFS",
+   "below": "fine for streaming, soft next to chart songs",
+   "above": "drums become ticks, the voice gets sharp",
+   "moves": "chart songs of 2024 averaged -8.3. See pop-and-vocal-master",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rock",
+   "sweet": "-11 to -8 LUFS",
+   "range": "-14 to -7 LUFS",
+   "below": "guitars don't push",
+   "above": "snare sinks into the guitars",
+   "moves": "open, older kinds near -11. See rock-and-metal-master",
+   "basis": "estimate"
+  },
+  {
+   "name": "Metal",
+   "sweet": "-9 to -7 LUFS",
+   "range": "-11 to -5 LUFS",
+   "below": "fine: punch over density",
+   "above": "kick and guitars fuse into noise",
+   "moves": "one school asks for -7 to -5, our zone keeps more of the snare",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hip-hop",
+   "sweet": "-10 to -8 LUFS",
+   "range": "-13 to -6 LUFS",
+   "below": "the beat seems polite",
+   "above": "808 notes rasp, words lose their edges",
+   "moves": "lower with long, deep 808s, since they cost limiting. See hip-hop-master",
+   "basis": "estimate"
+  },
+  {
+   "name": "House",
+   "sweet": "-9 to -7 LUFS",
+   "range": "-12 to -6 LUFS",
+   "below": "hits harder, needs gain in a set",
+   "above": "swing and hats flatten",
+   "moves": "most published masters lie near -8. See techno-and-house-master",
+   "basis": "published"
+  },
+  {
+   "name": "Techno",
+   "sweet": "-9 to -7 LUFS",
+   "range": "-12 to -5 LUFS",
+   "below": "fine for deep and dub kinds",
+   "above": "kick and rumble become one block",
+   "moves": "melodic kinds near -7, hard ones louder",
+   "basis": "estimate"
+  },
+  {
+   "name": "Progressive and uplifting trance",
+   "sweet": "-9 to -7.5 LUFS",
+   "range": "-11 to -6 LUFS",
+   "below": "fine for long, open mixes",
+   "above": "pads and leads duck under each kick",
+   "moves": "large breaks lower the whole-file value by 1 to 2 LU. See trance-master",
+   "basis": "estimate"
+  },
+  {
+   "name": "Psytrance",
+   "sweet": "about -8 LUFS, -9 to -7.5",
+   "range": "-10 to -6 LUFS",
+   "below": "fine for your own sets and at home",
+   "above": "leads get dirty, bass loses its separation from the kick",
+   "moves": "-6 is possible with everything clipped in the mix. See psytrance-master",
+   "basis": "several"
+  },
+  {
+   "name": "Drum and bass",
+   "sweet": "-8 to -6 LUFS",
+   "range": "-10 to -4 LUFS",
+   "below": "weak between other tracks",
+   "above": "snare turns to paper",
+   "moves": "the one published extreme is about -3. See drum-and-bass-master",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass music, dubstep",
+   "sweet": "-7 to -5 LUFS",
+   "range": "-9 to -3 LUFS",
+   "below": "the drop doesn't stand up to its neighbours",
+   "above": "distortion takes over",
+   "moves": "only with sounds built dense from the start. See bass-music-master",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The integrated value over the full parts lies in the zone, and the deepest dip of the limiter at 3 dB or less.",
+  "Between your references in a playlist without level evening you don't reach for the volume.",
+  "After matching to -14 LUFS the master is still not smaller than the references.",
+  "You could go 1 dB louder without a new fault and chose not to."
+ ],
+ "faults": [
+  {
+   "hear": "In the zone, but small and tiring",
+   "cause": "the mix had too much peak and was forced",
+   "fix": "give back 2 LU, or repair groups. See smaller-than-before"
+  },
+  {
+   "hear": "The reference is 3 LU louder and still cleaner",
+   "cause": "its low end is shorter and its drums were tamed in the mix",
+   "fix": "see tame-the-mix-first and low-end. The limiter can't close that gap"
+  },
+  {
+   "hear": "On streaming it plays softer than a more open song",
+   "cause": "both are turned to the same level and yours has no peaks left",
+   "fix": "choose the lower end of the zone. See quiet-on-streaming"
+  },
+  {
+   "hear": "A DJ says it is too quiet",
+   "cause": "2 to 3 LU under its neighbours in a set without automatic gain",
+   "fix": "make a club version at the upper end. See club-and-dj-files"
+  },
+  {
+   "hear": "The whole-file value fits, the drop is weak",
+   "cause": "long breaks hide in the average or were turned up",
+   "fix": "measure the full parts alone, see integrated-and-short-term"
+  },
+  {
+   "hear": "The client wants it louder than the zone",
+   "cause": "they compared it with a louder rough mix",
+   "fix": "send both at equal loudness, then as they are, and name what is lost. See revisions-and-briefs"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One value for the loudest section",
+   "change": "Keep the loudest section at or under -10 LUFS short-term, whatever the style, and let the rest fall below by ear. That is about the point where more loudness stops paying on most services. Wins for streaming, albums and mixed styles. In clubs such a file sits 2 to 4 LU under its neighbours."
+  },
+  {
+   "name": "Middle of three references",
+   "change": "Loudness and peak ratio of three masters on one chart, yours brought to the middle of both. If you reach their loudness only with less peak than they have, the mix is behind and not the limiter. Wins for club music."
+  },
+  {
+   "name": "Two versions",
+   "change": "A club file in the upper half and a streaming file 2 to 4 LU lower with more peak. Wins when both places matter and time allows a second round of checks."
+  },
+  {
+   "name": "As loud as it stays unchanged",
+   "change": "Forget the table. Raise until something is heard at equal loudness, step back 1 dB, done. Wins for classical, jazz, ambient, and for everyone without references."
+  }
+ ],
+ "notes": [
+  "Good people disagree by 5 dB and more. Charts sit near -8, one respected school stops at -10 for the loudest section, and club producers go to -7 and beyond. Our zones follow what is released, at its calmer end, since the last 2 LU cost the most and win the least.",
+  "What they cost: in our song test the first 4 dB of drive gave 3.4 LU, the last 4 gave 0.6. For the full table see limiter.",
+  "Low end decides how far you get. Our dance mix with 15 dB of peak ratio took over 14 dB of limiting to reach -8.5 LUFS and should have stopped near -11. With the drums tamed in their groups the limiter had 3 dB less to do. See low-end.",
+  "A master at -8 LUFS loses 6 dB on a service that plays at -14. The loudness gain is gone there, the change in the sound isn't.",
+  "On a big system a crushed master runs into the limiter of the installation a second time. One with 2 to 3 dB more peak, brought to the same average level, hits harder. That works in your own set and with the engineer informed, not for files others play.",
+  "Trance, downtempo, ambient and dubstep have no firm published value that we could find, so those rows are our judgement."
+ ],
+ "sources": [
+  {
+   "name": "Sage Audio: mastering dynamic classical music",
+   "url": "https://sageaudio.com/articles/how-to-master-dynamic-classical-music",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sage Audio: mastering dance music",
+   "url": "https://sageaudio.com/articles/mastering-for-dance-music",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Ian Stewart (2024): loudness of the global top ten",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (2023): Ian Shepherd on loudness and dynamics",
+   "url": "https://www.soundonsound.com/techniques/ian-shepherd-loudness-dynamics",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Nail The Mix (2025): questions on mastering metal",
+   "url": "https://www.nailthemix.com/mastering-faqs",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Native Instruments: Nihil Young on mastering",
+   "url": "https://blog.native-instruments.com/mastering-with-nihil-young/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "loud-and-clean",
+  "clip-then-limit",
+  "peak-to-loudness",
+  "streaming",
+  "club-and-dj-files",
+  "tame-the-mix-first",
+  "album-loudness",
+  "reference-tracks"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/levels-and-loudness",
+   "title": "Levels and loudness"
+  }
+ ],
+ "terms": [
+  "LUFS",
+  "target",
+  "loudness target",
+  "loudness by genre",
+  "-14 LUFS",
+  "-8 LUFS",
+  "loudness war",
+  "how many LUFS",
+  "competitive level"
+ ]
+}

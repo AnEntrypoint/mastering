@@ -1,0 +1,286 @@
+{
+ "slug": "one-hour-master",
+ "title": "A master in one hour",
+ "section": "basics",
+ "summary": "A complete master of one finished stereo mix in sixty minutes, with a time, a value and a stop rule for every step. Made for a first master, and for anyone who wants a sound result without wandering.",
+ "choose": "Take it for a single song with a mix you believe in. If the first ten minutes show a fault that belongs to one sound, stop the clock and mend the mix, see back-to-the-mix. For an album do the loudest song this way and set the others against it, see album-loudness. For club music that has to be very loud plan the hour for the mix first, see tame-the-mix-first, and take the chain from your style, for example psytrance-master.",
+ "why": "The ears are worth most in the first minutes. After an hour they have taken the present sound for normal, and each further move answers the one before it. A fixed plan puts the important choices early: level, then the one big tonal fault, then loudness. It also leaves time for the two steps that get skipped, the break and the check of the file. The defaults below are safe because they are small: if one of them is wrong for your song, it is wrong by a few tenths.",
+ "chains": [
+  {
+   "name": "A song for streaming, measured stage by stage",
+   "basis": "measured",
+   "start": {
+    "lufs": -19.7,
+    "tp": -5.8
+   },
+   "text": "Our own test song: 96 beats a minute, kick, snare, bass, keys and a voice-like lead. The bar runs from loudness (LUFS) to true peak (dBTP). It ends at -11.0 LUFS with 10 dB between peak and loudness. Nobody has judged it by ear: read it as the levels to expect.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds to about -18 LUFS",
+     "does": "starting point",
+     "change": "+1.1 dB",
+     "lufs": -18.6,
+     "tp": -4.7
+    },
+    {
+     "name": "Broad equaliser",
+     "set": "-1 dB at 220 Hz, +0.7 dB at 3 kHz, +1.5 dB shelf from 10 kHz",
+     "does": "less mud, a little presence and air",
+     "change": "up to 1.5 dB",
+     "lufs": -18.6,
+     "tp": -4.4
+    },
+    {
+     "name": "Bus compressor",
+     "set": "2:1, 30 ms, 200 ms, detector cut below 100 Hz",
+     "does": "binds the loud part",
+     "change": "1.5 dB at most",
+     "lufs": -19.6,
+     "tp": -5.0
+    },
+    {
+     "name": "Clipper",
+     "set": "gain up into it, 3 dB knee",
+     "does": "takes the short tips so that the limiter can rest",
+     "change": "2 dB off the tips",
+     "lufs": -12.9,
+     "tp": 0.3
+    },
+    {
+     "name": "Limiter",
+     "set": "ceiling -1 dBTP, release 120 ms",
+     "does": "final loudness",
+     "change": "4.4 dB at most, 0.8 dB on average",
+     "lufs": -11.0,
+     "tp": -1.1
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "0 to 5 min, file and session. Open the mix at its own sample rate, 24 bit or float, with 32 bit float processing. Check that both ends are complete and the peak is under 0 dBFS. If it carries a loudness limiter, ask for a version without. Nothing on the output but your chain and a meter. See file-for-mastering and session-setup.",
+  "5 to 10 min, first pass. Play the song from start to end, hands off. Write down at most five faults with times. If two or more belong to single sounds, stop here and go back to the mix.",
+  "10 to 15 min, level and references. Find the loudest 20 to 30 seconds and set gain so that the highest 3 second loudness reads -18 LUFS. Put three finished songs of the style beside it, turned down to the same loudness, within 0.5 dB.",
+  "15 to 27 min, tone. Switch between song and references every 5 to 10 seconds and name the largest difference in words: dull, muddy, thin, hard. Answer with one wide move of 0.5 to 1 dB, Q 0.5 to 1, then the next, four at most. Starting places: mud -1 dB at 200 to 300 Hz, dull +1 dB shelf from 10 kHz, distant +0.7 dB at 3 kHz, hard -0.7 dB at 3 to 5 kHz.",
+  "27 to 34 min, binding. Bus compressor at 2:1, attack 30 ms, release 200 ms (150 above 120 beats a minute), detector cut below 100 Hz. Lower the threshold until the loudest hits show 1 to 1.5 dB. Give back the lost level and bypass: if you can't tell what it brings, leave it out.",
+  "34 to 44 min, loudness. Clipper with 8 times oversampling: gain up until 1 to 2 dB of the tips go. Then the limiter at -1 dBTP, release automatic or 60 to 150 ms, drive until the loudest hits show 1 to 3 dB. Read the integrated loudness (whole song). Stop at the value for your style in how-loud, or at 4 dB of reduction, whichever comes first.",
+  "44 to 50 min, break. Leave the room, no music.",
+  "50 to 56 min, verdict. Compare mix and master at equal loudness, within 0.2 dB, on speakers and on headphones, then once 15 to 20 dB quieter, then in mono. Change at most two things, each by half of what you first want.",
+  "56 to 60 min, file. Render 24 bit at the original rate. Measure the file: true peak at or under -1.0 dBTP with 0.1 dB of tolerance, integrated loudness, silence and tails at both ends. Play the first and last 20 seconds and the loudest part, then note all settings beside the file.",
+  "Next day, play the whole file once on a different system before it goes out. If one thing disturbs, open the session and change that one."
+ ],
+ "settings": [
+  {
+   "name": "Time in all",
+   "sweet": "60 minutes with a break",
+   "range": "40 to 90 minutes",
+   "below": "no full pass at the end",
+   "above": "ears adapt, moves grow",
+   "moves": "a second song of the same record takes 25 to 40",
+   "basis": "estimate"
+  },
+  {
+   "name": "Working level",
+   "sweet": "loudest 3 seconds at -18 LUFS",
+   "range": "-20 to -16 LUFS",
+   "below": "processors that imitate equipment stay idle",
+   "above": "they colour early",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Equaliser moves",
+   "sweet": "1 to 4 of 0.5 to 1 dB",
+   "range": "0 to 6, up to 2 dB",
+   "below": "fine when the mix already matches the references",
+   "above": "past 3 dB the mix is the place",
+   "moves": "the top shelf takes 1.5 dB more readily than the middle",
+   "basis": "published"
+  },
+  {
+   "name": "Compression at the loudest hits",
+   "sweet": "1 to 1.5 dB",
+   "range": "0 to 3 dB",
+   "below": "no harm",
+   "above": "sections get equally loud",
+   "moves": "leave out for mixes with compressed groups",
+   "basis": "published"
+  },
+  {
+   "name": "Clipper",
+   "sweet": "1 to 2 dB off the tips",
+   "range": "0 to 3 dB",
+   "below": "the limiter does it alone",
+   "above": "crackle on voice and bass",
+   "moves": "0 for acoustic music",
+   "basis": "published"
+  },
+  {
+   "name": "Limiter at the loudest hits",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 4 dB",
+   "below": "quieter than need be",
+   "above": "the front of the kick goes",
+   "moves": "average over the loud part under 1 dB",
+   "basis": "several"
+  },
+  {
+   "name": "Ceiling",
+   "sweet": "-1 dBTP",
+   "range": "-2 to -0.3 dBTP",
+   "below": "level given away",
+   "above": "coding to small files clips",
+   "moves": "-2 dBTP if a loud master is only for streaming, see ceiling",
+   "basis": "published"
+  },
+  {
+   "name": "Loudness, if you know nothing else",
+   "sweet": "-11 to -9 LUFS integrated",
+   "range": "-16 to -7 LUFS",
+   "below": "quiet beside other releases where nothing evens out the level",
+   "above": "turned down by services, with the punch gone for good",
+   "moves": "by style, see how-loud",
+   "basis": "estimate"
+  },
+  {
+   "name": "Break",
+   "sweet": "5 to 10 minutes after about 45",
+   "range": "5 minutes at the least",
+   "below": "you confirm what you did",
+   "above": "no harm",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Listening level",
+   "sweet": "76 to 80 dB SPL, C weighted, in a normal room",
+   "range": "70 to 83 dB",
+   "below": "bass and top get overdone",
+   "above": "all seems fine, ears tire",
+   "moves": "74 dB in a small room, see listening-level",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "At equal loudness you choose the master over the mix, and can say why in one sentence.",
+  "The chain has at most five stages, none of them past its range.",
+  "Beside the references the song is neither duller nor brighter at first contact, and the voice or lead sits as far forward.",
+  "The limiter returns to 0 between the hits.",
+  "The numbers of the file are written down: loudness, true peak, rate, bits, length."
+ ],
+ "faults": [
+  {
+   "hear": "After 30 minutes nothing seems better",
+   "cause": "no clear fault was named",
+   "fix": "go back to the list from the first pass. If it is empty, use level and limiter only and finish"
+  },
+  {
+   "hear": "The limiter shows 5 dB and it is still too quiet",
+   "cause": "a few high peaks or too much low end in the mix",
+   "fix": "find the trigger with push-test, mend the mix, then start again at step 6"
+  },
+  {
+   "hear": "It seemed great, next morning it is sharp",
+   "cause": "tone was set late, tired or quiet",
+   "fix": "halve the top lift, check at the normal level. See dull-or-sharp"
+  },
+  {
+   "hear": "The kick is gone",
+   "cause": "limiter or clipper too deep, or a release that is too slow",
+   "fix": "2 dB less drive. See lost-kick"
+  },
+  {
+   "hear": "The loud part sinks where the drums enter",
+   "cause": "the compressor reacts to the kick",
+   "fix": "detector cut up to 120 Hz or 1 dB less reduction. See pumping"
+  },
+  {
+   "hear": "The master is louder and seems smaller than the references",
+   "cause": "they carry less low end or fewer peaks, not more limiting",
+   "fix": "compare the lows at equal loudness, then see loud-and-clean"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Ten minutes",
+   "change": "Level, one equaliser move at the most, limiter at -1 dBTP with 1 to 2 dB. For demos and to test a mix. Compare it with the full hour later: the gap is often small."
+  },
+  {
+   "name": "Hour for an open song",
+   "change": "Leave out the clipper, compressor at 1.5:1 with 40 ms and 250 ms, limiter 0 to 2 dB, end near -14 to -12 LUFS."
+  },
+  {
+   "name": "Hour for a dance mix",
+   "change": "Groups controlled beforehand, detector cut at 100 Hz, clipper 1 to 2 dB, limiter release 30 to 60 ms, ceiling -0.3 dBTP for a lossless club file and a second file at -1 dBTP."
+  },
+  {
+   "name": "By a coding agent",
+   "change": "Same order with numbers: gain from the highest short-term loudness; third-octave spectrum of the loudest 30 seconds against the mean of three references, both level matched; correct only differences over 2 dB that are wider than an octave, by half and by 1 dB at most; compressor threshold by search for 1.5 dB at the 99th percentile; limiter drive by search for the loudness of the style, with 4 dB of reduction as the hard stop. Report every value and leave the verdict to a listener."
+  }
+ ],
+ "notes": [
+  "The limiter in the measured chain took 4.4 dB at one point and 0.8 dB on average. The deepest value came from a few hits. It is the upper end of what we would accept without a second look.",
+  "The compressor cost 1 dB of loudness and gained almost no peak room. It is there to bind, not to make loud.",
+  "If you must drop a step, drop the compressor, not the break.",
+  "Save the session under a new name before the verdict. The version from minute 44 is sometimes the better one.",
+  "The hour doesn't contain the metadata, other versions and the codec check. Plan 15 minutes for them, see tags-and-codes and lossy-coding."
+ ],
+ "sources": [
+  {
+   "name": "Waves: ten tips for equalising in mastering (2017)",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Waves: eight tips for compression in mastering (2017)",
+   "url": "https://waves.com/8-tips-for-compression-in-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Newfangled Audio: when to clip, when to limit, and why the order matters (2026)",
+   "url": "https://www.newfangledaudio.com/post/when-to-clip-vs-when-to-limit-and-why-order-matters",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Spotify for Artists: loudness normalisation",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope: how to master an album (2024)",
+   "url": "https://www.izotope.com/en/learn/how-to-master-an-album",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound: reference monitoring levels for project studios (2014)",
+   "url": "https://www.soundonsound.com/techniques/establishing-project-studio-reference-monitoring-levels?page=3",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "order-of-the-chain",
+  "file-for-mastering",
+  "first-listen",
+  "how-loud",
+  "equal-loudness",
+  "broad-eq",
+  "limiter",
+  "quality-control"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "work/listening-pass",
+   "title": "The listening pass"
+  }
+ ],
+ "terms": [
+  "quick master",
+  "first master",
+  "recipe",
+  "starting values",
+  "workflow",
+  "checklist"
+ ]
+}

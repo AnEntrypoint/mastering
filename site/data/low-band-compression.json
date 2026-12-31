@@ -1,0 +1,257 @@
+{
+ "slug": "low-band-compression",
+ "title": "Compressing only the lows",
+ "section": "dynamics",
+ "summary": "A compressor that works on the range below about 120 Hz and leaves everything above alone. It brings kick and bass, or loud and soft bass notes, nearer to each other, so the bottom stays steady.",
+ "choose": "Take it when the low end jumps: some bass notes boom, the kick stands 3 dB or more over the bass, or a sub part comes and goes. If the lows are simply too loud or too weak all the time, use level: see low-end. If one single note booms, a dynamic equaliser on that note is gentler, see dynamic-eq. If you have access to the mix, set the notes there. Leave it out if the lows are steady: the band split alone raises peaks.",
+ "why": "The ear forgives moving highs more than a bottom that comes and goes, and a limiter answers to each strong low note with a dip in everything. If only the lows are compressed, the correction doesn't reach voice and hats. The price is the split. Two filters that add up to a flat level turn the phase around the crossing (the timing of low against high parts of a wave), so the wave gets another shape and mostly a slightly higher peak before anything is compressed.",
+ "steps": [
+  "Measure first. Filter the mix below 120 Hz, take its level in windows of 50 ms and note the distance between loud and quiet moments (for example the 95th against the 20th percentile). Over about 8 dB in dance music, or if single notes stand 3 dB over the others, there is a job.",
+  "Split at 120 Hz with 24 dB per octave. If kick and bass have important sound just there, move to 90 or 150 Hz.",
+  "Solo the low band. Set 2:1, attack 30 ms, release 200 ms, peak detector.",
+  "Lower the threshold until it lies between the height of the bass and the height of the kick. The kick then goes over it and is pulled a little toward the bass.",
+  "Aim for 1 to 2 dB at the strongest hits. The gain has to be back at 0 before the next kick or at least by half.",
+  "Bring the band back to its old level: same average below 120 Hz over the loud part, within 0.2 dB. In that way tails and soft notes come up a little.",
+  "Turn the solo off. Move the level of the band by -1 to +1 dB to seat the bottom: this gain now works like a low shelf.",
+  "Compare with the stage off at equal loudness. Look at the true peak too: 0.3 to 0.5 dB more is normal.",
+  "If you miss nothing when it is off, take it out."
+ ],
+ "settings": [
+  {
+   "name": "Crossing",
+   "sweet": "120 Hz",
+   "range": "80 to 200 Hz",
+   "below": "only sub is touched, the kick stays outside",
+   "above": "the body of bass and low voices moves with every kick",
+   "moves": "between the fundamentals and their overtones",
+   "basis": "several"
+  },
+  {
+   "name": "Reduction at the loudest hits",
+   "sweet": "1 to 2 dB",
+   "range": "0.5 to 4 dB",
+   "below": "not worth the split",
+   "above": "the kick turns into a hum with the bass",
+   "moves": "3 dB for a wild bass guitar",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "2:1",
+   "range": "1.3:1 to 4:1",
+   "below": "needs a deep threshold",
+   "above": "a flat rumble",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Threshold",
+   "sweet": "between the level of the bass and that of the kick",
+   "range": "from the kick down to 3 dB under the bass",
+   "below": "all is pressed, the band just gets quieter",
+   "above": "only the kick's tip",
+   "moves": "where both are equally loud, 2 dB under both",
+   "basis": "once"
+  },
+  {
+   "name": "Attack",
+   "sweet": "20 to 40 ms",
+   "range": "5 to 80 ms",
+   "below": "the kick loses its push",
+   "above": "only tails are held",
+   "moves": "70 ms and up if punch is all that counts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release",
+   "sweet": "150 to 350 ms",
+   "range": "75 to 600 ms",
+   "below": "the wave of the bass gets bent",
+   "above": "the band never comes back",
+   "moves": "in fast music near the lower end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release for long 808 notes",
+   "sweet": "250 ms or a quarter note",
+   "range": "150 to 900 ms",
+   "below": "buzz on the note",
+   "above": "the next note starts too low",
+   "moves": "857 ms at 70 beats a minute, halve until it moves right",
+   "basis": "published"
+  },
+  {
+   "name": "Slope of the split",
+   "sweet": "24 dB per octave",
+   "range": "12 to 48 dB per octave",
+   "below": "bass overtones are pulled along",
+   "above": "more phase turn, a longer ring at the crossing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the band afterwards",
+   "sweet": "as before",
+   "range": "-1.5 to +1.5 dB",
+   "below": "thin",
+   "above": "the limiter has to pay for it",
+   "moves": "one dB more lows costs more in the limiter than it gives in loudness",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance between loud and quiet lows, after",
+   "sweet": "0.5 to 1 dB less than before",
+   "range": "0.3 to 2 dB less",
+   "below": "no effect",
+   "above": "lifeless",
+   "moves": "30 ms of attack gives less evening than 5 ms, but keeps the kick",
+   "basis": "measured"
+  }
+ ],
+ "tests": [
+  {
+   "title": "How much a low band compressor evens the bottom",
+   "text": "Our dance test mix, 142 beats a minute, below 120 Hz only, 2:1, release 200 ms, level of the band given back. The distance between loud and quiet moments of the lows was 9.4 dB before. The whole mix peaked 0.35 to 0.5 dB higher at equal loudness in these runs, most of it from the split itself.",
+   "head": [
+    "Reduction in the band",
+    "Distance with 5 ms attack",
+    "Distance with 30 ms attack"
+   ],
+   "rows": [
+    [
+     "0 dB",
+     "9.4 dB",
+     "9.4 dB"
+    ],
+    [
+     "1.5 dB",
+     "8.7 dB",
+     "8.9 dB"
+    ],
+    [
+     "3 dB",
+     "8.3 dB",
+     "8.7 dB"
+    ],
+    [
+     "6 dB",
+     "7.8 dB",
+     "8.6 dB"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "Every bass note is there on small speakers and none jumps out in the car.",
+  "The kick still leads the bass by a little.",
+  "Voice, hats and pads are identical with the stage on and off.",
+  "The loudness of the whole changed by less than 0.3 LU."
+ ],
+ "faults": [
+  {
+   "hear": "Kick has lost its push",
+   "cause": "attack too short or too much reduction",
+   "fix": "40 ms, 1 dB less"
+  },
+  {
+   "hear": "Bass buzzes",
+   "cause": "release shorter than two or three waves",
+   "fix": "200 ms or longer"
+  },
+  {
+   "hear": "One dull rumble",
+   "cause": "kick and bass were made equal",
+   "fix": "raise the threshold until the kick stands 1 to 2 dB over the bass again. See punch"
+  },
+  {
+   "hear": "Hollow or weak around 100 to 200 Hz",
+   "cause": "the crossing sits in the body of the bass, or dry signal was mixed in beside the split",
+   "fix": "move the crossing by a third of an octave, run both bands fully wet"
+  },
+  {
+   "hear": "The limiter works harder than before",
+   "cause": "the split and longer tails raise peaks and energy",
+   "fix": "band 0.5 dB down, or a dynamic equaliser instead"
+  },
+  {
+   "hear": "Low mids seem louder although only the lows were touched",
+   "cause": "the filter slope reaches over 200 Hz, and firmer lows support the overtones",
+   "fix": "wait before you correct, then 0.5 dB at 200 to 300 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Upward: raise the quiet part",
+   "change": "Threshold just over the bass notes, 1 dB off the kick, then the whole band 1 dB up. Same setting, thought of as filling the space between kicks. Wins on thin, short bass. Release over 50 ms in tools that lift directly."
+  },
+  {
+   "name": "Dynamic low shelf",
+   "change": "A shelf at 100 Hz that goes down by up to 2 dB when the lows get too strong. No band split at rest, so less phase change. Wins when the fault is rare."
+  },
+  {
+   "name": "Linear phase split",
+   "change": "Keeps the wave shape. It puts a faint ramp before each kick and costs delay. Try it if the normal split raises the peak by more than 1 dB. See filter-phase."
+  },
+  {
+   "name": "Middle only",
+   "change": "Run it on the middle after the sides were cut below 100 Hz. The same result for clean mixes, safer for wide ones."
+  },
+  {
+   "name": "Bus compressor with the lows as leader",
+   "change": "No split at all: the detector hears only the lows. Everything dips by 0.5 dB under strong low notes. See detector-filter."
+  }
+ ],
+ "notes": [
+  "In our dance test, 3 dB of reduction with a 30 ms attack brought loud and quiet lows 0.7 dB nearer and raised the peak of the whole by up to 0.5 dB at equal loudness. It evens the bottom, it wins no level.",
+  "For a single bass there is advice against any crossing below 400 to 500 Hz, since the turn of phase changes its wave even with nothing done. On a mix there is no way round it if only the lows should move. Weigh the fault against the cost, and take the shelf when in doubt.",
+  "Do this before the bus compressor. Steadier lows then steer it less.",
+  "Published advice names 70 to 100 ms of attack where the bass drives a compressor for the upper band, with the lows left alone. That is another job, see multiband-compression."
+ ],
+ "sources": [
+  {
+   "name": "Sound On Sound: multi-band compression tips (2002)",
+   "url": "https://www.soundonsound.com/techniques/multi-band-compression-tips",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Adam Kagan, Sonarworks: Pro mastering tips, multiband compression (2020)",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-compression-pt-ii-multiband-compression",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sage Audio: low level and upward compression on a master",
+   "url": "https://sageaudio.com/articles/how-to-low-level-upward-compress-your-master",
+   "read": "2026-12-31"
+  }
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/bass-processing",
+   "title": "Bass processing"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/band-splits-and-phase",
+   "title": "Band splits and phase"
+  }
+ ],
+ "related": [
+  "low-end",
+  "multiband-compression",
+  "dynamic-eq",
+  "detector-filter",
+  "filter-phase",
+  "compressor-timing",
+  "bus-compression",
+  "boomy-or-thin"
+ ],
+ "terms": [
+  "low band",
+  "crossover",
+  "sub",
+  "split-band",
+  "808",
+  "upward compression"
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "slug": "compressor-timing",
+ "title": "Attack and release",
+ "section": "dynamics",
+ "summary": "Attack is the time a compressor takes to turn the sound down once it is over the threshold, release the time it takes to come back. On a master they decide whether 2 dB of reduction gives grip, a dull kick or a pump.",
+ "choose": "Come here when threshold and ratio are set and the movement feels wrong. Under 1 dB of reduction leave the times at 30 ms and 150 ms, they hardly matter then. If no release removes the pump, the wrong sound steers the compressor: see detector-filter. A limiter needs other times, see limiter-timing. For lows alone see low-band-compression.",
+ "why": "One wave of a 50 Hz bass lasts 20 ms, the click of a kick 2 to 10 ms, its body 50 to 200 ms, a beat at 142 a minute 423 ms. An attack longer than the click leaves the click and lowers the body. A release shorter than two or three bass waves lets the gain ride on the wave itself, and that bends it. A release as long as the beat never gets back to zero: the mix sinks and hangs. Everything useful lies between these borders, so they can be worked out from tempo and bass note.",
+ "steps": [
+  "Work out three numbers: beat = 60000 divided by the tempo, in ms; shortest release = 3 waves of the lowest note, 3000 divided by its frequency (60 ms at 50 Hz); longest = the beat.",
+  "Start at attack 30 ms and release a third of the beat, not under 100 ms. At 142 beats a minute that is 140 ms, at 96 it is 210 ms.",
+  "Exaggerate for the search: ratio 4:1, threshold down until the meter shows 5 to 6 dB.",
+  "Attack first. Turn it down from 60 ms. At some point the front of the kick gets soft or dull: go back to twice that value.",
+  "Now the release. Turn it down from the full beat until the mix is back up in time for the next strong hit and moves with the groove. Under that point the bass gets rough.",
+  "Read the reduction over time: full depth 20 to 60 ms after the hit, back under 0.3 dB before the next kick, or at least before every second one.",
+  "Return to the working ratio and 1 to 2 dB. A lower depth hides timing faults, so go over the pass once more in the loudest section.",
+  "Test three places: the first hit after a break, a long bass note, the last chord as it fades. The chord must not swell.",
+  "Note the times together with the tempo. For the next song scale the release with the beat, leave the attack."
+ ],
+ "settings": [
+  {
+   "name": "Attack for glue",
+   "sweet": "30 ms, 20 to 40 fits most",
+   "range": "10 to 100 ms",
+   "below": "the front of the drums is pressed",
+   "above": "short hits pass untouched",
+   "moves": "near 30 ms for drums that push",
+   "basis": "published"
+  },
+  {
+   "name": "Attack for open or acoustic music",
+   "sweet": "80 to 150 ms",
+   "range": "50 to 200 ms",
+   "below": "plucks and piano lose their edge",
+   "above": "only long swells are held",
+   "moves": "with 1.2:1 to 1.5:1",
+   "basis": "published"
+  },
+  {
+   "name": "Attack for tight electronic drums",
+   "sweet": "15 to 20 ms",
+   "range": "5 to 30 ms",
+   "below": "kick loses its knock",
+   "above": "no grip",
+   "moves": "one published recipe goes down to 5 to 15 ms. We stop at 10 unless the kick is too sharp",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release, fast music over 120 beats a minute",
+   "sweet": "100 to 200 ms",
+   "range": "50 to 300 ms",
+   "below": "bass roughens",
+   "above": "the next kick finds the gain down",
+   "moves": "a third to a half of the beat",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release, slow music",
+   "sweet": "200 to 400 ms",
+   "range": "100 to 800 ms",
+   "below": "voice and bass flutter",
+   "above": "a quiet word after a loud hit is too low",
+   "moves": "a little over one beat if you want level control and no movement",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shortest safe release",
+   "sweet": "3 waves of the lowest note",
+   "range": "2 to 5 waves",
+   "below": "distortion of the bass",
+   "above": "no harm",
+   "moves": "60 ms at 50 Hz, 100 ms at 30 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Way back before the next strong hit",
+   "sweet": "under 0.3 dB left",
+   "range": "0 to 1 dB left",
+   "below": "movement is complete, may be heard as pump",
+   "above": "the mix hangs low",
+   "moves": "on every second beat is enough",
+   "basis": "estimate"
+  },
+  {
+   "name": "Automatic release",
+   "sweet": "on, for songs with many tempos and densities",
+   "range": "on or off",
+   "below": "off: you set it by tempo",
+   "above": "on: less groove, seldom a fault",
+   "moves": "fast for tips, slow for long loud parts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Swing of the rest of the mix at 2 dB",
+   "sweet": "1.2 to 1.5 dB",
+   "range": "0.8 to 1.6 dB",
+   "below": "long release, steadier but quieter",
+   "above": "short release, more movement",
+   "moves": "measured with releases of 150 to 300 ms",
+   "basis": "measured"
+  }
+ ],
+ "tests": [
+  {
+   "title": "What the release does to everything but the kick",
+   "text": "Our dance test mix, 142 beats a minute. 2:1, attack 10 ms, detector cut below 100 Hz, threshold set each time for 2 dB at the deepest. Swing is the level difference of the other sounds between lightly and strongly reduced moments: more swing is more movement. Longer release: steadier, but the mix is held down for longer.",
+   "head": [
+    "Release",
+    "Swing of the rest",
+    "Average reduction"
+   ],
+   "rows": [
+    [
+     "30 ms",
+     "1.6 dB",
+     "0.4 dB"
+    ],
+    [
+     "80 ms",
+     "1.6 dB",
+     "0.65 dB"
+    ],
+    [
+     "150 ms",
+     "1.5 dB",
+     "0.9 dB"
+    ],
+    [
+     "300 ms",
+     "1.2 dB",
+     "1.2 dB"
+    ],
+    [
+     "800 ms",
+     "0.8 dB",
+     "1.5 dB"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "The meter moves in time and you could tap to it.",
+  "Kick and snare have the same knock with the compressor on and off at equal loudness.",
+  "Long notes stay even and don't tremble.",
+  "The end of the piece fades as smoothly as in the mix."
+ ],
+ "faults": [
+  {
+   "hear": "Everything sinks after the kick and swells before the next",
+   "cause": "release near the length of the beat",
+   "fix": "30 to 50 % shorter, or a filter in the detector. See pumping"
+  },
+  {
+   "hear": "Bass growls",
+   "cause": "release shorter than three waves",
+   "fix": "100 ms or more, or automatic"
+  },
+  {
+   "hear": "Drums feel soft and far away",
+   "cause": "attack too short",
+   "fix": "30 to 40 ms, see punch"
+  },
+  {
+   "hear": "A click at the start of loud notes",
+   "cause": "very long attack: the front stands out, the body is pressed",
+   "fix": "20 to 30 ms, less ratio"
+  },
+  {
+   "hear": "Voice wobbles on held words",
+   "cause": "the kick steers and the release is fast",
+   "fix": "detector filter, 200 ms"
+  },
+  {
+   "hear": "Room or noise comes up in gaps",
+   "cause": "short release with a lot of make-up",
+   "fix": "longer release, less reduction"
+  },
+  {
+   "hear": "The same times feel different in another compressor",
+   "cause": "makers count the time in different ways, to two thirds of the way or to nine tenths",
+   "fix": "trust the movement of the meter and the wave, not the number on the knob"
+  }
+ ],
+ "variants": [
+  {
+   "name": "By the beat",
+   "change": "Release = beat divided by 2 or by 4, attack = beat divided by 16. At 142 beats a minute: 211 or 106 ms and 26 ms. At 120: 250 or 125 ms and 31 ms. A quick start that is seldom far off."
+  },
+  {
+   "name": "Two compressors with two speeds",
+   "change": "The slow one, 40 to 80 ms and 400 to 800 ms, holds the sections. The quick one, 20 ms and 100 to 150 ms, moves with the drums. 1 dB each. Wins when one release can't serve both."
+  },
+  {
+   "name": "Release by band",
+   "change": "Longer in the lows, about twice the middle, and about half of it in the highs. Low notes need time to become a tone, highs are over soon. See multiband-compression."
+  }
+ ],
+ "notes": [
+  "A longer release raises the average reduction at the same deepest value: from 0.4 dB at 30 ms to 1.5 dB at 800 ms in our test. So it costs loudness, which the gain behind it brings back.",
+  "Two published schools don't agree: 100 to 150 ms against a release a little longer than the beat, 300 to 800 ms. The first moves with the drums, the second evens out sections. Decide which of the two you want before you turn the knob.",
+  "The attack counts the other way round from the attack of a synthesiser: longer means more hit, not less.",
+  "Attack past 30 ms gave no more front in our test. The table is in bus-compression.",
+  "Look-ahead (the compressor reads the sound a little early) isn't needed for glue. With it the attack catches the front after all.",
+  "Hold, where there is one, stays at 0 to 10 ms on a master. More delays the way back and reads like a longer release."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio: 8 tips for compression in mastering (2017)",
+   "url": "https://waves.com/8-tips-for-compression-in-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Adam Kagan, Sonarworks: Pro mastering tips, compression part 1 (2020)",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-compression-pt-i",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Marcus Lux: mastering compressor settings for electronic music (2025)",
+   "url": "https://mastrng.substack.com/p/mastering-compressor-setting",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound: multi-band compression tips (2002)",
+   "url": "https://www.soundonsound.com/techniques/multi-band-compression-tips",
+   "read": "2026-12-31"
+  }
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/compression-and-transients",
+   "title": "Compression and transients"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/sidechain-and-pumping",
+   "title": "Sidechain and pumping"
+  }
+ ],
+ "related": [
+  "bus-compression",
+  "detector-filter",
+  "low-band-compression",
+  "limiter-timing",
+  "pumping",
+  "punch",
+  "lost-kick",
+  "gain-reduction-meters"
+ ],
+ "terms": [
+  "attack",
+  "release",
+  "auto release",
+  "time constant",
+  "tempo",
+  "60000 divided by BPM",
+  "pumping"
+ ]
+}

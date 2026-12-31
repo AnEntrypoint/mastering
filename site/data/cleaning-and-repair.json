@@ -1,0 +1,241 @@
+{
+ "slug": "cleaning-and-repair",
+ "title": "Cleaning and repair",
+ "section": "prep",
+ "summary": "Taking out clicks, clipped tops, hum, hiss and dirty edges before anything else touches the file. Everything that follows would make them louder.",
+ "choose": "When the first listen or the numbers show damage that you can point to in time. First ask for a clean export: a new render of the mix is better than any repair. Leave alone what can not be heard at 10 dB above working level, and noise that belongs to the sound (tape, vinyl, a room). A hard top or a booming note is not damage, see presence-and-harshness and single-resonances.",
+ "why": "A master lifts quiet things. Ten dB of drive into a limiter raise hiss, hum and clicks by nearly 10 dB against the peaks, and a lift of the top raises them again. A click is also a peak, so it can trigger the limiter. Done first, a repair works on the plain wave and stays small. Done last, it has to work on something that has been bent already, and it moves the peak after the ceiling was set.",
+ "steps": [
+  "Keep the original untouched. Work on a 32 bit float copy at the same sample rate, so that rebuilt peaks above full scale survive.",
+  "Play the quiet parts and both ends on headphones, 10 dB louder than working level. Write the time of each click, hum, hiss, dropout and cut tail. A program looks for runs of 3 or more equal samples at the highest value, for jumps between samples far above the local mean, and for lines at 50 or 60 Hz in the quietest second.",
+  "Ask for a new export if the damage comes from the render: clipped sum, missing tail, clicks where the computer was too slow. Go on only if there is none.",
+  "Clipped tops first. Lower the file by 6 dB, set the threshold just under the level where the peaks are flat, rebuild, then check that healthy peaks were not redrawn.",
+  "Single clicks next: redraw each by hand over 0.1 to 5 ms. Use an automatic click remover only when there are dozens, and set it while hearing only what it takes away.",
+  "Hum: narrow cuts at 50 or 60 Hz and only at those multiples that stand out in the spectrum. Compare with the key before you cut.",
+  "Hiss last: take the noise print from a second with no music, take off 3 to 6 dB, not all of it. Hear the removed part alone. There must be no music in it.",
+  "Edges: cut to 200 to 500 ms before the first sound, fade in over 5 to 20 ms, let the tail run into silence and fade out the last bit of noise over 0.5 to 2 s.",
+  "Compare with the original at equal loudness, then go on to levels and tone. Name the file so that the repair can be found again, see archive-and-recall."
+ ],
+ "settings": [
+  {
+   "name": "Room made before rebuilding clipped tops",
+   "sweet": "6 dB",
+   "range": "3 to 12 dB",
+   "below": "the rebuilt peaks are cut again in a fixed-point file",
+   "above": "no harm in float",
+   "moves": "more when long stretches are flat",
+   "basis": "published"
+  },
+  {
+   "name": "Threshold of the de-clipper",
+   "sweet": "just under the level where the tops go flat",
+   "range": "up to 1 dB under it",
+   "below": "the flat part is not found",
+   "above": "healthy peaks are redrawn, drums change",
+   "moves": "each side on its own if only one is clipped",
+   "basis": "published"
+  },
+  {
+   "name": "Flat length that can be left",
+   "sweet": "under 1 ms, 48 samples at 48 kHz, if it is rare",
+   "range": "0.1 to 2 ms",
+   "below": "nothing to repair",
+   "above": "heard as crackle, sooner when several follow each other",
+   "moves": "less on voice, piano and held bass than on drums",
+   "basis": "published"
+  },
+  {
+   "name": "Length of a click drawn by hand",
+   "sweet": "0.1 to 5 ms",
+   "range": "up to 80 ms (about 4000 samples)",
+   "below": "the edge of the click stays",
+   "above": "a hole or a smear in held tones",
+   "moves": "longer works on noise, shorter on pure tones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Noise reduction in one pass",
+   "sweet": "3 to 6 dB",
+   "range": "0 to 12 dB",
+   "below": "not worth the risk",
+   "above": "watery tones, dull tails, reverb cut short",
+   "moves": "more in a solo recording that is bare anyway",
+   "basis": "estimate"
+  },
+  {
+   "name": "Window of the noise reducer",
+   "sweet": "4096 to 8192 points",
+   "range": "2048 to 16384",
+   "below": "a rough, fluttering rest",
+   "above": "smears attacks",
+   "moves": "longer for steady hum and hiss, shorter for drums",
+   "basis": "published"
+  },
+  {
+   "name": "Hum cuts",
+   "sweet": "2 to 4 narrow ones, Q 20 to 40, only as deep as needed",
+   "range": "1 to 8",
+   "below": "a buzz is left",
+   "above": "thin bass, ringing filters",
+   "moves": "50 Hz lies on a low G, 60 Hz close to a low B: compare with the key",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fade at a cut edge",
+   "sweet": "5 to 20 ms",
+   "range": "1 to 100 ms",
+   "below": "a click",
+   "above": "the first attack is blunted",
+   "moves": "start it before the first sound, not in it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Silence before the first sound",
+   "sweet": "200 to 500 ms",
+   "range": "50 ms to 2 s",
+   "below": "players that start late swallow the attack",
+   "above": "a gap that seems like a fault",
+   "moves": "0 where songs run on, see gaps-and-fades",
+   "basis": "published"
+  },
+  {
+   "name": "Plain background sent with the mix",
+   "sweet": "5 s",
+   "range": "1 to 10 s",
+   "below": "no clean noise print",
+   "above": "no harm",
+   "moves": "only if noise is to be removed",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "The removed part, heard alone, is noise and clicks and holds no beat and no note.",
+  "At equal loudness the repaired file differs from the original only at the places on your list.",
+  "In the finished master, 10 dB louder, the quiet parts still hold no new sound that wavers or bubbles.",
+  "No run of equal samples is left at the top of the rebuilt file, and it is stored in float."
+ ],
+ "faults": [
+  {
+   "hear": "Watery, bubbling background",
+   "cause": "too much noise reduction, or a print with music in it",
+   "fix": "halve the amount, new print, or leave the hiss"
+  },
+  {
+   "hear": "Drums lost their snap after the click remover",
+   "cause": "it took the attacks for clicks",
+   "fix": "lower the strength until the removed part holds clicks only, or treat the places by hand"
+  },
+  {
+   "hear": "The rebuilt loud part still sounds rough",
+   "cause": "it was limited or clipped and then turned down, or clipped on single tracks",
+   "fix": "ask for the mix without the processor on the sum. A de-clipper can not undo a clipped group"
+  },
+  {
+   "hear": "Tails end in a hole",
+   "cause": "noise removed down to nothing, music fades into black",
+   "fix": "leave some noise, or fade the noise together with the tail"
+  },
+  {
+   "hear": "The bass is thinner after the hum was cut",
+   "cause": "the cut sits on a note of the bass",
+   "fix": "make it narrower and shallower, or cut only in passages without bass"
+  },
+  {
+   "hear": "A click at the very start or end",
+   "cause": "file cut where the wave is not at zero",
+   "fix": "fade 5 ms in, 20 ms out. If it stays, look for an offset, see lopsided-waves"
+  },
+  {
+   "hear": "A click that is on the master and not in the mix",
+   "cause": "made in the session: an edit, a jump of automation, a plugin that starts late",
+   "fix": "render again, compare sample by sample with the mix. See crackle-and-distortion"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Only gate the ends",
+   "change": "Leave noise in the music and clean only the silence before and after it, by fades. Wins in dense music, where nobody hears hiss under the parts."
+  },
+  {
+   "name": "Repair in the stem",
+   "change": "If voice or guitar carries the noise, treat that stem and leave the rest whole. Wins whenever stems can be had, see stem-mastering."
+  },
+  {
+   "name": "Cover it",
+   "change": "A crackle under a loud snare or behind a crash needs no repair. Check it after limiting, since then it is louder."
+  },
+  {
+   "name": "Spectral redraw",
+   "change": "For a cough, a squeak or a bump: mark the spot in time and frequency and fill it from its surroundings, 50 to 500 ms long, at most a few bands. Wins where a cut would take the music along."
+  }
+ ],
+ "notes": [
+  "Order matters: clipped tops, clicks, hum, hiss, edges. A noise print taken before the clicks are gone contains them.",
+  "A little crackle left over disturbs less than an audible repair.",
+  "Quiet music needs it most. In ambient and classical work nothing covers a noise, so clean before the first gain.",
+  "Mains hum is 50 Hz in Europe and most of Asia and Africa, 60 Hz in North America. In one published example three cuts were enough: the ground tone, five times and seven times its frequency.",
+  "A buzz with dozens of lines above about 400 Hz is work for a noise reducer, not for a row of narrow cuts.",
+  "Breath, fingers and pedals are not faults. In doubt keep them and ask.",
+  "If a mix with a clipped sum can not be replaced, rebuild it by 1 to 3 dB and plan for less limiting afterwards. The rebuilt peaks give the limiter work again."
+ ],
+ "sources": [
+  {
+   "name": "iZotope RX 8 help: De-clip",
+   "url": "https://s3.amazonaws.com/izotopedownloads/docs/rx8/en/de-clip/index.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound, August 2013: better results from restoration tools",
+   "url": "https://www.soundonsound.com/techniques/getting-better-results-izotopes-rx2",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Adobe Audition help: noise reduction and restoration",
+   "url": "https://helpx.adobe.com/audition/using/noise-reduction-restoration-effects.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound, March 2012: loud mixes that sound great, with the figure for short clips",
+   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "DJ Mag, July 2021: preparing for mastering, with mastering engineers",
+   "url": "https://djmag.com/longreads/beginner-s-guide-preparing-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, March 2024: how to master an album",
+   "url": "https://www.izotope.com/en/learn/how-to-master-an-album",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "first-listen",
+  "lopsided-waves",
+  "file-for-mastering",
+  "order-of-the-chain",
+  "single-resonances",
+  "crackle-and-distortion",
+  "gaps-and-fades",
+  "quality-control"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/audio-editing",
+   "title": "Editing audio"
+  }
+ ],
+ "terms": [
+  "restoration",
+  "declick",
+  "declip",
+  "denoise",
+  "hum",
+  "hiss",
+  "clicks",
+  "noise print",
+  "crackle"
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "slug": "album-loudness",
+ "title": "Loudness across an album",
+ "section": "album",
+ "summary": "Setting the songs of an album or EP against each other so that nobody reaches for the volume knob. The loudest song sets the top, the voice or main part is the thread, and quiet songs stay quieter.",
+ "choose": "For every release that is meant to be heard in one go. For singles without a common home master each by its own style, see how-loud. If the songs differ in tone rather than in level, settle that first, since a brighter song also seems louder: see album-tone. For a DJ mix or a live set in one piece see continuous-mix.",
+ "why": "A meter measures energy, a listener follows a person or an instrument. A ballad with one voice and a guitar at the same LUFS as a full rock song has a voice that towers over the singer of the song before. When the voice stays equally loud from song to song, the arrangement around it may grow and shrink, and the numbers drift apart by several LU. That is right. Services know it: for an album played in order most of them move all songs by one gain, so your distances survive. In a mixed list each song is moved alone, and there the ballad comes up as far as its peaks allow.",
+ "chains": [
+  {
+   "name": "The loudest song, done first",
+   "basis": "estimate",
+   "start": {
+    "lufs": -19.5,
+    "tp": -5.5
+   },
+   "text": "A band song with a full last chorus. Its result is the ceiling for everything else on the album. The loudness is that of the whole song.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 s to -18 LUFS",
+     "does": "the same starting point for every song",
+     "change": "-0.5 dB",
+     "lufs": -20.0,
+     "tp": -6.0
+    },
+    {
+     "name": "Equaliser",
+     "set": "-0.5 dB at 250 Hz, +0.5 dB shelf from 10 kHz",
+     "does": "a little more air and room",
+     "change": "0.5 dB",
+     "lufs": -20.2,
+     "tp": -6.0
+    },
+    {
+     "name": "Compressor",
+     "set": "2:1, 30 ms, 200 ms, detector cut 100 Hz",
+     "does": "binds, 1.5 dB at the loudest",
+     "change": "1 to 1.5 dB",
+     "lufs": -20.9,
+     "tp": -6.4
+    },
+    {
+     "name": "Gain and clipper",
+     "set": "+9.5 dB, then 1.5 dB off the tips, 8 times oversampled",
+     "does": "brings the level, trims drum fronts",
+     "change": "1.5 dB",
+     "lufs": -11.5,
+     "tp": 1.9
+    },
+    {
+     "name": "Limiter",
+     "set": "ceiling -1 dBTP, release 120 ms",
+     "does": "catches the rest, 3 dB at most",
+     "change": "3 dB",
+     "lufs": -11.8,
+     "tp": -1.0
+    }
+   ]
+  },
+  {
+   "name": "The ballad beside it",
+   "basis": "estimate",
+   "start": {
+    "lufs": -22.0,
+    "tp": -8.0
+   },
+   "text": "Same chain with less gain. The voice is as loud as in the song above, the whole piece 3 LU softer. The limiter hardly touches it, and that is the point.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 s to -19 LUFS",
+     "does": "a little under the full song, so the compressor stays calm",
+     "change": "+1 dB",
+     "lufs": -21.0,
+     "tp": -7.0
+    },
+    {
+     "name": "Equaliser",
+     "set": "-0.5 dB at 250 Hz, +0.5 dB shelf from 10 kHz",
+     "does": "the tone of the album",
+     "change": "0.5 dB",
+     "lufs": -21.2,
+     "tp": -7.0
+    },
+    {
+     "name": "Compressor",
+     "set": "same values, same threshold",
+     "does": "hardly works",
+     "change": "0.5 dB",
+     "lufs": -21.4,
+     "tp": -7.2
+    },
+    {
+     "name": "Gain and limiter",
+     "set": "+6.6 dB, ceiling -1 dBTP",
+     "does": "sets the voice level with the song before",
+     "change": "0.4 dB",
+     "lufs": -14.8,
+     "tp": -1.0
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Put all mixes in one session in the order of the album. Bring the loudest 3 s of each to -18 LUFS. That is only the way in, so that thresholds mean the same for all songs.",
+  "Hear all once. Name the loudest and fullest song, and the one that stands for the sound of the album. They may be the same.",
+  "Master the loudest one completely, to the lower half of the zone of its style. Note loudness, true peak and deepest reduction.",
+  "Take the next song with the same chain and set only the gain between the stages. Compare the loudest parts of both, switching every 5 to 10 s, and match the voice or main part, not the whole.",
+  "A program without ears: take the 3 loudest passages of 10 s with voice in each song, filter from 300 Hz to 4 kHz, measure the loudness, bring these values within 1 LU of each other. Without voice use the lead or the snare.",
+  "Go on until all songs are placed. Then listen only to the joins: last 20 s of one, first 30 s of the next. Turn down a song that makes you jump, by 0.5 to 1 dB. Raise one that seems to come from next door.",
+  "List for each song: integrated loudness, loudest 3 s, true peak, deepest reduction. If a soft song needs more limiting than a loud one, it is too high.",
+  "Turn the whole album down until the loudest song plays at -14 LUFS, the way a service does with one gain. Listen again at low volume from start to end without touching the knob.",
+  "Change the level at the gain before the limiter, never after it. Going down, a plain gain at the end is fine as well."
+ ],
+ "settings": [
+  {
+   "name": "Order of work",
+   "sweet": "loudest and fullest song first",
+   "range": "or the best sounding one",
+   "below": "the top is found too late and all songs move again",
+   "above": "none",
+   "moves": "see the notes for the other school",
+   "basis": "published"
+  },
+  {
+   "name": "Distance between loudest and softest song",
+   "sweet": "2 to 6 LU",
+   "range": "0 to 10 LU",
+   "below": "ballads shout, the album tires",
+   "above": "soft songs sink in the car",
+   "moves": "dance albums 0 to 2, acoustic and mixed ones 4 to 8",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance of two neighbours with a full band",
+   "sweet": "up to 1 LU",
+   "range": "up to 2 LU",
+   "below": "no need for less",
+   "above": "one seems like another record",
+   "moves": "larger only where the music changes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voice from song to song",
+   "sweet": "within 1 dB",
+   "range": "within 2 dB",
+   "below": "fine",
+   "above": "the singer seems to come nearer and step back",
+   "moves": "whispered songs may lie 2 dB lower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudest section of the album",
+   "sweet": "-10 LUFS short-term",
+   "range": "-14 to -6 LUFS",
+   "below": "quiet beside others where nothing is evened",
+   "above": "limiter to be heard in every song",
+   "moves": "moderate school. Club albums go to the zone of the style",
+   "basis": "published"
+  },
+  {
+   "name": "Level on the way in",
+   "sweet": "-18 LUFS",
+   "range": "-20 to -16 LUFS",
+   "below": "thresholds are not reached",
+   "above": "every song presses the compressor",
+   "moves": "loudest 3 s, or whole song: keep to one way",
+   "basis": "published"
+  },
+  {
+   "name": "Smallest level step in a session",
+   "sweet": "0.5 dB, at the end 0.2",
+   "range": "0.1 to 1 dB",
+   "below": "nobody hears it",
+   "above": "past the target",
+   "moves": "differences of 0.5 dB show at joins",
+   "basis": "estimate"
+  },
+  {
+   "name": "True peak of soft songs",
+   "sweet": "as it falls, at most -1 dBTP",
+   "range": "-8 to -1 dBTP",
+   "below": "fine",
+   "above": "needless limiting",
+   "moves": "a lower peak lets some services raise the song in lists",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter in the softest song",
+   "sweet": "under 1 dB",
+   "range": "0 to 2 dB",
+   "below": "ideal",
+   "above": "it has been pressed up to a number",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness range within a mixed song",
+   "sweet": "6 LU or more",
+   "range": "3 to 15 LU",
+   "below": "verse and chorus alike",
+   "above": "verses lost in traffic",
+   "moves": "for folk and acoustic albums, dance lies lower",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "You hear the album through at one volume, at the desk and in the car, and never reach for the knob.",
+  "The singer or main part stands equally close in all songs.",
+  "The softest song shows the least limiting.",
+  "The songs with equal line-up lie within 1 LU, the others spread for a reason."
+ ],
+ "faults": [
+  {
+   "hear": "The ballad seems louder than the rock song",
+   "cause": "all songs were brought to one integrated value",
+   "fix": "lower it by 2 to 4 LU until the voices match"
+  },
+  {
+   "hear": "A song falls through although its number is right",
+   "cause": "dull, or its mids are empty",
+   "fix": "tone first, see album-tone"
+  },
+  {
+   "hear": "The first seconds of a song are a shock",
+   "cause": "it starts with its loudest part after a soft end",
+   "fix": "0.5 to 1 dB lower for the song, or a longer gap, see gaps-and-fades"
+  },
+  {
+   "hear": "An intro cannot be heard in the car",
+   "cause": "it lies 15 LU under the rest",
+   "fix": "ride it up by 1 to 3 dB, see level-rides"
+  },
+  {
+   "hear": "The late songs on the album are louder than the first",
+   "cause": "ears got tired, each one was set against the one before",
+   "fix": "always compare with the first finished song, break every 60 minutes"
+  },
+  {
+   "hear": "In a mixed list the soft song seems weak",
+   "cause": "its peak lies at -1 dBTP already, so the service cannot raise it",
+   "fix": "no more limiting. If it is the single, make a separate version"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Plan by the loudest section",
+   "change": "Set the loudest 3 s of the full songs to one value, for example -10 LUFS, and place all others under it by ear. Quick, and safe for albums that will mostly be streamed."
+  },
+  {
+   "name": "Best mix first",
+   "change": "Begin with the song that sounds best and stands for the whole, then the one with the least room for loudness. The weakest one then limits how loud the album gets. Wins when the mixes are of very different quality."
+  },
+  {
+   "name": "Club EP",
+   "change": "All tracks to within 1 LU of each other, since each is played alone between foreign records. The distances of an album do not matter here."
+  },
+  {
+   "name": "Compilation",
+   "change": "Finished masters of other people: only plain gain, downwards, until voices or kicks match. Usually 0 to 4 dB. No limiter, no tone."
+  }
+ ],
+ "notes": [
+  "Two schools on where to begin: loudest song first, or best mix first. We take the loudest for the level, because nothing may rise over it later, and the best for the tone.",
+  "In a listening test with 38 people 80 percent preferred an album moved as a whole to one with all songs at equal loudness. With the loudest song at -14 LUFS an average album then plays at about -16.",
+  "The audio society AES advises services to use one gain per album, set by its loudest song. One large service does so always, others only when an album is played in order. See service-numbers.",
+  "What a soft song gains in a mixed list: the smaller of (-14 minus its loudness) and (-1 minus its true peak), on services that raise at all. A song at -16 LUFS with peaks at -1 dBTP gains nothing, one with peaks at -3 gains 2 dB.",
+  "Loudness of the whole album in one number: measure the joined file. Silence between songs does not count, as the gate drops everything under -70 LUFS and all that lies 10 LU under the mean.",
+  "Single versions made earlier may be louder than the album wants. Use the mix again, or turn the single down. The recording code stays the same when only level and tone change.",
+  "A level step of 0.5 dB can be noticed at a direct switch, across a gap of 2 s hardly. So don't polish the last tenth, listen to the joins."
+ ],
+ "sources": [
+  {
+   "name": "iZotope, Ian Stewart (2024): how to master an album",
+   "url": "https://www.izotope.com/en/learn/how-to-master-an-album",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sage Audio (about 2020): mastering folk music",
+   "url": "https://sageaudio.com/articles/mastering-for-folk-music",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Grimm Audio: how streaming services should even out loudness",
+   "url": "https://www.grimmaudio.com/publications/recommendation-for-loudness-normalization-by-music-streaming-services/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "AES Loudness Project: loudness normalisation",
+   "url": "https://aes.org/resources/audio-topics/loudness-project/loudness-normalization/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound: Ian Shepherd on loudness and dynamics (2023)",
+   "url": "https://www.soundonsound.com/techniques/ian-shepherd-loudness-dynamics",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, December 2025: interview with mastering engineer Joe Caithness",
+   "url": "https://izotope.com/en/learn/joe-caithness",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "album-tone",
+  "how-loud",
+  "gaps-and-fades",
+  "track-order",
+  "integrated-and-short-term",
+  "service-numbers",
+  "equal-loudness",
+  "level-rides"
+ ],
+ "terms": [
+  "album",
+  "EP",
+  "song levels",
+  "album gain",
+  "consistency",
+  "ballad",
+  "anchor",
+  "relative loudness",
+  "compilation"
+ ]
+}

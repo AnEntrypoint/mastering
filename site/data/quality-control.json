@@ -1,0 +1,254 @@
+{
+ "slug": "quality-control",
+ "title": "Quality control",
+ "section": "delivery",
+ "summary": "The last look and listen before files leave: each file as it lies on the disk is measured, heard from start to end and compared with what was ordered. With commands for a program or a coding agent.",
+ "choose": "For every file you deliver, also for the third version of the same song and for files that someone else made from yours. Never skip it because the session was fine: the usual faults arise in the export. If the sound itself is in doubt, this is too late a place, see fault-finder.",
+ "why": "A session and a file are two things. Between them lie the export range, the switch for the room correction, the rate converter, the dither, the tags and a copy over the net. A machine finds wrong numbers in seconds and never tires. It doesn't hear a click in a quiet bar, a cut echo or the wrong version of the chorus. An ear does, but only if it hears the whole file, on a day when it isn't busy mixing. So both are needed: first the numbers, since a file that fails there needn't be heard, then one full listen.",
+ "steps": [
+  "Before the export switch off room and headphone correction, preview chains and any gain on the output. In one case such a tool had changed the level by 6.5 dB.",
+  "Check the meter: a 997 Hz tone with its peak at -20 dBFS in both channels must read -20.0 LUFS.",
+  "Read the format: ffprobe -v error -show_entries stream=codec_name,sample_rate,channels,bits_per_sample,bits_per_raw_sample,duration -of default=nw=1 file.wav. Compare with the order: rate, word length, two channels, length to the second.",
+  "Measure loudness and peak: ffmpeg -hide_banner -nostats -i file.wav -af ebur128=peak=true:framelog=quiet -f null - prints integrated loudness (I), loudness range (LRA) and true peak at the end. True peak at most 0.1 dB over the ceiling.",
+  "Look for damage: ffmpeg -hide_banner -nostats -i file.wav -af astats=measure_perchannel=none,silencedetect=n=-70dB:d=0.1 -f null - gives offset, peak, the bits in use, and every silence longer than 0.1 s with its time. Silence belongs at the ends only.",
+  "In your own code count runs of equal samples at the highest value (more than three in a row means a clip), jumps from one sample to the next over half of full scale in soft passages, and drops to exact zero.",
+  "Compare with the version before: line both up, turn to equal loudness, subtract. Only what was meant to change may be left.",
+  "Listen to the whole file on headphones, from the disk and not from the session, eyes off the screen. Note the time of each click, dropout, cut tail or odd pause. Then the first and last 20 s once more, 15 dB louder.",
+  "Do the same quickly with each other format, start, loudest part and end. Coded copies: see lossy-coding.",
+  "Copy the files to the hand-over folder, write a checksum list, load them up, load them down again, compare the checksums. Fill in the sheet: name, rate, bits, length, loudness, true peak, listener, date."
+ ],
+ "settings": [
+  {
+   "name": "True peak against the ceiling",
+   "sweet": "0 to 0.1 dB over",
+   "range": "up to 0.3 dB over",
+   "below": "fine",
+   "above": "a stage after the limiter, or a rate change",
+   "moves": "take the higher of two meters",
+   "basis": "published"
+  },
+  {
+   "name": "Integrated loudness against the plan",
+   "sweet": "within 0.2 LU",
+   "range": "within 0.5 LU",
+   "below": "wrong version or gain on the output",
+   "above": "the same",
+   "moves": "within 0.1 between two formats of one master",
+   "basis": "estimate"
+  },
+  {
+   "name": "Equal samples at the highest value",
+   "sweet": "none or up to 3 in a row",
+   "range": "up to 3",
+   "below": "fine",
+   "above": "a clip",
+   "moves": "clipped on purpose for sound: judge by ear, true peak still counts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Average offset from zero",
+   "sweet": "under 0.01 % of full scale",
+   "range": "up to 0.1 %",
+   "below": "fine",
+   "above": "clicks at start and end, uneven limiting",
+   "moves": "see lopsided-waves",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference left to right in loudness",
+   "sweet": "under 0.5 dB",
+   "range": "up to 1.5 dB",
+   "below": "fine",
+   "above": "one channel lost gain on the way",
+   "moves": "music panned on purpose, see left-right-balance",
+   "basis": "estimate"
+  },
+  {
+   "name": "Silence at the start",
+   "sweet": "0.1 to 0.5 s, 0 to 10 ms for DJ files",
+   "range": "0 to 2 s",
+   "below": "first hit is cut or clicks",
+   "above": "seems broken",
+   "moves": "as ordered",
+   "basis": "estimate"
+  },
+  {
+   "name": "Silence after the last tail",
+   "sweet": "0.5 to 2 s",
+   "range": "0 to 5 s",
+   "below": "tail is cut",
+   "above": "a gap in the list",
+   "moves": "none between songs that run on",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level at the very first and last sample",
+   "sweet": "under -80 dBFS",
+   "range": "under -60 dBFS",
+   "below": "fine",
+   "above": "a click",
+   "moves": "except where music runs on",
+   "basis": "estimate"
+  },
+  {
+   "name": "Full listens per master",
+   "sweet": "1 on headphones, after the numbers",
+   "range": "1 to 2 by two people",
+   "below": "faults go out",
+   "above": "ears tire, nothing new",
+   "moves": "every file at best, at least each master and the ends of the rest",
+   "basis": "published"
+  },
+  {
+   "name": "Rest between the last change and the listen",
+   "sweet": "one night",
+   "range": "1 hour to 3 days",
+   "below": "you hear what you expect",
+   "above": "deadline",
+   "moves": "someone else who doesn't know the piece is as good",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level for the listen",
+   "sweet": "as while working, once 15 to 20 dB lower",
+   "range": "60 to 85 dB SPL",
+   "below": "clicks stay hidden",
+   "above": "tiring",
+   "moves": "ends of songs 15 dB louder",
+   "basis": "estimate"
+  },
+  {
+   "name": "Null test of two files that should be equal",
+   "sweet": "nothing left, exact zero",
+   "range": "under -90 dBFS with dither",
+   "below": "equal",
+   "above": "something was changed",
+   "moves": "FLAC against its WAV must be exactly zero",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Every line of the sheet is filled in from the file and not from memory.",
+  "One person has heard the file from first to last sample since the last change.",
+  "The checksum on the other side is the same.",
+  "The number of files, their names and their order match the order.",
+  "You would find no reason to open the file again before it is released."
+ ],
+ "faults": [
+  {
+   "hear": "The master sounds thin or boomy elsewhere",
+   "cause": "room or headphone correction was printed into the file",
+   "fix": "switch it off, export again. Keep it on a listening output in future"
+  },
+  {
+   "hear": "The end stops short",
+   "cause": "export range too narrow",
+   "fix": "range until the tail is under -80 dBFS, plus 1 s"
+  },
+  {
+   "hear": "A tick at one place in one file only",
+   "cause": "a dropout of the export or a bad edit",
+   "fix": "export again. If it is there again it is in the session, see cleaning-and-repair"
+  },
+  {
+   "hear": "Everything reads 0.3 dB over the ceiling",
+   "cause": "rate conversion or dither with gain after the limiter",
+   "fix": "see sample-rate"
+  },
+  {
+   "hear": "The service or player refuses the WAV",
+   "cause": "extended header instead of plain PCM",
+   "fix": "deliver FLAC, or write the header anew, see the notes"
+  },
+  {
+   "hear": "The client got the wrong version",
+   "cause": "names such as final2",
+   "fix": "version number and date in each name, old ones in a folder of their own"
+  },
+  {
+   "hear": "Loudness of the instrumental is higher than that of the song",
+   "cause": "the limiter had more room, or its own gain",
+   "fix": "same settings for all versions, see alternate-versions"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Quick check, 5 minutes",
+   "change": "Format, loudness, true peak, silence at both ends, listen to the first 20 s, loudest 20 s, last 20 s. For the fourth format of a master already heard."
+  },
+  {
+   "name": "Null test with free tools",
+   "change": "ffmpeg -i a.wav -i b.wav -filter_complex \"[1:a]aeval=-val(0)|-val(1)[n];[0:a][n]amix=inputs=2:normalize=0,astats=measure_perchannel=none\" -f null - prints the peak of the difference. Minus infinity means equal. Both files need the same rate and start."
+  },
+  {
+   "name": "Checksum of the sound alone",
+   "change": "ffmpeg -v error -i file.flac -map 0:a -c:a pcm_s24le -f md5 - gives a number for the decoded samples. WAV and FLAC of one master must give the same, whatever tags they carry."
+  },
+  {
+   "name": "Two people",
+   "change": "One measures, the other listens without knowing what was changed. Best for albums and discs, where a fault costs a pressing."
+  }
+ ],
+ "notes": [
+  "The filter loudnorm of ffmpeg is a meter too: loudnorm=print_format=json lists input_i, input_tp and input_lra. Use only these. As a processor it changes level over time, also when it was asked for one plain gain and can't reach it, so it has no place on a master. To move a level use volume=-1dB.",
+  "Plain header or extended: read bytes 20 and 21 of a common WAV file. 1 0 is plain PCM, 254 255 the extended kind, 3 0 float. ffmpeg writes the extended kind for 24 bit. Python's own wave module (3.12 and later) reads it and writes a plain one with the same samples.",
+  "To write fields: ffmpeg -i master.wav -metadata TITLE=Name -metadata ISRC=AA6Q72000047 master.flac. It fills the description of a WAV with -write_bext 1 -metadata description=text.",
+  "The bits in use tell the truth about a file. A 24 bit file that uses only 16 was padded.",
+  "A spectrum that ends hard at 16 to 20 kHz in a WAV means that it once was a coded file.",
+  "Meters may differ by 0.1 LU and 0.3 dB of true peak. State which one you used.",
+  "What the sheet should also say: what the file is for, and what it must not be used for, for example no stream from the club file."
+ ],
+ "sources": [
+  {
+   "name": "ITU-R BS.1770-6 (December 2026): how loudness and true peak are measured",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-6-202612-I!!PDF-E.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "EBU R 128, version 5 (2023): loudness and peak for broadcast",
+   "url": "https://tech-qual.ebu.ch/files/live/sites/tech/files/shared/r/r128v5_0.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "FabFilter Pro-L 2 help: true peak limiting",
+   "url": "https://www.fabfilter.com/help/pro-l/using/truepeaklimiting",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Ian Stewart (2021): when is a master done",
+   "url": "https://www.izotope.com/en/learn/mastering-when-is-a-track-done",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Recording Academy (2017): how to deliver recorded music",
+   "url": "https://www.barryrudolph.com/recall/pdfs/delivery_recommendations_for_recorded_music_projects_10_10_17.pdf",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "lossy-coding",
+  "sample-rate",
+  "bit-depth-and-dither",
+  "tags-and-codes",
+  "true-peak",
+  "alternate-versions",
+  "archive-and-recall",
+  "fault-finder"
+ ],
+ "terms": [
+  "QC",
+  "check",
+  "final check",
+  "ffmpeg",
+  "ffprobe",
+  "ebur128",
+  "loudnorm",
+  "checksum",
+  "null test",
+  "clicks",
+  "dropout",
+  "DC offset",
+  "WAV header",
+  "delivery"
+ ]
+}

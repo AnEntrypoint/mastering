@@ -1,0 +1,193 @@
+{
+ "slug": "peak-to-loudness",
+ "title": "Peak to loudness ratio",
+ "section": "measure",
+ "summary": "The distance between the highest true peak and the loudness of a piece, in dB. It shows how much room the hits still have, and so how hard a master has been pushed.",
+ "choose": "Read it on the mix before you plan a loudness, and on the master to see what the loudness has cost. It is not a grade: a soft pad piece can have a low value without any limiting, and a value alone doesn't tell clean from rough. For slow changes between sections read the loudness range, see integrated-and-short-term.",
+ "why": "Turning a file up or down moves peak and loudness together, so the difference stays. Only a change of the wave itself alters it: clipping and limiting lower the peak against the rest. That makes it the one level number that survives a streaming service. Two masters played at the same loudness differ in how far their hits stand out, and this ratio is that distance.",
+ "steps": [
+  "Measure the integrated loudness and the highest true peak of the file. Subtract: -1.0 dBTP minus -9.0 LUFS gives 8.0 dB. This is the value for the whole piece, called PLR.",
+  "Do the same on the mix before any processing, over its loudest 30 s. Note both numbers.",
+  "Plan with it. Highest usable loudness is about ceiling minus the ratio you want to keep. With 10 dB to keep and a ceiling of -1 dBTP the master ends at -11 LUFS.",
+  "Subtract the ratio you want from the ratio you have. That many dB must be taken off the peaks by all stages together. Up to 5 dB is ordinary mastering, from 7 dB on go back to the groups first, see tame-the-mix-first.",
+  "Measure the ratio after every stage. An equaliser or a gentle compressor should move it by less than 1 dB, a clipper by 1 to 3, the limiter by 1 to 4.",
+  "For the running value take windows of 3 s: highest true peak minus short-term loudness in the same window (called PSR). Look at the lowest one, it marks where the limiter is busiest.",
+  "Compare with references measured in the same way, at the same kind of section."
+ ],
+ "settings": [
+  {
+   "name": "Mix before mastering",
+   "sweet": "11 to 15 dB",
+   "range": "9 to 18 dB",
+   "below": "already limited, ask for a version without it",
+   "above": "single peaks are far out, tame them in the mix",
+   "moves": "sparse drums over soft sounds read high",
+   "basis": "estimate"
+  },
+  {
+   "name": "Open styles after limiting",
+   "sweet": "10 to 14 dB",
+   "range": "9 to 18 dB",
+   "below": "hits lose their size against the quiet parts",
+   "above": "fine if it is loud enough for its place",
+   "moves": "classical, jazz, ambient, acoustic songs",
+   "basis": "estimate"
+  },
+  {
+   "name": "Modern songs after limiting",
+   "sweet": "8 to 10 dB",
+   "range": "7 to 12 dB",
+   "below": "drums turn into a thud",
+   "above": "quieter than its neighbours",
+   "moves": "pop, rock, hip-hop. Chart songs averaged 9.3 in 2010 and 2020",
+   "basis": "published"
+  },
+  {
+   "name": "Club music after limiting",
+   "sweet": "6 to 8 dB",
+   "range": "5 to 10 dB",
+   "below": "kick and bass melt into one block",
+   "above": "more punch, less level, fine for your own sets",
+   "moves": "psytrance, techno, house, drum and bass",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lowest value worth having",
+   "sweet": "6 dB",
+   "range": "4 to 6 dB",
+   "below": "crushed: more drive adds distortion and hardly any loudness",
+   "above": "see the rows above",
+   "moves": "only drum and bass or bass music go lower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Highest that a service at -14 LUFS plays in full",
+   "sweet": "13 dB",
+   "range": "up to 13 dB with peaks at -1 dBTP",
+   "below": "peak room stays empty during playback",
+   "above": "can't be brought up to -14 without a limiter, plays quieter",
+   "moves": "15 dB at a service that plays at -16",
+   "basis": "published"
+  },
+  {
+   "name": "Lowest running value over 3 s",
+   "sweet": "1 to 2 dB under the whole-piece value",
+   "range": "0 to 5 dB under",
+   "below": "very even piece",
+   "above": "one spot is pushed much harder than the rest, ride the level there",
+   "moves": "see level-rides",
+   "basis": "estimate"
+  },
+  {
+   "name": "Total taken off from mix to master",
+   "sweet": "3 to 5 dB",
+   "range": "0 to 8 dB",
+   "below": "little loudness won",
+   "above": "damage that no setting hides",
+   "moves": "split over groups, clipper and limiter",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Your master lies within 1 dB of the middle of your references.",
+  "At equal loudness the hits of the master still stand in front, only a little less than in the mix.",
+  "The value of the loudest section is close to that of the whole piece, not 4 dB lower.",
+  "You can name the stage in which each lost dB went."
+ ],
+ "faults": [
+  {
+   "hear": "A low value, but nothing was limited",
+   "cause": "soft, steady sounds without hits have little peak anyway",
+   "fix": "nothing. Compare only with music of the same kind"
+  },
+  {
+   "hear": "The mix arrives at 7 dB",
+   "cause": "a loudness limiter or clipper sits on its sum",
+   "fix": "ask for the file without it, see file-for-mastering"
+  },
+  {
+   "hear": "A high value, yet the drums are weak",
+   "cause": "one stray peak sets the number, the rest is lower",
+   "fix": "look at the ratio per 3 s, repair the stray"
+  },
+  {
+   "hear": "The bus compressor was meant to win room and did not",
+   "cause": "its attack lets the fronts through, so the peak stays while the body drops",
+   "fix": "that is normal. Use a clipper or limiter for peaks, the compressor for shape. See bus-compression"
+  },
+  {
+   "hear": "Loud on the file, small on a streaming service",
+   "cause": "the ratio is under 8 dB, so the service turns down music that has no peaks left to show",
+   "fix": "less drive, or accept it for the club. See quiet-on-streaming"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Crest factor",
+   "change": "Peak minus RMS, the plain average power, without ear weighting. In bass-heavy music it reads lower than this ratio, because the lows count fully. Use one of them throughout and never mix the two."
+  },
+  {
+   "name": "Dynamic range score",
+   "change": "A meter that compares the peaks with the loudest fifth of the piece. For psytrance about 5.5 on it goes with roughly -8 LUFS. Good for comparing with older lists, but it is another scale."
+  },
+  {
+   "name": "By band",
+   "change": "Split at 120 Hz and 2.5 kHz and take peak minus average power in each band. It shows whether kick, voice or hats hold the peaks. A pointer to the right tool: for the lows see low-band-compression, for the hats see clipping."
+  }
+ ],
+ "notes": [
+  "In our tests the raw mixes had 15.2 dB (dance), 14.1 (song) and 12.8 (quiet piece). Finished by the chain of a normal job the song came to 10.0. The dance mix pushed to -8.5 LUFS came to 8.2, which by its limiter readings was too far for that mix.",
+  "A bus compressor at 2:1 with 2 dB of reduction changed the ratio by only 0.1 to 0.4 dB. A squeezed copy mixed under the dry sound raised it by 0.4 to 1.4 dB. Soft saturation with the peaks at the end of its curve lowered it by 1.9 dB.",
+  "Chart songs lost 3.3 dB of it between 1990 and 2010, from 12.6 to 9.3, and it has stayed there. Their loudness range hardly moved, so the loss was in the hits and not in the distance between verse and chorus.",
+  "In a listening test with 20 mastering engineers, whether they heard heavy compression depended on the peak ratio the music ended with, not on how many dB had been taken away. So the value of the finished file deserves more attention than the reduction meter.",
+  "Equal values can sound unlike: a clipper reaches 9 dB with overtones on the tips, a limiter with level dips around them. See clip-then-limit."
+ ],
+ "sources": [
+  {
+   "name": "AES e-brief 373 (2017): measuring short-term dynamics, abstract",
+   "url": "https://www.aes.org/e-lib/browse.cfm?elib=19324",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "MeterPlugs: what each service does to the level, a tester's guide",
+   "url": "https://www.meterplugs.com/files/loudness-penalty-guide.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Tint and Dragulin (2025): loudness of chart songs from 1990 to 2020",
+   "url": "https://webbut.unitbv.ro/index.php/Series_VIII/article/download/11335/6760/20717",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Ronan and others (2017): can mastering engineers hear heavy compression, abstract",
+   "url": "https://secure.aes.org/forum/pubs/journal/?elib=19176",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Ian Stewart (2024): loudness of the global top ten",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "integrated-and-short-term",
+  "true-peak",
+  "how-loud",
+  "loud-and-clean",
+  "tame-the-mix-first",
+  "smaller-than-before",
+  "streaming",
+  "punch"
+ ],
+ "terms": [
+  "PLR",
+  "PSR",
+  "crest factor",
+  "peak to loudness",
+  "dynamic range",
+  "DR",
+  "punch",
+  "headroom",
+  "micro-dynamics"
+ ]
+}

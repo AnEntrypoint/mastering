@@ -1,0 +1,201 @@
+{
+ "slug": "mono-check",
+ "title": "The mono check",
+ "section": "listen",
+ "summary": "Fold left and right into one and listen for what gets softer, hollow or disappears. It takes a minute and finds faults that a wide pair of speakers and headphones hide.",
+ "choose": "In every master, twice: at the first listen and after the last change of width, sides or lows. It shows faults and does not set tone: a mix is always smaller in mono, and that is no reason to narrow it. How wide to go stands in stereo-width, the lows alone in mono-lows.",
+ "why": "In mono each channel gets half of left plus half of right. What is the same on both sides comes through whole. What is unrelated loses 3 dB. What is the same but turned upside down on one side cancels and is gone. Phones, many small boxes, some club systems and shop speakers play one channel or add both, and even between two speakers the lows add up in the room. So a part that lives only on opposite sides is missing for a good share of the listeners.",
+ "steps": [
+  "Take the fullest part first. Measure its loudness in stereo.",
+  "Make the mono version: half of left plus half of right, sent to both channels. Measure again. The difference is the loss.",
+  "Read it: up to 0.5 LU is nothing, up to 1 LU normal for open music. From 1.5 LU on look for the part that causes it.",
+  "Read the correlation over the passage: 1 means both sides are equal, 0 unrelated, below 0 opposite. Read it by range as well: below 120 Hz, 120 Hz to 2 kHz, above.",
+  "Listen: switch between stereo and mono every 5 to 10 s, level left as it is. Follow one part per round: bass, kick, voice or lead, snare, pads.",
+  "Then listen to the difference alone (half of left minus half of right). Hear which parts are only there. Voice, kick or the bass line should be nearly missing in it.",
+  "Go through the whole piece, breaks and intro too. Wide pads and stereo effects stand alone there, and the loss is largest.",
+  "If a part fades: cure it in the mix by less widening on this one part. In the master: lower the sides 0.5 to 1.5 dB in the range of that part, or cut them below 100 to 120 Hz when it is the lows.",
+  "Repeat the measurement. Then play it on one real small speaker."
+ ],
+ "settings": [
+  {
+   "name": "Loudness lost in mono, full part",
+   "sweet": "under 0.5 LU for dance and pop, under 1 LU for open music",
+   "range": "up to 1.5 LU, up to 2.5 LU for ambient",
+   "below": "nearly mono, a chance for width is unused",
+   "above": "parts vanish on one speaker",
+   "moves": "breaks may lose 1 LU more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correlation, average over a section",
+   "sweet": "0.6 to 0.95",
+   "range": "0.3 to 1",
+   "below": "thin and hollow in mono",
+   "above": "narrow",
+   "moves": "dense club music sits at the upper end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correlation, single moments",
+   "sweet": "between 0 and 1",
+   "range": "dips to -0.2 for a moment",
+   "below": "the part goes missing on one speaker",
+   "above": "no harm",
+   "moves": "watch each range on its own",
+   "basis": "once"
+  },
+  {
+   "name": "Correlation below 120 Hz",
+   "sweet": "0.95 to 1",
+   "range": "0.8 to 1",
+   "below": "weak or uneven bass, trouble on vinyl",
+   "above": "no harm",
+   "moves": "see mono-lows",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loss of one single part",
+   "sweet": "under 2 dB",
+   "range": "up to 4 dB",
+   "below": "no harm",
+   "above": "it changes its place in the balance",
+   "moves": "a voice or lead under 1 dB, an effect may go",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side level taken off in the master",
+   "sweet": "0.5 to 1.5 dB",
+   "range": "up to 3 dB",
+   "below": "no change to hear",
+   "above": "the picture falls in, voice and kick become too loud",
+   "moves": "better only in the range of the fault",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side fed back towards mono when a mix is far too wide",
+   "sweet": "8 to 12 %",
+   "range": "5 to 25 %",
+   "below": "no change to hear",
+   "above": "narrow",
+   "moves": "a cure for the whole range at once",
+   "basis": "published"
+  },
+  {
+   "name": "How often",
+   "sweet": "at the first listen and after the last move on width",
+   "range": "each change of sides",
+   "below": "a fault goes out with the file",
+   "above": "no harm, it takes a minute",
+   "moves": "one minute each time",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "In mono all parts are still there and keep their order, just with less air.",
+  "The loss on the meter is within 0.5 LU of that of your references.",
+  "The lows do not change at all when you switch.",
+  "Alone, the difference signal holds space, doubles and effects, no main part."
+ ],
+ "faults": [
+  {
+   "hear": "A lead or guitar pair nearly disappears",
+   "cause": "one side has its polarity reversed, or a widener turned the phase",
+   "fix": "flip one side of that part in the mix, or take the widener off"
+  },
+  {
+   "hear": "The sound turns hollow, like a tube",
+   "cause": "the same sound on both sides a few milliseconds apart",
+   "fix": "choose another way of widening. A delay of 12 ms cost our mixes over 3 LU in mono"
+  },
+  {
+   "hear": "Bass gets weaker or swings in level",
+   "cause": "a stereo bass, a chorus or atmospheres with lows in the sides",
+   "fix": "cut the sides below 100 to 120 Hz, or clean the parts that carry the lows. See mono-lows"
+  },
+  {
+   "hear": "The voice jumps forward in mono",
+   "cause": "the parts around it are mostly in the sides",
+   "fix": "normal up to 1 or 2 dB. Beyond that bring one of them nearer to the middle"
+  },
+  {
+   "hear": "The hats are gone",
+   "cause": "wide noise in opposite phase",
+   "fix": "less widening above 6 kHz, side shelf 1 dB down"
+  },
+  {
+   "hear": "In mono it is fine, on one phone it is not",
+   "cause": "the phone plays only one channel, or its speakers are of two kinds",
+   "fix": "listen to left and right alone: the main parts must be on both"
+  },
+  {
+   "hear": "On headphones nothing seemed wrong",
+   "cause": "the ears never add up both sides",
+   "fix": "make the sum before the headphones, by switch or by file"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One side alone",
+   "change": "Play only left, then only right. Finds parts that exist on one side only, and a level that leans. Belongs to left-right-balance too."
+  },
+  {
+   "name": "By program",
+   "change": "Loss per section, correlation in 1 s steps for four ranges, a list of every place under 0 with its time. Then compare with the same list for three references."
+  },
+  {
+   "name": "One speaker in the middle",
+   "change": "A single small speaker shows more than the same mono from two, since two speakers in a room comb the top. Wins for the level of the voice."
+  },
+  {
+   "name": "Mono in the lows only",
+   "change": "Leave everything above 120 Hz as it is and cut the sides below. In our tests it changed the loudness by 0.14 LU at most. For club and vinyl this is part of the master anyway."
+  }
+ ],
+ "notes": [
+  "Our three test mixes lost 0.1 LU (song), 0.2 LU (dance) and 0.85 LU (quiet piece with wide pads) with correlations of 0.97, 0.93 and 0.74. The full table, with wider sides, is in stereo-width.",
+  "As a rule of thumb for two sides of equal level: loss in dB is 10 times the logarithm of half of one plus the correlation. At 0.5 it is 1.2 dB, at 0 it is 3 dB, at -0.5 it is 6 dB.",
+  "A second way of making mono adds left and right without halving. Then the centre gets 6 dB louder and may clip. Compare only like with like.",
+  "Wide records win over narrow ones in an unfair comparison, since more side level is more loudness. Match first, see equal-loudness.",
+  "A mix panned hard left and right with single sounds loses 3 dB on them and needs no treatment.",
+  "A correlation meter shows one number for everything. A loud mono kick hides a pad that cancels, so the ear and the ranges matter more than the needle."
+ ],
+ "sources": [
+  {
+   "name": "iZotope, August 2025: interview with mastering engineer Bob Macciochi",
+   "url": "https://www.izotope.com/en/learn/bob-macciochi",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "stereo-width",
+  "mono-lows",
+  "left-right-balance",
+  "width-meters",
+  "translation",
+  "mid-side-eq",
+  "headphones-for-mastering",
+  "vinyl"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/stereo-width",
+   "title": "Stereo width"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/middle-and-sides",
+   "title": "Treating middle and sides apart"
+  }
+ ],
+ "terms": [
+  "mono compatibility",
+  "fold-down",
+  "correlation",
+  "phase",
+  "cancellation",
+  "polarity",
+  "sum to mono",
+  "side signal"
+ ]
+}

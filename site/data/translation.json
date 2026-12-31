@@ -1,0 +1,194 @@
+{
+ "slug": "translation",
+ "title": "Translation to other systems",
+ "section": "listen",
+ "summary": "Making sure that a master holds up on a phone, in a car, on headphones, on a club system and through a low-rate stream. A short round of checks with one question each, and a rule for what to do with the answers.",
+ "choose": "When the master is nearly done, and again after each revision that touched lows, width or loudness. Not as a way to build tone: a car is no better judge than the desk. If the result differs in the same way everywhere, the fault is at your place, see room-for-mastering. For what a service does with the file see streaming, for a fault that is there already see different-elsewhere.",
+ "why": "Every system takes something away: small speakers the lowest two octaves, one-speaker boxes the sides, coding the finest top, noise in a car all that is soft. A master holds if the main things live on in what is left: the bass has overtones above 150 Hz, the voice stands in the middle, the kick has a front, and nothing important exists only in the sides. The check finds what is missing. It does not tell you how much bass is right, for that every system lies in its own way.",
+ "steps": [
+  "Render the master to a file. Play the file, not the session.",
+  "Bring one reference that is known to hold up, at the same loudness, to every place.",
+  "Compute the narrow cases first. Mono: average of left and right. Phone: low cut at 200 Hz and high cut at 10 kHz, both 24 dB per octave, in mono. Outside the club: high cut at 100 to 120 Hz. Listen to each for 30 s on the normal speakers, and ask: is the tune, the voice, the groove still there?",
+  "Code the file to AAC and Vorbis at 128 and 256 kbit/s, decode, read the true peak and listen to hats and voice. See lossy-coding.",
+  "Play it softly, 15 to 20 dB under your working level, for 2 minutes.",
+  "Go to three real systems, for example a phone or a small box, a car or a living room, and in-ears. Play the whole piece once in each without stopping. Reference before and after.",
+  "Write down only what is odd against the reference, with the time. No changes in between.",
+  "Lay the lists side by side. What stands on two or more goes on the work list. What stands on one goes in the notes.",
+  "Correct at the desk with moves of 0.5 to 1 dB and repeat only the checks that failed."
+ ],
+ "settings": [
+  {
+   "name": "Real systems",
+   "sweet": "3, headphones on top",
+   "range": "2 to 6",
+   "below": "you trust one liar",
+   "above": "opinions, no result",
+   "moves": "phone, car or living room, in-ears for most music. A club system for club music",
+   "basis": "published"
+  },
+  {
+   "name": "Systems that must agree before you change something",
+   "sweet": "2",
+   "range": "2 to 3",
+   "below": "you correct the car",
+   "above": "a real fault stays",
+   "moves": "one is enough for clicks and distortion",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phone filter",
+   "sweet": "low cut 200 Hz, high cut 10 kHz, mono",
+   "range": "150 to 400 Hz, 7 to 12 kHz",
+   "below": "nothing is gone, no test",
+   "above": "only voice left",
+   "moves": "400 Hz for the smallest speakers",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low band alone",
+   "sweet": "high cut at 100 to 120 Hz",
+   "range": "80 to 150 Hz",
+   "below": "only rumble",
+   "above": "mids come in and hide the answer",
+   "moves": "on dance music it must have a groove by itself",
+   "basis": "once"
+  },
+  {
+   "name": "Quiet check",
+   "sweet": "15 to 20 dB under the working level",
+   "range": "10 to 30 dB",
+   "below": "no new picture",
+   "above": "only noise of the room",
+   "moves": "the order of loudness of the parts should not change",
+   "basis": "estimate"
+  },
+  {
+   "name": "Coded check",
+   "sweet": "128 and 256 kbit/s, AAC and Vorbis",
+   "range": "96 to 320 kbit/s",
+   "below": "worse than nearly anyone hears",
+   "above": "hides the fault",
+   "moves": "listen at 128, measure both",
+   "basis": "estimate"
+  },
+  {
+   "name": "Size of the correction afterwards",
+   "sweet": "0.5 to 1 dB",
+   "range": "up to 2 dB",
+   "below": "no change to hear",
+   "above": "the master now fits one system",
+   "moves": "over 2 dB: mix or room",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pause before the round",
+   "sweet": "one night",
+   "range": "1 hour to a week",
+   "below": "you hear what you did, not what is there",
+   "above": "no harm",
+   "moves": "hear it as somebody who does not know it",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "On the smallest speaker the bass line can be followed, even if it has no weight.",
+  "Beside the reference it changes from place to place in the same way as the reference does.",
+  "At low level voice, snare and lead keep their order.",
+  "The lists get shorter with each round, and no point comes back."
+ ],
+ "faults": [
+  {
+   "hear": "The bass is gone on small speakers",
+   "cause": "all of it lies below 100 Hz",
+   "fix": "overtones from 150 to 600 Hz: a little saturation on the bass in the mix, or 0.5 to 1 dB wide at 150 to 250 Hz. See saturation"
+  },
+  {
+   "hear": "In the car it booms",
+   "cause": "cars lift 50 to 100 Hz",
+   "fix": "ask first whether the reference booms as well. If not: 0.5 to 1 dB less at 60 to 120 Hz, see boomy-or-thin"
+  },
+  {
+   "hear": "The voice is too loud on the phone",
+   "cause": "the parts beside it live in the lows and in the sides",
+   "fix": "fill the mids in the mix, narrow the parts that carry the harmony"
+  },
+  {
+   "hear": "Lead or guitars vanish in one-speaker boxes",
+   "cause": "opposite polarity left and right",
+   "fix": "see mono-check"
+  },
+  {
+   "hear": "Sharp on cheap headphones",
+   "cause": "they lift 3 to 8 kHz",
+   "fix": "if the reference is fine there, take 0.5 dB off at 3 to 6 kHz, or treat the peaks only, see presence-and-harshness"
+  },
+  {
+   "hear": "Weak and flat on a big system",
+   "cause": "the master is so dense that the limiter of the system works all the time",
+   "fix": "1 to 2 dB less loudness for the club file, see club-and-dj-files"
+  },
+  {
+   "hear": "Splashing hats in the stream",
+   "cause": "coding at a low rate, peaks over full scale",
+   "fix": "-1 or -2 dBTP, less above 12 kHz. See lossy-coding"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Small second speakers at the desk",
+   "change": "One small speaker in the middle, or a cheap pair, 65 to 70 dB. Gives half of the answers without getting up. Best for the level of the voice."
+  },
+  {
+   "name": "Make the low end audible",
+   "change": "On small speakers put a distortion on the listening path for a moment: late, long and missing bass notes come out as overtones. Take it off before judging levels, since it evens them out."
+  },
+  {
+   "name": "Hear it as a list",
+   "change": "Put it on a phone in the middle of a playlist of the same style, screen off, on a walk. Best test for loudness and top."
+  },
+  {
+   "name": "No other system at hand",
+   "change": "Do the computed cases and compare the numbers with three references: loudness lost in mono, loudness lost through the phone filter, share of energy below 60 Hz. Look at what lies outside their span by more than 1 LU."
+  }
+ ],
+ "notes": [
+  "The client should do this round before writing changes: three systems, song and time for each remark, and a second player to see if a fault repeats.",
+  "If you mix around the faults of a room for years, you do not notice. As long as the room is not right, keep the many checks.",
+  "Clubs differ most in the lows, by placement and by the hand at the controls. Judge there with two other records, never alone.",
+  "Leave the last word to the desk. A move made in a car is made with road noise and bad placing.",
+  "Wireless speakers code the sound once more and often have a limiter of their own, so a very dense master is pressed a second time."
+ ],
+ "sources": [
+  {
+   "name": "Tape Op 68 (2008): Mastering Focus, with mastering engineer Arnie Acosta",
+   "url": "https://tapeop.com/tutorials/68/mastering-focus",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "mono-check",
+  "different-elsewhere",
+  "lossy-coding",
+  "reference-tracks",
+  "headphones-for-mastering",
+  "room-for-mastering",
+  "quality-control",
+  "club-and-dj-files"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "work/listening-pass",
+   "title": "The listening pass"
+  }
+ ],
+ "terms": [
+  "car test",
+  "phone speaker",
+  "small speakers",
+  "other systems",
+  "playback check",
+  "translate",
+  "laptop"
+ ]
+}

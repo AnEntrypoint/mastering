@@ -1,0 +1,265 @@
+{
+ "slug": "tags-and-codes",
+ "title": "Tags and codes",
+ "section": "delivery",
+ "summary": "The codes that name a recording and a release, the text fields inside the files, and the file names. Small work, but a wrong digit sends the money and the plays to someone else.",
+ "choose": "For every release, after the sound is approved and before anything is uploaded. For private listening copies a title and an artist are enough. Codes and credits are the job of the label or artist: ask for them early, and don't invent any. What a disc needs on top stands in cd-master, the names of the spare versions in alternate-versions.",
+ "why": "A service doesn't recognise a song by its name. It uses the ISRC, a code for one recording, and counts plays and pays by it. The release as a product has another code, the UPC or EAN. The text fields in the file are a third thing: they serve players, DJ software and archives, and most services ignore them in favour of the upload form. Since each program reads and writes those fields a little differently, the same facts go into three places: the form, a list beside the audio, and the file. If they agree, a mistake in one can be found.",
+ "steps": [
+  "Collect in one table: title, version, main and guest artists, remixer, writers, label, year, tempo, key, language of the words, ISRC, product code. One row per file. Let the owner of the music confirm it in writing.",
+  "Check each ISRC: 12 characters, two letters, then three letters or digits, then seven digits, no hyphens. In a program: ^[A-Z]{2}[A-Z0-9]{3}[0-9]{7}$. No code twice in the table.",
+  "Decide whether an old code stays. Same recording with new level, tone, compression, noise removal or sample rate: same ISRC. Remix, other length by 10 s or more, added or cut verses, immersive mix: new one.",
+  "Check the product code: 12 digits (UPC) or 13 (EAN). The last one is a check digit. Pad to 13 with a zero in front, multiply the first 12 digits by 1, 3, 1, 3 and so on, add up: the digit that fills the sum to the next ten is the last one.",
+  "Name the files: 01_Artist_Title_Master_44k24.wav. Letters, digits and underscores, rate and word length at the end, never the word final.",
+  "Write the fields into files that carry them well: FLAC and AIFF for shops and DJs, MP3 for promos. Add the cover as a square picture.",
+  "For FLAC: TITLE, VERSION, ARTIST (one line for each artist), ALBUM, TRACKNUMBER, DATE, GENRE, ISRC. For MP3 and AIFF the ID3 fields: TIT2 title, TPE1 artist, TPE2 album artist, TALB album, TRCK 4/9, TSRC the ISRC, TBPM tempo as a whole number, TKEY key such as Dbm.",
+  "WAV has no good place for codes. Put them there if your tool can, but always send the table too.",
+  "Write tags last. Then check that the sound is unchanged: decode both files and compare, see quality-control.",
+  "Read the fields back with another program than the one that wrote them. Look at accents, order and length."
+ ],
+ "settings": [
+  {
+   "name": "ISRC",
+   "sweet": "12 characters, no hyphens",
+   "range": "this alone",
+   "below": "refused",
+   "above": "refused",
+   "moves": "country and owner 5, year 2, number 5. The year is when the code was given",
+   "basis": "published"
+  },
+  {
+   "name": "New ISRC for a remaster",
+   "sweet": "no, if only the sound was polished",
+   "range": "new one if it is a new creative version",
+   "below": "plays split over two codes",
+   "above": "money goes to the wrong version",
+   "moves": "many labels give a new one all the same, the rule book doesn't ask for it",
+   "basis": "published"
+  },
+  {
+   "name": "Change of length that needs a new ISRC",
+   "sweet": "10 s or more",
+   "range": "from 10 s",
+   "below": "keep the old one",
+   "above": "new code",
+   "moves": "radio edits and extended mixes are always new",
+   "basis": "published"
+  },
+  {
+   "name": "Product code",
+   "sweet": "one per release and format, 12 or 13 digits",
+   "range": "this alone",
+   "below": "none: most shops give one",
+   "above": "never use one twice",
+   "moves": "download, disc and record may each have one",
+   "basis": "published"
+  },
+  {
+   "name": "Tempo field in MP3 and AIFF",
+   "sweet": "whole number, 142",
+   "range": "60 to 200",
+   "below": "empty: DJs must measure",
+   "above": "decimals are outside the standard, though DJ software writes them",
+   "moves": "keep an exact 126.5 in the table and in a shop's own field",
+   "basis": "published"
+  },
+  {
+   "name": "Key field",
+   "sweet": "up to three characters: Am, Dbm, F#",
+   "range": "standard names",
+   "below": "empty",
+   "above": "number-and-letter codes of DJs are outside the standard",
+   "moves": "add the DJ code in the comment field",
+   "basis": "published"
+  },
+  {
+   "name": "Mix name",
+   "sweet": "in brackets after the title: (Extended Mix)",
+   "range": "1 to 3 words",
+   "below": "shops mix up the versions",
+   "above": "cut off in lists",
+   "moves": "FLAC has its own field for it, VERSION",
+   "basis": "published"
+  },
+  {
+   "name": "Title in the file name",
+   "sweet": "under 15 characters",
+   "range": "up to 40, whole name under 255",
+   "below": "fine",
+   "above": "cut off on player screens",
+   "moves": "no accents, no spaces, one full stop only",
+   "basis": "published"
+  },
+  {
+   "name": "Description in a broadcast WAV",
+   "sweet": "up to 256 characters, plain letters",
+   "range": "0 to 256",
+   "below": "fine",
+   "above": "cut off",
+   "moves": "originator 32, date as 2026-12-31",
+   "basis": "published"
+  },
+  {
+   "name": "Loudness values in a broadcast WAV",
+   "sweet": "all five, written last",
+   "range": "none",
+   "below": "fine",
+   "above": "wrong as soon as the gain is changed",
+   "moves": "stored as the number times 100: -9.05 LUFS is -905",
+   "basis": "published"
+  },
+  {
+   "name": "Cover picture in the file",
+   "sweet": "square, 1000 to 1500 pixels, JPEG under 1 MB",
+   "range": "500 to 3000 pixels",
+   "below": "blurred on large players",
+   "above": "some players load slowly or show none",
+   "moves": "the shop's own cover goes separately at 3000",
+   "basis": "estimate"
+  },
+  {
+   "name": "Volume tags (ReplayGain)",
+   "sweet": "none in release files",
+   "range": "only on private copies",
+   "below": "fine",
+   "above": "players shift the level twice",
+   "moves": "reference is -18 LUFS there",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Table, form and file show the same title, the same version and the same code for each song.",
+  "Every ISRC fits the pattern and occurs once.",
+  "The sound data before and after tagging are equal bit for bit.",
+  "A player and a DJ program show title, artist, version and cover correctly.",
+  "Someone who didn't write them has read all titles aloud from the list."
+ ],
+ "faults": [
+  {
+   "hear": "Plays appear under another artist's song",
+   "cause": "the code belongs to a different recording",
+   "fix": "find the source of the code, correct it at the distributor at once"
+  },
+  {
+   "hear": "The remix has taken over the plays of the original",
+   "cause": "same ISRC for both",
+   "fix": "a new code for the remix"
+  },
+  {
+   "hear": "Accents show as odd signs",
+   "cause": "fields written in an old character set, or a WAV description with accents",
+   "fix": "write as Unicode (UTF-8 in FLAC, version 2.3 or 2.4 of ID3), plain letters in WAV"
+  },
+  {
+   "hear": "Only one of two artists shows",
+   "cause": "the program reads only the first of repeated fields",
+   "fix": "keep both lines, and write both names in the display field of the shop's form"
+  },
+  {
+   "hear": "Tempo reads 71 or 284",
+   "cause": "half or double was detected",
+   "fix": "write the tempo that people dance to, by hand"
+  },
+  {
+   "hear": "The tags vanish after a further edit",
+   "cause": "the editor doesn't keep them",
+   "fix": "tag as the last step"
+  },
+  {
+   "hear": "The file for the disc is refused",
+   "cause": "hyphens in a code, or 12 digits in a 13 digit field",
+   "fix": "strip hyphens, zero in front"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Audio without tags plus a table",
+   "change": "Clean files with good names and a list in CSV. What most distributors work with, and our pick for deliveries. Tags only for promos and direct sale."
+  },
+  {
+   "name": "Broadcast WAV",
+   "change": "A WAV with a description chunk: text, date, time stamp and loudness. For film, radio and archives. The ISRC can sit in an extra chunk, but programs disagree on how it is spelled."
+  },
+  {
+   "name": "By script from the table",
+   "change": "Free command-line tools write the fields from a list in one pass and make no typing errors. Best from five files on. An example stands in quality-control."
+  }
+ ],
+ "notes": [
+  "A prefix with its year holds 100,000 codes. If you own a prefix, keep one running list for all releases, never two.",
+  "On a compilation the songs keep their ISRC and the product gets a new code.",
+  "A shop for DJs gives an ISRC when none is there, and wants a language for any words, even a single one.",
+  "Spare versions such as the one without voice get an own code when they are released, none when they only go to the archive.",
+  "Credits go into the table and the form too: writers, players, who mixed and mastered. For large projects there is an XML format (RIN) that carries them between programs.",
+  "Don't write loudness into file names for release. It is of use in the session folder only."
+ ],
+ "sources": [
+  {
+   "name": "International ISRC Registration Authority: structure of the code",
+   "url": "https://isrc.ifpi.org/isrc-standard/structure",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "IFPI: ISRC handbook, 4th edition (2021)",
+   "url": "https://www.ifpi.org/wp-content/uploads/2021/02/ISRC_Handbook.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "CD Baby Help Center: product codes",
+   "url": "https://support.cdbaby.com/hc/en-us/articles/209213666-Understanding-UPC-barcodes",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "ID3 version 2.4.0: the text fields",
+   "url": "https://id3.org/id3v2.4.0-frames",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Xiph.Org: comment fields for FLAC and Ogg",
+   "url": "https://xiph.org/vorbis/doc/v-comment.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "EBU Tech 3285: Broadcast Wave Format, version 2",
+   "url": "https://knowledgehub.ebu.ch/files/live/sites/tech/files/shared/tech/tech3285.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Recording Academy (2017): how to deliver recorded music",
+   "url": "https://www.barryrudolph.com/recall/pdfs/delivery_recommendations_for_recorded_music_projects_10_10_17.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "LabelGrid: Beatport requirements",
+   "url": "https://help.labelgrid.com/en/distribution/beatport-requirements/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "quality-control",
+  "cd-master",
+  "club-and-dj-files",
+  "alternate-versions",
+  "archive-and-recall",
+  "immersive-audio",
+  "streaming"
+ ],
+ "terms": [
+  "ISRC",
+  "UPC",
+  "EAN",
+  "barcode",
+  "ID3",
+  "metadata",
+  "tags",
+  "BPM tag",
+  "key tag",
+  "BWF",
+  "bext",
+  "Vorbis comment",
+  "file names",
+  "cover",
+  "credits",
+  "ReplayGain"
+ ]
+}

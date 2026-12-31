@@ -1,0 +1,203 @@
+{
+ "slug": "tonal-curve",
+ "title": "The tonal curve",
+ "section": "measure",
+ "summary": "The average spectrum of a piece, drawn as one line from the lows to the top. Laid over the same line of finished masters it shows in seconds where a mix has too much or too little.",
+ "choose": "Use it to point your attention before you equalise, and to guard against a room or ears that drift. Don't use it as a target to be met line by line: arrangement and key shape it as much as the mix does. What to do about a deviation is in tonal-balance and broad-eq, letting a tool copy the curve is in matching-eq.",
+ "why": "The ear gets used to a balance within minutes and hears a room along with the music. An average over a whole section has neither fault. Music that people find balanced falls steadily from the lows to the highs, since low parts carry most of the power and the ear is more sensitive above 1 kHz. The fall differs little within a style, so a deviation of a few dB over an octave stands out clearly.",
+ "steps": [
+  "Pick the fullest section of your mix, 20 to 40 s, and the same kind of section in three or more finished masters of the style. Compare drop with drop, not drop with intro.",
+  "Bring all of them to the same integrated loudness first, otherwise the lines lie apart for no reason.",
+  "Compute the curve in the same way for all: blocks of 8192 to 16384 samples at 48 kHz, a smooth window (Hann), half overlapped, average of the power, left and right taken together. Then smooth to a third of an octave.",
+  "Set the slope of the display so that the references look about level, for example 4.5 dB per octave, or note their own slope. Never compare curves from two different analysers.",
+  "Average the references and mark the highest and lowest of them in each band. That is your corridor.",
+  "Lay your mix on it. Ignore everything narrower than a third of an octave and every deviation under 1 dB. Note where it leaves the corridor over half an octave or more.",
+  "Listen to that range at matched loudness against a reference before you touch anything. If the ear doesn't agree, leave it alone.",
+  "Correct the cause: up to 2 dB with a wide equaliser on the master, more than that in the mix. Then draw the curve again.",
+  "Repeat with a peak-hold curve (highest value per band instead of the average) if single hits or notes are the question."
+ ],
+ "settings": [
+  {
+   "name": "Number of references",
+   "sweet": "3 to 5 finished masters",
+   "range": "2 to 20",
+   "below": "you copy one track with its quirks",
+   "above": "the corridor gets so wide that it says nothing",
+   "moves": "all of one style and one kind of section",
+   "basis": "several"
+  },
+  {
+   "name": "Fall over the frequency",
+   "sweet": "3 to 5 dB per octave",
+   "range": "2 to 6 dB per octave",
+   "below": "hard and thin",
+   "above": "dull and heavy",
+   "moves": "number ones from 1950 to 2010 fell about 5 between 100 Hz and 4 kHz, steeper above; another school says 3",
+   "basis": "published"
+  },
+  {
+   "name": "Smoothing",
+   "sweet": "a third of an octave",
+   "range": "a sixth to one octave",
+   "below": "single notes look like faults",
+   "above": "a boomy half octave disappears",
+   "moves": "finer for clean electronic mixes, coarse for a general impression",
+   "basis": "estimate"
+  },
+  {
+   "name": "Deviation worth a look",
+   "sweet": "2 dB over half an octave",
+   "range": "1 to 3 dB",
+   "below": "you chase noise",
+   "above": "a real fault is waved through",
+   "moves": "4 dB below 60 Hz, where key and kick differ from piece to piece",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the averaged section",
+   "sweet": "20 to 40 s",
+   "range": "8 s to the whole piece",
+   "below": "one chord decides the line",
+   "above": "breaks and intros pull the lows down",
+   "moves": "full sections only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-mid dip in dance music",
+   "sweet": "a shallow dip between 200 and 500 Hz",
+   "range": "0 to 6 dB deep, 2 to 4 is typical by our estimate",
+   "below": "kick and bass are covered",
+   "above": "hollow, no body on small speakers",
+   "moves": "taught ranges run from 200 to 300 up to 200 to 800 Hz",
+   "basis": "several"
+  },
+  {
+   "name": "Upper-mid dip in dance music",
+   "sweet": "a shallow dip between 2 and 5 kHz",
+   "range": "0 to 5 dB deep, 1 to 3 is typical by our estimate",
+   "below": "sharp and tiring when loud",
+   "above": "voices and leads step back",
+   "moves": "less with vocals",
+   "basis": "several"
+  },
+  {
+   "name": "Block length of the analysis",
+   "sweet": "8192 to 16384 samples at 48 kHz",
+   "range": "4096 to 65536",
+   "below": "lows are drawn as one blurred step",
+   "above": "no harm in an average",
+   "moves": "longer below 60 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correction taken from the curve",
+   "sweet": "a third to half of the deviation",
+   "range": "0 to all of it, 2 dB at most",
+   "below": "nothing changes",
+   "above": "flattens what makes the piece itself",
+   "moves": "none below 100 Hz without listening",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Your curve runs inside the corridor over most of its length and leaves it only where the arrangement explains it.",
+  "The steps between neighbouring thirds of an octave are no larger than in the references.",
+  "The bass fundamental or the kick is the highest point of the smoothed curve in dance music, and no other tone rises over it.",
+  "After the correction the ear says the same as the line, at equal loudness."
+ ],
+ "faults": [
+  {
+   "hear": "The mix looks right and sounds dull",
+   "cause": "sides or transients are missing, which an average can't show",
+   "fix": "check width-meters and the peak-hold curve"
+  },
+  {
+   "hear": "The low end reads 5 dB too high though it sounds fine",
+   "cause": "long bass notes or a kick with a long tail, against references with short ones",
+   "fix": "shorten the notes in the mix rather than cut the band. See low-end"
+  },
+  {
+   "hear": "A matching tool boosts 30 Hz or 16 kHz by many dB",
+   "cause": "there is nothing there in this piece, so it lifts noise",
+   "fix": "limit it to 100 Hz to 10 kHz and to a third of its amount"
+  },
+  {
+   "hear": "Curves of the same file differ in two programs",
+   "cause": "one draws bands of equal width in Hz, the other parts of an octave: that alone tilts the line by 3 dB per octave",
+   "fix": "one analyser for everything"
+  },
+  {
+   "hear": "Each correction leads to the next one",
+   "cause": "the line is followed and not the sound",
+   "fix": "go back to the start, allow yourself two moves, then listen"
+  },
+  {
+   "hear": "One tall narrow peak in the low mids",
+   "cause": "a note of the bass or a resonance",
+   "fix": "see single-resonances, or change that note's level in the mix"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Peak hold over the section",
+   "change": "Keeps the highest level per frequency. Take one with only kick and bass and one of the fullest part, for your piece and for references. Shows hits and single notes that vanish in an average. Wins on drums and sub, says little about tone in general."
+  },
+  {
+   "name": "Four or five bands in dB",
+   "change": "Level of 20 to 60, 60 to 250, 250 to 2000, 2000 to 6000 and 6000 to 16000 Hz against the whole. Five numbers are enough for a program to compare a mix with a reference, and they resist overreacting."
+  },
+  {
+   "name": "Mid and side apart",
+   "change": "Draw both. In club music the side curve should fall away below about 120 Hz, and lie 6 to 12 dB under the mid from 200 Hz to 5 kHz."
+  }
+ ],
+ "notes": [
+  "Pink noise is a flat line on an analyser with parts of an octave and falls by 3 dB per octave on one with fixed steps in Hz. That explains a good part of the quarrel between 3 and 5 dB per octave. Our pick is to forget the figure and measure the references on your own analyser.",
+  "Published averages over 60 years of hits show electronic music and hip-hop with the deepest bass and the brightest top, jazz and folk with a faster fall at the top.",
+  "Tools with a built-in ideal curve are made for average pop. They have been seen to miss absent sub in dance music, which a reference showed at once.",
+  "Reading beats hearing for small steady errors: a tenth or a few tenths of a dB of kick and bass together shows on the meter, not in the ear. That doesn't make every such error important.",
+  "Look at sparse sections last. They need not match the full ones, and an intro with few highs is often meant to be so.",
+  "The curve knows nothing about time. A pumping mix, a late bass and a clean one can draw the same line."
+ ],
+ "sources": [
+  {
+   "name": "Pestana and others (2013): spectra of number ones from 1950 to 2010",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (2012): loud mixes that sound good",
+   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "tonal-balance",
+  "broad-eq",
+  "matching-eq",
+  "reference-tracks",
+  "low-end",
+  "presence-and-harshness",
+  "width-meters",
+  "room-for-mastering"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/eq-and-masking",
+   "title": "Equalising and masking"
+  }
+ ],
+ "terms": [
+  "spectrum",
+  "analyser",
+  "average spectrum",
+  "LTAS",
+  "slope",
+  "tilt",
+  "pink noise",
+  "tonal balance",
+  "reference curve",
+  "dB per octave"
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "slug": "revisions-and-briefs",
+ "title": "Briefs and revisions",
+ "section": "delivery",
+ "summary": "What to agree before a master is started, and how to turn remarks such as \"warmer\" or \"more punch\" into one measured change, in one or two rounds.",
+ "choose": "Use it whenever someone else decides whether the master is finished, and for yourself as a check that the goal is still the same. When a remark concerns a single sound, a master can only half fulfil it: say so at once and ask for a new mix, see back-to-the-mix. If two people in the band want opposite things, stop and let them agree first.",
+ "why": "Words for sound are vague. \"Too bright\" may mean 3 kHz or 12 kHz, or that the version is louder than the last one. People also judge against what they have heard most, which is their own rough mix with a limiter on it. A reference, a place in the song and an equal playback level make the remark clear. Few rounds help because ears get used to a master. After the fourth version nobody hears the song any more, only differences.",
+ "steps": [
+  "Ask before you start, in one message: where will it be released, two or three references, loud or open, what is on purpose and must stay, known faults, versions, codes, deadline. For an album one line for each song, plus the order.",
+  "Listen to their rough mix with its limiter. This is what they know. Measure its loudness and tone: a master that is quieter than it will be called weak, whatever the reason.",
+  "Repeat the goal in two sentences with numbers, for example: \"Club single, about -8 LUFS, a little darker than your mix, kick stays as it is.\" Start after the yes.",
+  "Send a first version within a few days. Add one line on what you did and one on what you left alone. For a new client of an album send one song first.",
+  "Ask them to listen on three systems, a day after they get it, and to note song, minute and second, what is heard, and whether it also happens on another player.",
+  "Translate each remark: find the place, measure it against the reference at equal loudness, choose one change of 0.5 to 1 dB. If two remarks have the same cause, make one change.",
+  "Render version 2, with only these changes. Subtract it from version 1: the rest must hold nothing you did not intend. Give both the same loudness for the comparison, plus the real file.",
+  "Send with a short list: remark, change, value. Name what you did not do and why.",
+  "When it is approved, get it in writing with the exact file name. Freeze it, make the versions and formats, store everything, see archive-and-recall."
+ ],
+ "settings": [
+  {
+   "name": "Rounds of changes included",
+   "sweet": "1",
+   "range": "1 to 3",
+   "below": "no way to correct a misunderstanding",
+   "above": "everybody gets used to everything, the song tires",
+   "moves": "agree on it before the start",
+   "basis": "published"
+  },
+  {
+   "name": "Changes per round",
+   "sweet": "1 to 3",
+   "range": "1 to 5",
+   "below": "it was approved",
+   "above": "nobody can tell which one helped",
+   "moves": "the biggest first",
+   "basis": "estimate"
+  },
+  {
+   "name": "Size of a change",
+   "sweet": "0.5 to 1 dB, wide",
+   "range": "0.3 to 2 dB",
+   "below": "the client hears nothing",
+   "above": "the fault lies in the mix",
+   "moves": "for \"a little\" 0.5, for \"clearly\" 1 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "References",
+   "sweet": "2 or 3",
+   "range": "1 to 5",
+   "below": "taste stays a guess",
+   "above": "they contradict each other",
+   "moves": "at least one from the client, not only from you",
+   "basis": "estimate"
+  },
+  {
+   "name": "Systems the client listens on",
+   "sweet": "3, plus headphones",
+   "range": "2 to 5",
+   "below": "faults of one system are taken for faults of the master",
+   "above": "no verdict is reached",
+   "moves": "headphones for clicks, starts and ends",
+   "basis": "published"
+  },
+  {
+   "name": "Wait before the verdict",
+   "sweet": "one night",
+   "range": "2 hours to 3 days",
+   "below": "first shock",
+   "above": "the deadline",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of old and new for comparing",
+   "sweet": "equal within 0.2 dB",
+   "range": "within 0.5 dB",
+   "below": "fine",
+   "above": "the louder one wins",
+   "moves": "send the matched pair in addition to the real files",
+   "basis": "estimate"
+  },
+  {
+   "name": "First version after",
+   "sweet": "2 to 5 days",
+   "range": "same day to 2 weeks",
+   "below": "rushed",
+   "above": "they lose the feeling for the mix",
+   "moves": "one studio in print closes a job in 1 to 2 weeks",
+   "basis": "published"
+  },
+  {
+   "name": "Voice changes that a master can do",
+   "sweet": "up to 0.5 dB",
+   "range": "up to 1 dB",
+   "below": "fine",
+   "above": "the whole middle comes along",
+   "moves": "more: ask for a mix with voice +0.5 or +1 dB",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Each remark has a place, a cause and one number beside it.",
+  "The last version differs from the one before only where someone asked for it.",
+  "Client and engineer can both say in a sentence what the master should do.",
+  "The approval names a file, not \"the last one\"."
+ ],
+ "faults": [
+  {
+   "hear": "\"It was better before\"",
+   "cause": "the new version is quieter, or the ear had settled on the rough mix",
+   "fix": "send both at equal loudness. If the old one still wins, go back to it without discussion"
+  },
+  {
+   "hear": "\"Make it louder\"",
+   "cause": "their player shows a release beside it, or the first version is really low",
+   "fix": "offer +1 LU with its price in words, as a second file at real level and a matched pair. See loud-and-clean"
+  },
+  {
+   "hear": "\"More bass\", though the meter shows plenty",
+   "cause": "a small speaker, or lows too deep to hear there",
+   "fix": "ask on what they listened. Lift 100 to 150 Hz by 0.5 dB, not the sub"
+  },
+  {
+   "hear": "\"More punch\"",
+   "cause": "too much limiting, or fronts buried in the low mids",
+   "fix": "1 dB less drive, then -0.5 dB at 200 to 300 Hz. See punch"
+  },
+  {
+   "hear": "Remarks that contradict each other from round to round",
+   "cause": "listening on other devices each time, or several people writing",
+   "fix": "one person collects, same three systems, same level"
+  },
+  {
+   "hear": "Round five and no end",
+   "cause": "the wish cannot be met in a stereo file",
+   "fix": "name it, ask for a new mix or stems, begin again at version 1"
+  },
+  {
+   "hear": "A fixed remark comes back",
+   "cause": "the change was made in one version and lost in the next",
+   "fix": "every version starts from the last approved one, changes in a list"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Attended session",
+   "change": "Client sits beside you, 30 to 45 minutes for a song. Quick answers, but the room is strange to them: they take the file home and have one round left. A full album of 16 songs in one day is a good pace in this form."
+  },
+  {
+   "name": "Two versions at once",
+   "change": "Send A (what you would do) and B (what they seem to want), at equal loudness, without saying which is which. Wins when loud or open is the open question. Never more than two."
+  },
+  {
+   "name": "For your own music",
+   "change": "Write the brief to yourself before the mix is finished, wait a night, do one round, then stop. See mastering-your-own-mix."
+  },
+  {
+   "name": "Brief for a coding agent",
+   "change": "A table: goal in LUFS, ceiling, outlets, file formats, references as files, the three largest differences to correct, limits (no single equaliser move over 1.5 dB, limiter at most 3 dB), what must not change. After each round: old value, new value, reason."
+  },
+  {
+   "name": "Meet halfway",
+   "change": "Take what was sent, make the best of it, and pass on wishes for the next mix instead of asking for a third repair. It keeps the song alive for its makers. Wins with singles and new clients."
+  }
+ ],
+ "notes": [
+  "A small dictionary to start from. Boomy: 100 to 150 Hz too strong. Woolly: 80 to 200 Hz without movement. Muddy: 150 to 350. Thin: lift near 500. Nasal: about 1 kHz. Poking: short peaks at 2 to 4 kHz. Shrill: a steady 3 kHz. Scratchy: 5 to 6. Dull: a shelf from 10 up. Always check by ear at the place they named.",
+  "\"Warmer\" is most often 0.5 dB less at 3 to 5 kHz, seldom more bass. \"More air\" with a harsh mix means less at 3 kHz first.",
+  "Faults that must be named without being asked: clicks, a cut tail, a wrong word in the clean version, a song that is out of order. Taste questions wait for a question.",
+  "A remark such as \"the snare is too loud\" has a price: the band that holds the snare also holds voice and guitars. Say how much of it you can reach, usually 0.5 dB.",
+  "Paid extra from the start: a new mix after approval, a new order of songs, more versions. A line in the offer saves the argument.",
+  "When the argument is about loudness, play their song and the reference as a service would, both at -14 LUFS, and ask again."
+ ],
+ "sources": [
+  {
+   "name": "Abbey Road Studios: revisions of a mastered track",
+   "url": "https://www.abbeyroad.com/help/can-i-get-any-revisions-to-my-mastered-track-11",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Treelady Studios: questions and answers",
+   "url": "https://treelady.com/faq",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Tape Op 68 (2008): mastering focus",
+   "url": "https://tapeop.com/tutorials/68/mastering-focus",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (2005): preparing your music for mastering, part 2",
+   "url": "https://www.soundonsound.com/techniques/preparing-your-music-mastering-part-2",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, August 2025: interview with mastering engineer Bob Macciochi",
+   "url": "https://www.izotope.com/en/learn/bob-macciochi",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "back-to-the-mix",
+  "equal-loudness",
+  "reference-tracks",
+  "archive-and-recall",
+  "translation",
+  "file-for-mastering",
+  "alternate-versions",
+  "mastering-your-own-mix"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/collaboration",
+   "title": "Working together"
+  }
+ ],
+ "terms": [
+  "client",
+  "brief",
+  "revision",
+  "feedback",
+  "notes",
+  "approval",
+  "changes",
+  "version",
+  "warmer",
+  "punchier"
+ ]
+}

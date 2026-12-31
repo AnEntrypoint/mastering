@@ -1,0 +1,313 @@
+{
+ "slug": "continuous-mix",
+ "title": "Mixes without a break",
+ "section": "album",
+ "summary": "Mastering a DJ mix, a live set or an album whose songs run into each other: one piece of sound, one setting, cut into songs only at the very end and exactly on the sample.",
+ "choose": "When there must be no silence at the borders. If only two songs of an album are joined, treat just that pair this way and the rest as usual, see gaps-and-fades. If the mix is made of finished masters, it needs level and a guard, hardly any tone. If the songs are still open as mixes, master each to the same sound first, then join them.",
+ "why": "A cut in running music is only inaudible when the last sample of one file and the first of the next were neighbours before. Every processor has a memory: compressor, limiter, filter and rate converter all depend on what came just before. If the two songs are processed apart, that memory differs on both sides and the border clicks or steps. So all processing happens on the whole, and cutting comes last. During a blend two finished masters add up. Both were made to touch the ceiling alone, so together they go over it by up to 6 dB, and the kick pays for it.",
+ "chains": [
+  {
+   "name": "DJ mix made of finished club masters",
+   "basis": "estimate",
+   "start": {
+    "lufs": -8.6,
+    "tp": 2.5
+   },
+   "text": "The masters came at -8 to -9 LUFS with peaks near full scale, the blends run over it. The file is 32 bit float, so nothing is lost yet. Loudness is that of the whole mix.",
+   "stages": [
+    {
+     "name": "All down",
+     "set": "-3 dB on everything",
+     "does": "room for the blends",
+     "change": "-3 dB",
+     "lufs": -11.6,
+     "tp": -0.5
+    },
+    {
+     "name": "Even the songs",
+     "set": "plain gain for each one, by ear at the kick",
+     "does": "no song jumps out",
+     "change": "up to 1.5 dB each",
+     "lufs": -11.7,
+     "tp": -0.8
+    },
+    {
+     "name": "One bass at a time",
+     "set": "low shelf -12 dB below 120 Hz on one of the two in each blend",
+     "does": "two kicks no longer add up",
+     "change": "blends only",
+     "lufs": -11.8,
+     "tp": -2.0
+    },
+    {
+     "name": "Equaliser",
+     "set": "at most one wide move, -0.3 dB at 250 Hz",
+     "does": "takes back what many layers piled up",
+     "change": "0.3 dB",
+     "lufs": -11.9,
+     "tp": -2.0
+    },
+    {
+     "name": "Gain and limiter",
+     "set": "+1.9 dB, ceiling -1 dBTP, release 100 ms",
+     "does": "guards, 0.9 dB at the deepest",
+     "change": "under 1 dB",
+     "lufs": -10.0,
+     "tp": -1.0
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Join everything in one session at one rate, best the highest that occurs. For a live recording use the raw take, not the coded stream.",
+  "Turn finished masters down by 3 dB before the blends, 6 dB with three layers or effects. In 32 bit float you may also lower the sum afterwards.",
+  "Even out the songs with plain gain by ear, kick against kick or voice against voice, 0.5 to 1.5 dB. Use lines over 8 to 16 bars at places where nobody notices.",
+  "Go through each blend: tempo equal to 0.01 %, kicks on top of each other within 5 ms, only one bass at a time, no two voices. The loudness may rise by 1 LU at most.",
+  "Crossfades: for different music hold the power (at half way both 3 dB down), for the same or phase-locked sound hold the sum (both 6 dB down).",
+  "Now one chain over the whole: at most 0.5 dB of tone, no compressor for finished masters, limiter with 0 to 2 dB at the blends. Songs that were only mixed get the normal chain of their style.",
+  "Render the whole as one 32 bit float file, convert the rate if needed, limit, dither, all before cutting.",
+  "Set the borders: at the first beat of the new song that is heard clearly, on a bar line. For CD on multiples of 588 samples at 44.1 kHz.",
+  "Cut without fades and without gaps. Check: put all pieces back together and subtract the whole. The rest must be exact zero.",
+  "Hand over the single files plus the whole as one file. Listen to the borders in the final format, in a player with gapless playback."
+ ],
+ "settings": [
+  {
+   "name": "Processing",
+   "sweet": "the whole as one file, one setting",
+   "range": "level lines allowed",
+   "below": "steps and clicks at the borders",
+   "above": "cannot be more",
+   "moves": "lines instead of new settings for each song",
+   "basis": "published"
+  },
+  {
+   "name": "Room before the blends",
+   "sweet": "3 dB for two sources",
+   "range": "0 to 9 dB",
+   "below": "limiter eats the kicks in each blend",
+   "above": "fine, gain is free later",
+   "moves": "6 with effects, 9 and more for more sources",
+   "basis": "published"
+  },
+  {
+   "name": "Reduction in the limiter",
+   "sweet": "0 to 2 dB, only in blends",
+   "range": "up to 3 dB",
+   "below": "best",
+   "above": "masters are pressed a second time",
+   "moves": "up to 4 when the songs came unmastered",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the whole",
+   "sweet": "-11 to -9 LUFS for club music",
+   "range": "-14 to -8 LUFS",
+   "below": "quiet beside single tracks",
+   "above": "flat over an hour, tires",
+   "moves": "1 to 3 LU under the single masters is normal",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness from song to song",
+   "sweet": "within 1 LU in the full parts",
+   "range": "within 2 LU",
+   "below": "no need for less",
+   "above": "the hand goes to the knob",
+   "moves": "over the hour a rise of 1 LU is good",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rise during a blend",
+   "sweet": "0 to 0.5 LU",
+   "range": "up to 1 LU",
+   "below": "a hole in the middle: fade shape is wrong",
+   "above": "crowded and pressed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a blend in dance music",
+   "sweet": "16 to 32 bars",
+   "range": "1 beat to 64 bars",
+   "below": "a cut, on purpose",
+   "above": "two songs fight",
+   "moves": "longer with little bass and voice",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tempo of two songs that overlap",
+   "sweet": "equal within 0.01 %",
+   "range": "within 0.05 % for up to 16 bars",
+   "below": "perfect",
+   "above": "kicks drift apart and sound doubled",
+   "moves": "0.1 % is 27 ms after 16 bars at 142 beats a minute",
+   "basis": "estimate"
+  },
+  {
+   "name": "Border on a CD",
+   "sweet": "multiple of 588 samples",
+   "range": "none other",
+   "below": "none",
+   "above": "tick or a scrap of silence",
+   "moves": "at 48 kHz multiples of 640, before conversion",
+   "basis": "published"
+  },
+  {
+   "name": "Fade at the borders",
+   "sweet": "none",
+   "range": "none",
+   "below": "none",
+   "above": "a dent in the running music",
+   "moves": "only first start and last end get one",
+   "basis": "published"
+  },
+  {
+   "name": "Length of one piece",
+   "sweet": "as the song, 3 to 9 minutes",
+   "range": "4 s and up on CD",
+   "below": "a CD cannot hold it",
+   "above": "skipping is no use",
+   "moves": "99 pieces at most on a CD",
+   "basis": "estimate"
+  },
+  {
+   "name": "File for the whole mix",
+   "sweet": "one more file at the end of the list, named as continuous mix",
+   "range": "instead of single songs for radio and podcast",
+   "below": "listeners get pauses where a service adds them",
+   "above": "no harm",
+   "moves": "ask the distributor",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "The pieces joined again are identical to the whole, to the last bit.",
+  "In no blend does the kick get softer than before and after.",
+  "The limiter rests outside the blends.",
+  "Skipping lands on a beat, playing through shows no border."
+ ],
+ "faults": [
+  {
+   "hear": "Click at each border",
+   "cause": "cut after separate processing, or off the frame grid",
+   "fix": "process and convert as one, then cut on multiples of 588"
+  },
+  {
+   "hear": "A short hole at each border on the phone",
+   "cause": "MP3 or AAC adds silence at both ends, or the player loads late",
+   "fix": "add the whole mix as a single file. MP3 can't be made safely gapless"
+  },
+  {
+   "hear": "The kick disappears in the blends",
+   "cause": "two basses and two masters at the ceiling at once",
+   "fix": "one bass at a time, 3 dB more room"
+  },
+  {
+   "hear": "A dip in the middle of a crossfade",
+   "cause": "straight fades on different music lose 3 dB there",
+   "fix": "curve that holds the power"
+  },
+  {
+   "hear": "A bump in the middle of a crossfade",
+   "cause": "power fades on two equal sounds add 3 dB",
+   "fix": "straight fades"
+  },
+  {
+   "hear": "Songs sound smaller than in their own files",
+   "cause": "the limiter takes from every peak all the time",
+   "fix": "lower the drive until it rests outside the blends"
+  },
+  {
+   "hear": "One song is dull or sharp beside the others",
+   "cause": "foreign masters differ by 1 to 3 dB in the top",
+   "fix": "a wide band on that song before the blend, faded in over 8 bars, see album-tone"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Album with bridges",
+   "change": "Master each song as usual, but join the tails before the last limiter: songs on two tracks, bridges of noise, pads or echoes between them, one limiter over all, then cut. Keeps the freedom of an album and the exact borders."
+  },
+  {
+   "name": "Songs apart, overlap only in the file for the whole",
+   "change": "Single songs get natural starts and ends, the mix exists as a second product. Our pick for services and DJs, since every song stays usable alone."
+  },
+  {
+   "name": "Live recording",
+   "change": "First even out the hand: lines of 1 to 3 dB. Then sort out hum, clipped spots and the noise of the crowd. Compressor 1.5:1, 1 to 2 dB, then the limiter. Applause may cross the borders."
+  },
+  {
+   "name": "For radio or video",
+   "change": "One file, -1 dBTP, 48 kHz, start and end faded. No cutting, a list of songs with times in minutes and seconds."
+  }
+ ],
+ "notes": [
+  "Tempo and pitch tools leave traces at more than about 4 % of change. Use the original file for it, never a coded one, and only once.",
+  "Two songs with a difference of 2 beats a minute need a bridge: a part without drums, an echo, or a tempo line over 16 to 32 bars.",
+  "Arithmetic: two unrelated masters add 3 dB in level, two kicks at the same instant up to 6 dB in peak.",
+  "A mix of other people's records needs their permission before it is published. Settle that before the work.",
+  "Lossless files keep the borders exactly. Coded ones carry notes about added silence that some players read and others ignore.",
+  "Convert first and cut later: the converter also has a memory of some milliseconds, and pieces that are converted alone no longer fit."
+ ],
+ "sources": [
+  {
+   "name": "Sound On Sound (2019): mastering a seamless album",
+   "url": "https://www.soundonsound.com/techniques/cakewalk-mastering-seamless-album",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "CD Baby help: albums whose songs run into each other",
+   "url": "https://support.cdbaby.com/hc/en-us/articles/210998223-What-happens-if-my-album-blends-each-track-together-e-g-DJ-mix",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Wikipedia: gapless playback",
+   "url": "https://en.wikipedia.org/wiki/Gapless_album",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Wikipedia: the format of the audio CD",
+   "url": "https://en.wikipedia.org/wiki/CD-DA",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Native Instruments: handling levels in DJ software",
+   "url": "https://support.native-instruments.com/support/solutions/articles/69000879489-digital-djing-and-sound-quality-handling-levels-in-traktor",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "gaps-and-fades",
+  "track-order",
+  "album-loudness",
+  "cd-master",
+  "level-rides",
+  "club-and-dj-files",
+  "lossy-coding",
+  "limiter"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/dj-mixing",
+   "title": "DJ mixing"
+  },
+  {
+   "guide": "arrangement",
+   "page": "live/mixing-by-phrase",
+   "title": "Mixing by phrase"
+  }
+ ],
+ "terms": [
+  "DJ mix",
+  "gapless",
+  "crossfade",
+  "continuous",
+  "live set",
+  "mixtape",
+  "segue",
+  "frame",
+  "588 samples",
+  "splice"
+ ]
+}

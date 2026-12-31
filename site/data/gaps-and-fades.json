@@ -1,0 +1,265 @@
+{
+ "slug": "gaps-and-fades",
+ "title": "Gaps and fades",
+ "section": "album",
+ "summary": "How songs end, how long the silence lasts, and how the next one begins. With lengths, curves and the place of the fade behind the limiter.",
+ "choose": "At the end of the work on every album or EP, after tone, level and order are settled. A single needs only the first part: clean start, full tail or fade. For music that runs through without silence see continuous-mix. If the order is not fixed, wait: each change means new gaps, see track-order.",
+ "why": "After a song ends the ear goes on counting, for a bar or two. A start on this inner beat feels natural, one just beside it feels like a stumble. A soft long ending carries on into the silence, so the same 2 s are short after a hard stop and long after a slow fade. A fade works as if someone walked away: the level has to fall evenly for the ear, which means evenly in dB in the early part. If a compressor or limiter comes after the fade, it lets go while the level sinks, holds the song up, and the curve gets a bend.",
+ "steps": [
+  "Make all heads and tails after the last limiter, on the finished sound. Only the dither comes later.",
+  "Start: 200 to 500 ms of silence before the first sound, then a fade in of 5 to 20 ms over the noise in front of it, never into the first hit.",
+  "End without a fade: let the last sound ring until it is under -70 dBFS or reaches the noise. Then fade out over 0.5 to 2 s.",
+  "End with a fade: start it where a phrase begins, 2 to 5 s for an ending that is only tidied, 8 to 20 s for a repeated chorus. Reach silence before a new section would start.",
+  "Play from 30 to 60 s before the end of the song into the next. Never start 10 s before the end, or every gap comes out too short.",
+  "Set the gap: begin with 2 s. Then count on in the tempo of the old song and let the new one start on a beat: one bar lasts 240 divided by the tempo in seconds, 2.0 s at 120.",
+  "Move it by feel in steps of 0.25 s. After a loud ending into a soft song longer, between two related songs shorter.",
+  "Write a list: song, end of sound, gap, start of the next. Put a marker at each start. For CD move the markers to multiples of 588 samples.",
+  "Render each file from its marker to the next one, so the gap sits at the end of the file before. Switch off any automatic gap of 2 s in the program.",
+  "Play the rendered files one after the other in a normal player and listen to all joins once more."
+ ],
+ "settings": [
+  {
+   "name": "Gap between songs",
+   "sweet": "start with 2 s, then 0.5 to 4 s by ear",
+   "range": "0 to 10 s",
+   "below": "falls over the ending",
+   "above": "listeners think it is over",
+   "moves": "measured from the last audible sound",
+   "basis": "published"
+  },
+  {
+   "name": "Passage to hear before the gap",
+   "sweet": "the last 30 to 60 s",
+   "range": "20 s to the whole song",
+   "below": "gaps turn out too short",
+   "above": "takes long",
+   "moves": "once at the end hear whole songs",
+   "basis": "published"
+  },
+  {
+   "name": "Silence before the first sound",
+   "sweet": "0.2 to 0.5 s",
+   "range": "0.1 to 1 s",
+   "below": "a slow player cuts the first hit",
+   "above": "feels late",
+   "moves": "0 in music that runs on, 0 to 10 ms in files for DJs",
+   "basis": "published"
+  },
+  {
+   "name": "Fade in at the start",
+   "sweet": "5 to 20 ms",
+   "range": "1 to 100 ms",
+   "below": "click",
+   "above": "the first hit gets soft",
+   "moves": "longer only over hiss or room noise",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fade out of an ending",
+   "sweet": "2 to 5 s",
+   "range": "0.5 to 8 s",
+   "below": "cut off",
+   "above": "the listener waits",
+   "moves": "until the natural tail has gone",
+   "basis": "published"
+  },
+  {
+   "name": "Fade over a repeated part",
+   "sweet": "8 to 15 s",
+   "range": "5 to 40 s",
+   "below": "sounds like a mistake",
+   "above": "boring, and quiet for too long",
+   "moves": "from 15 s on a straight line works well",
+   "basis": "estimate"
+  },
+  {
+   "name": "Curve of a fade",
+   "sweet": "slow start, then about even in dB, soft end",
+   "range": "straight line to S curve",
+   "below": "straight in dB: drops at once",
+   "above": "bulged: stays loud, then falls off a cliff",
+   "moves": "the longer, the nearer to a straight line",
+   "basis": "estimate"
+  },
+  {
+   "name": "Place of the fade",
+   "sweet": "after compressor and limiter",
+   "range": "before them only if the mix came with it",
+   "below": "no harm",
+   "above": "curve bends, level hangs",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Level at which a tail may be cut",
+   "sweet": "-70 dBFS",
+   "range": "-60 to -90 dBFS",
+   "below": "no harm, longer files",
+   "above": "the cut is heard on headphones",
+   "moves": "quiet albums: -80",
+   "basis": "estimate"
+  },
+  {
+   "name": "Steps when shifting a gap",
+   "sweet": "0.25 s",
+   "range": "0.1 to 0.5 s",
+   "below": "no difference",
+   "above": "passes the good spot",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Silence at the end of the last song",
+   "sweet": "1 to 3 s",
+   "range": "0.5 to 10 s",
+   "below": "player jumps on during the tail",
+   "above": "seems like a hidden song follows",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gap grid for CD",
+   "sweet": "multiples of 588 samples at 44.1 kHz",
+   "range": "none other",
+   "below": "none",
+   "above": "ticks or bits of silence",
+   "moves": "1/75 s, 640 samples in a session at 48 kHz",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "With eyes closed you nod into the next song.",
+  "No gap is noticed as long or short when the album runs through.",
+  "The end of a fade cannot be placed: it is gone before you notice.",
+  "On headphones no tail breaks off, no click stands at a border."
+ ],
+ "faults": [
+  {
+   "hear": "The fade hangs, then drops",
+   "cause": "fade before the limiter, or a curve bulged upwards",
+   "fix": "fade after it, straighter curve"
+  },
+  {
+   "hear": "The fade seems to end at once",
+   "cause": "straight in dB from the first moment, or too short",
+   "fix": "slow start, 2 to 3 s more"
+  },
+  {
+   "hear": "All gaps too short on the finished album",
+   "cause": "they were set from the last 10 s",
+   "fix": "again from 30 to 60 s before"
+  },
+  {
+   "hear": "The next song seems to start too late or stumbles",
+   "cause": "the start lies between two beats of the old tempo",
+   "fix": "move it by up to half a beat, 0.25 s at 120"
+  },
+  {
+   "hear": "Two seconds more than planned between all songs",
+   "cause": "the program or the player adds its own gap",
+   "fix": "set it to 0, gaps belong in the files"
+  },
+  {
+   "hear": "A click between songs that run on",
+   "cause": "cut off the frame grid, or MP3 with its added silence",
+   "fix": "see continuous-mix"
+  },
+  {
+   "hear": "Hiss switches on before each song",
+   "cause": "noise of the recording starts hard",
+   "fix": "fade it in over 0.5 to 1 s, or lay it under the gap as a bridge"
+  }
+ ],
+ "variants": [
+  {
+   "name": "No gap, one breath",
+   "change": "0 to 0.3 s after a hard stop. A surprise that works once or twice in an album, best between fast songs with related keys."
+  },
+  {
+   "name": "Overlap",
+   "change": "The new song starts in the tail of the old one, 1 to 4 s. Render both as one piece, cut at the first sound of the new. Looks best with a pad, rain or a room noise that crosses the border."
+  },
+  {
+   "name": "Room tone in the gap",
+   "change": "For concerts, classical and acoustic albums: fill the gap with the noise of the hall in place of digital silence, crossfades of 0.5 to 2 s. Nobody notices the joins, the hall stays open. Classical movements 4 to 8 s, between works 8 to 12."
+  },
+  {
+   "name": "Fade in the mix",
+   "change": "If the mix came with a fade that belongs to it, ask for one without it and draw it again after the limiter. If there is none, drive the compressor less in that part."
+  },
+  {
+   "name": "By program",
+   "change": "Gain at the share t of the length (0 at the start, 1 at the end): half of (1 + the cosine of pi times t) starts slowly and lands softly, 6 dB down at half. 1 - t is the straight line, also 6 dB down at half, for long fades. (1 - t) squared sinks sooner and leaves a long soft rest, 12 dB down at half, for tails that should seem natural."
+  }
+ ],
+ "notes": [
+  "Advice on the start value differs between \"a few seconds\" and the 2 s of the disc standard. We begin at 2 s since it is quick to judge, and most gaps end between 1 and 3 s.",
+  "A gap counts from the last sound that you hear, not from the end of the file. After a reverb of 4 s even 0 s in the file can be plenty.",
+  "Silence does not change the measured loudness of a song: the gate drops it. A long soft fade hardly changes it either.",
+  "Services play some albums with their own crossfade or gap, depending on the listener's settings. You can't prevent it, so no join should rely on a single millisecond.",
+  "Changing a song by a fade of 10 s or more makes it another recording for the code, see tags-and-codes.",
+  "On vinyl the silence between songs is a visible band. Tell the cutter which gaps have to be silent and which must play through."
+ ],
+ "sources": [
+  {
+   "name": "iZotope, Ian Stewart (2024): how to master an album",
+   "url": "https://www.izotope.com/en/learn/how-to-master-an-album",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (2005): preparing your music for mastering, part 2",
+   "url": "https://www.soundonsound.com/techniques/preparing-your-music-mastering-part-2",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Envato Tuts+ (2017): fades, order and spacing of an album",
+   "url": "https://music.tutsplus.com/the-art-of-fades-sequencing-spacing-an-album--cms-29381t",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sage Audio (about 2021): fades in mastering",
+   "url": "https://sageaudio.com/articles/how-to-create-fades-during-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sweetwater (2014): fade after processing",
+   "url": "https://www.sweetwater.com/insync/mastering-tip-fade-after-processing/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Wikipedia: the format of the audio CD",
+   "url": "https://en.wikipedia.org/wiki/CD-DA",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "continuous-mix",
+  "track-order",
+  "album-loudness",
+  "cd-master",
+  "cleaning-and-repair",
+  "quality-control",
+  "alternate-versions",
+  "level-rides"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "sections/outros",
+   "title": "Outros"
+  }
+ ],
+ "terms": [
+  "gap",
+  "pause",
+  "spacing",
+  "fade out",
+  "fade in",
+  "tail",
+  "head",
+  "silence",
+  "crossfade",
+  "pregap",
+  "trim"
+ ]
+}

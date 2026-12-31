@@ -1,0 +1,252 @@
+{
+ "slug": "stem-mastering",
+ "title": "Stem mastering",
+ "section": "basics",
+ "summary": "Mastering from two to six group files (stems) in place of one stereo mix. Played together they are the mix, but the bass, the drums or the voice can still be moved by half a dB without touching the rest.",
+ "choose": "Take it when one part has a clear fault and the project can't be opened, or when mix and master are made by different people under time pressure. Don't take it because it sounds like more quality: every group you open invites you to mix again, and the maker's balance is easily lost. If the project is within reach, mend the mix and master one file, see back-to-the-mix. Good practitioners disagree here. Some refuse stems for exactly that reason, some studios offer them as a normal service. Our pick is one stereo file first, stems as the repair.",
+ "why": "A processor on the sum acts on everything. With groups the tone or level of one part can change before the sum. The price is that anything the mix did across all groups together (a bus compressor, a clipper, saturation) reacts to the sum and can't be split into files. Printed on each group alone it works differently, so the stems no longer add up to the mix. That is why the shared processing comes off and is set anew on the sum.",
+ "chains": [
+  {
+   "name": "Song from four stems for streaming",
+   "basis": "estimate",
+   "start": {
+    "lufs": -18.5,
+    "tp": -5
+   },
+   "text": "Drums, bass, music, voice. The start is the plain sum with all faders at 0. Group moves stay under 1 dB, all else is a normal master. LUFS is loudness, dBTP the true peak.",
+   "stages": [
+    {
+     "name": "Sum check",
+     "set": "all faders at 0, compared with the stereo mix",
+     "does": "proof that nothing is missing",
+     "change": "0 dB",
+     "lufs": -18.5,
+     "tp": -5
+    },
+    {
+     "name": "Groups, level",
+     "set": "voice +0.5 dB, bass -0.7 dB",
+     "does": "the actual repair",
+     "change": "under 1 dB",
+     "lufs": -18.4,
+     "tp": -5.2
+    },
+    {
+     "name": "Drum group, tips",
+     "set": "clipper, 8 times oversampled",
+     "does": "peaks go where they arise",
+     "change": "2 dB off the kick and snare tips",
+     "lufs": -18.5,
+     "tp": -6.6
+    },
+    {
+     "name": "Bus compressor on the sum",
+     "set": "2:1, 30 ms, 200 ms, detector cut below 100 Hz",
+     "does": "replaces the bus processing that was taken off",
+     "change": "1.5 dB at most",
+     "lufs": -19.3,
+     "tp": -7
+    },
+    {
+     "name": "Broad equaliser on the sum",
+     "set": "-0.5 dB at 250 Hz, +0.7 dB shelf from 10 kHz",
+     "does": "overall tone",
+     "change": "under 1 dB",
+     "lufs": -19.4,
+     "tp": -6.9
+    },
+    {
+     "name": "Limiter",
+     "set": "+9 dB, ceiling -1 dBTP, release 100 ms",
+     "does": "loudness",
+     "change": "3.1 dB at the loudest hits",
+     "lufs": -10.8,
+     "tp": -1
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Agree on the groups: two (voice and music) for a voice repair, else four: drums, bass, music, voice. In dance music: kick, bass, drums, music. Don't take more than six for a stereo master.",
+  "Ask for each group with its own processing and effects printed, and with compressor, clipper and limiter of the sum switched off. Sidechain ducking stays in.",
+  "All files start at the same sample, have the same length, rate and depth (24 bit or float), and clear names. Ask for the stereo mix as well, once with and once without the processing of its sum.",
+  "Lay them side by side, faders at 0, and add up. Subtract the stereo mix without bus processing: the rest should be at least 60 dB below the mix. A script does it as the level of (sum of stems minus mix) against the level of the mix.",
+  "If it isn't, find out why before you do anything: a missing effect return, a random modulation, a processor left on, a shifted file.",
+  "Make a plain stereo master from the sum first. It is the version that the stems have to beat.",
+  "Now move groups: level first, 0.3 to 1 dB. Then tone, one wide move of up to 2 dB on the group that needs it. Then control of peaks on drums. Leave the other groups alone.",
+  "Set the shared compression again on the sum, 1 to 2 dB, and compare its movement with the stereo mix that had it.",
+  "Finish as with any master: broad equaliser, clipper, limiter. Compare with the stereo mix and with the plain master, all at equal loudness."
+ ],
+ "settings": [
+  {
+   "name": "Number of stems",
+   "sweet": "2, or 3 to 6",
+   "range": "2 to 8 for stereo",
+   "below": "one is a normal master",
+   "above": "you are mixing",
+   "moves": "spatial versions ask for six to more than ten",
+   "basis": "published"
+  },
+  {
+   "name": "Level move of a group",
+   "sweet": "0.3 to 0.7 dB",
+   "range": "0.2 to 1.5 dB",
+   "below": "not noticed",
+   "above": "the balance is no longer the mixer's",
+   "moves": "2 dB only with the maker's word",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tone move on a group",
+   "sweet": "0.5 to 1.5 dB, wide",
+   "range": "up to 3 dB",
+   "below": "the group didn't need it",
+   "above": "ask for a new mix",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rest after subtracting the mix",
+   "sweet": "below -60 dB against the mix",
+   "range": "-40 dB at the worst",
+   "below": "the stems are complete",
+   "above": "something is missing or was processed differently",
+   "moves": "free-running effects never cancel fully, then judge by loudness: within 0.1 LU",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peaks of each stem",
+   "sweet": "as they come from the mix",
+   "range": "up to 0 dBFS fixed, anything in float",
+   "below": "harmless at 24 bit",
+   "above": "clipped files",
+   "moves": "never normalise single stems, the balance would be lost",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compression on the sum",
+   "sweet": "1 to 2 dB, 1.5:1 to 2:1",
+   "range": "0 to 3 dB",
+   "below": "the groups stand side by side",
+   "above": "the group moves are undone again",
+   "moves": "closer to the mixer's own setting if you know it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiting on single stems",
+   "sweet": "none",
+   "range": "1 to 2 dB on drums",
+   "below": "nothing is lost, the sum still gets its limiter",
+   "above": "a limited stem can't be opened again",
+   "moves": "the final limiter belongs on the sum",
+   "basis": "published"
+  },
+  {
+   "name": "Extra time against a stereo master",
+   "sweet": "half as long again",
+   "range": "1.3 to 3 times",
+   "below": "the sum check was skipped",
+   "above": "you are mixing",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With all faders at 0 the stems cancel against the mix.",
+  "The master from stems is clearly preferred to the plain stereo master at equal loudness. If not, deliver the plain one.",
+  "No group was moved without a reason written down beforehand.",
+  "The maker recognises the mix."
+ ],
+ "faults": [
+  {
+   "hear": "The sum is louder, or flat",
+   "cause": "a limiter or clipper was printed in each stem",
+   "fix": "new export with the sum processing off"
+  },
+  {
+   "hear": "Kick and bass no longer hold together",
+   "cause": "their shared compressor was printed on each alone",
+   "fix": "export both without it and put it back on the two together"
+  },
+  {
+   "hear": "The sum lacks space",
+   "cause": "effect returns weren't exported",
+   "fix": "print returns into the group they belong to, or as a stem of their own"
+  },
+  {
+   "hear": "Hollow, or thin",
+   "cause": "files shifted by some samples against each other",
+   "fix": "align the starts, export all in one pass"
+  },
+  {
+   "hear": "Each round changes the balance",
+   "cause": "mixing has begun",
+   "fix": "reset all groups to 0, allow one move per group at most"
+  },
+  {
+   "hear": "The drums stay in front and the rest sinks",
+   "cause": "drums were made louder instead of tamed",
+   "fix": "take the tips off, then lower the group to the old loudness"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Voice and music only",
+   "change": "Two files. Mends the most frequent request, a voice that is off by half a dB, with the least risk."
+  },
+  {
+   "name": "Kick and bass apart",
+   "change": "For club music: kick, bass, the rest. Wins when the low end is off and nothing else is."
+  },
+  {
+   "name": "Difference file",
+   "change": "No stems, but the stereo mix and an instrumental version: subtract one from the other and the voice is left, if nothing on the sum reacted to it."
+  },
+  {
+   "name": "Machine-split stems",
+   "change": "Separation software can take a finished file apart. Move its parts by 1 dB at most and listen for watery residue. A last resort when the project is lost."
+  }
+ ],
+ "notes": [
+  "Snare and open hat often need treatment that the other percussion doesn't. If a fifth or sixth stem is possible, give it to them.",
+  "Stems for a stage set or a remix are another product: there, groups are leveled for playing, not for an exact sum.",
+  "Keep the stems with the archive in any case. They are the material for later versions without voice, for film or for a spatial mix. See archive-and-recall and immersive-audio.",
+  "A group that you don't touch should pass bit for bit. Don't put an idle processor on it."
+ ],
+ "sources": [
+  {
+   "name": "Abbey Road Studios: stem mastering",
+   "url": "https://www.abbeyroad.com/stem-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope: stem mastering, how and when to use stems (2023)",
+   "url": "https://www.izotope.com/en/learn/stem-mastering",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "back-to-the-mix",
+  "file-for-mastering",
+  "tame-the-mix-first",
+  "bus-compression",
+  "alternate-versions",
+  "immersive-audio",
+  "mastering-your-own-mix"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/mix-from-stems",
+   "title": "The last mix from stems"
+  }
+ ],
+ "terms": [
+  "stems",
+  "groups",
+  "submix",
+  "multitrack",
+  "null test",
+  "bounce"
+ ]
+}

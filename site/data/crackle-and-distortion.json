@@ -1,0 +1,248 @@
+{
+ "slug": "crackle-and-distortion",
+ "title": "Crackle and distortion",
+ "section": "faults",
+ "summary": "Clicks, crackle, buzz, growl, rasp or grit in a master. Each kind has its own sound, place and test, and this page goes from the cheapest test to the cure.",
+ "choose": "When something is in the sound that nobody played. If it was in the mix and the mix can not be changed, go on to cleaning-and-repair. For a hard but clean top see dull-or-sharp. For the watery swirl of low bit rates see lossy-coding. Wanted colour is another matter, see saturation.",
+ "why": "Distortion is new sound made from the old: overtones, sums and differences, or a jump in the wave. What it sounds like depends on how long and how often the wave is bent. A flat tip shorter than about 1 ms on a drum hides in the hit. The same flat tip on every wave of a held bass is a steady buzz. A gain that moves as fast as the bass wave bends the wave just as clipping does, with no peak ever touching the ceiling.",
+ "steps": [
+  "Turn the player down by 6 dB and turn the speakers up by the same. If the crackle has gone, the file is sound but its peaks go over full scale on the way out. Read the true peak (the wave between the samples): over -1 dBTP for a coded file or over 0 for any file is the likely cause. See true-peak.",
+  "Play the place three times. Same spot each time: it is in the file. Another spot each time: the computer drops samples while playing. Larger buffer, or play the rendered file.",
+  "Render again and compare the two files. A click in only one of them was a slip of the render. Keep the clean one and check it whole.",
+  "Play the same second of the mix at equal loudness. Heard there: repair the mix. In a mix with peaks at full scale count equal samples at the top: more than three in a row means it was clipped before it came to you.",
+  "Name it. Single tick: edit, dropout or bad join. Crackle on the loudest hits: clipping. Growl under every bass note: limiter or compressor release too short. Rasp on long bass notes: clipper or saturator. Whistle that goes down when the tune goes up: false tones, no oversampling. Grit at the end of fades: rounding without dither.",
+  "Bypass one at a time at equal loudness: limiter, clipper, saturator, compressor. The stage whose absence cures it is the one.",
+  "Mend it there. Limiter: release 60 ms or longer, then 1 to 2 dB less drive. Clipper: half the amount, 2 to 3 dB of knee. Saturator: 3 dB less. False tones: 8 times oversampling. Compressor: attack 20 ms or more, release 100 ms or more.",
+  "Test the repaired chain with a held 50 Hz tone plus a soft 1 kHz tone at the level of the loudest part. Look at 900, 950, 1050 and 1100 Hz: side tones more than 50 dB under the 1 kHz tone are harmless, less than 35 dB under it are heard.",
+  "Render, make a copy at 128 kbit/s, and listen to the loudest and the softest 20 seconds of both on headphones."
+ ],
+ "settings": [
+  {
+   "name": "Longest flat top on a hit",
+   "sweet": "under 1 ms, 48 samples at 48 kHz",
+   "range": "up to 2 ms on drums",
+   "below": "hidden in the hit",
+   "above": "crackle, first on bass and voice",
+   "moves": "close together is heard sooner than alone",
+   "basis": "published"
+  },
+  {
+   "name": "Equal samples at the top of a mix you receive",
+   "sweet": "0 to 3 in a row",
+   "range": "up to 10, single places",
+   "below": "not clipped",
+   "above": "clipped before mastering, ask for a new export",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shortest release under a bass",
+   "sweet": "60 ms, about 3 waves of 50 Hz",
+   "range": "40 ms, 2 waves",
+   "below": "the gain follows each wave and the bass growls",
+   "above": "over about 200 ms the mix may pump instead",
+   "moves": "100 ms and more for a compressor, 150 to 300 for long sub notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ceiling",
+   "sweet": "-1 dBTP",
+   "range": "-2 to -0.1 dBTP",
+   "below": "safe, level given away",
+   "above": "overs in players and in coded copies",
+   "moves": "-2 for streamed files louder than about -11 LUFS",
+   "basis": "published"
+  },
+  {
+   "name": "Clipping on the sum",
+   "sweet": "0.5 to 2 dB",
+   "range": "0 to 3 dB",
+   "below": "the limiter gets the tips",
+   "above": "rasp on held sounds",
+   "moves": "0 to 1 dB with voices, piano or solo bass",
+   "basis": "published"
+  },
+  {
+   "name": "Oversampling of clipper and saturator",
+   "sweet": "8 times",
+   "range": "4 to 16 times",
+   "below": "false tones",
+   "above": "no gain",
+   "moves": "loudest false tone of our hard clipper: -32 dB with none, -69 dB with 8 times",
+   "basis": "measured"
+  },
+  {
+   "name": "Side tones in the two-tone test",
+   "sweet": "under -50 dB",
+   "range": "up to -35 dB",
+   "below": "clean",
+   "above": "a veil or a buzz on everything above the bass",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crossfade at an edit",
+   "sweet": "5 to 10 ms",
+   "range": "1 to 50 ms",
+   "below": "a tick",
+   "above": "a dip in level",
+   "moves": "at a zero crossing it may be shorter",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction where the limiter starts to break up",
+   "sweet": "over 4 to 6 dB at the deepest",
+   "range": "from 3 dB with bass notes held",
+   "below": "look for another stage first",
+   "above": "growl and rasp, whatever the release",
+   "moves": "the length of the dip counts more than its depth",
+   "basis": "estimate"
+  },
+  {
+   "name": "True peak of a decoded copy",
+   "sweet": "at most 0 dBTP",
+   "range": "up to +0.5 dBTP",
+   "below": "clean",
+   "above": "audible clicks in the stream",
+   "moves": "see lossy-coding",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The loudest 20 seconds are clean on headphones at a normal level, bass alone included.",
+  "Two renders are equal to the last sample, apart from dither.",
+  "No tone moves against the melody.",
+  "The difference between mix and master is short ticks and tone, not a buzz under the bass line."
+ ],
+ "faults": [
+  {
+   "hear": "Crackle on some players, none in the studio",
+   "cause": "peaks between the samples pass full scale",
+   "fix": "limit again with true peak detection, ceiling -1 dBTP"
+  },
+  {
+   "hear": "Growl that follows the bass line",
+   "cause": "limiter release under two or three waves of the bass",
+   "fix": "60 ms or longer, or automatic, see limiter-timing"
+  },
+  {
+   "hear": "Rasp on each long bass note, drums fine",
+   "cause": "the clipper cuts the bass and not only the tips",
+   "fix": "clip kick and drums in their groups, not the sum"
+  },
+  {
+   "hear": "Whistle or ring that moves the wrong way",
+   "cause": "overtones above half the sample rate fold back",
+   "fix": "8 times oversampling, see oversampling"
+  },
+  {
+   "hear": "Voice breaks up on single words",
+   "cause": "one stray peak meets clipper and limiter together",
+   "fix": "1 to 2 dB down on that word before the chain, see level-rides"
+  },
+  {
+   "hear": "A tick at one place",
+   "cause": "an edit off the zero line, a start without fade, a lost buffer",
+   "fix": "crossfade 5 to 10 ms, or render again"
+  },
+  {
+   "hear": "Grit in the last seconds of a fade",
+   "cause": "rounding to 16 bit with no dither, or a fade before the limiter",
+   "fix": "see bit-depth-and-dither and gaps-and-fades"
+  },
+  {
+   "hear": "Harsh crackle over the whole loud part, also at low level",
+   "cause": "the mix was clipped",
+   "fix": "ask for the open mix. If there is none, see cleaning-and-repair"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Listen to the bass alone",
+   "change": "Low-pass the master at 200 Hz for a moment, on the listening path. A growl from the limiter mostly stays, the crackle of clipped tips mostly goes, so the two are told apart in ten seconds."
+  },
+  {
+   "name": "Raise the fault",
+   "change": "A strong compressor over all bands for some seconds lifts crackle, clicks and noise between the notes. Good for finding the place. Take it off afterwards."
+  },
+  {
+   "name": "Look instead of listening",
+   "change": "Zoom in until single waves of the bass show. Flat tops: clipper or clipped mix. A shape that is bent but round, wave after wave: release. A vertical jump: edit or lost samples."
+  },
+  {
+   "name": "Search by program",
+   "change": "Count runs of equal samples within 0.1 dB of the highest value. Take the first difference of the wave and list every sample that stands more than 10 times over the median of the 5 ms around it: these are the ticks. Report time, channel and length."
+  }
+ ],
+ "notes": [
+  "Overtones move with the melody, false tones move against it. This one test separates clipping from missing oversampling.",
+  "Example at 48 kHz: the seventh overtone of a 5 kHz tone lies at 35 kHz and folds down to 13 kHz. Raise the tone to 5.2 kHz and the false one sinks to 11.6 kHz.",
+  "In a test of CD players one gave over 10 % distortion on a tone 3 dB over full scale, and recovery from a short over took 150 to 600 ms. That is why a rare over can be heard as a crackle.",
+  "High sounds bear more clipping than low ones. Hats can lose several dB of tip where a bass shows damage at once.",
+  "Crackle can also be a loose cable, an overdriven headphone amplifier or a small speaker at its limit. Test with a reference at the same loudness before you render anything again.",
+  "A clip in the mix that was turned down keeps its flat tops at a lower level. A peak at -6 dBFS therefore proves nothing."
+ ],
+ "sources": [
+  {
+   "name": "Houghton and White, Sound On Sound (2012): crafting loud mixes, on how long a clip goes unnoticed",
+   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Newfangled Audio (2026): when to clip and when to limit",
+   "url": "https://www.newfangledaudio.com/post/when-to-clip-vs-when-to-limit-and-why-order-matters",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Lund, AES 121 (2006): peaks between samples in players and coders",
+   "url": "https://cdn.mediavalet.com/aunsw/musictribe/TQxBNmSz4EaGFwOqciSrng/WV2wxyjKzUy3LVmY2r4WcA/Original/lund_2006_stop_counting_samples_aes121.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Hugh Robjohns, Sound On Sound (2011): release settings for a limiter",
+   "url": "https://www.soundonsound.com/sound-advice/q-what-release-settings-should-use-limiter",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Spotify for Artists: loudness normalisation and peak advice",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "true-peak",
+  "limiter-timing",
+  "clipping",
+  "oversampling",
+  "cleaning-and-repair",
+  "lossy-coding",
+  "bit-depth-and-dither",
+  "quality-control"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/saturation-and-clipping",
+   "title": "Saturation and clipping"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "work/audio-editing",
+   "title": "Audio editing"
+  }
+ ],
+ "terms": [
+  "clicks",
+  "pops",
+  "buzz",
+  "growl",
+  "rasp",
+  "glitches",
+  "aliasing",
+  "clipping",
+  "overs",
+  "digital noise",
+  "fuzz",
+  "break up"
+ ]
+}

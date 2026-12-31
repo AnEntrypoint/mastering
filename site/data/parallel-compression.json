@@ -1,0 +1,252 @@
+{
+ "slug": "parallel-compression",
+ "title": "Parallel compression",
+ "section": "dynamics",
+ "summary": "A copy of the mix is compressed hard and added quietly under the untouched one. Quiet detail and tails come up, while the hits remain those of the original.",
+ "choose": "Take it for a mix that seems thin or empty between the hits, or a soft passage that gets lost, when you don't want to press the loud parts. Leave it out when the mix is dense already, when it has much room sound, hiss or breath, or when you want more loudness: the copy adds peaks as well. If one section is too soft see level-rides, if the hits are the problem see clipping.",
+ "why": "A usual compressor turns down what is loud. Here the loud moments are ruled by the dry sound, because the copy is held down just then and adds little. In quiet moments the copy isn't held down, and both add up. So the floor rises more than the top. The two are nearly the same wave, so they add fully only if they run in step. A delay of a few samples turns the addition into a comb filter, a row of dips across the highs.",
+ "steps": [
+  "Make a copy of the mix on a second path, at the place in the chain where the bus compressor would stand. Nothing else on it yet.",
+  "Check the timing: invert the copy at equal gain. The sum must be silent. If not, correct the delay sample by sample or switch on delay compensation. Do this again with the compressor loaded and its ratio at 1:1.",
+  "Set the copy: 4:1, attack 5 ms, release 60 to 80 ms, detector cut below 30 to 100 Hz, threshold so that it takes off 10 to 15 dB in the loud part.",
+  "Bring the copy to the same loudness as the dry mix with its own make-up gain. Only then does a figure for the blend mean something.",
+  "Mute the copy, then raise it from -30 dB until the space between the hits fills. Usually that is 20 to 14 dB under the dry one.",
+  "Go 2 dB back from there.",
+  "Lower the sum until its loudness is that of the dry mix. Compare within 0.2 dB, in the loud part and in the quietest one.",
+  "Read the true peak: up to 0.5 dB more at equal loudness is normal at 20 %.",
+  "Check fades, breaths and gaps: noise there comes up more than anything else."
+ ],
+ "settings": [
+  {
+   "name": "Copy under the dry sound",
+   "sweet": "10 to 20 dB, start at 15",
+   "range": "6 to 26 dB",
+   "below": "can't be told from off",
+   "above": "squeezed sound, room and breath in front",
+   "moves": "14 dB for punch, about 22 dB for density",
+   "basis": "published"
+  },
+  {
+   "name": "The same as a share of the sum",
+   "sweet": "10 to 25 %",
+   "range": "5 to 35 %",
+   "below": "no effect",
+   "above": "the copy rules, peaks rise",
+   "moves": "10 % is 19 dB under, 20 % is 12 dB, 33 % is 6 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction in the copy",
+   "sweet": "10 to 15 dB",
+   "range": "6 to 30 dB",
+   "below": "just a second mix",
+   "above": "ragged, pumping copy, needs to sit lower",
+   "moves": "20 to 30 dB is published for a copy at -15 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio of the copy",
+   "sweet": "4:1",
+   "range": "2:1 to 10:1",
+   "below": "soft lift, needs 20 dB of reduction",
+   "above": "quite flat, more noise",
+   "moves": "2:1 for classical and jazz",
+   "basis": "published"
+  },
+  {
+   "name": "Attack for density",
+   "sweet": "5 ms",
+   "range": "1 to 10 ms",
+   "below": "fronts disappear from the copy, saves peaks",
+   "above": "the copy brings hits of its own",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Attack for punch",
+   "sweet": "50 ms",
+   "range": "20 to 80 ms",
+   "below": "body only",
+   "above": "a click, higher peaks",
+   "moves": "release 80 ms, copy 14 dB under",
+   "basis": "published"
+  },
+  {
+   "name": "Release",
+   "sweet": "60 to 80 ms",
+   "range": "40 to 300 ms",
+   "below": "the bass bends in the copy",
+   "above": "the copy never opens",
+   "moves": "longer when bass is in it",
+   "basis": "published"
+  },
+  {
+   "name": "Delay between the paths",
+   "sweet": "0 samples",
+   "range": "0",
+   "below": "in step",
+   "above": "comb filter, hollow top",
+   "moves": "no linear phase or look-ahead in only one path",
+   "basis": "published"
+  },
+  {
+   "name": "Peak at equal loudness",
+   "sweet": "0 to +0.5 dB",
+   "range": "0 to +1 dB",
+   "below": "attack so short that the copy has no hits",
+   "above": "the limiter pays for it",
+   "moves": "+0.4 dB at 20 % in our test",
+   "basis": "measured"
+  }
+ ],
+ "tests": [
+  {
+   "title": "What a squeezed copy adds",
+   "text": "Our dance test mix, 142 beats a minute. Copy at 4:1, attack 3 ms, release 80 ms, about 12 dB of reduction, brought to the loudness of the dry mix. The sums are compared at equal loudness. The copy keeps its fronts because the attack lets them pass, so peaks rise and no headroom is won.",
+   "head": [
+    "Share of the copy",
+    "True peak",
+    "60 to 120 Hz",
+    "400 Hz to 2 kHz"
+   ],
+   "rows": [
+    [
+     "20 %",
+     "+0.4 dB",
+     "-0.3 dB",
+     "+0.1 dB"
+    ],
+    [
+     "35 %",
+     "+0.9 dB",
+     "-0.5 dB",
+     "+0.2 dB"
+    ],
+    [
+     "50 %",
+     "+1.4 dB",
+     "-0.7 dB",
+     "+0.3 dB"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "With the copy muted at equal loudness the music seems emptier, not smaller.",
+  "The hits are the same.",
+  "The quietest section didn't become a noisy one.",
+  "Inverted and unprocessed, the copy cancels the mix completely."
+ ],
+ "faults": [
+  {
+   "hear": "Hollow, thin top",
+   "cause": "the copy comes later or earlier",
+   "fix": "align to the sample, same oversampling in both paths"
+  },
+  {
+   "hear": "Louder, and that is all",
+   "cause": "level of the sum not matched",
+   "fix": "lower it by 0.5 to 2 dB and compare again"
+  },
+  {
+   "hear": "Peaks went up",
+   "cause": "the attack let the hits through, they add to the dry ones",
+   "fix": "attack 1 to 3 ms, or a clipper on the copy, or less of it"
+  },
+  {
+   "hear": "Breath, hiss and room jump forward",
+   "cause": "too much reduction, copy too loud",
+   "fix": "10 dB, copy 3 dB lower, or limit it to 400 Hz to 4 kHz"
+  },
+  {
+   "hear": "Lows get thin",
+   "cause": "phase of the copy differs in the lows through a filter in its sound path",
+   "fix": "filter only its detector, or cut the copy steeply and keep it over 200 Hz"
+  },
+  {
+   "hear": "Voice moves back",
+   "cause": "the middle of the copy is louder than the voice",
+   "fix": "filter the copy, or use only its sides"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Punch",
+   "change": "4:1, attack 50 ms, release 80 ms, copy 14 dB under the dry sound. The copy carries fronts, so peaks rise. Wins on flat drums, and a clipper follows."
+  },
+  {
+   "name": "Density",
+   "change": "4.5:1, attack 5 ms, release 60 ms, detector cut at 30 Hz, copy about 22 dB under. Wins on open band mixes."
+  },
+  {
+   "name": "Soft lift",
+   "change": "2:1 with about 20 dB of reduction on the loudest peaks, both paths equally loud before make-up. Quiet parts rise by about 6 dB, loud peaks stay almost alone. For classical, jazz and film, and only where the floor is clean. That is a lot, so start with the copy 6 dB lower."
+  },
+  {
+   "name": "Middle range only",
+   "change": "The copy is cut to 400 Hz to 4 kHz. Words and strings come forward, lows and air stay. 12 to 18 dB under."
+  },
+  {
+   "name": "Mix knob",
+   "change": "Many compressors have one. 15 to 25 % wet is the same idea with the timing solved. Mind that wet carries less level: give make-up first."
+  },
+  {
+   "name": "On groups instead",
+   "change": "Drums or voice alone, for a mix that comes in parts: see stem-mastering. Stronger settings are possible there because nothing else is squeezed along."
+  }
+ ],
+ "notes": [
+  "Two equal copies in step add 6 dB, one 14 dB lower adds up to 1.6 dB, one 20 dB lower up to 0.8 dB. That is the level you have to take back for a fair comparison.",
+  "In our test the squeezed copy did not save headroom. It moved the tone a little: at 20 % about 0.3 dB less at 60 to 120 Hz and 0.1 dB more in the middle.",
+  "In a band split run each band fully wet. Parallel sound beside a split loses part of the crossing range.",
+  "It stands in place of the bus compressor or before it, never after the limiter.",
+  "The published blends run from 14 to 22 dB under the dry sound. They agree that it is a seasoning."
+ ],
+ "sources": [
+  {
+   "name": "Ian Stewart, iZotope: three uses for parallel compression in mastering (2020)",
+   "url": "https://www.izotope.com/en/learn/3-uses-for-parallel-compression-in-audio-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Hugh Robjohns, Sound On Sound: parallel compression in mastering (2010)",
+   "url": "https://www.soundonsound.com/sound-advice/q-should-use-parallel-compression-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound: crafting loud mixes that sound great (2012)",
+   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sage Audio: low level and upward compression on a master",
+   "url": "https://sageaudio.com/articles/how-to-low-level-upward-compress-your-master",
+   "read": "2026-12-31"
+  }
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/compression-and-transients",
+   "title": "Compression and transients"
+  }
+ ],
+ "related": [
+  "bus-compression",
+  "compressor-timing",
+  "level-rides",
+  "punch",
+  "clipping",
+  "stem-mastering",
+  "levels-through-the-chain",
+  "acoustic-and-jazz-master"
+ ],
+ "terms": [
+  "parallel compression",
+  "New York compression",
+  "wet/dry",
+  "blend",
+  "upward compression",
+  "density"
+ ]
+}

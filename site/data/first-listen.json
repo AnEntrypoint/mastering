@@ -1,0 +1,215 @@
+{
+ "slug": "first-listen",
+ "title": "The first listen",
+ "section": "prep",
+ "summary": "One uninterrupted play of the mix with a short list at the end of it, and a handful of numbers read from the file. It decides what the master has to do, and whether the mix should go back first.",
+ "choose": "Always, before any processor is loaded, also when the mix is your own. Skip it only for a safety copy that gets no sound change. If the list shows more than two real faults, or one that needs over 3 dB of correction, go to back-to-the-mix instead of starting. For your own work leave a night between the mix and this listen, see mastering-your-own-mix.",
+ "why": "The ear adapts within minutes: what is odd on the first play is normal on the fifth. The first pass is therefore the only one that hears the piece as a stranger does. While the music runs without a stop you judge the whole, and once you can stop and repair you judge details. The numbers do the other half. They show what no ear can add up: overs, an offset, a lean to one side, how far the peaks stand above the body.",
+ "steps": [
+  "Open the file in an empty session, no processing. Look first: sample rate, bit depth, length, silence at both ends, tails complete. See file-for-mastering.",
+  "Compute or read: integrated loudness by BS.1770, loudest 3 s, true peak, the distance between peak and loudness (PLR), loudness range (LRA), mean value of each channel (offset), level left against right, correlation of the two sides.",
+  "Turn the file by plain gain so that its loudest 3 s read -18 LUFS. Set the monitor knob to its fixed mark, see listening-level.",
+  "Hide the screen. Play the piece once from start to end without stopping. Only listen.",
+  "At once write one line on what the piece wants to be: open or dense, warm or bright, what carries it (voice, kick, theme). Then the one or two things that bothered you first.",
+  "Play it a second time and write the time of every fault: clicks, a harsh word, a booming note, a drop that is smaller than what came before it.",
+  "Play three sections against each other: the fullest, the thinnest, the one with the main voice. A correction has to work in all three.",
+  "Put one or two finished masters of the style beside it at the same loudness, see reference-tracks. Correct your list: strike what the references do as well.",
+  "Repeat the second play on headphones, for clicks, noise, starts and ends.",
+  "Sort the list: repair before anything else, one or two moves for tone, one for dynamics, the loudness aimed at, and what goes back to the mix. Before you decide that it stays, put it under load for a minute, see push-test."
+ ],
+ "settings": [
+  {
+   "name": "Plays without a stop before the first move",
+   "sweet": "2",
+   "range": "1 to 3",
+   "below": "you treat the first detail you meet",
+   "above": "the ear takes the faults for normal",
+   "moves": "one more after a night of sleep when it is your own mix",
+   "basis": "estimate"
+  },
+  {
+   "name": "Main faults to treat",
+   "sweet": "1 or 2",
+   "range": "0 to 3",
+   "below": "fine, then the master is level and a guard",
+   "above": "the list is a mix job, not a master",
+   "moves": "named within the first seconds of listening",
+   "basis": "published"
+  },
+  {
+   "name": "Level for the first listen",
+   "sweet": "loudest 3 s at -18 LUFS, monitor at the fixed mark",
+   "range": "-20 to -16 LUFS",
+   "below": "bass and top seem missing",
+   "above": "everything seems finished",
+   "moves": "references at the same number",
+   "basis": "several"
+  },
+  {
+   "name": "One loud first pass",
+   "sweet": "87 to 88 dBA for 5 to 10 minutes, then back to about 78 dB",
+   "range": "0 to 10 minutes",
+   "below": "nothing lost, it is a choice",
+   "above": "the ear is dulled for the work after it",
+   "moves": "leave it out in a small room and on headphones",
+   "basis": "published"
+  },
+  {
+   "name": "Sections compared",
+   "sweet": "3: fullest, thinnest, main voice",
+   "range": "2 to 5",
+   "below": "the move fits the drop and spoils the intro",
+   "above": "no decision comes out",
+   "moves": "more in long pieces with several parts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak over loudness of the mix (PLR)",
+   "sweet": "12 to 16 dB",
+   "range": "10 to 20 dB",
+   "below": "already limited or clipped, ask for the version without",
+   "above": "single peaks are in the way, see tame-the-mix-first",
+   "moves": "lower is normal where groups were clipped on purpose",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correction that still belongs to a master",
+   "sweet": "up to 2 dB in one wide band",
+   "range": "up to 3 dB",
+   "below": "under 0.5 dB leave it alone",
+   "above": "bends voice and drums that were right",
+   "moves": "less when the fault sits in one sound only",
+   "basis": "published"
+  },
+  {
+   "name": "Time from loading to the finished list",
+   "sweet": "15 to 30 minutes for one song",
+   "range": "10 to 60 minutes",
+   "below": "faults come up after the limiter is set",
+   "above": "you are already repairing",
+   "moves": "twice the length of the piece plus notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Offset, mean of the wave",
+   "sweet": "under 0.1 % of full scale, -60 dBFS",
+   "range": "up to 1 %",
+   "below": "nothing to do",
+   "above": "costs headroom and clicks at each edit",
+   "moves": "see lopsided-waves",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The list fits on five lines, and each line has a time or a frequency range and a direction.",
+  "You can say in one sentence what must not change.",
+  "Every number that is out of the ordinary has a reason you can name, or a question to the person who mixed it.",
+  "With the references at equal loudness most of the first remarks still stand."
+ ],
+ "faults": [
+  {
+   "hear": "Every remark is about bass or top",
+   "cause": "the play was much too soft or too loud",
+   "fix": "set the fixed level and play again, see listening-level"
+  },
+  {
+   "hear": "The list has ten points",
+   "cause": "details were judged one by one, or the mix is not finished",
+   "fix": "keep the two that you would name to a stranger. If five are left, see back-to-the-mix"
+  },
+  {
+   "hear": "The mix seemed fine, the limited version shows a fight between snare and kick",
+   "cause": "the first listen was never tested under load",
+   "fix": "drive it 6 to 8 dB into a limiter at matched output for a minute, see push-test"
+  },
+  {
+   "hear": "Everything seems dull after a reference",
+   "cause": "the reference was louder",
+   "fix": "match both within 0.5 dB, see equal-loudness"
+  },
+  {
+   "hear": "A fault was heard once and can not be found again",
+   "cause": "no time was written down, or it came from the player",
+   "fix": "note times while listening, repeat in a second program"
+  },
+  {
+   "hear": "The best idea of the mix was corrected away",
+   "cause": "nobody asked what was meant",
+   "fix": "ask for two sentences of intention and one or two reference titles before starting, see revisions-and-briefs"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Away from the desk",
+   "change": "Render the plain mix, turned to -18 LUFS, and hear it on a walk or in another room with the arrangement out of sight. Wins for your own mixes: without the possibility to edit you listen, and you can only write."
+  },
+  {
+   "name": "For a program that can not hear",
+   "change": "Compute the list: loudness every 100 ms, true peak with its time, thirds spectrum of the loudest 30 s against the mean of three references on the same analysis, side against middle per band, runs of equal samples at the top. Report each value that lies more than 2 to 3 dB outside the references. It finds imbalance and damage, it does not find a wrong mood."
+  },
+  {
+   "name": "An album",
+   "change": "Hear all songs once in order before touching the first. Note which one stands for the whole and which is loudest. See album-loudness."
+  }
+ ],
+ "notes": [
+  "Write down what is good as well. It is the list of things to compare at the end.",
+  "A mix is the result of choices. An open middle or a dark top may be meant. Take it as meant until the brief or the references say otherwise.",
+  "A first impression that comes back after a night is worth more than ten minutes of analysis.",
+  "Loudness, RMS and dynamic range meters each average in their own way and disagree. Read them side by side and look at the lows against the rest, never at one number alone.",
+  "If the mix comes with a limited copy, measure both. The copy shows how loud its maker thinks, the open one is what you work on.",
+  "Words help to sort the top. Short peaks at 2 to 4 kHz, a steady hardness near 3 kHz and a scratch at 5 to 6 kHz are three faults with three cures, see presence-and-harshness."
+ ],
+ "sources": [
+  {
+   "name": "iZotope, August 2025: interview with mastering engineer Bob Macciochi",
+   "url": "https://www.izotope.com/en/learn/bob-macciochi",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound, December 2018: interview with mastering engineer Piper Payne",
+   "url": "https://www.soundonsound.com/people/piper-payne",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sonarworks, November 2020: stereo EQ techniques for mastering",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-stereo-eq-techniques",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, January 2021: when is a master done",
+   "url": "https://www.izotope.com/en/learn/mastering-when-is-a-track-done",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, December 2025: interview with a mastering engineer on levelling mixes to -18 LUFS first",
+   "url": "https://izotope.com/en/learn/joe-caithness",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "file-for-mastering",
+  "push-test",
+  "back-to-the-mix",
+  "reference-tracks",
+  "equal-loudness",
+  "listening-level",
+  "cleaning-and-repair",
+  "one-hour-master"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "work/listening-pass",
+   "title": "The listening pass"
+  }
+ ],
+ "terms": [
+  "first impression",
+  "notes",
+  "analysis",
+  "brief",
+  "assessment",
+  "what the mix needs"
+ ]
+}

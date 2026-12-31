@@ -1,0 +1,221 @@
+{
+ "slug": "archive-and-recall",
+ "title": "Archive and recall",
+ "section": "delivery",
+ "summary": "What to keep after a master is finished, in which form and how many times, so that the same file, a small change or a new format can be made years later.",
+ "choose": "Do it on the day a master is approved, for each job, also for your own music. For a test master a folder with the mix and the settings is enough. If you only want to know whether a delivered file is sound, see quality-control. What to do with the wishes that arrive later stands in revisions-and-briefs.",
+ "why": "A session is a set of instructions to programs that will change. In five years a plug-in may be gone, sound different or refuse to open. Audio files don't age that way: a WAV from thirty years ago still plays. So keep sound wherever a session keeps promises. The second danger is the disk itself, which fails without warning, and the third is yourself, who won't remember which of nine files was the right one. Files in several stages, a few copies and a note in plain words cover all three.",
+ "steps": [
+  "Make one folder: DATE_ARTIST_TITLE. Inside: 01_source, 02_session, 03_steps, 04_masters, 05_versions, 06_notes.",
+  "01_source: the mix files exactly as they came, never opened for writing. Note the checksum of each (sha256sum file.wav).",
+  "03_steps: render the whole piece at 32 bit float after tone, after dynamics, and right before clipper and limiter. The last one is the most useful file of the archive: it lets you make any loudness later.",
+  "04_masters: every delivered file, the image for CD, the sides for vinyl. The parent file is at the rate of the session, 32 bit float or 24 bit. All other formats are made from it.",
+  "06_notes: a text file with each stage in order, program, version, all values, and the gain between stages. Pictures of the windows help where a value has no number.",
+  "Also note the references with file names and the gain at which you compared, the listening level, the loudness and true peak of the result, who approved which version and when.",
+  "Prove it: close everything, open the session from the folder, render again and subtract the result from the master. Nothing should be left, or noise under -90 dBFS if dither or random parts are in it.",
+  "Write a list of checksums for the whole folder. Copy it to a second disk and to a third place outside the house. Check the checksums at the target.",
+  "Once a year open one old job at random, check the sums and play the file. Move everything to new disks every 5 years."
+ ],
+ "settings": [
+  {
+   "name": "Copies",
+   "sweet": "3: two on site, one elsewhere",
+   "range": "2 to 4",
+   "below": "one accident takes everything",
+   "above": "nobody keeps them up to date",
+   "moves": "a sync folder is one copy, since it also syncs the mistake",
+   "basis": "published"
+  },
+  {
+   "name": "Form of the parent file",
+   "sweet": "32 bit float at the rate of the session",
+   "range": "24 bit, same rate",
+   "below": "16 bit: no good base for a louder or softer version",
+   "above": "larger, no gain",
+   "moves": "make 24 and 16 bit files from it",
+   "basis": "published"
+  },
+  {
+   "name": "Rate of the archive",
+   "sweet": "the rate at which the work was done",
+   "range": "never converted",
+   "below": "detail gone for good",
+   "above": "no use, bigger files",
+   "moves": "songs in mixed rates: the highest of them",
+   "basis": "published"
+  },
+  {
+   "name": "Safety copy of the mix",
+   "sweet": "no level change, no dither, no shaping",
+   "range": "none",
+   "below": "cannot be less",
+   "above": "it stops being the original",
+   "moves": "can be packed as FLAC when it isn't float",
+   "basis": "published"
+  },
+  {
+   "name": "Steps printed",
+   "sweet": "3: tone, dynamics, before the limiter",
+   "range": "1 to 5",
+   "below": "a lost plug-in means starting over",
+   "above": "too many files, nobody finds the right one",
+   "moves": "the one before the limiter is a must",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rest when recall is subtracted from the master",
+   "sweet": "digital silence",
+   "range": "under -60 dBFS with modulated or modelled stages",
+   "below": "equal, as it should be",
+   "above": "something has changed: version, rate, gain",
+   "moves": "two renders with dither differ by about -93 dBFS at 16 bit",
+   "basis": "estimate"
+  },
+  {
+   "name": "Recall with outside equipment",
+   "sweet": "within 0.3 dB in level and 0.5 dB in any band",
+   "range": "within 1 dB",
+   "below": "as good as the same",
+   "above": "another master, call it a new version",
+   "moves": "warm it up for 30 minutes, play the same test tone",
+   "basis": "estimate"
+  },
+  {
+   "name": "Life of a hard disk before moving on",
+   "sweet": "5 years",
+   "range": "3 to 7 years",
+   "below": "wasteful",
+   "above": "it fails when you need it",
+   "moves": "flash drives lose data when they lie without power for years",
+   "basis": "estimate"
+  },
+  {
+   "name": "Space for one song",
+   "sweet": "1 to 2 GB",
+   "range": "0.2 to 5 GB",
+   "below": "steps are missing",
+   "above": "unused takes in it",
+   "moves": "23 MB a minute in stereo at 32 bit and 48 kHz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time to keep",
+   "sweet": "for good",
+   "range": "at least 10 years",
+   "below": "the reissue comes in year 11",
+   "above": "only the cost of the space",
+   "moves": "ask the client before anything is deleted",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A stranger can tell from the folder alone which file was released.",
+  "The session opened from the copy gives the same file as the master.",
+  "The checksums at all three places agree.",
+  "A version 1 dB louder can be made without a single plug-in except a limiter."
+ ],
+ "faults": [
+  {
+   "hear": "The session opens with missing plug-ins",
+   "cause": "program updated or gone",
+   "fix": "start from the file before the limiter, or rebuild from the notes and the printed steps"
+  },
+  {
+   "hear": "Same session, other sound",
+   "cause": "plug-in version, oversampling setting or rate changed",
+   "fix": "subtract the steps one by one from the printed ones to find the stage"
+  },
+  {
+   "hear": "Three files called final",
+   "cause": "names without number and date",
+   "fix": "count versions from 01, put the date in front as 20261231, approved ones in their own folder"
+  },
+  {
+   "hear": "A new format sounds worse than the old",
+   "cause": "made from the 16 bit or coded file",
+   "fix": "always from the parent file"
+  },
+  {
+   "hear": "All copies are broken alike",
+   "cause": "a damaged file was copied over the good ones",
+   "fix": "compare checksums before you copy, keep one copy that is never written to"
+  },
+  {
+   "hear": "A small change needs a whole day",
+   "cause": "nobody wrote down the gain between stages",
+   "fix": "note gains too: the same settings at another level are another setting"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Everything as a script",
+   "change": "For a coding agent: the chain as a program with fixed versions, values in one text file, both in the folder and in version control. Input and values give the output again, sample by sample. The best recall there is, as long as you also keep the audio."
+  },
+  {
+   "name": "Small archive",
+   "change": "Mix file, file before the limiter, final master, note. Four things, under 500 MB, for singles and tests."
+  },
+  {
+   "name": "With stems",
+   "change": "Add groups at 24 bit or float with all effects, equal start and length. For later remixes, immersive versions and film. The stem set is worth more than the mix project, which is the first thing to stop opening."
+  },
+  {
+   "name": "Printed equipment",
+   "change": "With outside devices print the pass of each device apart, along with a sweep and pink noise through the same settings. The sweep tells you later what the box did."
+  }
+ ],
+ "notes": [
+  "Ask for the approved version in writing and store the mail as text in the notes.",
+  "Lossless packing saves a third to a half of the space and keeps every sample. FLAC holds whole numbers and no float, so 32 bit float files stay WAV.",
+  "Keep the CD image together with the 24 bit files it came from. For a second pressing the plant needs one, for everything else you need the other.",
+  "Masters and mixes belong to the client or label. State in your offer how long you keep them, and hand over a full copy when you deliver.",
+  "Codes, credits and names go into a table beside the audio, not only into the files, see tags-and-codes.",
+  "The name for a file: short artist, title, mix number, kind, rate and bits. No spaces, no accents, one full stop before the ending."
+ ],
+ "sources": [
+  {
+   "name": "Recording Academy (2017): how to deliver recorded music",
+   "url": "https://www.barryrudolph.com/recall/pdfs/delivery_recommendations_for_recorded_music_projects_10_10_17.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Ian Stewart (2024): how to master an album",
+   "url": "https://www.izotope.com/en/learn/how-to-master-an-album",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Treelady Studios: questions and answers",
+   "url": "https://treelady.com/faq",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "session-setup",
+  "revisions-and-briefs",
+  "alternate-versions",
+  "quality-control",
+  "tags-and-codes",
+  "stem-mastering",
+  "sample-rate",
+  "cd-master"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/project-organisation",
+   "title": "Projects, templates and your own library"
+  }
+ ],
+ "terms": [
+  "backup",
+  "recall",
+  "archive",
+  "session",
+  "checksum",
+  "parent file",
+  "safety master",
+  "storage",
+  "null test",
+  "file names"
+ ]
+}

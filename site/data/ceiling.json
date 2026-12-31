@@ -1,0 +1,217 @@
+{
+ "slug": "ceiling",
+ "title": "The output ceiling",
+ "section": "loud",
+ "summary": "The highest true peak that the last limiter lets through. It decides how much room is left for coders, converters and rate changes that raise the peak once more after you.",
+ "choose": "Set it for the place where the file goes, before you set the drive. It is not a loudness control: 1 dB less costs 1 LU at the same reduction, and on a service that evens levels it costs nothing. For how the peak is measured see true-peak, for what each coder adds see lossy-coding, for how loud see how-loud.",
+ "why": "Everything that redraws the wave after the limiter can lift its flat tops: lossy coding adds noise that lands on them, a rate change filters them, an equaliser turns their phase. A file at exactly 0 dBTP has nowhere to go, and the decoder or converter cuts the rest off. A margin of 1 to 2 dB takes most of that in. The denser the master, the more tops stand at the limit, and the more of them go over.",
+ "steps": [
+  "List where the file goes: streaming, shop for lossless files, disc, film, a cutting room.",
+  "Lossy streaming or MP3 on the list: ceiling -1 dBTP. Master louder than -14 LUFS and you want to follow the services: -2 dBTP.",
+  "Lossless only, for club players or CD: -0.3 to -0.1 dBTP.",
+  "Set the value at the output of the last limiter with true peak detection on. Then set the drive.",
+  "Do the rate conversion before the limiter. If it has to come after, leave 0.3 dB more and measure again.",
+  "Render, then measure the file with a second meter. It may read 0.1 dB over the ceiling and no more.",
+  "Encode a test copy: AAC 256 and 128 kbit/s, or what the outlet uses. Decode to float, read the true peak.",
+  "If the decoded copy is over 0 dBTP by more than 0.5 dB, lower the ceiling by the excess and render again. Under that, listen for crackle on the loudest hits before you give away level."
+ ],
+ "settings": [
+  {
+   "name": "Streaming, master at -14 LUFS or quieter",
+   "sweet": "-1 dBTP",
+   "range": "-2 to -0.5 dBTP",
+   "below": "level given away",
+   "above": "coded copies clip",
+   "moves": "a quiet track is raised by one service only until its peak reads -1",
+   "basis": "published"
+  },
+  {
+   "name": "Streaming, master louder than -14 LUFS",
+   "sweet": "-2 dBTP by the advice of two services",
+   "range": "-3 to -1 dBTP",
+   "below": "quieter where levels aren't evened",
+   "above": "short clips in the coded copy",
+   "moves": "most loud releases stay at -1 or above",
+   "basis": "published"
+  },
+  {
+   "name": "One file for streaming and shops",
+   "sweet": "-1 dBTP",
+   "range": "-2 to -0.3 dBTP",
+   "below": "quieter than the rest in a DJ set",
+   "above": "AAC and low rates clip on dense masters",
+   "moves": "our pick up to about -11 LUFS. Louder: two files, or -1 with a coding check",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lossless files for clubs",
+   "sweet": "-0.3 to -0.1 dBTP",
+   "range": "-1 to -0.1 dBTP",
+   "below": "a little quieter, no harm at all",
+   "above": "some players and mixers clip",
+   "moves": "-1 if the shop also streams or sells MP3",
+   "basis": "estimate"
+  },
+  {
+   "name": "CD",
+   "sweet": "-0.3 to -0.1 dBTP",
+   "range": "-1 to -0.1 dBTP",
+   "below": "fine",
+   "above": "older players distort",
+   "moves": "-1 is just as good if you want one value",
+   "basis": "estimate"
+  },
+  {
+   "name": "Last limiter before a coder at a low rate",
+   "sweet": "-2 dBTP",
+   "range": "-3 to -1 dBTP",
+   "below": "fine",
+   "above": "audible clipping at 128 kbit/s and below",
+   "moves": "lower still for speech and radio streams",
+   "basis": "published"
+  },
+  {
+   "name": "Broadcast",
+   "sweet": "-1 dBTP in Europe, -2 dBTP in the US",
+   "range": "-3 dBTP to these",
+   "below": "fine",
+   "above": "the file is rejected",
+   "moves": "the outlet's own sheet comes first. See speech-film-and-games",
+   "basis": "published"
+  },
+  {
+   "name": "Dolby Atmos for music",
+   "sweet": "-1 dBTP",
+   "range": "-3 to -1 dBTP",
+   "below": "fine",
+   "above": "rejected",
+   "moves": "together with at most -18 LKFS. See immersive-audio",
+   "basis": "published"
+  },
+  {
+   "name": "Vinyl premaster",
+   "sweet": "-3 to -1 dBTP, with no limiter or hardly any",
+   "range": "-6 to -0.5 dBTP",
+   "below": "fine, the cutter sets the level",
+   "above": "nothing won, the level of the cut depends on other things",
+   "moves": "see vinyl",
+   "basis": "estimate"
+  },
+  {
+   "name": "File against the set value",
+   "sweet": "0 to 0.1 dB over",
+   "range": "up to 0.3 dB over",
+   "below": "fine",
+   "above": "detection off, or a stage behind the limiter",
+   "moves": "see true-peak",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A second meter confirms the ceiling on the rendered file.",
+  "The decoded AAC copy at 256 kbit/s stays under +0.5 dBTP, better under 0.",
+  "Nothing that changes the sound stands behind the limiter.",
+  "You can say for each file on the list why it has its value."
+ ],
+ "faults": [
+  {
+   "hear": "Crackle on the loudest hits in the stream, not in the WAV",
+   "cause": "coding lifted the peaks over full scale",
+   "fix": "ceiling 1 dB lower, or 1 to 2 dB less drive. See lossy-coding"
+  },
+  {
+   "hear": "The file reads +0.5 dBTP though the limiter says -1",
+   "cause": "a low cut, shelf, widener or rate change comes after it",
+   "fix": "move it to the front. See order-of-the-chain"
+  },
+  {
+   "hear": "Ceiling at 0.0 and a note from quality control",
+   "cause": "the wave passes full scale between samples",
+   "fix": "render again at -1, or trim the finished file by 1 dB: that is allowed, it only lowers the level"
+  },
+  {
+   "hear": "The master seems quieter than others in the shop",
+   "cause": "the ceiling is at -2 where the others sit at 0",
+   "fix": "for a lossless shop -0.3 is fine, the rest is drive"
+  },
+  {
+   "hear": "Quiet master, ceiling at -1, but the service doesn't raise it",
+   "cause": "one stray peak uses up the room",
+   "fix": "tame that peak. See quiet-on-streaming"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two files from one session",
+   "change": "Lossless club file at -0.3 dBTP, streaming file at -1 or -2 dBTP. Change ceiling and drive together so that the reduction stays the same, then both sound alike. Wins when the master is louder than about -11 LUFS and goes to both."
+  },
+  {
+   "name": "Trim instead of a new render",
+   "change": "Turn the finished 24 bit file down by plain gain. Sound and density stay, only the level drops. The quickest way from -0.3 to -1, dither not needed at 24 bit."
+  },
+  {
+   "name": "Set it from the coding result",
+   "change": "Encode, read the rise, set the ceiling to minus that rise. Exact for one coder and one piece, wasted effort for ten outlets."
+  }
+ ],
+ "notes": [
+  "In our coding test -1 dBTP held for most cases up to -11 LUFS. At -8 and louder it did not with AAC or low rates, and -2 dBTP did. At -6 LUFS with AAC at 128 kbit/s not even -2 was enough: 2.9 dB of rise.",
+  "Advice and practice part here. Two services ask for -2 dBTP on loud masters, while about half of the global top ten of 2024 peaks between 0 and +0.75 dBTP. Those files are not rejected, they clip a little in lossy playback. Our pick: -1 as the rule, -2 for streaming files louder than about -11 LUFS, near 0 only where nothing is coded.",
+  "A half dB equaliser move behind the limiter used up 0.2 dB of the margin, a rate change up to 0.26, a gentle low cut at 20 Hz 0.3 to 2.4 dB.",
+  "With a limiter that sees only samples even a ceiling of -1 dBFS can end over 0 dBTP.",
+  "A margin of 0.1 dB is kept even in the club because a later passage can overshoot after you have measured. Measure the whole file.",
+  "DJ programs keep their own room when two tracks play at once. A master at 0 dBTP sends each blend into their limiter."
+ ],
+ "sources": [
+  {
+   "name": "Spotify for Artists: loudness normalisation",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "SoundCloud Help Center: will my track play at the level it is mastered",
+   "url": "https://help.soundcloud.com/hc/en-us/articles/360053660014-Will-SoundCloud-play-my-track-at-the-level-it-s-mastered",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "EBU Tech 3344, version 2.1 (2016): peak limits before lossy distribution",
+   "url": "https://tech.ebu.ch/docs/tech/tech3344.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "ATSC A/85 (July 2026): loudness for US television",
+   "url": "https://www.atsc.org/wp-content/uploads/2026/07/A85-2026-07.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Apple: Dolby Atmos source profile",
+   "url": "https://help.apple.com/itc/videoaudioassetguide/en.lproj/itcf946aaace.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Ian Stewart (2024): loudness of the global top ten",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "true-peak",
+  "lossy-coding",
+  "limiter",
+  "streaming",
+  "service-numbers",
+  "club-and-dj-files",
+  "order-of-the-chain",
+  "quality-control"
+ ],
+ "terms": [
+  "output ceiling",
+  "out ceiling",
+  "-1 dBTP",
+  "-2 dBTP",
+  "-0.3 dB",
+  "margin",
+  "headroom for codecs",
+  "peak limit"
+ ]
+}

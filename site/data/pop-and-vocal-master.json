@@ -1,0 +1,399 @@
+{
+ "slug": "pop-and-vocal-master",
+ "title": "Mastering pop and songs with a voice",
+ "section": "styles",
+ "summary": "In a song the listener follows the voice and compares everything with it. The master sets the voice at the same height from the first verse to the last chorus, lets the chorus open, and gets loud only as far as consonants and breath allow.",
+ "choose": "For pop, dance pop, schlager, R&B, musicals and big ballads, whenever a produced voice leads. For a singer with one guitar take acoustic-and-jazz-master, for rap over an 808 hip-hop-master, for loud guitars rock-and-metal-master. If you want to move the voice against the band by more than half a dB, stop and ask for a version with the voice up or down.",
+ "why": "No sound is as familiar as a voice, and half a dB more or less of it is noticed sooner than two dB of a guitar. Whatever a master does falls on the voice first: a cut at 250 Hz thins it, a lift at 3 kHz brings it nearer, limiting turns it down for the snare and lifts the breath before it. The voice also shares its best range, 1 to 5 kHz, with everything that makes a record bright. So decisions start from the voice outward. Charts show how much loudness goes with that: the songs lie near -8 LUFS, but the loudest section stands 2 to 4 LU above the average, so the song still rises.",
+ "chains": [
+  {
+   "name": "Pop single, full production",
+   "basis": "estimate",
+   "start": {
+    "lufs": -15.5,
+    "tp": -4.0
+   },
+   "text": "Around 110 beats a minute, one file for all outlets with a coding check. Four small steps of level instead of one large one, so that the voice shows none of them.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest chorus to -17 LUFS short-term",
+     "does": "starting point",
+     "change": "-2.7 dB",
+     "lufs": -18.2,
+     "tp": -6.7
+    },
+    {
+     "name": "Tone",
+     "set": "-0.5 dB at 250 Hz, Q 0.7, +0.8 dB shelf from 12 kHz",
+     "does": "less wool around the voice, air above its esses",
+     "change": "up to 0.8 dB",
+     "lufs": -18.3,
+     "tp": -6.6
+    },
+    {
+     "name": "Esses",
+     "set": "dynamic band at 6.5 kHz on the middle, 2 ms, 25 ms",
+     "does": "only the sharp consonants",
+     "change": "1.5 dB on esses",
+     "lufs": -18.3,
+     "tp": -6.7
+    },
+    {
+     "name": "Sides",
+     "set": "-0.5 dB at 700 Hz, +0.5 dB shelf from 8 kHz",
+     "does": "keyboards and guitars step back from the words",
+     "change": "0.5 dB",
+     "lufs": -18.3,
+     "tp": -6.6
+    },
+    {
+     "name": "Glue",
+     "set": "1.5:1, 30 ms, 150 ms, detector cut below 100 Hz, output +0.6 dB",
+     "does": "band and voice move together",
+     "change": "1 dB at most",
+     "lufs": -18.3,
+     "tp": -6.3
+    },
+    {
+     "name": "Clipper",
+     "set": "+6.8 dB of gain into it, 3 dB knee, 8 times oversampled",
+     "does": "snare and clap only",
+     "change": "1.2 dB off the tips",
+     "lufs": -11.6,
+     "tp": -0.4
+    },
+    {
+     "name": "First limiter",
+     "set": "+1.5 dB, ceiling -0.5 dBTP, release automatic, slow",
+     "does": "holds the chorus",
+     "change": "1.6 dB at the loudest hits",
+     "lufs": -10.4,
+     "tp": -0.5
+    },
+    {
+     "name": "Second limiter",
+     "set": "+1.8 dB, ceiling -1 dBTP, release 100 ms",
+     "does": "tips and the ceiling",
+     "change": "2.3 dB at the loudest hits",
+     "lufs": -9.0,
+     "tp": -1.0
+    }
+   ]
+  },
+  {
+   "name": "Ballad with a big last chorus",
+   "basis": "estimate",
+   "start": {
+    "lufs": -20.5,
+    "tp": -6.5
+   },
+   "text": "Voice and piano first, strings and drums at the end. The verse is raised and the last chorus lowered by hand, so that no compressor has to do it. The loudest 3 seconds end near -9.5 LUFS.",
+   "stages": [
+    {
+     "name": "Rides",
+     "set": "verses +1 dB, last chorus -0.5 dB, ramps in the breaths",
+     "does": "the song fits a living room without losing its rise",
+     "change": "up to 1 dB",
+     "lufs": -19.8,
+     "tp": -7.0
+    },
+    {
+     "name": "Tone",
+     "set": "-0.7 dB at 300 Hz, Q 0.7, +1 dB shelf from 10 kHz",
+     "does": "piano and chest of the voice clear up",
+     "change": "up to 1 dB",
+     "lufs": -20.0,
+     "tp": -6.9
+    },
+    {
+     "name": "Presence held",
+     "set": "dynamic band at 3 kHz, Q 1, 30 ms, 150 ms",
+     "does": "belted notes don't get hard",
+     "change": "1 dB on loud notes",
+     "lufs": -20.0,
+     "tp": -7.0
+    },
+    {
+     "name": "Slow compressor",
+     "set": "1.25:1, 40 ms, 500 ms, output +0.5 dB",
+     "does": "holds long lines",
+     "change": "1 dB at most",
+     "lufs": -20.0,
+     "tp": -6.9
+    },
+    {
+     "name": "Limiter",
+     "set": "+8.3 dB, ceiling -1 dBTP, release 200 ms",
+     "does": "level, and the drums of the last chorus",
+     "change": "2.4 dB at the loudest hits",
+     "lufs": -12.0,
+     "tp": -1.0
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Put the lyrics beside you. Play the song once at normal and once at whisper level and mark every word you miss and every one that jumps out.",
+  "Measure verse, chorus and last chorus by themselves (loudest 3 s of each). A chorus 2 to 4 LU over the verse is healthy. Under 1.5 LU the song doesn't lift: lower the verse by 0.5 to 1 dB with a ride. Over 6 LU: raise it.",
+  "Compare the voice, not the whole, with three references of the same kind of voice at equal loudness: how near, how bright, how thick.",
+  "Set tone from the voice outward: first 200 to 400 Hz, then 2 to 5 kHz, last the lows and the air. Check a second verse with lower notes.",
+  "Tame esses in front of clipper and limiter. The threshold is right when only s, sh and t move the meter. In code: the band at 5 to 9 kHz against 1 to 4 kHz, act where it is more than 6 dB over its median.",
+  "Glue by 1 dB and look whether the voice sinks on the kick. If so, raise the detector cut to 120 Hz before you change the times.",
+  "Clip only the snare. Solo is not possible here, so watch the meter: it must not move in a bar without drums.",
+  "Limit in two small steps. Compare the word right after a snare hit with the limiter on and off at equal loudness.",
+  "Read the numbers last: integrated, loudest 3 s, true peak. Then listen to the song from start to end once without touching anything.",
+  "Render the main version, the spare mixes with the voice half a dB up and down, and the instrumental, all with the same settings. See alternate-versions."
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness, pop",
+   "sweet": "-11 to -8 LUFS",
+   "range": "-14 to -7 LUFS",
+   "below": "fine for streaming, soft next to chart songs",
+   "above": "drums become ticks, the voice gets sharp",
+   "moves": "chart songs of 2024 averaged -8.3, from -11.1 to -6.0. See how-loud",
+   "basis": "estimate"
+  },
+  {
+   "name": "Integrated loudness, ballad",
+   "sweet": "-13.5 to -11 LUFS",
+   "range": "-16 to -9 LUFS",
+   "below": "small beside other songs",
+   "above": "the verse is as loud as the chorus",
+   "moves": "the loudest 3 seconds decide, about -9.5",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudest section over the integrated value",
+   "sweet": "2 to 4 LU",
+   "range": "1 to 6 LU",
+   "below": "one level from start to end",
+   "above": "the verse gets lost",
+   "moves": "values of chart songs",
+   "basis": "published"
+  },
+  {
+   "name": "Ratio after limiting",
+   "sweet": "8 to 9 dB, ballad 10 to 12",
+   "range": "7 to 13 dB",
+   "below": "snare without a front",
+   "above": "fine",
+   "moves": "see peak-to-loudness",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voice against the band",
+   "sweet": "within 0.5 dB of the mix",
+   "range": "1 dB either way",
+   "below": "the maker's balance is kept",
+   "above": "ask for another mix",
+   "moves": "limiting alone shifts it by some tenths",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spare mixes",
+   "sweet": "voice +0.5 and -0.5 dB",
+   "range": "0.5 to 1.5 dB",
+   "below": "no difference",
+   "above": "another song",
+   "moves": "ask for them with the main mix",
+   "basis": "published"
+  },
+  {
+   "name": "Ess control",
+   "sweet": "1 to 2 dB at 5 to 8 kHz, 1 to 5 ms, about 25 ms",
+   "range": "0 to 4 dB",
+   "below": "coders and small speakers spit",
+   "above": "lisp",
+   "moves": "low voices near 5 kHz, high ones near 8. Place and times are published, the amount is ours",
+   "basis": "estimate"
+  },
+  {
+   "name": "Presence",
+   "sweet": "-0.5 to +0.7 dB at 2.5 to 4 kHz",
+   "range": "-1.5 to +1.5 dB",
+   "below": "voice behind glass",
+   "above": "shouts",
+   "moves": "loud singers down, soft singers up",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side cut around the voice",
+   "sweet": "-0.5 dB at 500 to 1000 Hz",
+   "range": "0 to -1.5 dB",
+   "below": "band and voice collide",
+   "above": "band sounds hollow",
+   "moves": "clears the words without touching the voice",
+   "basis": "published"
+  },
+  {
+   "name": "Limiter, each of two",
+   "sweet": "1 to 2.5 dB",
+   "range": "0.5 to 3 dB",
+   "below": "fine",
+   "above": "words dip after the snare",
+   "moves": "about 1 dB each is one engineer's habit",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clipper",
+   "sweet": "0.5 to 1.5 dB",
+   "range": "0 to 2 dB",
+   "below": "the snare steers the limiter",
+   "above": "rasp on belted notes",
+   "moves": "none on ballads",
+   "basis": "estimate"
+  },
+  {
+   "name": "Glue",
+   "sweet": "1 dB at 1.5:1",
+   "range": "0 to 2 dB",
+   "below": "fine",
+   "above": "breath comes up, chorus shrinks",
+   "moves": "the voice itself was pressed enough in the mix",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The voice seems to stand at one place from the first to the last word.",
+  "The first chorus makes you want to turn up, and you don't need to.",
+  "No s hurts at a loud level, and none is missing at a soft one.",
+  "The song holds beside two chart songs in a list with levelled volume."
+ ],
+ "faults": [
+  {
+   "hear": "Voice further back than in the mix",
+   "cause": "limiter follows snare or kick",
+   "fix": "1 dB less drive, clipper on the snare. If it stays, the version with the voice up"
+  },
+  {
+   "hear": "Sharp, spitting",
+   "cause": "esses raised by air shelf and limiter",
+   "fix": "ess band before the chain, shelf from 12 instead of 8 kHz. See presence-and-harshness"
+  },
+  {
+   "hear": "Loud breaths between lines",
+   "cause": "compression on top of a pressed voice",
+   "fix": "glue out, breaths down 3 dB in the mix"
+  },
+  {
+   "hear": "The chorus doesn't open",
+   "cause": "the limiter holds it at the height of the verse",
+   "fix": "verse 0.5 to 1 dB down, +0.5 dB sides in the chorus. See level-rides"
+  },
+  {
+   "hear": "Chorus wide, voice small",
+   "cause": "stacked harmonies in the sides cover the lead",
+   "fix": "sides -0.5 dB at 1 to 3 kHz in the chorus"
+  },
+  {
+   "hear": "The voice buzzes on held high notes",
+   "cause": "the clipper reaches it",
+   "fix": "knee 3 dB, 1 dB less, or no clipper"
+  },
+  {
+   "hear": "In the car the words are gone, only bass is left",
+   "cause": "voice thin at 300 to 1000 Hz",
+   "fix": "+0.5 dB at 700 Hz on the middle"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Voice too loud or uneven in places",
+   "change": "One band from 250 Hz to 5 kHz at 1.5:1, 40 ms, 150 ms, up to 2 dB in loud lines. It takes the snare along. A stem of the voice is cleaner."
+  },
+  {
+   "name": "Voice and instrumental as two files",
+   "change": "The smallest useful set of stems. Each gets its tone, the voice is ridden, both share 1 to 2 dB of limiting. Wins when mix time is over and the voice is the only fault."
+  },
+  {
+   "name": "Calm pop for streaming",
+   "change": "-12 to -11 LUFS, no clipper, one limiter with 2 dB. At levelled volume the snare then has 3 dB more than in the loud chain."
+  },
+  {
+   "name": "Dance pop",
+   "change": "Low end and clipper from the house chain in techno-and-house-master, voice handling from here. -9 to -8 LUFS."
+  },
+  {
+   "name": "Musicals and live voices",
+   "change": "Noise and spill rise with the voice. No glue, rides by hand line by line, -15 to -13 LUFS."
+  }
+ ],
+ "notes": [
+  "A mix made into a compressor on the sum is common in pop and right. Then leave the glue stage out and ask whether a limiter was also on.",
+  "Double-tracked and tuned voices are dense in the top. They take less air than a single natural voice, start with none.",
+  "When the song is played at -14 LUFS, a master at -8 is turned down by 6 dB. A singer then sounds nearer in the open version. Play both to the client that way.",
+  "About four in five of the chart songs measured in 2024 had true peaks over 0 dBTP. That is what is released, no advice: see ceiling.",
+  "Keep the voice in one band when you split for compression, with borders at about 120 Hz and above 5 kHz.",
+  "The last chorus often has one more layer than it needs. Half a dB down there makes the final note larger."
+ ],
+ "sources": [
+  {
+   "name": "iZotope, Ian Stewart (2024): loudness of the global top ten",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (2018): Piper Payne, mastering engineer",
+   "url": "https://www.soundonsound.com/people/piper-payne",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Tape Op (2008): Arnie Acosta on mastering",
+   "url": "https://tapeop.com/tutorials/68/mastering-focus",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Adam Kagan, Sonarworks (2020): compression in bands on a master",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-compression-pt-ii-multiband-compression",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Ian Stewart (2021): dynamic equalisers in mastering",
+   "url": "https://www.izotope.com/en/learn/how-to-use-dynamic-eq-in-mastering",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "how-loud",
+  "level-rides",
+  "dynamic-eq",
+  "presence-and-harshness",
+  "mid-side-eq",
+  "alternate-versions",
+  "stem-mastering",
+  "limiter-timing"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "parts/voices-and-samples",
+   "title": "Voices and samples"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/vocal-chain",
+   "title": "Vocal chain"
+  }
+ ],
+ "terms": [
+  "pop",
+  "vocal",
+  "voice",
+  "ballad",
+  "singer",
+  "chorus",
+  "sibilance",
+  "esses",
+  "schlager",
+  "r&b",
+  "vocal up",
+  "single"
+ ]
+}

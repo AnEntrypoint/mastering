@@ -1,0 +1,201 @@
+{
+ "slug": "detector-filter",
+ "title": "Detector filter",
+ "section": "dynamics",
+ "summary": "A filter inside the compressor that changes what it listens to, not what you hear. With the deepest lows taken out of the detector (the part that measures the level and steers the gain), a sub or kick no longer pulls down the whole mix each time.",
+ "choose": "Use it on nearly every bus compressor for music with a strong kick or sub. Leave it off for music without strong lows, and when a slow dip with the kick is the effect you want. It can't help if the kick is also the loudest thing above 100 Hz: then less reduction, another release or a softer kick in the mix is the cure. If the lows themselves are uneven see low-band-compression. If the filter should be heard, take an equaliser.",
+ "why": "Low notes carry most of the energy of a dance mix. At equal loudness to the ear a 50 Hz tone stands far higher on a level meter than one at 1 kHz. A detector without a filter sees above all the lows and turns down voice, hats and pads in their rhythm. With the lows filtered out it reacts to what the ear is drawn to. The lows themselves are still turned down with the rest, because the gain acts on everything: they just don't give the order any more.",
+ "steps": [
+  "Find the switch: it is called sidechain filter, SC HPF, detector low cut or thrust. Be sure that it acts on the detector: with the ratio at 1:1 switching it must change nothing.",
+  "Listen to the detector signal if the device lets you. You should get kick click, bass overtones, snare and voice, no sub.",
+  "Set 100 Hz with 6 to 12 dB per octave. Take 60 to 80 Hz for songs and guitars, 120 Hz for very heavy sub.",
+  "Lower the threshold until the reduction is as deep as before. Expect 1 to 3 dB. Without this step you only compare more with less compression.",
+  "Compare filter on and off at equal reduction and equal loudness. Watch voice, pads and hats after each kick, not the kick.",
+  "If they still duck, the kick steers through its upper part. Raise the filter to 150 Hz for a test. If that changes nothing, set it back to 100 and go for less depth or a longer release.",
+  "Check the lows over the whole piece: with a high filter the bass can grow against the rest from section to section. Compare the level below 120 Hz before and after, it should stay within 0.5 dB.",
+  "In code: filter a copy of the signal with a second order high-pass, work out the gain from the copy, apply the gain to the unfiltered signal."
+ ],
+ "settings": [
+  {
+   "name": "Corner of the low cut",
+   "sweet": "100 Hz",
+   "range": "60 to 150 Hz",
+   "below": "sub still steers",
+   "above": "bass and low voice are no longer controlled at all",
+   "moves": "80 Hz as a common start for bands, up to 120 for heavy bass",
+   "basis": "several"
+  },
+  {
+   "name": "Slope",
+   "sweet": "6 to 12 dB per octave",
+   "range": "6 to 24 dB per octave",
+   "below": "part of the sub still counts, often just right",
+   "above": "a hard border: notes above it steer, those below don't",
+   "moves": "gentle for moving bass lines",
+   "basis": "estimate"
+  },
+  {
+   "name": "Threshold after switching it on",
+   "sweet": "1 to 3 dB lower",
+   "range": "0 to 5 dB lower",
+   "below": "the filter takes out little: the lows weren't steering",
+   "above": "nearly all energy was sub, check the mix",
+   "moves": "set by equal reduction",
+   "basis": "measured"
+  },
+  {
+   "name": "Reduction with the filter",
+   "sweet": "1 to 2 dB at the loudest",
+   "range": "0.5 to 4 dB",
+   "below": "nothing",
+   "above": "middle and highs flatten",
+   "moves": "as without the filter",
+   "basis": "published"
+  },
+  {
+   "name": "Front of the kick, loss against no filter",
+   "sweet": "0.1 to 0.2 dB",
+   "range": "0 to 0.5 dB",
+   "below": "no change",
+   "above": "the click has become what steers",
+   "moves": "lengthen the attack by 10 ms if you miss it",
+   "basis": "measured"
+  },
+  {
+   "name": "Lift in the detector at 2 to 5 kHz",
+   "sweet": "off, or +2 to +4 dB",
+   "range": "0 to +8 dB",
+   "below": "no effect",
+   "above": "the compressor becomes a harshness control",
+   "moves": "for a voice or lead that bites now and then",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detector type",
+   "sweet": "average (RMS), 5 to 30 ms",
+   "range": "1 to 50 ms, or peak",
+   "below": "jumps at every click",
+   "above": "too lazy to catch a hit",
+   "moves": "peak for limiting, average for glue",
+   "basis": "several"
+  },
+  {
+   "name": "Lows before and after",
+   "sweet": "within 0.5 dB",
+   "range": "within 1 dB",
+   "below": "nothing to do",
+   "above": "bass creeps up against the rest",
+   "moves": "read below 120 Hz over 30 s",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At the same reduction voice, pads and hats stand stiller after each kick.",
+  "The meter follows the music, not only the kick.",
+  "Bass is as strong against the rest as it was.",
+  "Switching the filter at ratio 1:1 changes nothing."
+ ],
+ "faults": [
+  {
+   "hear": "No difference between on and off",
+   "cause": "threshold wasn't lowered, or the kick is loudest above 100 Hz too",
+   "fix": "equal reduction first, then see bus-compression for depth and times"
+  },
+  {
+   "hear": "Bass gets louder and louder in full parts",
+   "cause": "corner too high",
+   "fix": "80 to 100 Hz, or a separate low band. See low-band-compression"
+  },
+  {
+   "hear": "The snare now ducks everything",
+   "cause": "it is the loudest thing left in the detector",
+   "fix": "1 dB less reduction, or tame the snare in the mix"
+  },
+  {
+   "hear": "The lows are gone",
+   "cause": "it was a filter in the sound path",
+   "fix": "find the detector switch, or set a side input fed by a filtered copy"
+  },
+  {
+   "hear": "Hats flicker",
+   "cause": "the detector hears mostly highs",
+   "fix": "lower corner, average detector, 20 ms"
+  }
+ ],
+ "variants": [
+  {
+   "name": "The other way round: lows as the leader",
+   "change": "The detector gets only the fundamental of kick or bass, about 40 to 100 Hz. The rest then dips by 0.5 to 1 dB under each low note and the bottom seems rounder. Only when it is wanted, and very little of it."
+  },
+  {
+   "name": "Kick steers the sides only",
+   "change": "Split into middle and sides, send the filtered kick to a compressor on the sides, 1 to 2 dB. The space moves with the beat, the middle stands. Check in mono: there the effect disappears."
+  },
+  {
+   "name": "Side input instead of a filter",
+   "change": "A copy of the mix, cut below 100 Hz with any equaliser, feeds the external side input. For compressors without a filter. The copy has to arrive on time, so no linear phase filter in it."
+  },
+  {
+   "name": "Tilted detector",
+   "change": "A gentle tilt of 1 to 3 dB per octave upward in place of a cut. All notes count, high ones more. Smoother than a cut on a bass that plays over two octaves."
+  }
+ ],
+ "notes": [
+  "In our dance test the filter did not lower the swing of the other sounds, which stayed between 1.4 and 1.6 dB. The kick there was the loudest sound also above 100 Hz. So the filter works against sub, not against a loud kick.",
+  "60 to 100 Hz is the usual published range, 85 Hz for metal, up to 120 Hz for heavy bass.",
+  "A limiter shouldn't get such a filter: it must see every peak, or the ceiling breaks.",
+  "A detector filter costs no phase and no peaks in the sound, unlike a band split. That makes it the first thing to try before multiband-compression."
+ ],
+ "sources": [
+  {
+   "name": "Marcus Lux: mastering compressor settings for electronic music (2025)",
+   "url": "https://mastrng.substack.com/p/mastering-compressor-setting",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Nail The Mix: how to stop mix bus pumping (2026)",
+   "url": "https://www.nailthemix.com/?p=15228",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Waves Audio: 8 tips for compression in mastering (2017)",
+   "url": "https://waves.com/8-tips-for-compression-in-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Adam Kagan, Sonarworks: Pro mastering tips, multiband compression (2020)",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-compression-pt-ii-multiband-compression",
+   "read": "2026-12-31"
+  }
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/sidechain-trigger",
+   "title": "Trigger and detector for ducking"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/compression-and-transients",
+   "title": "Compression and transients"
+  }
+ ],
+ "related": [
+  "bus-compression",
+  "compressor-timing",
+  "low-band-compression",
+  "multiband-compression",
+  "pumping",
+  "compressor-kinds",
+  "low-end"
+ ],
+ "terms": [
+  "sidechain filter",
+  "SC HPF",
+  "detector",
+  "key filter",
+  "RMS",
+  "peak detector",
+  "thrust"
+ ]
+}

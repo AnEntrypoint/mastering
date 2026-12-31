@@ -1,0 +1,430 @@
+{
+ "slug": "psytrance-master",
+ "title": "Mastering psytrance",
+ "section": "styles",
+ "summary": "A master for music at 128 to 150 beats a minute in which the kick hits every beat and the bass fills the gaps between. The low end never rests, so the whole job is to reach about -8 LUFS without smearing kick and bass into each other.",
+ "choose": "For full-on, night, forest, progressive and Goa, with a chain for each of the main cases. If wide chords and one great breakdown carry the piece, take trance-master, where the pads decide and not the bass. For slow psychedelic music with a dub bass take downtempo-and-ambient-master. If the mix has more than about 12 dB between its peaks and its loudness, don't start here: the snares and leads have to be tamed in their groups first, see tame-the-mix-first.",
+ "why": "At 142 beats a minute a sixteenth lasts 106 ms. The kick takes the first one, three bass notes take the others, and then the next kick is there. A limiter or compressor that is still down when the first bass note comes makes that note softer than the next two, and the even roll begins to limp. No other style is so sensitive to release times. The kick also sits almost alone at its moment, so its peaks can be shaved cleanly, while the bass right behind it can't. And because all of it stands on one root note for minutes, a single loud overtone of the bass colours the whole track.",
+ "chains": [
+  {
+   "name": "Full-on, even mix, one limiter does the loudness",
+   "basis": "estimate",
+   "start": {
+    "lufs": -16.4,
+    "tp": -6.8
+   },
+   "text": "For a mix whose groups are controlled: 9.6 dB between peak and loudness. Order and size of the moves follow a taught psytrance master, the levels in between are ours. No clipper, since the limiter needs only about 3 dB. Values are for a full section, breaks left out.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds to -18 LUFS",
+     "does": "same starting point for every track",
+     "change": "-1.8 dB",
+     "lufs": -18.2,
+     "tp": -8.6
+    },
+    {
+     "name": "Overtone of the bass",
+     "set": "-1 dB at five times the root, here 260 Hz, Q 1.5",
+     "does": "frees leads and kick from one ringing tone",
+     "change": "1 dB",
+     "lufs": -18.4,
+     "tp": -8.7
+    },
+    {
+     "name": "Low lift with a dip above",
+     "set": "+1.5 dB wide at 40 Hz, -1 dB at 170 Hz",
+     "does": "rounder bottom without mud",
+     "change": "up to 1.5 dB",
+     "lufs": -18.5,
+     "tp": -8.4
+    },
+    {
+     "name": "Top",
+     "set": "+1 dB shelf from 12 kHz",
+     "does": "air over the hats, not on the kick click",
+     "change": "1 dB",
+     "lufs": -18.4,
+     "tp": -8.3
+    },
+    {
+     "name": "Lows only",
+     "set": "below 120 Hz, 2:1, 30 ms, 120 ms, threshold between bass and kick peaks",
+     "does": "brings bass notes up to the kick",
+     "change": "1 dB at the kicks",
+     "lufs": -18.4,
+     "tp": -7.9
+    },
+    {
+     "name": "Glue",
+     "set": "1.5:1, 30 ms, 150 ms, detector cut below 100 Hz, output +0.6 dB",
+     "does": "binds, hardly moves",
+     "change": "0.5 dB at most",
+     "lufs": -18.1,
+     "tp": -7.5
+    },
+    {
+     "name": "Limiter",
+     "set": "+10.3 dB, ceiling -0.3 dBTP, release 50 ms, look-ahead 1.5 ms",
+     "does": "nearly all of the loudness",
+     "change": "3.1 dB at the loudest hits",
+     "lufs": -8.4,
+     "tp": -0.3
+    }
+   ]
+  },
+  {
+   "name": "Night or forest, all groups clipped in the mix",
+   "basis": "estimate",
+   "start": {
+    "lufs": -13.5,
+    "tp": -5.0
+   },
+   "text": "The other school: a clipper on every group while mixing, so that an even block arrives with 8.5 dB between peak and loudness. The master then has almost nothing to do. Leave the glue out, the clippers did it.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds to -17.5 LUFS",
+     "does": "back to a level at which filters and meters are easy to read",
+     "change": "-4.3 dB",
+     "lufs": -17.8,
+     "tp": -9.3
+    },
+    {
+     "name": "Upper mids",
+     "set": "-0.7 dB at 3 kHz, Q 0.8",
+     "does": "takes the edge off metallic textures that never stop",
+     "change": "0.7 dB",
+     "lufs": -17.9,
+     "tp": -9.4
+    },
+    {
+     "name": "Sides",
+     "set": "low cut at 120 Hz, -0.5 dB",
+     "does": "keeps swirling layers off the low end",
+     "change": "0.5 dB",
+     "lufs": -17.9,
+     "tp": -9.5
+    },
+    {
+     "name": "Clipper",
+     "set": "+9 dB of gain into it, hard, 8 times oversampled",
+     "does": "the few tips the groups let through",
+     "change": "0.8 dB off the tips",
+     "lufs": -9.0,
+     "tp": -1.0
+    },
+    {
+     "name": "Limiter",
+     "set": "+1.5 dB, ceiling -0.3 dBTP, release 40 ms, look-ahead 1 ms",
+     "does": "holds the ceiling",
+     "change": "0.8 dB at the loudest hits",
+     "lufs": -7.7,
+     "tp": -0.3
+    }
+   ]
+  },
+  {
+   "name": "Progressive, long bass notes, room left",
+   "basis": "estimate",
+   "start": {
+    "lufs": -17.5,
+    "tp": -6.5
+   },
+   "text": "One long note between two kicks and few parts. The bass holds, so it is compressed a little more and clipped less. Ends below the zone on purpose: flutes and voices need the peaks.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds near -18 LUFS",
+     "does": "starting point",
+     "change": "-0.7 dB",
+     "lufs": -18.2,
+     "tp": -7.2
+    },
+    {
+     "name": "Boom",
+     "set": "-1 dB at 130 Hz, Q 1",
+     "does": "long notes add up at about three times the root",
+     "change": "1 dB",
+     "lufs": -18.4,
+     "tp": -7.4
+    },
+    {
+     "name": "Presence",
+     "set": "+0.5 dB at 5 kHz, Q 0.6",
+     "does": "brings flute and voice forward",
+     "change": "0.5 dB",
+     "lufs": -18.3,
+     "tp": -7.3
+    },
+    {
+     "name": "Glue",
+     "set": "2:1, 30 ms, 200 ms, detector cut below 80 Hz, output +0.8 dB",
+     "does": "lets the groove lean on the kick",
+     "change": "1.2 dB at most",
+     "lufs": -18.2,
+     "tp": -6.9
+    },
+    {
+     "name": "Clipper",
+     "set": "+7 dB of gain into it, 2 dB knee, 8 times oversampled",
+     "does": "click of the kick, claps",
+     "change": "1 dB off the tips",
+     "lufs": -11.4,
+     "tp": -0.6
+    },
+    {
+     "name": "Limiter",
+     "set": "+2.2 dB, ceiling -0.3 dBTP, release 80 ms",
+     "does": "last level and the ceiling",
+     "change": "1.9 dB at the loudest hits",
+     "lufs": -9.6,
+     "tp": -0.3
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Write down tempo and root. Compute the sixteenth: 15000 divided by the tempo, in ms (106 at 142). Compute five times the root: 218 Hz for F, 231 for F sharp, 245 for G, 260 for G sharp.",
+  "Measure one full section of 30 s without a break: integrated loudness (LUFS, the average the ear would give), true peak (dBTP, including the wave between the samples), and their distance. Under 8.5 dB: the mix was pressed already, plan no compressor. 8.5 to 11 dB: go on. Over 12 dB: back to the groups.",
+  "Play it through a high cut at 120 Hz. Each kick and three bass notes should be four clear events of similar length. If they run together, no stage below can mend it. See low-end.",
+  "Set the level, then tone in this order: overtone of the bass, low lift with its dip, top. Look at 6 to 8 kHz too: a kick click that rises above the hats there is sharp, not strong, and belongs to the mix.",
+  "Compress only the lows, and only if bass notes differ from each other. Then glue by half a dB with the detector (the part that listens) cut below 100 Hz.",
+  "Loop eight bars and drive the limiter until the loudest hits lose 3 dB. Set the release to between a third and three quarters of a sixteenth. Match the level and listen only to the first bass note after each kick: it must be as loud as the other two.",
+  "Watch what triggers it. If dips come on beats 2 and 4, the snare lies on the kick. Ask for a snare with a short fade-in, or clip up to 1.5 dB.",
+  "Read the integrated loudness of the full section: about -8 LUFS. If the dips are deeper than 3 dB by then, stay at -9.",
+  "Go through the breaks and the last climb at the same setting. A squelch or a scream alone in a break often peaks higher than the drop.",
+  "Render for clubs at -0.3 dBTP or lower, a second file at -1 dBTP or lower for shops that code it to MP3, and for streams alone -2 dBTP, see lossy-coding. Measure each file."
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness, full sections",
+   "sweet": "about -8 LUFS, -9 to -7.5",
+   "range": "-10 to -6 LUFS",
+   "below": "fine for your own sets and at home",
+   "above": "leads get dirty, bass and kick become one",
+   "moves": "progressive and Goa near -9, night styles near -7.5. See how-loud",
+   "basis": "several"
+  },
+  {
+   "name": "Peak to loudness ratio of the mix",
+   "sweet": "8.5 to 10 dB",
+   "range": "8 to 12 dB",
+   "below": "it was squashed already, do less",
+   "above": "snares and leads eat the headroom",
+   "moves": "this style arrives denser than most, since everything is synthetic and even",
+   "basis": "once"
+  },
+  {
+   "name": "The same after limiting",
+   "sweet": "7.5 to 8.5 dB",
+   "range": "6 to 10 dB",
+   "below": "kick turns into a thud",
+   "above": "quiet between other tracks",
+   "moves": "9 for the open progressive kind",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gain into the final limiter from working level",
+   "sweet": "10 to 12 dB",
+   "range": "8 to 13 dB",
+   "below": "the level was set too high at the start",
+   "above": "something before it is off, look there",
+   "moves": "counts from -18 LUFS",
+   "basis": "several"
+  },
+  {
+   "name": "Limiter at the loudest hits",
+   "sweet": "about 3 dB",
+   "range": "1 to 6 dB",
+   "below": "fine",
+   "above": "the bass after each kick sinks",
+   "moves": "1 to 1.5 dB when groups are clipped",
+   "basis": "once"
+  },
+  {
+   "name": "Limiter release",
+   "sweet": "40 to 80 ms",
+   "range": "30 to 120 ms",
+   "below": "the bass wave itself is bent",
+   "above": "the first bass note after the kick is too soft",
+   "moves": "under one sixteenth, never under two waves of the root (40 ms at 50 Hz)",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clipper",
+   "sweet": "0 to 1.5 dB off the tips",
+   "range": "0 to 3 dB",
+   "below": "the limiter does it alone, fine up to 3 dB",
+   "above": "squared bass, sour leads",
+   "moves": "more when snare and kick fall together",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low lift with a dip above",
+   "sweet": "+1.5 dB at 40 Hz, -1 dB at 160 to 200 Hz",
+   "range": "0 to +2.5 dB",
+   "below": "leave out when the sub is there",
+   "above": "subs drive the limiter",
+   "moves": "only for mixes light at the bottom",
+   "basis": "once"
+  },
+  {
+   "name": "Cut on the overtone of the bass",
+   "sweet": "-1 dB at 200 to 300 Hz, Q 1 to 2",
+   "range": "-0.5 to -2 dB",
+   "below": "the bass covers the leads",
+   "above": "the bass gets thin",
+   "moves": "at five times the root first, then at three times",
+   "basis": "once"
+  },
+  {
+   "name": "Glue",
+   "sweet": "0.5 dB at most",
+   "range": "0 to 1.5 dB",
+   "below": "none is right for clipped mixes",
+   "above": "small changes in time spoil the roll",
+   "moves": "1 to 1.5 dB for progressive",
+   "basis": "once"
+  },
+  {
+   "name": "Detector cut of the glue",
+   "sweet": "100 Hz",
+   "range": "80 to 130 Hz",
+   "below": "the whole mix ducks to each kick",
+   "above": "the bass is not held at all",
+   "moves": "80 Hz when the bass notes are long",
+   "basis": "several"
+  },
+  {
+   "name": "Sides start at",
+   "sweet": "90 to 120 Hz",
+   "range": "70 to 200 Hz",
+   "below": "bass wanders on large systems",
+   "above": "atmospheres lose their body",
+   "moves": "120 Hz and more for forest textures",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "The four events in each beat are as even as in the mix when compared at equal loudness.",
+  "The reduction meter dips once per kick by about the same amount and is back at 0 before the second bass note.",
+  "The kick stands slightly over the bass at 50 to 60 Hz, before and after limiting.",
+  "At -8 LUFS the main lead is as clean as at -11. If not, stop at -9."
+ ],
+ "faults": [
+  {
+   "hear": "The roll limps, the first note after the kick is weak",
+   "cause": "limiter or glue lets go too late",
+   "fix": "release down to 40 or 50 ms, then 1 dB less drive. See limiter-timing"
+  },
+  {
+   "hear": "The kick is weaker on every snare",
+   "cause": "both hits add up and the limiter dives",
+   "fix": "shorter snare front in the mix, or 1 to 1.5 dB of clipping. See lost-kick"
+  },
+  {
+   "hear": "One low-mid tone hums through the whole track",
+   "cause": "the partial at five or three times the root of the bass",
+   "fix": "-1 to -2 dB there, Q 1.5. See low-mids"
+  },
+  {
+   "hear": "Squelches and FM leads hurt after ten minutes",
+   "cause": "energy at 2 to 6 kHz",
+   "fix": "-0.5 to -1 dB, wide, or a dynamic band that acts only on them. See presence-and-harshness"
+  },
+  {
+   "hear": "Kick clicks, no chest",
+   "cause": "too much at 6 to 8 kHz, and the limiter shaved the body",
+   "fix": "less drive first, then the click in the mix"
+  },
+  {
+   "hear": "The drop after a break seems small",
+   "cause": "a riser or a reversed kick ends right on the first kick and has used up the room",
+   "fix": "leave a gap of 20 to 50 ms, or turn the riser down 2 dB"
+  },
+  {
+   "hear": "Level jumps between two sections with other bass sounds",
+   "cause": "root or filter changed, the limiter didn't",
+   "fix": "0.5 dB of gain on that section before the chain, see level-rides"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Goa",
+   "change": "Melody and layers carry it, the kick is rounder and further back. Aim at -10 to -9 LUFS, no low lift, +0.5 dB at 400 Hz for warmth, limiter 2 dB. Wins with long, growing lines, which tire quickly when pressed."
+  },
+  {
+   "name": "Very fast night music, 150 and more",
+   "change": "A sixteenth is under 100 ms. The release has to fit between two waves of the root, about 40 ms, and roughly 70 ms where the next bass note stands: stay at 40 to 50 ms, no glue at all, and accept 0.5 to 1 LU less if the bass roughens."
+  },
+  {
+   "name": "Your own live set",
+   "change": "Stop at -10 to -9 LUFS with 10 dB of ratio. On a system with its own limiter it can be turned up to the same average level and the kick keeps its blow. Only when you hold the volume."
+  },
+  {
+   "name": "Middle and sides apart through the whole tone and glue part",
+   "change": "Split after the level stage, join before the limiter. Sides get their own low cut and top, the middle its own glue. Wins on dense textures over a dry kick and bass."
+  }
+ ],
+ "notes": [
+  "A dense mix that seems to need 6 dB of limiting has one sound with uneven peaks. To find it within a minute see push-test.",
+  "The leads decide how loud you may go, not the kick. -6 LUFS can be reached with every group clipped, but the leads stay cleaner at -8.",
+  "A loudness meter counts a 50 Hz tone 4.6 dB under one at 1 kHz. Two tracks with the same reading can differ clearly in sub, so compare the lows by themselves.",
+  "Whole-file values lie 0.5 to 1 LU under the full sections because of the breaks. Quote the full section when you compare tracks.",
+  "The open middle of many psytrance mixes is a choice that leaves space for effects. Ask before you fill it.",
+  "For an album by one maker keep one chain and change only the gain in front of the stages.",
+  "A sub that needs a low cut on the master is rare here: the kick is made in a synthesiser and starts at its own root. Look first, see low-cut."
+ ],
+ "sources": [
+  {
+   "name": "Marcus Lux (2025): compressor settings for electronic music",
+   "url": "https://mastrng.substack.com/p/mastering-compressor-setting",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sage Audio: mastering dance music",
+   "url": "https://sageaudio.com/articles/mastering-for-dance-music",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "how-loud",
+  "clip-then-limit",
+  "tame-the-mix-first",
+  "low-end",
+  "limiter-timing",
+  "push-test",
+  "club-and-dj-files",
+  "trance-master"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "styles/full-on-psytrance",
+   "title": "Full-on psytrance"
+  },
+  {
+   "guide": "arrangement",
+   "page": "styles/progressive-psytrance",
+   "title": "Progressive psytrance"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "bass/rolling-psytrance-bass",
+   "title": "Rolling psytrance bass"
+  }
+ ],
+ "terms": [
+  "psytrance",
+  "full-on",
+  "progressive psy",
+  "forest",
+  "dark psy",
+  "goa",
+  "rolling bass",
+  "142 bpm",
+  "-8 LUFS",
+  "kick and bass"
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "slug": "trance-master",
+ "title": "Mastering trance",
+ "section": "styles",
+ "summary": "Trance puts a stack of wide saw waves, long pads and a voice or melody over an even beat, and stops the beat for a minute or more in the middle. The master has to keep the wide layers steady under limiting and make the return of the beat larger than the break before it.",
+ "choose": "For uplifting, vocal and progressive trance with chords and a great breakdown. If the track hangs on one root with a rolling bass and strange sounds, take psytrance-master. If it is a groove with small changes, take techno-and-house-master. If the anthem isn't louder than the breakdown in the mix by at least 2 LU, ask for a new balance first: the limiter will only narrow that gap.",
+ "why": "Saws and pads are held sounds. They have no rests in which a dip could hide, so a limiter that ducks for the kick is heard as a flutter in the chords, and a clipper that cuts into them is heard as grit. In the breakdown the same chords stand alone, with nothing to push the limiter, so they come through at full height while the anthem is pressed down. That is how a drop gets lost: not because it became quieter, but because the break came nearer. The answer is to spread the reduction over slow and fast stages and to set the height of the break by hand before all of them.",
+ "chains": [
+  {
+   "name": "Uplifting trance for clubs, 138 beats a minute",
+   "basis": "estimate",
+   "start": {
+    "lufs": -17.0,
+    "tp": -5.5
+   },
+   "text": "LUFS and true peak are those of the anthem, the loudest full section. The ride touches only the breakdown and so doesn't show in these numbers. Two limiters instead of one, because the chords betray a single deep one.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds of the anthem to -17.5 LUFS",
+     "does": "starting point",
+     "change": "-1 dB",
+     "lufs": -18.0,
+     "tp": -6.5
+    },
+    {
+     "name": "Ride of the breakdown",
+     "set": "-1 dB from its first chord to the last bar of the climb, 2 s ramps",
+     "does": "keeps the step into the anthem",
+     "change": "1 dB, only there",
+     "lufs": -18.0,
+     "tp": -6.5
+    },
+    {
+     "name": "Low middle of the chords",
+     "set": "-0.8 dB at 350 Hz, Q 0.7",
+     "does": "stacked chords pile up here",
+     "change": "0.8 dB",
+     "lufs": -18.3,
+     "tp": -6.6
+    },
+    {
+     "name": "Edge of the saws",
+     "set": "dynamic band at 3 kHz, Q 1, up to -1.5 dB",
+     "does": "acts only when the full stack plays",
+     "change": "1 dB on average",
+     "lufs": -18.4,
+     "tp": -6.8
+    },
+    {
+     "name": "Sides",
+     "set": "low cut at 150 Hz, -0.5 dB",
+     "does": "narrow bottom, width that survives mono",
+     "change": "0.5 dB",
+     "lufs": -18.5,
+     "tp": -6.9
+    },
+    {
+     "name": "Glue",
+     "set": "1.5:1, 40 ms, 200 ms, detector cut below 120 Hz, output +0.9 dB",
+     "does": "ties chords to the beat",
+     "change": "1 dB at most",
+     "lufs": -18.1,
+     "tp": -6.3
+    },
+    {
+     "name": "Clipper",
+     "set": "+6.3 dB of gain into it, 3 dB knee, 8 times oversampled",
+     "does": "kick and clap tips, nothing of the chords",
+     "change": "1 dB off the tips",
+     "lufs": -11.9,
+     "tp": -0.7
+    },
+    {
+     "name": "Slow limiter",
+     "set": "+2 dB, ceiling -0.5 dBTP, release automatic, about 200 ms",
+     "does": "takes level without flutter",
+     "change": "1.8 dB at the loudest hits",
+     "lufs": -10.3,
+     "tp": -0.5
+    },
+    {
+     "name": "Fast limiter",
+     "set": "+2.1 dB, ceiling -0.3 dBTP, release 50 ms",
+     "does": "last hits and the ceiling",
+     "change": "1.9 dB at the loudest hits",
+     "lufs": -8.6,
+     "tp": -0.3
+    }
+   ]
+  },
+  {
+   "name": "Progressive or melodic trance, one file for shops and streams",
+   "basis": "estimate",
+   "start": {
+    "lufs": -19.5,
+    "tp": -7.5
+   },
+   "text": "Around 130 beats a minute, softer lead, long build. Tape-like saturation instead of a clipper keeps pads smooth. Stays under the zone because it will mostly be played at a levelled volume. It is a little louder than -11, so try it through a coder before it goes out, see lossy-coding.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds near -18 LUFS",
+     "does": "starting point",
+     "change": "+1.2 dB",
+     "lufs": -18.3,
+     "tp": -6.3
+    },
+    {
+     "name": "Bass and pad overlap",
+     "set": "-0.7 dB at 130 Hz, Q 1",
+     "does": "bass notes and low pad stop blurring",
+     "change": "0.7 dB",
+     "lufs": -18.4,
+     "tp": -6.4
+    },
+    {
+     "name": "Glue",
+     "set": "2:1, 30 ms, 250 ms, detector cut below 100 Hz, output +0.8 dB",
+     "does": "slow, shared movement",
+     "change": "1.5 dB at most",
+     "lufs": -18.4,
+     "tp": -6.1
+    },
+    {
+     "name": "Colour",
+     "set": "soft saturation, output matched",
+     "does": "rounds plucks and kick",
+     "change": "1 dB off the peaks",
+     "lufs": -18.4,
+     "tp": -7.1
+    },
+    {
+     "name": "Limiter",
+     "set": "+8.6 dB, ceiling -1 dBTP, release automatic",
+     "does": "all of the loudness and the ceiling",
+     "change": "2.5 dB at the loudest hits",
+     "lufs": -10.4,
+     "tp": -1.0
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Measure three things: the anthem, the breakdown at its loudest 3 seconds, and the whole file. The anthem should lie 2 to 4 LU above the breakdown before you start.",
+  "Draw the ride of the breakdown first. If a voice or piano opens it alone, leave these bars and lower only the part where the chords have swelled. See level-rides.",
+  "Fold the anthem to mono. The lead may lose up to 2 dB against kick and bass. If it loses more, turn the sides down by 0.5 to 1 dB or ask for a narrower stack. See mono-check.",
+  "Clear 300 to 500 Hz, then listen to the saws at 2.5 to 4 kHz. Use a band that acts only on the full stack, since the same cut would dull the plucks in the first half.",
+  "Glue with 40 ms attack. If the track already ducks its chords to the kick, stop at half a dB, or two movements fight each other.",
+  "Clip at most 1 dB and only with a soft knee. Listen to a held chord while you do it. The first rasp is your limit.",
+  "Split the limiting: slow stage 1.5 to 2 dB, fast stage 1.5 to 2 dB. Solo the longest chord of the anthem at matched level and check it for flutter at the speed of the kick.",
+  "Play from 20 s before the anthem to 20 s after. The first beat must feel like the largest moment. If not, lower the last 4 bars of the climb by 0.5 to 1 dB before you raise anything.",
+  "Check that the noise riser leaves a gap before the first kick. In code: find the 50 ms before it and see that they lie at least 10 dB under the climb."
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness, full sections",
+   "sweet": "-9 to -7.5 LUFS",
+   "range": "-11 to -6 LUFS",
+   "below": "fine for long, open mixes",
+   "above": "chords duck under each kick",
+   "moves": "vocal and progressive near -9.5, hard kinds near -7.5",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole file against the anthem",
+   "sweet": "1 to 2 LU lower",
+   "range": "0.5 to 3 LU",
+   "below": "the breakdown is as loud as the drop",
+   "above": "very long breakdown, no fault",
+   "moves": "judge by the anthem, see integrated-and-short-term",
+   "basis": "estimate"
+  },
+  {
+   "name": "Step from breakdown to anthem after limiting",
+   "sweet": "2 to 3 LU",
+   "range": "1 to 5 LU",
+   "below": "the drop disappoints",
+   "above": "the break is lost in a noisy room",
+   "moves": "measured over 3 s on each side",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ride of the breakdown",
+   "sweet": "-0.5 to -1.5 dB",
+   "range": "0 to -3 dB",
+   "below": "the limiter evens both out",
+   "above": "the melody loses its size",
+   "moves": "more when the climb is dense",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction per limiter",
+   "sweet": "1.5 to 2 dB in each of two",
+   "range": "1 to 3 dB",
+   "below": "one alone is enough",
+   "above": "chords flutter with the kick",
+   "moves": "a single one: 2 dB at most over pads",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release of the slow stage",
+   "sweet": "150 to 300 ms or automatic",
+   "range": "100 to 500 ms",
+   "below": "it follows each kick",
+   "above": "the level stays down after a crash",
+   "moves": "one kick at 138 lasts 435 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clipper",
+   "sweet": "0 to 1 dB, soft knee",
+   "range": "0 to 2 dB",
+   "below": "fine",
+   "above": "grit on held saws",
+   "moves": "up to 2 dB in hard trance with short leads",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low middle",
+   "sweet": "-0.5 to -1 dB at 300 to 500 Hz",
+   "range": "0 to -2 dB",
+   "below": "a veil over the melody",
+   "above": "chords lose warmth and only sizzle",
+   "moves": "less with a single lead",
+   "basis": "estimate"
+  },
+  {
+   "name": "Edge of the stack",
+   "sweet": "-1 to -1.5 dB at 2.5 to 4 kHz, dynamic",
+   "range": "0 to -3 dB",
+   "below": "hurts at club level",
+   "above": "the lead steps back",
+   "moves": "leave it when a voice leads",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side level",
+   "sweet": "0 to -1 dB, low cut at 120 to 150 Hz",
+   "range": "-2 to +1 dB",
+   "below": "narrow, small",
+   "above": "lead gone in mono",
+   "moves": "these mixes come wide enough, adding is rarely right",
+   "basis": "estimate"
+  },
+  {
+   "name": "Glue",
+   "sweet": "0.5 to 1 dB",
+   "range": "0 to 2 dB",
+   "below": "fine when the chords already duck",
+   "above": "double pumping",
+   "moves": "attack 40 ms to keep the kick in front",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A held chord of the anthem has no ripple at the speed of the kick when you listen at matched level.",
+  "The first bar of the anthem reads at least 2 LU more on the short-term meter than the last bar before it.",
+  "In mono the tune can still be sung along.",
+  "The tail of the last chord before a stop dies away without a jump."
+ ],
+ "faults": [
+  {
+   "hear": "The drop is smaller than the climb",
+   "cause": "noise, roll and chords of the climb use the whole room",
+   "fix": "climb down 0.5 to 1 dB, low cut on its noise in the mix, gap before the kick"
+  },
+  {
+   "hear": "Chords tremble",
+   "cause": "limiter release near the length of a beat",
+   "fix": "slow and fast stage as above, or 1.5 dB less"
+  },
+  {
+   "hear": "Lead sharp, yet not present",
+   "cause": "peaks at 3 kHz over a hole at 1 kHz",
+   "fix": "the dynamic band, then +0.5 dB at 1 kHz, Q 0.7"
+  },
+  {
+   "hear": "The melody disappears on a club system in mono",
+   "cause": "width made by detuned copies left and right",
+   "fix": "sides -1 dB helps little, ask for a middle layer. See different-elsewhere"
+  },
+  {
+   "hear": "Kick gone under the full stack",
+   "cause": "chords at 100 to 300 Hz cover it",
+   "fix": "-0.5 dB more at 250 Hz on the sides, see mid-side-eq"
+  },
+  {
+   "hear": "Hiss swells in the breakdown",
+   "cause": "reverb and noise layers come up with the gain",
+   "fix": "shelf of -0.5 dB from 12 kHz over the breakdown only, or less ride"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Long version for DJs, short one for streams",
+   "change": "Same settings, same gain for both. The short one reads up to 1 LU louder as a whole because breaks and drum bars are missing. That is right, don't even it out."
+  },
+  {
+   "name": "Vocal trance",
+   "change": "The voice sets the level of the breakdown. Tame esses at 6 to 8 kHz with a band of 1 to 2 dB, stop at -9.5 to -9 LUFS, and make versions with the voice up and down half a dB. See alternate-versions."
+  },
+  {
+   "name": "Hard and fast, 145 and more",
+   "change": "Short saws and a distorted kick stand clipping: 2 dB there, one limiter with 2.5 dB, -7.5 LUFS. The slow stage falls away."
+  },
+  {
+   "name": "Stems",
+   "change": "Three stems, drums with bass, chords with lead, and voice with effects, let you limit the chords by themselves. Wins when a single file flutters at any setting. See stem-mastering."
+  }
+ ],
+ "notes": [
+  "No firm published loudness for trance was found, so the zone is our judgement, set between chart dance music at -8.3 and psytrance at -8.",
+  "The breakdown is where hidden faults stand bare: clicks at edits, noise from old reverbs, a lead that cuts off. Listen to it alone on headphones.",
+  "A longer pre-limiter ride is better than automation of the limiter's drive, which changes tone as well as level.",
+  "Supersaw stacks have random phase. Two renders of the same project can differ by 1 dB in peak. Master the file that was approved, not a new bounce.",
+  "If the whole-file value has to be reported, give both: whole and anthem."
+ ],
+ "sources": [
+  {
+   "name": "iZotope, Ian Stewart (2025): loudness and tone of ten charting dance songs",
+   "url": "https://www.izotope.com/en/learn/dance-electronic-analysis",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sage Audio: mastering dance music",
+   "url": "https://sageaudio.com/articles/mastering-for-dance-music",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "how-loud",
+  "level-rides",
+  "limiter-timing",
+  "mono-check",
+  "dynamic-eq",
+  "integrated-and-short-term",
+  "stem-mastering",
+  "psytrance-master"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "styles/uplifting-trance",
+   "title": "Uplifting trance"
+  },
+  {
+   "guide": "arrangement",
+   "page": "sections/breakdowns",
+   "title": "Breakdowns"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "leads/unison-supersaw-lead",
+   "title": "Supersaw lead"
+  }
+ ],
+ "terms": [
+  "trance",
+  "uplifting",
+  "vocal trance",
+  "progressive trance",
+  "supersaw",
+  "breakdown",
+  "anthem",
+  "138 bpm",
+  "pads",
+  "drop too small"
+ ]
+}

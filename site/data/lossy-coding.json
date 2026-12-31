@@ -1,0 +1,310 @@
+{
+ "slug": "lossy-coding",
+ "title": "Lossy coding",
+ "section": "outlets",
+ "summary": "AAC, MP3, Vorbis and Opus throw away what the ear should miss, so that a stream needs a tenth to a fifth of the data. The decoded wave is no longer the one you limited: its peaks can stand 1 to 3 dB higher. How to test that and leave room for it.",
+ "choose": "Make the check for every master that will be streamed or sold as MP3. For files that stay lossless it can be left out, see club-and-dj-files. It is a check and no stage of the chain: you never master through a coder and never deliver a coded file where a lossless one is taken. For the values of the ceiling in all cases see ceiling.",
+ "why": "The coder cuts the sound into short blocks and many narrow ranges, and stores each range only as finely as the ear needs beside its louder neighbours. The error it leaves is noise, 15 to 30 dB under the music. On an open wave that noise disappears. On a limited one thousands of tops stand exactly at the ceiling, and about half of them come out higher. The lower the rate, the more noise and the higher the rise. The coded file itself can hold such peaks. They are cut off when the player turns them into fixed numbers at full scale, unless it turns the piece down first. That is why loud masters crackle and soft ones don't.",
+ "steps": [
+  "Render the master: 24 bit, limited with true peak detection (the wave between the samples counts), ceiling -1 dBTP.",
+  "Encode it with the kinds your outlets use, at a high and a low rate. With the free tool ffmpeg: ffmpeg -i master.wav -c:a aac -b:a 256k test256.m4a, the same with 128k, then -c:a libmp3lame -b:a 320k test.mp3 and -c:a libvorbis -b:a 160k test.ogg.",
+  "Read the peak of the decoded copy without letting anything clip: ffmpeg -hide_banner -nostats -i test128.m4a -af ebur128=peak=true:framelog=quiet -f null - prints loudness and true peak at the end. Its decoders for these four kinds give float, so values over 0 stay readable.",
+  "Take the difference to the master's own true peak. That is the rise. In our tests it was 0.1 to 1.5 dB up to -8 LUFS.",
+  "Copy at or under 0 dBTP: done. Up to +0.5 dBTP: listen to the loudest hits, most of it is over in a few samples.",
+  "More than +0.5 dBTP: lower the ceiling by the excess and render again. If the ceiling would have to go under -2 dBTP, take 1 to 2 dB off the drive instead: density is the cause.",
+  "Decode the lowest rate to WAV and play it beside the master at the same level. Go to the hats and crashes, to long reverb tails, to wide pads and to a lone voice.",
+  "If the top swims or lisps, turn down what is noise-like above 12 to 16 kHz by 0.5 to 1 dB, or narrow it, and test again. If only 96 kbit/s suffers, leave the master alone.",
+  "Deliver the lossless master, not the copy. Delete the test files so that none slips into the delivery."
+ ],
+ "settings": [
+  {
+   "name": "Ceiling before coding",
+   "sweet": "-1 dBTP",
+   "range": "-3 to -0.5 dBTP",
+   "below": "level given away",
+   "above": "the copy clips",
+   "moves": "-2 dBTP for masters louder than about -11 LUFS and for rates under 128 kbit/s",
+   "basis": "published"
+  },
+  {
+   "name": "Rise to reckon with, 256 kbit/s and more",
+   "sweet": "about 1 dB",
+   "range": "0 to 1.7 dB",
+   "below": "open music at low loudness",
+   "above": "very dense masters, or old coders",
+   "moves": "in our tests -0.2 to 1.6 dB",
+   "basis": "measured"
+  },
+  {
+   "name": "Rise to reckon with, 128 kbit/s and less",
+   "sweet": "1 to 1.5 dB",
+   "range": "0.3 to 5 dB",
+   "below": "open music",
+   "above": "dense masters, joint stereo MP3 of older make",
+   "moves": "in our tests up to 2.9 dB, at -6 LUFS. Published for hot CDs: 3 to 5.3 dB",
+   "basis": "measured"
+  },
+  {
+   "name": "True peak of the decoded copy",
+   "sweet": "at most 0 dBTP",
+   "range": "up to +0.5 dBTP",
+   "below": "fine",
+   "above": "clipping on every loud hit, heard as crackle",
+   "moves": "less strict where the service turns the piece down before it plays",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rates to test",
+   "sweet": "256 and 128 kbit/s",
+   "range": "96 to 320 kbit/s",
+   "below": "at 96 nearly every top has faults, don't tune the master to it",
+   "above": "320 alone hides what free listeners hear",
+   "moves": "one large service streams at 24, 96, 160 and 320, another at 256 only",
+   "basis": "published"
+  },
+  {
+   "name": "Loudness at which coding starts to matter",
+   "sweet": "from -11 LUFS up",
+   "range": "-14 to -8 LUFS",
+   "below": "hardly any rise over the margin of 1 dB",
+   "above": "2 dB of margin are needed, at -6 even more",
+   "moves": "bright and wide pieces earlier",
+   "basis": "measured"
+  },
+  {
+   "name": "Where MP3 cuts the top",
+   "sweet": "about 17 kHz at 128 kbit/s, 20 kHz at 320",
+   "range": "15 to 22 kHz",
+   "below": "older or low-rate files",
+   "above": "only at the best settings",
+   "moves": "sources differ by 0.5 to 2 kHz, the coder does it alone",
+   "basis": "published"
+  },
+  {
+   "name": "Your own low-pass before coding",
+   "sweet": "none",
+   "range": "18 to 20 kHz, 12 dB per octave",
+   "below": "dull on lossless files",
+   "above": "nothing to gain",
+   "moves": "only for a separate low-rate file with a noisy top",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the sides above 10 kHz against the middle",
+   "sweet": "6 to 12 dB lower",
+   "range": "0 to 20 dB lower",
+   "below": "narrow air",
+   "above": "at low rates wide hiss turns to warble",
+   "moves": "matters only at 128 kbit/s and below",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lowest rate of a source you may have to accept",
+   "sweet": "none, ask for lossless",
+   "range": "MP3 or AAC at 320 kbit/s in an emergency",
+   "below": "each new coding adds its own errors",
+   "above": "fine",
+   "moves": "one service makes its best stream only from 256 kbit/s and up",
+   "basis": "published"
+  }
+ ],
+ "tests": [
+  {
+   "title": "How much coding raises the true peak",
+   "text": "Two test mixes of ours, limited to -1.0 dBTP at three or four loudnesses, coded with free encoders and decoded to float. The numbers say by how many dB the true peak of the copy is higher. Everything over 1.0 passes full scale. With -1 dBTP most cases are safe up to -11 LUFS. At -8 LUFS a ceiling of -2 dBTP covers all of them, at -6 not AAC at 128 kbit/s.",
+   "head": [
+    "Coder, kbit/s",
+    "Dance at -14 / -11 / -8 / -6 LUFS",
+    "Song at -14 / -11 / -8 LUFS"
+   ],
+   "rows": [
+    [
+     "AAC 256",
+     "1.0 / 1.2 / 1.0 / 1.6",
+     "-0.2 / 0.5 / 1.0"
+    ],
+    [
+     "AAC 128",
+     "0.3 / 1.1 / 1.5 / 2.9",
+     "0.5 / 0.6 / 1.4"
+    ],
+    [
+     "MP3 320",
+     "0.3 / 0.5 / 0.4 / 0.4",
+     "0.6 / 0.6 / 0.6"
+    ],
+    [
+     "MP3 128",
+     "0.4 / 0.7 / 1.2 / 0.5",
+     "0.6 / 0.7 / 0.8"
+    ],
+    [
+     "Vorbis 320",
+     "0.1 / 0.2 / 0.2 / 0.3",
+     "0.1 / 0.1 / 0.2"
+    ],
+    [
+     "Vorbis 160",
+     "0.7 / 0.8 / 0.6 / 0.5",
+     "0.9 / 1.4 / 0.9"
+    ],
+    [
+     "Vorbis 96",
+     "0.3 / 1.0 / 1.0 / 0.9",
+     "0.9 / 1.3 / 1.0"
+    ],
+    [
+     "Opus 128",
+     "0.3 / 0.6 / 1.4 / 1.1",
+     "0.6 / 0.9 / 1.1"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "The decoded copies at 256 and 128 kbit/s stay at or near 0 dBTP.",
+  "At the same level you can't tell the 256 kbit/s copy from the master with certainty.",
+  "Hats and tails in the 128 kbit/s copy are a little coarser but don't swim.",
+  "The spectrum of your delivery file has no hard edge at 16 to 20 kHz."
+ ],
+ "faults": [
+  {
+   "hear": "Crackle or fuzz on the loudest hits, only in the stream",
+   "cause": "decoded peaks over full scale are cut off",
+   "fix": "lower the ceiling by the excess, or 1 to 2 dB less drive"
+  },
+  {
+   "hear": "Cymbals swirl as if under water",
+   "cause": "low rate and a dense, noisy top",
+   "fix": "0.5 to 1 dB less above 12 kHz, fewer layers of hats in the mix. Test at 128 kbit/s again"
+  },
+  {
+   "hear": "A smeared puff before a sharp hit",
+   "cause": "coding noise spreads over the whole block, also before the hit",
+   "fix": "typical for low rates, not to be cured in the master. A better coder or a higher rate helps"
+  },
+  {
+   "hear": "Wide pads turn hollow or shift",
+   "cause": "low rates store the sides coarsely",
+   "fix": "1 dB less side level above 5 kHz, see stereo-width"
+  },
+  {
+   "hear": "A WAV from a client sounds flat and ends at 16 kHz",
+   "cause": "it was made from an MP3",
+   "fix": "ask for the original. Nothing brings the top back"
+  },
+  {
+   "hear": "Overs in the test though the ceiling was -1",
+   "cause": "dense master, or the limiter only saw samples",
+   "fix": "see true-peak, then the table below"
+  },
+  {
+   "hear": "Short silence between songs that should run on",
+   "cause": "MP3 adds samples at both ends",
+   "fix": "deliver lossless, and see gaps-and-fades"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Set the ceiling from the measured rise",
+   "change": "Take 0, subtract the rise and 0.1 dB more: that is the ceiling. Exact for one coder and one song. Worth it when one outlet matters most, for example a video with AAC at 128 kbit/s."
+  },
+  {
+   "name": "Coder in the monitor path",
+   "change": "Some tools play the coded sound while you work. Good for hearing hats and tails, 10 minutes at the end are enough. Keep it out of the render."
+  },
+  {
+   "name": "Peak check with the outlet's own tools",
+   "change": "One large service gives out its coder and a clip counter for its own computer system. Closest to what listeners get."
+  },
+  {
+   "name": "No check",
+   "change": "-14 LUFS or quieter, -1 dBTP, no extreme top: in our tests no copy went over 0 dBTP then. Listening once is enough."
+  }
+ ],
+ "notes": [
+  "How the services code, read 31 December 2026: Spotify at about 24, 96, 160 and 320 kbit/s, its web player with AAC at 128 or 256. Apple AAC at 256 and lossless. SoundCloud AAC at 96, 160 and 256. YouTube Music AAC or Opus up to 48, 128 or 256. Amazon Opus at 48, 192 and 320, TIDAL AAC at 96 and 320, both also lossless.",
+  "Wireless headphones code a second time: common kinds run at 250 to 350 kbit/s, the best near 1000. So most people hear music that has been coded twice. Another reason to keep the margin of 1 dB.",
+  "Advice differs. A European broadcast paper puts the last limiter before a coder at -2 dBTP. The AES asks for -1 and allows -0.5 for high rates. One paper of 2006 wanted 3 dB or more for hot CDs at low rates. Our pick follows our own table: -1 up to -11 LUFS, -2 above.",
+  "The coders in our tests are free ones from a common tool chain. A service may use another make, so allow 0.5 dB of difference either way.",
+  "A lossless tier doesn't make the check needless. The same file still goes out coded to phones on the move.",
+  "Artificial test tones can rise by 10 dB. Don't draw conclusions from them."
+ ],
+ "sources": [
+  {
+   "name": "Spotify Support: audio quality and bit rates",
+   "url": "https://support.spotify.com/ie/article/audio-quality/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Apple Digital Masters, technology brief (2021)",
+   "url": "https://apple.com/itunes/docs/apple-digital-masters.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "SoundCloud Help Center: streaming formats",
+   "url": "https://help.soundcloud.com/hc/en-us/articles/53385714099611-Audio-Streaming-Formats",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Amazon Music for developers: audio formats",
+   "url": "https://developer.amazon.com/docs/music/audio-formats.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Nielsen and Lund (2003): overload in signal conversion",
+   "url": "https://cdn.mediavalet.com/aunsw/musictribe/2_NUqQYNUUWwJY6ZM2wn8w/RQNWR1o9v0S7uLbTbCNagg/Original/nielsen_lund_2003_overload.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Lund, AES 121 (2006): peaks between samples in players and coders",
+   "url": "https://cdn.mediavalet.com/aunsw/musictribe/TQxBNmSz4EaGFwOqciSrng/WV2wxyjKzUy3LVmY2r4WcA/Original/lund_2006_stop_counting_samples_aes121.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "EBU Tech 3344, version 2.1 (2016): peak limits before lossy distribution",
+   "url": "https://tech.ebu.ch/docs/tech/tech3344.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "A developer's page quoting the peak advice of AES TD1008",
+   "url": "https://raw.githubusercontent.com/M-Igashi/baken/main/docs/true-peak-ceiling.md",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Default low-pass of a common MP3 encoder",
+   "url": "https://libmp3lame.web.app/article/libmp3lame-default-low-pass-filter-cutoff-frequency",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "SoundGuys (2025): bit rates of Bluetooth codecs",
+   "url": "https://www.soundguys.com/understanding-bluetooth-codecs-15352/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "ceiling",
+  "true-peak",
+  "streaming",
+  "service-numbers",
+  "quality-control",
+  "club-and-dj-files",
+  "crackle-and-distortion"
+ ],
+ "terms": [
+  "codec",
+  "AAC",
+  "MP3",
+  "Ogg",
+  "Vorbis",
+  "Opus",
+  "bit rate",
+  "320 kbps",
+  "128 kbps",
+  "encoder",
+  "transcoding",
+  "peak rise",
+  "ffmpeg",
+  "artefacts"
+ ]
+}

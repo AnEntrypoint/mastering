@@ -1,0 +1,216 @@
+{
+ "slug": "air",
+ "title": "Air at the top",
+ "section": "tone",
+ "summary": "The range above about 8 kHz: breath, shimmer, the hiss of cymbals and the sense of open space. A shelf of half a dB to one dB is enough to open a dull mix.",
+ "choose": "When the mix is duller than its references and the low mids are already in order. Look there first: in many dull mixes something covers the top. Don't add air when the top consists of hiss, sharp hats or esses, or when the file came from a coded source that stops at 16 kHz. For 2 to 8 kHz see presence-and-harshness.",
+ "why": "Little power lies up here, so the loudness meter hardly moves, but this range tells the ear how near and how open a sound is. A shelf lifts everything from its corner to the end, so the sounds keep their order. The peaks of hats and snares grow with it, though loudness doesn't. That is why a top lift costs headroom that the loudness meter never shows.",
+ "steps": [
+  "Match the mix to three references at -18 LUFS short-term in the loudest section. Listen to breath, reverb tails and cymbals, not to hats alone.",
+  "Look at the spectrum of the loudest 30 s above 8 kHz, and find out where it ends. A sudden edge at 16 to 18 kHz points to a coded source or a filter: nothing above can be lifted.",
+  "Lower the low mids by 0.5 dB for a test. If the top opens, stop here.",
+  "High shelf, corner at 10 kHz, soft slope, +0.5 dB. Compare in and out, then try 1 dB. For a dull mix with clean hats go up to 1.5 dB with the corner at 12 kHz.",
+  "If hats or esses come out before the air does, move the corner up to 12 to 16 kHz, or put a dynamic band of 1 to 2 dB at 6 to 8 kHz in front.",
+  "Try the shelf on the sides alone, 0.5 to 1 dB from 8 kHz. It opens the picture and leaves voice and snare in the middle as they are.",
+  "Read the true peak (the highest point of the wave, also between samples) before and after. Allow for up to 0.25 dB more with 1 dB from 8 kHz.",
+  "Listen to the quietest passage and the last tail on headphones: hiss grows with the shelf.",
+  "Code a copy at 128 kbit/s and listen to the cymbals. If they turn watery, go back by half a dB."
+ ],
+ "settings": [
+  {
+   "name": "Shelf for gloss",
+   "sweet": "+0.5 dB from 8 to 10 kHz",
+   "range": "+0.25 to +1.5 dB",
+   "below": "not heard",
+   "above": "hiss, esses, cheap cymbals",
+   "moves": "half on bright material",
+   "basis": "published"
+  },
+  {
+   "name": "Shelf for a dull mix",
+   "sweet": "+0.5 to +1.5 dB from 10 to 15 kHz",
+   "range": "up to +2.5 dB",
+   "below": "stays covered",
+   "above": "scratchy, and the lift goes to noise",
+   "moves": "above 2 dB go back to the mix",
+   "basis": "published"
+  },
+  {
+   "name": "Wide bell far above",
+   "sweet": "+2 dB at 21 kHz, Q about 0.5",
+   "range": "+1 to +3 dB, 18 to 25 kHz",
+   "below": "no effect",
+   "above": "reaches down to 5 kHz",
+   "moves": "for a file at 96 kHz or an equaliser that draws the curve right near its end",
+   "basis": "once"
+  },
+  {
+   "name": "Cut of a sharp top",
+   "sweet": "-0.5 to -1 dB from 8 kHz",
+   "range": "-0.25 to -2 dB",
+   "below": "hats still bite",
+   "above": "dull and close",
+   "moves": "if only hats: dynamic",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shelf on the sides",
+   "sweet": "+0.5 to +1 dB from 7 to 8 kHz",
+   "range": "+0.25 to +2 dB",
+   "below": "no wider",
+   "above": "hats at the edges, thin in mono",
+   "moves": "start at 0.5",
+   "basis": "published"
+  },
+  {
+   "name": "Slope of the shelf",
+   "sweet": "soft, Q 0.5 to 0.7",
+   "range": "Q 0.4 to 1",
+   "below": "reaches into the presence",
+   "above": "a bump or dip at the corner",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak room for the lift",
+   "sweet": "up to 0.25 dB for 1 dB from 8 kHz",
+   "range": "up to 0.5 dB for 2 dB from 12 kHz",
+   "below": "no lift, nothing to allow for",
+   "above": "the limiter meets the hats",
+   "moves": "tested before the limiter",
+   "basis": "measured"
+  },
+  {
+   "name": "Fast dynamic top band",
+   "sweet": "1 ms attack, 5 ms release, 1 to 2 dB",
+   "range": "0.5 to 3 dB",
+   "below": "no effect",
+   "above": "the hats lose their front",
+   "moves": "either as a cut of loud hats or as a lift of soft air. The amount is ours",
+   "basis": "published"
+  },
+  {
+   "name": "High cut on the master",
+   "sweet": "none",
+   "range": "18 to 20 kHz, 6 to 12 dB per octave",
+   "below": "the normal case, nothing is lost",
+   "above": "dull without gain",
+   "moves": "for vinyl the cutter may ask for 16 to 18 kHz",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Reverb tails and breaths became clearer, hats did not become louder.",
+  "The quiet beginning shows no more hiss than before.",
+  "In a list of finished songs the piece is neither the dark one nor the thin one.",
+  "The coded copy still sounds like the master."
+ ],
+ "faults": [
+  {
+   "hear": "More hiss than air",
+   "cause": "nothing else lies in this range",
+   "fix": "no shelf. A little saturation can make new overtones from the mids, see saturation"
+  },
+  {
+   "hear": "Esses jump out",
+   "cause": "the shelf starts too low",
+   "fix": "corner to 12 kHz, or a dynamic band for esses in the middle"
+  },
+  {
+   "hear": "Bright, but not open",
+   "cause": "the presence range was lifted with it",
+   "fix": "higher corner, or -0.5 dB at 3 to 5 kHz"
+  },
+  {
+   "hear": "Glittering on headphones, dull on speakers",
+   "cause": "the room or the speakers swallow the top, or you sit off the axis",
+   "fix": "judge against references on both, take the middle"
+  },
+  {
+   "hear": "Peaks went up by half a dB",
+   "cause": "hats and snare tips",
+   "fix": "normal. Limiter afterwards, or a clipper on the tips"
+  },
+  {
+   "hear": "No change however far you turn",
+   "cause": "the file ends at 16 kHz",
+   "fix": "ask for the source. See file-for-mastering"
+  },
+  {
+   "hear": "Too bright by evening",
+   "cause": "tired ears hear less top",
+   "fix": "stop, judge tomorrow"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Parallel top",
+   "change": "A copy with everything below 8 kHz removed, lightly saturated, mixed 20 to 26 dB under the mix. Makes overtones where the file has none. Audible as grit if too loud. The filter turns the wave, so use linear phase here."
+  },
+  {
+   "name": "Take away below",
+   "change": "-0.5 dB at 250 Hz and -0.5 dB at 3 kHz give more openness than +1 dB of air on many dense mixes, and cost no peaks."
+  },
+  {
+   "name": "Leave the top to the reference",
+   "change": "Everyone leans a little to the dark or the bright side. With a reference beside it the question is settled in a minute."
+  }
+ ],
+ "notes": [
+  "The edge of the file tells its history: MP3 encoders cut at about 16 to 17 kHz at 128 kbit/s and near 20 kHz at 320. A studio file has no such step.",
+  "At 44.1 and 48 kHz some equalisers squeeze their curve near the top end of the range, so a bell at 21 kHz can look quite different from tool to tool. Read its curve or measure it with noise.",
+  "Turn-up makes the top seem stronger, so does a small room with bare walls. Neither is in the file.",
+  "Hearing above 14 kHz fades with age and with loud nights. Trust the comparison of spectra there more than a single pair of ears.",
+  "Do the shelf before clipper and limiter. After them even half a dB breaks the ceiling, see order-of-the-chain."
+ ],
+ "sources": [
+  {
+   "name": "B&H Explora: four tips for equalising in mastering",
+   "url": "https://www.bhphotovideo.com/explora/node/47371",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sage Audio (about 2019): mastering hip-hop",
+   "url": "https://www.sageaudio.com/articles/mastering-for-hip-hop-music",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Ian Stewart, mastering engineer (2021): dynamic equalisers in mastering",
+   "url": "https://www.izotope.com/en/learn/how-to-use-dynamic-eq-in-mastering",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "presence-and-harshness",
+  "tonal-balance",
+  "low-mids",
+  "mid-side-eq",
+  "dull-or-sharp",
+  "saturation",
+  "lossy-coding",
+  "broad-eq"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/eq-and-masking",
+   "title": "EQ and masking"
+  }
+ ],
+ "terms": [
+  "air",
+  "sheen",
+  "sparkle",
+  "high shelf",
+  "treble",
+  "brightness",
+  "hiss",
+  "10 kHz",
+  "dull"
+ ]
+}

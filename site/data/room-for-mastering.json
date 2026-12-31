@@ -1,0 +1,220 @@
+{
+ "slug": "room-for-mastering",
+ "title": "The room for mastering",
+ "section": "listen",
+ "summary": "What speakers, seat and walls have to do so that a move of half a decibel can be judged, how to measure it, and how to work when the room can not be put right.",
+ "choose": "Work on the room before buying better speakers or converters. Without a room that holds the values below, keep to small moves, lean on reference-tracks and check on headphones, see headphones-for-mastering. If the low end can not be trusted at all, let somebody with a better room do the last pass.",
+ "why": "A wall returns the sound a little later. At some low tones the return adds to the direct sound, at others it cancels it, and the difference between two seats 50 cm apart can be 10 dB and more. A master is made of moves of 0.5 to 1 dB, so an error of 6 dB at 80 Hz goes straight into every file with the opposite sign. Early returns in the middle and top blur the picture between the speakers. Absorbing them, and placing speakers and seat well, takes the error away. A correction filter can lower a peak, but it can not fill a hole where the wall cancels the sound.",
+ "steps": [
+  "Put the speakers along the short wall, alike to both side walls, and at the same distance from the back wall. Left and right should see the same surfaces.",
+  "Set the triangle: speakers 2 to 3 m apart and the seat 2 m to 1.7 times that width away. In a small room 1.2 to 1.5 m for all three sides. Tweeters at ear height, aimed at the ears.",
+  "Seat not at half the length of the room. Start at 38 % of the length from the wall behind the speakers.",
+  "Measure: a sweep from 20 Hz to 20 kHz from the left speaker, then from the right, microphone at the head. Read both smoothed to a third of an octave.",
+  "Move seat and speakers in steps of 10 cm and measure again, until the lows from 40 to 200 Hz are as even as they get. This costs nothing and gives most.",
+  "Absorb the first reflections: side walls, ceiling and desk, where a mirror would show you the speaker. Panels 10 to 15 cm deep, with an air gap of 5 to 10 cm.",
+  "Then the corners and the wall behind you, as deep as you can afford. Measure again.",
+  "Match left and right in level with noise, see listening-level.",
+  "Only now a correction filter, on the listening path behind the master and never on the master: cut peaks below about 300 Hz, leave holes alone.",
+  "Play five finished masters you know for a week before you judge your own work in it."
+ ],
+ "settings": [
+  {
+   "name": "Distance between the speakers",
+   "sweet": "2 to 3 m",
+   "range": "1.2 to 4 m",
+   "below": "a narrow picture, width is overdone",
+   "above": "a hole in the middle",
+   "moves": "near speakers in a small room lie at the low end",
+   "basis": "published"
+  },
+  {
+   "name": "Seat from the speakers",
+   "sweet": "2 m to 1.7 times their distance",
+   "range": "1 to 3 m",
+   "below": "small head moves change the tone",
+   "above": "the room is louder than the speakers",
+   "moves": "the more absorption, the further you can sit",
+   "basis": "published"
+  },
+  {
+   "name": "Speakers from the walls",
+   "sweet": "1 m or more",
+   "range": "right against the wall, or from 0.6 m",
+   "below": "bass rises by up to 6 dB, trim it at the speaker",
+   "above": "takes up the room",
+   "moves": "a gap of 30 to 60 cm is the worst: it cancels near 140 to 290 Hz",
+   "basis": "published"
+  },
+  {
+   "name": "Response at the seat, 50 Hz to 16 kHz in thirds",
+   "sweet": "within 3 dB of its mean",
+   "range": "within 6 dB",
+   "below": "better than most rooms, no harm",
+   "above": "you correct the room in every master",
+   "moves": "a gentle fall towards the top is normal",
+   "basis": "published"
+  },
+  {
+   "name": "Left against right, same measurement",
+   "sweet": "within 2 dB",
+   "range": "within 3 dB",
+   "below": "no harm at this end",
+   "above": "the low end leans to one side in every master",
+   "moves": "worst near 100 Hz in untreated rooms",
+   "basis": "published"
+  },
+  {
+   "name": "Early reflections, first 15 ms, 1 to 8 kHz",
+   "sweet": "10 dB or more under the direct sound",
+   "range": "6 to 20 dB under",
+   "below": "voices and hits blur",
+   "above": "no harm, only cost",
+   "moves": "the desk is often the strongest one",
+   "basis": "published"
+  },
+  {
+   "name": "Decay time, 200 Hz to 4 kHz",
+   "sweet": "0.2 s in a room of 60 m3",
+   "range": "0.15 to 0.4 s",
+   "below": "dry, reverb is overdone",
+   "above": "tails and gaps can not be judged",
+   "moves": "0.25 s times the cube root of the volume over 100 m3",
+   "basis": "published"
+  },
+  {
+   "name": "Background noise",
+   "sweet": "NR 10, close to 20 dBA",
+   "range": "up to NR 15 in a test room, up to about 30 dBA at home",
+   "below": "no harm",
+   "above": "fades, hiss and tails hide",
+   "moves": "computer and fan out of the room first",
+   "basis": "published"
+  },
+  {
+   "name": "Deepest cut of a correction filter",
+   "sweet": "3 to 6 dB below 300 Hz",
+   "range": "up to 10 dB",
+   "below": "the peak stays",
+   "above": "the sound changes when you move your head",
+   "moves": "lifts at most 3 dB, none into a hole",
+   "basis": "estimate"
+  },
+  {
+   "name": "Place of the correction",
+   "sweet": "listening path only, off for each render",
+   "range": "no other place",
+   "below": "without it you hear the room as it is, which can be learned",
+   "above": "on the master, the curve of your room is printed in the file",
+   "moves": "the same for headphones and safety limiters",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "A mono voice stands as a small point between the speakers and does not move with the pitch.",
+  "A slow sweep from 40 to 200 Hz at the seat has no note that vanishes and none that booms by more than about 6 dB.",
+  "Finished masters of one style have nearly the same amount of bass in your room.",
+  "What you correct here is still right in the car and on headphones, see translation."
+ ],
+ "faults": [
+  {
+   "hear": "Every master comes back with too little or too much at about 100 Hz",
+   "cause": "the seat sits in a hole or on a peak of the room",
+   "fix": "move the seat by 20 to 50 cm, measure, then treat"
+  },
+  {
+   "hear": "Bass is right at the seat and huge at the door",
+   "cause": "normal: lows gather at the walls",
+   "fix": "never judge bass from a second place in the room, use headphones"
+  },
+  {
+   "hear": "The picture leans although both speakers read the same",
+   "cause": "one side has a window or a door, the other a wall",
+   "fix": "make the first reflections alike, absorb both"
+  },
+  {
+   "hear": "Correction on, still a hole at 80 Hz",
+   "cause": "a wall cancels the sound, more power only makes both louder",
+   "fix": "move speaker or seat"
+  },
+  {
+   "hear": "The export is dull or has a strange curve",
+   "cause": "the correction sat on the master",
+   "fix": "put it on the listening path, render again"
+  },
+  {
+   "hear": "A well-corrected room now sounds wrong",
+   "cause": "the ear was used to the old faults",
+   "fix": "a week with known masters, no decisions on the first day"
+  },
+  {
+   "hear": "Levels on the meters are off by several decibels",
+   "cause": "the correction sits before the meter and lowers the level",
+   "fix": "meters read the master, before the correction"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Small bad room, near speakers",
+   "change": "1 to 1.2 m from small speakers at a modest level, seat at 38 %, thick panels at both sides and above. Trust 100 Hz and up, set the rest by meter and headphones."
+  },
+  {
+   "name": "No treatment allowed",
+   "change": "A correction filter up to 300 Hz only, three references on every job, a second pair of small speakers, headphones for the lows. Keep single moves at or under 1 dB."
+  },
+  {
+   "name": "A sub",
+   "change": "Helps when small speakers end above 45 Hz. Cross at 70 to 90 Hz, level so that the sweep runs on evenly. In an untreated room it makes things worse."
+  },
+  {
+   "name": "Hired hours",
+   "change": "Two hours in a good room for the last check of an album cost less than panels. Bring the finished files and your list, change little."
+  }
+ ],
+ "notes": [
+  "Lowest standing wave in a direction, in Hz: 172 divided by the length in metres. 5 m gives 34 Hz, 2.5 m of ceiling 69 Hz. The room is uneven up to about 200 Hz, whatever the speakers cost.",
+  "The wall behind a speaker cancels most near 86 divided by the distance in metres: 1 m gives 86 Hz, 0.5 m gives 172 Hz.",
+  "Foam of 3 to 5 cm takes the top only. The room then sounds dull and still booms.",
+  "The published values are those of formal listening tests. Few home rooms reach them. Left alike to right is the one to reach first, because no reference shows you a lean.",
+  "If most of your corrections on other people's mixes go the same way, it is your room, not their mixes.",
+  "Leave the correction out of anything recorded or streamed too. Two outputs, one corrected for the speakers and one plain, avoid the mistake."
+ ],
+ "sources": [
+  {
+   "name": "Recommendation ITU-R BS.1116-3 (2015): conditions for critical listening tests",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1116-3-201502-I!!PDF-E.pdf",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "listening-level",
+  "headphones-for-mastering",
+  "reference-tracks",
+  "translation",
+  "left-right-balance",
+  "boomy-or-thin",
+  "different-elsewhere",
+  "session-setup"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/room-treatment",
+   "title": "Treating a room"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "work/room-and-monitoring",
+   "title": "Room, headphones and listening path"
+  }
+ ],
+ "terms": [
+  "acoustics",
+  "monitors",
+  "speaker placement",
+  "room modes",
+  "treatment",
+  "absorber",
+  "room correction",
+  "reflections"
+ ]
+}

@@ -1,0 +1,2107 @@
+{
+ "basis": {
+  "several": "taught in several lessons",
+  "once": "taught once",
+  "published": "published by a standard, service, plant or engineer",
+  "measured": "measured by us on our own test audio",
+  "estimate": "our estimate"
+ },
+ "pages": [
+  {
+   "slug": "what-mastering-does",
+   "title": "What mastering does",
+   "section": "basics",
+   "page": "basics/what-mastering-does.html",
+   "data": "data/what-mastering-does.json",
+   "summary": "Mastering is the last work on a finished stereo mix: small moves on the whole sum for tone, density and loudness, then a file that fits the place where it will be played. It can raise and polish a mix, it can't rebalance one.",
+   "chains": 0,
+   "terms": [
+    "mastering",
+    "premaster",
+    "master",
+    "sum",
+    "stereo bus",
+    "polish"
+   ]
+  },
+  {
+   "slug": "order-of-the-chain",
+   "title": "The order of the chain",
+   "section": "basics",
+   "page": "basics/order-of-the-chain.html",
+   "data": "data/order-of-the-chain.json",
+   "summary": "The stages of a master and why each stands where it does: repair, level, tone, control, binding, colour, clipper, limiter, meter, word length. Each stage hands a calmer signal to the next one, and nothing that changes the sound comes after the limiter.",
+   "chains": 2,
+   "terms": [
+    "signal flow",
+    "processing order",
+    "chain",
+    "insert order",
+    "gain staging",
+    "premaster"
+   ]
+  },
+  {
+   "slug": "one-hour-master",
+   "title": "A master in one hour",
+   "section": "basics",
+   "page": "basics/one-hour-master.html",
+   "data": "data/one-hour-master.json",
+   "summary": "A complete master of one finished stereo mix in sixty minutes, with a time, a value and a stop rule for every step. Made for a first master, and for anyone who wants a sound result without wandering.",
+   "chains": 1,
+   "terms": [
+    "quick master",
+    "first master",
+    "recipe",
+    "starting values",
+    "workflow",
+    "checklist"
+   ]
+  },
+  {
+   "slug": "mastering-your-own-mix",
+   "title": "Mastering your own mix",
+   "section": "basics",
+   "page": "basics/mastering-your-own-mix.html",
+   "data": "data/mastering-your-own-mix.json",
+   "summary": "How to master music you mixed yourself: get distance, listen like a stranger, repair in the project and keep the chain on the sum small. You have one advantage over any engineer, the open project, and one handicap, your ears know the piece too well.",
+   "chains": 0,
+   "terms": [
+    "self mastering",
+    "home mastering",
+    "DIY",
+    "fresh ears",
+    "mix into a limiter"
+   ]
+  },
+  {
+   "slug": "back-to-the-mix",
+   "title": "When to go back to the mix",
+   "section": "basics",
+   "page": "basics/back-to-the-mix.html",
+   "data": "data/back-to-the-mix.json",
+   "summary": "Limits that tell you to stop mastering and open the mix again. If a fault belongs to one sound, or a tool on the sum has to pass its normal range, the repair is quicker, cleaner and smaller in the project.",
+   "chains": 0,
+   "terms": [
+    "mix revision",
+    "recall",
+    "remix",
+    "fix it in the mix",
+    "mix feedback"
+   ]
+  },
+  {
+   "slug": "stem-mastering",
+   "title": "Stem mastering",
+   "section": "basics",
+   "page": "basics/stem-mastering.html",
+   "data": "data/stem-mastering.json",
+   "summary": "Mastering from two to six group files (stems) in place of one stereo mix. Played together they are the mix, but the bass, the drums or the voice can still be moved by half a dB without touching the rest.",
+   "chains": 1,
+   "terms": [
+    "stems",
+    "groups",
+    "submix",
+    "multitrack",
+    "null test",
+    "bounce"
+   ]
+  },
+  {
+   "slug": "automatic-mastering",
+   "title": "Automatic mastering",
+   "section": "basics",
+   "page": "basics/automatic-mastering.html",
+   "data": "data/automatic-mastering.json",
+   "summary": "Services, plug-ins and scripts that analyse a mix and set equaliser, compression and loudness by themselves. Good as a quick preview and as an adviser that shows what a mix lacks, weaker as the last word.",
+   "chains": 1,
+   "terms": [
+    "AI mastering",
+    "online mastering",
+    "assistant",
+    "auto EQ",
+    "spectral balancing",
+    "loudness maximiser"
+   ]
+  },
+  {
+   "slug": "file-for-mastering",
+   "title": "The file for mastering",
+   "section": "prep",
+   "page": "prep/file-for-mastering.html",
+   "data": "data/file-for-mastering.json",
+   "summary": "What a mix file should look like before it is mastered: 24 bit or 32 bit float at the original rate, no loudness limiter on the sum, both ends complete, and a short note on what is intended. Also how to check such a file when you receive it.",
+   "chains": 0,
+   "terms": [
+    "premaster",
+    "mixdown",
+    "bounce",
+    "export",
+    "render",
+    "delivery to mastering",
+    "WAV"
+   ]
+  },
+  {
+   "slug": "headroom",
+   "title": "Headroom",
+   "section": "prep",
+   "page": "prep/headroom.html",
+   "data": "data/headroom.json",
+   "summary": "Headroom is the distance between the highest peak and the ceiling. What a master really needs is something else: peaks that are not flattened, seen as the distance between peak and loudness.",
+   "chains": 0,
+   "terms": [
+    "peak",
+    "-6 dB",
+    "PLR",
+    "crest factor",
+    "clipping",
+    "gain staging",
+    "dBFS"
+   ]
+  },
+  {
+   "slug": "tame-the-mix-first",
+   "title": "Tame the mix first",
+   "section": "prep",
+   "page": "prep/tame-the-mix-first.html",
+   "data": "data/tame-the-mix-first.json",
+   "summary": "Loud masters are made before mastering. If each group gives up its own short peaks and the low end has the right size, the limiter finds an even block and has little to do.",
+   "chains": 1,
+   "terms": [
+    "clip to zero",
+    "group clipping",
+    "transients",
+    "peak control",
+    "loudness potential",
+    "density"
+   ]
+  },
+  {
+   "slug": "push-test",
+   "title": "The push test",
+   "section": "prep",
+   "page": "prep/push-test.html",
+   "data": "data/push-test.json",
+   "summary": "Drive a limiter far too hard for a moment, with the volume held equal, and listen and look for what breaks first. That sound is what stands between the mix and its loudness.",
+   "chains": 0,
+   "terms": [
+    "overdrive test",
+    "stress test",
+    "limiter as a diagnostic",
+    "trigger",
+    "matched gain"
+   ]
+  },
+  {
+   "slug": "session-setup",
+   "title": "Setting up the session",
+   "section": "prep",
+   "page": "prep/session-setup.html",
+   "data": "data/session-setup.json",
+   "summary": "An empty session with the mix, a few references, a chain that passes audio untouched until you switch something on, fixed meters, and a listening path that never gets into the file.",
+   "chains": 0,
+   "terms": [
+    "template",
+    "monitor path",
+    "routing",
+    "monitoring chain",
+    "project",
+    "bypass",
+    "null test"
+   ]
+  },
+  {
+   "slug": "first-listen",
+   "title": "The first listen",
+   "section": "prep",
+   "page": "prep/first-listen.html",
+   "data": "data/first-listen.json",
+   "summary": "One uninterrupted play of the mix with a short list at the end of it, and a handful of numbers read from the file. It decides what the master has to do, and whether the mix should go back first.",
+   "chains": 0,
+   "terms": [
+    "first impression",
+    "notes",
+    "analysis",
+    "brief",
+    "assessment",
+    "what the mix needs"
+   ]
+  },
+  {
+   "slug": "cleaning-and-repair",
+   "title": "Cleaning and repair",
+   "section": "prep",
+   "page": "prep/cleaning-and-repair.html",
+   "data": "data/cleaning-and-repair.json",
+   "summary": "Taking out clicks, clipped tops, hum, hiss and dirty edges before anything else touches the file. Everything that follows would make them louder.",
+   "chains": 0,
+   "terms": [
+    "restoration",
+    "declick",
+    "declip",
+    "denoise",
+    "hum",
+    "hiss",
+    "clicks",
+    "noise print",
+    "crackle"
+   ]
+  },
+  {
+   "slug": "lopsided-waves",
+   "title": "Lopsided waves and offset",
+   "section": "prep",
+   "page": "prep/lopsided-waves.html",
+   "data": "data/lopsided-waves.json",
+   "summary": "A wave that reaches further down than up, or the other way, meets the ceiling on one side first. What to do about it, and how to tell it from an offset, where the whole wave sits beside the zero line.",
+   "chains": 0,
+   "terms": [
+    "asymmetry",
+    "asymmetric waveform",
+    "DC offset",
+    "phase rotation",
+    "all-pass",
+    "polarity"
+   ]
+  },
+  {
+   "slug": "equal-loudness",
+   "title": "Comparing at equal loudness",
+   "section": "listen",
+   "page": "listen/equal-loudness.html",
+   "data": "data/equal-loudness.json",
+   "summary": "Before and after, version against version, master against reference: always turned to the same loudness first. Otherwise the louder one wins, whatever else was done to it.",
+   "chains": 0,
+   "terms": [
+    "level matching",
+    "gain matching",
+    "A/B",
+    "bypass",
+    "loudness bias",
+    "before and after",
+    "fair comparison"
+   ]
+  },
+  {
+   "slug": "listening-level",
+   "title": "Listening level",
+   "section": "listen",
+   "page": "listen/listening-level.html",
+   "data": "data/listening-level.json",
+   "summary": "One fixed position of the monitor knob, set once with noise and a sound level meter, and used for every master. It makes the ear a measuring tool, because bass and top only sound right at one level.",
+   "chains": 0,
+   "terms": [
+    "monitor level",
+    "calibration",
+    "dB SPL",
+    "pink noise",
+    "83 dB",
+    "K-System",
+    "fixed gain",
+    "equal-loudness curves",
+    "phon",
+    "ear fatigue"
+   ]
+  },
+  {
+   "slug": "room-for-mastering",
+   "title": "The room for mastering",
+   "section": "listen",
+   "page": "listen/room-for-mastering.html",
+   "data": "data/room-for-mastering.json",
+   "summary": "What speakers, seat and walls have to do so that a move of half a decibel can be judged, how to measure it, and how to work when the room can not be put right.",
+   "chains": 0,
+   "terms": [
+    "acoustics",
+    "monitors",
+    "speaker placement",
+    "room modes",
+    "treatment",
+    "absorber",
+    "room correction",
+    "reflections"
+   ]
+  },
+  {
+   "slug": "headphones-for-mastering",
+   "title": "Mastering on headphones",
+   "section": "listen",
+   "page": "listen/headphones-for-mastering.html",
+   "data": "data/headphones-for-mastering.json",
+   "summary": "What headphones show better than any speaker, what they hide, and how to make a whole master on them when there is no room that can be trusted.",
+   "chains": 0,
+   "terms": [
+    "headphones",
+    "crossfeed",
+    "open-back",
+    "in-ears",
+    "headphone correction",
+    "binaural",
+    "monitoring without speakers"
+   ]
+  },
+  {
+   "slug": "reference-tracks",
+   "title": "Reference tracks",
+   "section": "listen",
+   "page": "listen/reference-tracks.html",
+   "data": "data/reference-tracks.json",
+   "summary": "Finished masters of the same style, turned to the loudness of your work and played beside it. They replace the memory of how such music should sound, which drifts from hour to hour.",
+   "chains": 0,
+   "terms": [
+    "reference",
+    "A/B",
+    "commercial master",
+    "comparison",
+    "target curve",
+    "spectrum",
+    "benchmark"
+   ]
+  },
+  {
+   "slug": "translation",
+   "title": "Translation to other systems",
+   "section": "listen",
+   "page": "listen/translation.html",
+   "data": "data/translation.json",
+   "summary": "Making sure that a master holds up on a phone, in a car, on headphones, on a club system and through a low-rate stream. A short round of checks with one question each, and a rule for what to do with the answers.",
+   "chains": 0,
+   "terms": [
+    "car test",
+    "phone speaker",
+    "small speakers",
+    "other systems",
+    "playback check",
+    "translate",
+    "laptop"
+   ]
+  },
+  {
+   "slug": "mono-check",
+   "title": "The mono check",
+   "section": "listen",
+   "page": "listen/mono-check.html",
+   "data": "data/mono-check.json",
+   "summary": "Fold left and right into one and listen for what gets softer, hollow or disappears. It takes a minute and finds faults that a wide pair of speakers and headphones hide.",
+   "chains": 0,
+   "terms": [
+    "mono compatibility",
+    "fold-down",
+    "correlation",
+    "phase",
+    "cancellation",
+    "polarity",
+    "sum to mono",
+    "side signal"
+   ]
+  },
+  {
+   "slug": "hearing-the-difference",
+   "title": "Hearing the difference",
+   "section": "listen",
+   "page": "listen/hearing-the-difference.html",
+   "data": "data/hearing-the-difference.json",
+   "summary": "How small a change can be heard at all, how to find out whether you hear it, and what to do if you do not. It keeps useless stages out of a master.",
+   "chains": 0,
+   "terms": [
+    "blind test",
+    "ABX",
+    "just noticeable difference",
+    "threshold",
+    "null test",
+    "delta",
+    "placebo",
+    "difference signal"
+   ]
+  },
+  {
+   "slug": "loudness-units",
+   "title": "Loudness units",
+   "section": "measure",
+   "page": "measure/loudness-units.html",
+   "data": "data/loudness-units.json",
+   "summary": "What LUFS, LU, dBFS, dBTP and RMS mean, what a loudness meter counts and what it leaves out. With a check to prove that your meter or script is right.",
+   "chains": 0,
+   "terms": [
+    "LUFS",
+    "LKFS",
+    "LU",
+    "dBFS",
+    "dBTP",
+    "RMS",
+    "VU",
+    "K-weighting",
+    "BS.1770",
+    "EBU R 128",
+    "loudness meter"
+   ]
+  },
+  {
+   "slug": "integrated-and-short-term",
+   "title": "Integrated and short-term loudness",
+   "section": "measure",
+   "page": "measure/integrated-and-short-term.html",
+   "data": "data/integrated-and-short-term.json",
+   "summary": "One loudness meter gives several numbers. Integrated is one value for the whole piece, short-term is a running value over the last 3 seconds. Each answers another question, and a master needs both.",
+   "chains": 0,
+   "terms": [
+    "integrated",
+    "short-term",
+    "momentary",
+    "LUFS",
+    "LKFS",
+    "LU",
+    "gate",
+    "loudness range",
+    "LRA",
+    "programme loudness",
+    "BS.1770"
+   ]
+  },
+  {
+   "slug": "true-peak",
+   "title": "True peak",
+   "section": "measure",
+   "page": "measure/true-peak.html",
+   "data": "data/true-peak.json",
+   "summary": "True peak is the highest point of the wave as it leaves the converter, also between the stored samples. It is given in dBTP and can lie well above the highest sample value.",
+   "chains": 0,
+   "terms": [
+    "true peak",
+    "dBTP",
+    "inter-sample peak",
+    "intersample",
+    "sample peak",
+    "dBFS",
+    "overs",
+    "clipping converter",
+    "4x oversampling"
+   ]
+  },
+  {
+   "slug": "peak-to-loudness",
+   "title": "Peak to loudness ratio",
+   "section": "measure",
+   "page": "measure/peak-to-loudness.html",
+   "data": "data/peak-to-loudness.json",
+   "summary": "The distance between the highest true peak and the loudness of a piece, in dB. It shows how much room the hits still have, and so how hard a master has been pushed.",
+   "chains": 0,
+   "terms": [
+    "PLR",
+    "PSR",
+    "crest factor",
+    "peak to loudness",
+    "dynamic range",
+    "DR",
+    "punch",
+    "headroom",
+    "micro-dynamics"
+   ]
+  },
+  {
+   "slug": "tonal-curve",
+   "title": "The tonal curve",
+   "section": "measure",
+   "page": "measure/tonal-curve.html",
+   "data": "data/tonal-curve.json",
+   "summary": "The average spectrum of a piece, drawn as one line from the lows to the top. Laid over the same line of finished masters it shows in seconds where a mix has too much or too little.",
+   "chains": 0,
+   "terms": [
+    "spectrum",
+    "analyser",
+    "average spectrum",
+    "LTAS",
+    "slope",
+    "tilt",
+    "pink noise",
+    "tonal balance",
+    "reference curve",
+    "dB per octave"
+   ]
+  },
+  {
+   "slug": "width-meters",
+   "title": "Width meters",
+   "section": "measure",
+   "page": "measure/width-meters.html",
+   "data": "data/width-meters.json",
+   "summary": "Three readings describe the stereo picture: the correlation between left and right, the level of the sides against the middle, and both of these band by band. They show what will survive in mono.",
+   "chains": 0,
+   "terms": [
+    "correlation",
+    "phase meter",
+    "goniometer",
+    "vectorscope",
+    "mid",
+    "side",
+    "mono compatibility",
+    "phantom centre",
+    "width"
+   ]
+  },
+  {
+   "slug": "gain-reduction-meters",
+   "title": "Gain reduction meters",
+   "section": "measure",
+   "page": "measure/gain-reduction-meters.html",
+   "data": "data/gain-reduction-meters.json",
+   "summary": "The display that shows how many dB a compressor or limiter is taking off right now. Its depth, its rhythm and the way back to zero tell what the device does to the music.",
+   "chains": 0,
+   "terms": [
+    "gain reduction",
+    "GR",
+    "needle",
+    "delta",
+    "difference signal",
+    "average reduction",
+    "peak hold",
+    "threshold"
+   ]
+  },
+  {
+   "slug": "tonal-balance",
+   "title": "Tonal balance",
+   "section": "tone",
+   "page": "tone/tonal-balance.html",
+   "data": "data/tonal-balance.json",
+   "summary": "How lows, middle and highs of a finished mix stand to each other, and how to decide which of them to move. The decision comes before any equaliser: which range, up or down, how much, and on the master or in the mix.",
+   "chains": 0,
+   "terms": [
+    "tonal balance",
+    "spectral balance",
+    "bright",
+    "dark",
+    "warm",
+    "muddy",
+    "tilt",
+    "frequency balance"
+   ]
+  },
+  {
+   "slug": "broad-eq",
+   "title": "Broad equalising",
+   "section": "tone",
+   "page": "tone/broad-eq.html",
+   "data": "data/broad-eq.json",
+   "summary": "Lifts and cuts of half a dB to two dB over an octave or more, on the whole mix. The main tool for tone in mastering, because a wide small move changes the balance and leaves the sounds as they are.",
+   "chains": 1,
+   "terms": [
+    "EQ",
+    "equaliser",
+    "bell",
+    "shelf",
+    "Q",
+    "bandwidth",
+    "gain",
+    "octave",
+    "passive EQ"
+   ]
+  },
+  {
+   "slug": "low-end",
+   "title": "The low end",
+   "section": "tone",
+   "page": "tone/low-end.html",
+   "data": "data/low-end.json",
+   "summary": "Everything below about 150 Hz: sub, the fundamentals of kick and bass, and the first step above them. It holds most of the power of a modern mix, counts least on a loudness meter and is the range where rooms lie most.",
+   "chains": 1,
+   "terms": [
+    "sub",
+    "bass",
+    "kick",
+    "808",
+    "low shelf",
+    "fundamental",
+    "weight",
+    "boom",
+    "rumble"
+   ]
+  },
+  {
+   "slug": "low-mids",
+   "title": "The low mids",
+   "section": "tone",
+   "page": "tone/low-mids.html",
+   "data": "data/low-mids.json",
+   "summary": "The range from about 150 to 800 Hz: warmth, body and the first overtones of the bass. Too much of it makes a mix muddy or boxy, too little makes it hollow. It is the range most often lowered in mastering.",
+   "chains": 0,
+   "terms": [
+    "mud",
+    "boxy",
+    "body",
+    "warmth",
+    "lower midrange",
+    "250 Hz",
+    "nasal"
+   ]
+  },
+  {
+   "slug": "presence-and-harshness",
+   "title": "Presence and harshness",
+   "section": "tone",
+   "page": "tone/presence-and-harshness.html",
+   "data": "data/presence-and-harshness.json",
+   "summary": "The range from 1 to 8 kHz carries words, attack and closeness, and it is where the ear is most sensitive. Half a dB decides between clear and tiring.",
+   "chains": 0,
+   "terms": [
+    "presence",
+    "harsh",
+    "shrill",
+    "sibilance",
+    "esses",
+    "de-esser",
+    "upper mids",
+    "3 kHz",
+    "fatigue",
+    "bite"
+   ]
+  },
+  {
+   "slug": "air",
+   "title": "Air at the top",
+   "section": "tone",
+   "page": "tone/air.html",
+   "data": "data/air.json",
+   "summary": "The range above about 8 kHz: breath, shimmer, the hiss of cymbals and the sense of open space. A shelf of half a dB to one dB is enough to open a dull mix.",
+   "chains": 0,
+   "terms": [
+    "air",
+    "sheen",
+    "sparkle",
+    "high shelf",
+    "treble",
+    "brightness",
+    "hiss",
+    "10 kHz",
+    "dull"
+   ]
+  },
+  {
+   "slug": "low-cut",
+   "title": "The low cut",
+   "section": "tone",
+   "page": "tone/low-cut.html",
+   "data": "data/low-cut.json",
+   "summary": "A filter that removes everything below a corner, on the whole mix. It takes out rumble and offset that nobody hears and that every later stage reacts to. Many masters need none.",
+   "chains": 0,
+   "terms": [
+    "high-pass",
+    "low cut",
+    "rumble",
+    "subsonic",
+    "DC offset",
+    "corner frequency",
+    "slope",
+    "20 Hz",
+    "30 Hz"
+   ]
+  },
+  {
+   "slug": "mid-side-eq",
+   "title": "Equalising middle and sides",
+   "section": "tone",
+   "page": "tone/mid-side-eq.html",
+   "data": "data/mid-side-eq.json",
+   "summary": "The stereo file is turned into two others: the middle (what both channels share) and the sides (what differs). Each gets its own equaliser, then both are turned back. It reaches things that a normal equaliser can't part.",
+   "chains": 0,
+   "terms": [
+    "mid/side",
+    "M/S",
+    "middle",
+    "sides",
+    "side channel",
+    "mono",
+    "correlation",
+    "matrix"
+   ]
+  },
+  {
+   "slug": "dynamic-eq",
+   "title": "The dynamic equaliser",
+   "section": "tone",
+   "page": "tone/dynamic-eq.html",
+   "data": "data/dynamic-eq.json",
+   "summary": "An equaliser band that moves only when the level in its range passes a threshold. On a master it removes what is wrong at times and leaves the rest of the piece alone.",
+   "chains": 0,
+   "terms": [
+    "dynamic EQ",
+    "de-esser",
+    "threshold",
+    "resonance suppressor",
+    "band",
+    "relative threshold",
+    "upward expansion"
+   ]
+  },
+  {
+   "slug": "single-resonances",
+   "title": "Single resonances",
+   "section": "tone",
+   "page": "tone/single-resonances.html",
+   "data": "data/single-resonances.json",
+   "summary": "One narrow frequency that rings, whistles or drones through the piece. On a whole mix it is treated with a small narrow cut, or better at its source, since the cut hits every sound that passes there.",
+   "chains": 0,
+   "terms": [
+    "resonance",
+    "notch",
+    "ringing",
+    "whistle",
+    "narrow cut",
+    "surgical EQ",
+    "room mode",
+    "hum"
+   ]
+  },
+  {
+   "slug": "filter-phase",
+   "title": "What filters do to the wave",
+   "section": "tone",
+   "page": "tone/filter-phase.html",
+   "data": "data/filter-phase.json",
+   "summary": "Every normal filter shifts some frequencies in time as well as in level. The loudness stays, the shape of the wave and its highest peak change. When it matters on a master, and when linear phase is the better choice.",
+   "chains": 0,
+   "terms": [
+    "phase",
+    "minimum phase",
+    "linear phase",
+    "pre-ringing",
+    "crossover",
+    "all-pass",
+    "latency",
+    "group delay",
+    "natural phase"
+   ]
+  },
+  {
+   "slug": "matching-eq",
+   "title": "Matching equalisers",
+   "section": "tone",
+   "page": "tone/matching-eq.html",
+   "data": "data/matching-eq.json",
+   "summary": "Tools that measure the average spectrum of a reference and of your mix and draw the curve that turns one into the other. Very good at pointing, poor at deciding.",
+   "chains": 0,
+   "terms": [
+    "match EQ",
+    "matching",
+    "target curve",
+    "spectral balance",
+    "automatic EQ",
+    "reference",
+    "spectrum"
+   ]
+  },
+  {
+   "slug": "levels-through-the-chain",
+   "title": "Levels through the chain",
+   "section": "dynamics",
+   "page": "dynamics/levels-through-the-chain.html",
+   "data": "data/levels-through-the-chain.json",
+   "summary": "One fixed loudness between all stages of the master. The mix is brought to it once, every stage hands the music on at the same loudness, and only the clipper and limiter at the end make it louder.",
+   "chains": 1,
+   "terms": [
+    "gain staging",
+    "working level",
+    "0 VU",
+    "-18 dBFS",
+    "make-up gain",
+    "level matching",
+    "unity gain"
+   ]
+  },
+  {
+   "slug": "bus-compression",
+   "title": "Bus compression",
+   "section": "dynamics",
+   "page": "dynamics/bus-compression.html",
+   "data": "data/bus-compression.json",
+   "summary": "A compressor on the whole mix that turns the loudest moments down by 1 to 2 dB and lets go again in time with the music. The parts then move together a little, which is called glue.",
+   "chains": 1,
+   "terms": [
+    "glue",
+    "bus compressor",
+    "mix bus",
+    "2:1",
+    "threshold",
+    "ratio",
+    "knee",
+    "gain reduction",
+    "make-up"
+   ]
+  },
+  {
+   "slug": "compressor-timing",
+   "title": "Attack and release",
+   "section": "dynamics",
+   "page": "dynamics/compressor-timing.html",
+   "data": "data/compressor-timing.json",
+   "summary": "Attack is the time a compressor takes to turn the sound down once it is over the threshold, release the time it takes to come back. On a master they decide whether 2 dB of reduction gives grip, a dull kick or a pump.",
+   "chains": 0,
+   "terms": [
+    "attack",
+    "release",
+    "auto release",
+    "time constant",
+    "tempo",
+    "60000 divided by BPM",
+    "pumping"
+   ]
+  },
+  {
+   "slug": "detector-filter",
+   "title": "Detector filter",
+   "section": "dynamics",
+   "page": "dynamics/detector-filter.html",
+   "data": "data/detector-filter.json",
+   "summary": "A filter inside the compressor that changes what it listens to, not what you hear. With the deepest lows taken out of the detector (the part that measures the level and steers the gain), a sub or kick no longer pulls down the whole mix each time.",
+   "chains": 0,
+   "terms": [
+    "sidechain filter",
+    "SC HPF",
+    "detector",
+    "key filter",
+    "RMS",
+    "peak detector",
+    "thrust"
+   ]
+  },
+  {
+   "slug": "compressor-kinds",
+   "title": "Kinds of compressor",
+   "section": "dynamics",
+   "page": "dynamics/compressor-kinds.html",
+   "data": "data/compressor-kinds.json",
+   "summary": "Compressors differ in the part that does the turning down: a clean digital gain, a fast transistor circuit, a valve, a lamp with a light sensor. The part decides how quickly it reacts, how the ratio behaves and how much colour it adds.",
+   "chains": 0,
+   "terms": [
+    "VCA",
+    "FET",
+    "vari-mu",
+    "valve",
+    "tube",
+    "optical",
+    "opto",
+    "colour"
+   ]
+  },
+  {
+   "slug": "low-band-compression",
+   "title": "Compressing only the lows",
+   "section": "dynamics",
+   "page": "dynamics/low-band-compression.html",
+   "data": "data/low-band-compression.json",
+   "summary": "A compressor that works on the range below about 120 Hz and leaves everything above alone. It brings kick and bass, or loud and soft bass notes, nearer to each other, so the bottom stays steady.",
+   "chains": 0,
+   "terms": [
+    "low band",
+    "crossover",
+    "sub",
+    "split-band",
+    "808",
+    "upward compression"
+   ]
+  },
+  {
+   "slug": "multiband-compression",
+   "title": "Compression in bands",
+   "section": "dynamics",
+   "page": "dynamics/multiband-compression.html",
+   "data": "data/multiband-compression.json",
+   "summary": "The mix is split into two to four ranges, each with its own compressor. One range can be held when it gets too strong while the others stay as they are.",
+   "chains": 0,
+   "terms": [
+    "multiband",
+    "crossover",
+    "band split",
+    "de-esser",
+    "OTT",
+    "linear phase",
+    "per-band make-up"
+   ]
+  },
+  {
+   "slug": "parallel-compression",
+   "title": "Parallel compression",
+   "section": "dynamics",
+   "page": "dynamics/parallel-compression.html",
+   "data": "data/parallel-compression.json",
+   "summary": "A copy of the mix is compressed hard and added quietly under the untouched one. Quiet detail and tails come up, while the hits remain those of the original.",
+   "chains": 0,
+   "terms": [
+    "parallel compression",
+    "New York compression",
+    "wet/dry",
+    "blend",
+    "upward compression",
+    "density"
+   ]
+  },
+  {
+   "slug": "punch",
+   "title": "Punch",
+   "section": "dynamics",
+   "page": "dynamics/punch.html",
+   "data": "data/punch.json",
+   "summary": "Punch is a loud, short front followed by a body that is lower but still has weight, with a gap before the next hit. In a master it is mostly something to protect: each stage that takes peaks takes some of it.",
+   "chains": 1,
+   "terms": [
+    "punch",
+    "transient",
+    "impact",
+    "attack",
+    "front",
+    "body",
+    "crest factor"
+   ]
+  },
+  {
+   "slug": "level-rides",
+   "title": "Level rides",
+   "section": "dynamics",
+   "page": "dynamics/level-rides.html",
+   "data": "data/level-rides.json",
+   "summary": "Slow changes of level by hand, section by section or word by word, drawn before the compressor. They move whole passages without touching the shape of any hit.",
+   "chains": 0,
+   "terms": [
+    "automation",
+    "clip gain",
+    "fader ride",
+    "section",
+    "verse and chorus",
+    "macro dynamics",
+    "LRA"
+   ]
+  },
+  {
+   "slug": "saturation",
+   "title": "Saturation",
+   "section": "colour",
+   "page": "colour/saturation.html",
+   "data": "data/saturation.json",
+   "summary": "A curve that bends the wave more the higher it goes. It rounds the highest tips and adds overtones, so the sound gets denser at the same meter reading.",
+   "chains": 0,
+   "terms": [
+    "saturation",
+    "harmonics",
+    "tape",
+    "tube",
+    "warmth",
+    "tanh",
+    "soft clipping",
+    "intermodulation"
+   ]
+  },
+  {
+   "slug": "oversampling",
+   "title": "Oversampling",
+   "section": "colour",
+   "page": "colour/oversampling.html",
+   "data": "data/oversampling.json",
+   "summary": "The processor works at a multiple of the sample rate and comes back down at its end. Overtones that it makes above the range of the file are then filtered out and don't fold back as false tones.",
+   "chains": 0,
+   "terms": [
+    "aliasing",
+    "foldback",
+    "Nyquist",
+    "8x",
+    "upsampling",
+    "false tones"
+   ]
+  },
+  {
+   "slug": "stereo-width",
+   "title": "Stereo width",
+   "section": "colour",
+   "page": "colour/stereo-width.html",
+   "data": "data/stereo-width.json",
+   "summary": "How wide a finished mix is, and how to open or narrow it a little without losing the centre or the mono version. In a master this means turning the level of the sides against the middle, best in one range only.",
+   "chains": 0,
+   "terms": [
+    "width",
+    "wide",
+    "narrow",
+    "stereo image",
+    "widener",
+    "side level",
+    "mid/side",
+    "imager",
+    "Haas",
+    "correlation",
+    "spread"
+   ]
+  },
+  {
+   "slug": "mono-lows",
+   "title": "Lows in mono",
+   "section": "colour",
+   "page": "colour/mono-lows.html",
+   "data": "data/mono-lows.json",
+   "summary": "Keeping the lowest range equal in both channels, so that kick and bass hit from the centre, survive in mono and can be cut on vinyl. In a master this is a low cut on the sides, and only where the sides hold lows at all.",
+   "chains": 0,
+   "terms": [
+    "mono bass",
+    "elliptical filter",
+    "side low cut",
+    "stereo bass",
+    "sub",
+    "bass mono",
+    "phase",
+    "low end"
+   ]
+  },
+  {
+   "slug": "left-right-balance",
+   "title": "Left and right in balance",
+   "section": "colour",
+   "page": "colour/left-right-balance.html",
+   "data": "data/left-right-balance.json",
+   "summary": "Finding out whether a mix leans to one side, whether the lean is a fault or a choice, and setting it right with a few tenths of a dB on one channel.",
+   "chains": 0,
+   "terms": [
+    "balance",
+    "pan",
+    "panning",
+    "lean",
+    "centre",
+    "phantom centre",
+    "channel level",
+    "left right",
+    "azimuth",
+    "polarity"
+   ]
+  },
+  {
+   "slug": "limiter",
+   "title": "The limiter",
+   "section": "loud",
+   "page": "loud/limiter.html",
+   "data": "data/limiter.json",
+   "summary": "The last processor on a master. It turns the gain down for a moment wherever a peak would pass a fixed ceiling, so the whole piece can be louder without a single sample over the line.",
+   "chains": 0,
+   "terms": [
+    "limiter",
+    "brickwall",
+    "maximiser",
+    "look-ahead",
+    "gain reduction",
+    "drive",
+    "threshold",
+    "peak"
+   ]
+  },
+  {
+   "slug": "limiter-timing",
+   "title": "Limiter timing",
+   "section": "loud",
+   "page": "loud/limiter-timing.html",
+   "data": "data/limiter-timing.json",
+   "summary": "How far a limiter looks ahead, how quickly it lets go again and how its fast and slow stages share the work. These times decide whether the same reduction is heard as nothing, as a duller kick, as growl or as pumping.",
+   "chains": 0,
+   "terms": [
+    "look-ahead",
+    "attack",
+    "release",
+    "auto release",
+    "program dependent",
+    "transient stage",
+    "linking",
+    "hold",
+    "lookahead"
+   ]
+  },
+  {
+   "slug": "clipping",
+   "title": "Clipping",
+   "section": "loud",
+   "page": "loud/clipping.html",
+   "data": "data/clipping.json",
+   "summary": "A clipper cuts the wave off at a set level. It has no attack and no release: what lies above the line is flattened, everything under it stays exactly as it was.",
+   "chains": 0,
+   "terms": [
+    "clipper",
+    "hard clip",
+    "soft clip",
+    "knee",
+    "clip to zero",
+    "aliasing",
+    "flat top",
+    "transient",
+    "waveshaper"
+   ]
+  },
+  {
+   "slug": "clip-then-limit",
+   "title": "Clipper before limiter",
+   "section": "loud",
+   "page": "loud/clip-then-limit.html",
+   "data": "data/clip-then-limit.json",
+   "summary": "Two stages share the peaks: the clipper cuts the shortest tips, the limiter behind it catches the rest and holds the ceiling. The same loudness then costs less of either fault.",
+   "chains": 2,
+   "terms": [
+    "clipper before limiter",
+    "serial",
+    "shared reduction",
+    "clip and limit",
+    "loudness chain",
+    "two stages"
+   ]
+  },
+  {
+   "slug": "ceiling",
+   "title": "The output ceiling",
+   "section": "loud",
+   "page": "loud/ceiling.html",
+   "data": "data/ceiling.json",
+   "summary": "The highest true peak that the last limiter lets through. It decides how much room is left for coders, converters and rate changes that raise the peak once more after you.",
+   "chains": 0,
+   "terms": [
+    "output ceiling",
+    "out ceiling",
+    "-1 dBTP",
+    "-2 dBTP",
+    "-0.3 dB",
+    "margin",
+    "headroom for codecs",
+    "peak limit"
+   ]
+  },
+  {
+   "slug": "how-loud",
+   "title": "How loud to make it",
+   "section": "loud",
+   "page": "loud/how-loud.html",
+   "data": "data/how-loud.json",
+   "summary": "The loudness that suits each style, as integrated values over the full parts, and how to pick your own number between the style, the place it plays and what the mix can bear.",
+   "chains": 0,
+   "terms": [
+    "LUFS",
+    "target",
+    "loudness target",
+    "loudness by genre",
+    "-14 LUFS",
+    "-8 LUFS",
+    "loudness war",
+    "how many LUFS",
+    "competitive level"
+   ]
+  },
+  {
+   "slug": "loud-and-clean",
+   "title": "Loud and still clean",
+   "section": "loud",
+   "page": "loud/loud-and-clean.html",
+   "data": "data/loud-and-clean.json",
+   "summary": "How to reach a high loudness without the usual price: share the work over many small stages, take away what wastes level, and stop where a further dB of drive hardly gives anything.",
+   "chains": 1,
+   "terms": [
+    "loudness",
+    "maximise",
+    "density",
+    "headroom",
+    "competitive",
+    "transparent",
+    "serial limiting",
+    "clip to zero",
+    "louder"
+   ]
+  },
+  {
+   "slug": "streaming",
+   "title": "Streaming services",
+   "section": "outlets",
+   "page": "outlets/streaming.html",
+   "data": "data/streaming.json",
+   "summary": "What a streaming service does to a finished master: it plays every piece at about the same loudness and sends it as a coded copy. This page says how to judge and prepare a master for that.",
+   "chains": 0,
+   "terms": [
+    "streaming",
+    "normalisation",
+    "normalization",
+    "playback level",
+    "-14 LUFS",
+    "Spotify",
+    "Apple Music",
+    "YouTube",
+    "TIDAL",
+    "turn down",
+    "loudness penalty",
+    "playlist"
+   ]
+  },
+  {
+   "slug": "service-numbers",
+   "title": "Loudness numbers by service",
+   "section": "outlets",
+   "page": "outlets/service-numbers.html",
+   "data": "data/service-numbers.json",
+   "summary": "One row for each service: the level it plays at, whether it raises quiet music or only turns loud music down, and who says so. With the file each one takes.",
+   "chains": 0,
+   "terms": [
+    "Spotify LUFS",
+    "Apple Music LUFS",
+    "Sound Check",
+    "YouTube LUFS",
+    "YouTube Music",
+    "TIDAL",
+    "Amazon Music",
+    "Deezer",
+    "SoundCloud",
+    "Qobuz",
+    "Bandcamp",
+    "Pandora",
+    "normalisation level",
+    "-16 LUFS",
+    "-14 LUFS",
+    "file format"
+   ]
+  },
+  {
+   "slug": "lossy-coding",
+   "title": "Lossy coding",
+   "section": "outlets",
+   "page": "outlets/lossy-coding.html",
+   "data": "data/lossy-coding.json",
+   "summary": "AAC, MP3, Vorbis and Opus throw away what the ear should miss, so that a stream needs a tenth to a fifth of the data. The decoded wave is no longer the one you limited: its peaks can stand 1 to 3 dB higher. How to test that and leave room for it.",
+   "chains": 0,
+   "terms": [
+    "codec",
+    "AAC",
+    "MP3",
+    "Ogg",
+    "Vorbis",
+    "Opus",
+    "bit rate",
+    "320 kbps",
+    "128 kbps",
+    "encoder",
+    "transcoding",
+    "peak rise",
+    "ffmpeg",
+    "artefacts"
+   ]
+  },
+  {
+   "slug": "club-and-dj-files",
+   "title": "Files for clubs and DJs",
+   "section": "outlets",
+   "page": "outlets/club-and-dj-files.html",
+   "data": "data/club-and-dj-files.json",
+   "summary": "The master that a DJ loads: which format every player reads, how loud and how high the peaks, what the mixer and the system do with it, and what the shops ask for.",
+   "chains": 0,
+   "terms": [
+    "DJ",
+    "club master",
+    "CDJ",
+    "USB",
+    "AIFF",
+    "WAV",
+    "Beatport",
+    "promo",
+    "PA",
+    "sound system",
+    "auto gain",
+    "extended mix",
+    "320 kbps",
+    "headroom DJ"
+   ]
+  },
+  {
+   "slug": "vinyl",
+   "title": "Vinyl",
+   "section": "outlets",
+   "page": "outlets/vinyl.html",
+   "data": "data/vinyl.json",
+   "summary": "A record is cut, and what can be cut depends on side length, low end in the sides and sharp highs. How to prepare the files (the premaster) so that the cutting room has little to correct.",
+   "chains": 1,
+   "terms": [
+    "record",
+    "LP",
+    "12 inch",
+    "7 inch",
+    "45 rpm",
+    "33 rpm",
+    "premaster",
+    "lacquer",
+    "cutting",
+    "lathe",
+    "RIAA",
+    "elliptical",
+    "side length",
+    "test pressing",
+    "cassette",
+    "tape"
+   ]
+  },
+  {
+   "slug": "cd-master",
+   "title": "CD master",
+   "section": "outlets",
+   "page": "outlets/cd-master.html",
+   "data": "data/cd-master.json",
+   "summary": "A disc takes 44.1 kHz and 16 bit, a track list on a fixed grid, and codes. How to get from finished songs to an image (DDP) that a plant accepts without questions.",
+   "chains": 0,
+   "terms": [
+    "CD",
+    "DDP",
+    "Red Book",
+    "compact disc",
+    "16 bit",
+    "44.1 kHz",
+    "PQ",
+    "ISRC",
+    "UPC",
+    "EAN",
+    "CD-Text",
+    "pressing plant",
+    "MD5",
+    "588 samples",
+    "index"
+   ]
+  },
+  {
+   "slug": "immersive-audio",
+   "title": "Immersive audio",
+   "section": "outlets",
+   "page": "outlets/immersive-audio.html",
+   "data": "data/immersive-audio.json",
+   "summary": "Music in Dolby Atmos is mixed from beds (fixed speaker layouts) and objects (single sounds with a place in the room), not from a stereo file. What a master means there, which limits hold, and how it has to fit the stereo release.",
+   "chains": 0,
+   "terms": [
+    "Dolby Atmos",
+    "Atmos",
+    "spatial audio",
+    "ADM",
+    "BWF",
+    "objects",
+    "beds",
+    "binaural",
+    "7.1.4",
+    "5.1",
+    "surround",
+    "LFE",
+    "renderer",
+    "-18 LKFS"
+   ]
+  },
+  {
+   "slug": "speech-film-and-games",
+   "title": "Speech, film and games",
+   "section": "outlets",
+   "page": "outlets/speech-film-and-games.html",
+   "data": "data/speech-film-and-games.json",
+   "summary": "Outside of music the number is a rule: a programme with the wrong loudness is sent back. The values for television, podcasts, audiobooks, trailers and games, and how to prepare music for them.",
+   "chains": 0,
+   "terms": [
+    "broadcast",
+    "television",
+    "-23 LUFS",
+    "-24 LKFS",
+    "R 128",
+    "A/85",
+    "podcast",
+    "-16 LUFS",
+    "audiobook",
+    "ACX",
+    "trailer",
+    "Leq(m)",
+    "film",
+    "game audio",
+    "sync",
+    "library music",
+    "dialogue"
+   ]
+  },
+  {
+   "slug": "bit-depth-and-dither",
+   "title": "Bit depth and dither",
+   "section": "delivery",
+   "page": "delivery/bit-depth-and-dither.html",
+   "data": "data/bit-depth-and-dither.json",
+   "summary": "Bit depth is how finely each sample is stored. Going down to 16 bit leaves rounding errors that follow the music as distortion. Dither, a little noise added first, turns them into an even, very soft hiss. When you need it, how much, and when not.",
+   "chains": 0,
+   "terms": [
+    "dither",
+    "TPDF",
+    "16 bit",
+    "24 bit",
+    "32 bit float",
+    "noise shaping",
+    "quantisation",
+    "quantization",
+    "word length",
+    "truncation",
+    "bit depth",
+    "ffmpeg",
+    "rounding"
+   ]
+  },
+  {
+   "slug": "sample-rate",
+   "title": "Sample rate",
+   "section": "delivery",
+   "page": "delivery/sample-rate.html",
+   "data": "data/sample-rate.json",
+   "summary": "How many times a second the wave is stored, and what happens when that number is changed. Which rate to work at, which to deliver, how to convert without loss, and why the peaks have to be measured again.",
+   "chains": 0,
+   "terms": [
+    "sample rate",
+    "44.1 kHz",
+    "48 kHz",
+    "88.2 kHz",
+    "96 kHz",
+    "192 kHz",
+    "resampling",
+    "SRC",
+    "conversion",
+    "hi-res",
+    "aliasing",
+    "upsampling",
+    "ffmpeg",
+    "soxr"
+   ]
+  },
+  {
+   "slug": "alternate-versions",
+   "title": "Other versions of the master",
+   "section": "delivery",
+   "page": "delivery/alternate-versions.html",
+   "data": "data/alternate-versions.json",
+   "summary": "The files made beside the main master: without voice, voice only, clean words, short edit, long club version, and a master without limiting. All come from the same session with the same settings, so they can be swapped in the middle of a bar.",
+   "chains": 0,
+   "terms": [
+    "instrumental",
+    "a cappella",
+    "clean version",
+    "radio edit",
+    "extended mix",
+    "TV mix",
+    "vocal up",
+    "alternate",
+    "versions",
+    "stems"
+   ]
+  },
+  {
+   "slug": "tags-and-codes",
+   "title": "Tags and codes",
+   "section": "delivery",
+   "page": "delivery/tags-and-codes.html",
+   "data": "data/tags-and-codes.json",
+   "summary": "The codes that name a recording and a release, the text fields inside the files, and the file names. Small work, but a wrong digit sends the money and the plays to someone else.",
+   "chains": 0,
+   "terms": [
+    "ISRC",
+    "UPC",
+    "EAN",
+    "barcode",
+    "ID3",
+    "metadata",
+    "tags",
+    "BPM tag",
+    "key tag",
+    "BWF",
+    "bext",
+    "Vorbis comment",
+    "file names",
+    "cover",
+    "credits",
+    "ReplayGain"
+   ]
+  },
+  {
+   "slug": "quality-control",
+   "title": "Quality control",
+   "section": "delivery",
+   "page": "delivery/quality-control.html",
+   "data": "data/quality-control.json",
+   "summary": "The last look and listen before files leave: each file as it lies on the disk is measured, heard from start to end and compared with what was ordered. With commands for a program or a coding agent.",
+   "chains": 0,
+   "terms": [
+    "QC",
+    "check",
+    "final check",
+    "ffmpeg",
+    "ffprobe",
+    "ebur128",
+    "loudnorm",
+    "checksum",
+    "null test",
+    "clicks",
+    "dropout",
+    "DC offset",
+    "WAV header",
+    "delivery"
+   ]
+  },
+  {
+   "slug": "archive-and-recall",
+   "title": "Archive and recall",
+   "section": "delivery",
+   "page": "delivery/archive-and-recall.html",
+   "data": "data/archive-and-recall.json",
+   "summary": "What to keep after a master is finished, in which form and how many times, so that the same file, a small change or a new format can be made years later.",
+   "chains": 0,
+   "terms": [
+    "backup",
+    "recall",
+    "archive",
+    "session",
+    "checksum",
+    "parent file",
+    "safety master",
+    "storage",
+    "null test",
+    "file names"
+   ]
+  },
+  {
+   "slug": "revisions-and-briefs",
+   "title": "Briefs and revisions",
+   "section": "delivery",
+   "page": "delivery/revisions-and-briefs.html",
+   "data": "data/revisions-and-briefs.json",
+   "summary": "What to agree before a master is started, and how to turn remarks such as \"warmer\" or \"more punch\" into one measured change, in one or two rounds.",
+   "chains": 0,
+   "terms": [
+    "client",
+    "brief",
+    "revision",
+    "feedback",
+    "notes",
+    "approval",
+    "changes",
+    "version",
+    "warmer",
+    "punchier"
+   ]
+  },
+  {
+   "slug": "album-loudness",
+   "title": "Loudness across an album",
+   "section": "album",
+   "page": "album/album-loudness.html",
+   "data": "data/album-loudness.json",
+   "summary": "Setting the songs of an album or EP against each other so that nobody reaches for the volume knob. The loudest song sets the top, the voice or main part is the thread, and quiet songs stay quieter.",
+   "chains": 2,
+   "terms": [
+    "album",
+    "EP",
+    "song levels",
+    "album gain",
+    "consistency",
+    "ballad",
+    "anchor",
+    "relative loudness",
+    "compilation"
+   ]
+  },
+  {
+   "slug": "album-tone",
+   "title": "One tone for the album",
+   "section": "album",
+   "page": "album/album-tone.html",
+   "data": "data/album-tone.json",
+   "summary": "Making songs that were mixed on different days, in different rooms or by different people sound like one record, with small tilts and wide moves against one song that serves as the measure.",
+   "chains": 0,
+   "terms": [
+    "album",
+    "consistency",
+    "cohesion",
+    "tilt",
+    "matching",
+    "sound of the record",
+    "tone between songs"
+   ]
+  },
+  {
+   "slug": "gaps-and-fades",
+   "title": "Gaps and fades",
+   "section": "album",
+   "page": "album/gaps-and-fades.html",
+   "data": "data/gaps-and-fades.json",
+   "summary": "How songs end, how long the silence lasts, and how the next one begins. With lengths, curves and the place of the fade behind the limiter.",
+   "chains": 0,
+   "terms": [
+    "gap",
+    "pause",
+    "spacing",
+    "fade out",
+    "fade in",
+    "tail",
+    "head",
+    "silence",
+    "crossfade",
+    "pregap",
+    "trim"
+   ]
+  },
+  {
+   "slug": "track-order",
+   "title": "The order of the songs",
+   "section": "album",
+   "page": "album/track-order.html",
+   "data": "data/track-order.json",
+   "summary": "Putting the songs of an album or EP into a sequence that starts well, breathes and ends on purpose, and that suits the sides of a record. Plus a way to find it in an hour.",
+   "chains": 0,
+   "terms": [
+    "sequence",
+    "sequencing",
+    "running order",
+    "tracklist",
+    "album flow",
+    "sides",
+    "opener",
+    "closer",
+    "key",
+    "tempo"
+   ]
+  },
+  {
+   "slug": "continuous-mix",
+   "title": "Mixes without a break",
+   "section": "album",
+   "page": "album/continuous-mix.html",
+   "data": "data/continuous-mix.json",
+   "summary": "Mastering a DJ mix, a live set or an album whose songs run into each other: one piece of sound, one setting, cut into songs only at the very end and exactly on the sample.",
+   "chains": 1,
+   "terms": [
+    "DJ mix",
+    "gapless",
+    "crossfade",
+    "continuous",
+    "live set",
+    "mixtape",
+    "segue",
+    "frame",
+    "588 samples",
+    "splice"
+   ]
+  },
+  {
+   "slug": "psytrance-master",
+   "title": "Mastering psytrance",
+   "section": "styles",
+   "page": "styles/psytrance-master.html",
+   "data": "data/psytrance-master.json",
+   "summary": "A master for music at 128 to 150 beats a minute in which the kick hits every beat and the bass fills the gaps between. The low end never rests, so the whole job is to reach about -8 LUFS without smearing kick and bass into each other.",
+   "chains": 3,
+   "terms": [
+    "psytrance",
+    "full-on",
+    "progressive psy",
+    "forest",
+    "dark psy",
+    "goa",
+    "rolling bass",
+    "142 bpm",
+    "-8 LUFS",
+    "kick and bass"
+   ]
+  },
+  {
+   "slug": "techno-and-house-master",
+   "title": "Mastering techno and house",
+   "section": "styles",
+   "page": "styles/techno-and-house-master.html",
+   "data": "data/techno-and-house-master.json",
+   "summary": "Two kinds of club music with a kick on every beat and opposite needs. Techno is a wall of kick and rumble in the middle and is held level. House lives from swing, claps and often a voice, and has to keep the air between its hits.",
+   "chains": 2,
+   "terms": [
+    "techno",
+    "house",
+    "tech house",
+    "minimal",
+    "deep house",
+    "rumble",
+    "four to the floor",
+    "swing",
+    "claps",
+    "club master",
+    "melodic techno",
+    "garage"
+   ]
+  },
+  {
+   "slug": "trance-master",
+   "title": "Mastering trance",
+   "section": "styles",
+   "page": "styles/trance-master.html",
+   "data": "data/trance-master.json",
+   "summary": "Trance puts a stack of wide saw waves, long pads and a voice or melody over an even beat, and stops the beat for a minute or more in the middle. The master has to keep the wide layers steady under limiting and make the return of the beat larger than the break before it.",
+   "chains": 2,
+   "terms": [
+    "trance",
+    "uplifting",
+    "vocal trance",
+    "progressive trance",
+    "supersaw",
+    "breakdown",
+    "anthem",
+    "138 bpm",
+    "pads",
+    "drop too small"
+   ]
+  },
+  {
+   "slug": "drum-and-bass-master",
+   "title": "Mastering drum and bass",
+   "section": "styles",
+   "page": "styles/drum-and-bass-master.html",
+   "data": "data/drum-and-bass-master.json",
+   "summary": "At 170 to 176 beats a minute the snare is the loudest thing, the sub holds long notes under it, and the drums run twice as fast as the bass. The master has to press hard without the snare punching holes into the sub.",
+   "chains": 2,
+   "terms": [
+    "drum and bass",
+    "dnb",
+    "jungle",
+    "liquid",
+    "neuro",
+    "breakbeat",
+    "snare",
+    "reese",
+    "174 bpm",
+    "amen"
+   ]
+  },
+  {
+   "slug": "bass-music-master",
+   "title": "Mastering bass music",
+   "section": "styles",
+   "page": "styles/bass-music-master.html",
+   "data": "data/bass-music-master.json",
+   "summary": "Dubstep, glitch hop, midtempo and their relatives: slow drums, large gaps, and a bass that is distorted, changes by the half beat and fills the whole middle. The loudest music there is, because its sounds have almost no peaks left before it reaches you.",
+   "chains": 2,
+   "terms": [
+    "dubstep",
+    "glitch hop",
+    "bass music",
+    "midtempo",
+    "riddim",
+    "growl",
+    "half-time",
+    "drop",
+    "sub",
+    "loudest style"
+   ]
+  },
+  {
+   "slug": "downtempo-and-ambient-master",
+   "title": "Mastering downtempo and ambient",
+   "section": "styles",
+   "page": "styles/downtempo-and-ambient-master.html",
+   "data": "data/downtempo-and-ambient-master.json",
+   "summary": "Slow music in two halves: with a beat and a dub bass, or without any beat at all. Here tails, noise and slow swells are the content, so the master protects what is quiet instead of pushing what is loud.",
+   "chains": 2,
+   "terms": [
+    "ambient",
+    "drone",
+    "downtempo",
+    "psydub",
+    "psybient",
+    "chill-out",
+    "trip hop",
+    "dub",
+    "lo-fi",
+    "fade",
+    "noise"
+   ]
+  },
+  {
+   "slug": "hip-hop-master",
+   "title": "Mastering hip-hop",
+   "section": "styles",
+   "page": "styles/hip-hop-master.html",
+   "data": "data/hip-hop-master.json",
+   "summary": "A dry voice in the middle, a beat with few parts, and a bass that may ring for seconds. The master has to make the 808 felt without letting it steer everything, and keep every word in front.",
+   "chains": 2,
+   "terms": [
+    "hip-hop",
+    "rap",
+    "trap",
+    "drill",
+    "808",
+    "boom bap",
+    "beat",
+    "ad-libs",
+    "clean version",
+    "two-track",
+    "r&b"
+   ]
+  },
+  {
+   "slug": "pop-and-vocal-master",
+   "title": "Mastering pop and songs with a voice",
+   "section": "styles",
+   "page": "styles/pop-and-vocal-master.html",
+   "data": "data/pop-and-vocal-master.json",
+   "summary": "In a song the listener follows the voice and compares everything with it. The master sets the voice at the same height from the first verse to the last chorus, lets the chorus open, and gets loud only as far as consonants and breath allow.",
+   "chains": 2,
+   "terms": [
+    "pop",
+    "vocal",
+    "voice",
+    "ballad",
+    "singer",
+    "chorus",
+    "sibilance",
+    "esses",
+    "schlager",
+    "r&b",
+    "vocal up",
+    "single"
+   ]
+  },
+  {
+   "slug": "rock-and-metal-master",
+   "title": "Mastering rock and metal",
+   "section": "styles",
+   "page": "styles/rock-and-metal-master.html",
+   "data": "data/rock-and-metal-master.json",
+   "summary": "Walls of guitar that never pause, a drum kit played by hand, and a voice in between. The guitars set the density, so the question is how far the snare can still rise out of them, and two schools answer it several dB apart.",
+   "chains": 2,
+   "terms": [
+    "rock",
+    "metal",
+    "punk",
+    "hard rock",
+    "metalcore",
+    "guitars",
+    "palm mute",
+    "double kick",
+    "snare",
+    "indie",
+    "two schools"
+   ]
+  },
+  {
+   "slug": "acoustic-and-jazz-master",
+   "title": "Mastering acoustic music and jazz",
+   "section": "styles",
+   "page": "styles/acoustic-and-jazz-master.html",
+   "data": "data/acoustic-and-jazz-master.json",
+   "summary": "Instruments in air: a trio, a guitar with a voice, a folk band. The room and the touch of the players are the content. The master sets level and tone, removes what disturbs, and otherwise keeps its hands off.",
+   "chains": 2,
+   "terms": [
+    "jazz",
+    "acoustic",
+    "folk",
+    "singer-songwriter",
+    "guitar and voice",
+    "bluegrass",
+    "trio",
+    "unplugged",
+    "brushes",
+    "double bass",
+    "room"
+   ]
+  },
+  {
+   "slug": "classical-master",
+   "title": "Mastering classical music",
+   "section": "styles",
+   "page": "styles/classical-master.html",
+   "data": "data/classical-master.json",
+   "summary": "A concert on a file: from a single flute to the full orchestra, with silence as part of the piece. One gain for the whole work, tone moves of half a dB, clean ends and gaps, and a limiter that is there in case it is needed.",
+   "chains": 2,
+   "terms": [
+    "classical",
+    "orchestra",
+    "symphony",
+    "chamber music",
+    "string quartet",
+    "piano",
+    "choir",
+    "opera",
+    "organ",
+    "recital",
+    "dynamic range"
+   ]
+  },
+  {
+   "slug": "fault-finder",
+   "title": "Fault finder",
+   "section": "faults",
+   "page": "faults/fault-finder.html",
+   "data": "data/fault-finder.json",
+   "summary": "Start here when a master sounds wrong and you do not know why. Nine quick tests find the place where the fault is made, and a table leads from what you hear or measure to the page that mends it.",
+   "chains": 0,
+   "terms": [
+    "troubleshooting",
+    "diagnosis",
+    "what is wrong",
+    "problem",
+    "fault",
+    "bypass",
+    "bisect",
+    "sounds bad",
+    "help"
+   ]
+  },
+  {
+   "slug": "smaller-than-before",
+   "title": "Louder, but smaller than before",
+   "section": "faults",
+   "page": "faults/smaller-than-before.html",
+   "data": "data/smaller-than-before.json",
+   "summary": "The master is louder than the mix and yet seems flatter, narrower or further away. This page finds which stage took the size away and how far to go back.",
+   "chains": 0,
+   "terms": [
+    "flat",
+    "lifeless",
+    "squashed",
+    "crushed",
+    "overcompressed",
+    "no depth",
+    "boxy",
+    "over-limited",
+    "loudness war"
+   ]
+  },
+  {
+   "slug": "lost-kick",
+   "title": "The kick is gone",
+   "section": "faults",
+   "page": "faults/lost-kick.html",
+   "data": "data/lost-kick.json",
+   "summary": "After mastering the kick is softer, later, duller or simply missing. Six tests separate the limiter, the compressor, filters and the snare from a kick that was weak in the mix.",
+   "chains": 0,
+   "terms": [
+    "weak kick",
+    "no punch",
+    "soft kick",
+    "transient",
+    "attack",
+    "click",
+    "buried kick",
+    "kick disappears"
+   ]
+  },
+  {
+   "slug": "pumping",
+   "title": "Pumping and breathing",
+   "section": "faults",
+   "page": "faults/pumping.html",
+   "data": "data/pumping.json",
+   "summary": "The level of the whole mix sinks after each hit and swells back before the next one. This page tells which device does it, whether it is depth, release or the detector, and which way to turn.",
+   "chains": 0,
+   "terms": [
+    "breathing",
+    "ducking",
+    "swelling",
+    "level moves",
+    "gain riding",
+    "sucking",
+    "modulation",
+    "release too long"
+   ]
+  },
+  {
+   "slug": "crackle-and-distortion",
+   "title": "Crackle and distortion",
+   "section": "faults",
+   "page": "faults/crackle-and-distortion.html",
+   "data": "data/crackle-and-distortion.json",
+   "summary": "Clicks, crackle, buzz, growl, rasp or grit in a master. Each kind has its own sound, place and test, and this page goes from the cheapest test to the cure.",
+   "chains": 0,
+   "terms": [
+    "clicks",
+    "pops",
+    "buzz",
+    "growl",
+    "rasp",
+    "glitches",
+    "aliasing",
+    "clipping",
+    "overs",
+    "digital noise",
+    "fuzz",
+    "break up"
+   ]
+  },
+  {
+   "slug": "boomy-or-thin",
+   "title": "Boomy, muddy or thin",
+   "section": "faults",
+   "page": "faults/boomy-or-thin.html",
+   "data": "data/boomy-or-thin.json",
+   "summary": "Too much or too little between about 40 and 500 Hz. First find out whether it is the room, the listening level or the file, then which of four ranges it is, then make one small wide move.",
+   "chains": 0,
+   "terms": [
+    "boom",
+    "mud",
+    "muddy",
+    "too much bass",
+    "no bass",
+    "woolly",
+    "weak low end",
+    "no body",
+    "warmth",
+    "rumble"
+   ]
+  },
+  {
+   "slug": "dull-or-sharp",
+   "title": "Dull or sharp",
+   "section": "faults",
+   "page": "faults/dull-or-sharp.html",
+   "data": "data/dull-or-sharp.json",
+   "summary": "The top of a master is veiled, or it bites and tires. Often the cause sits lower down, in the low mids or in too much limiting. This page tests that first and turns the treble last.",
+   "chains": 0,
+   "terms": [
+    "harsh",
+    "bright",
+    "dark",
+    "veiled",
+    "muffled",
+    "brittle",
+    "shrill",
+    "too much treble",
+    "no treble",
+    "lifeless top",
+    "fatigue"
+   ]
+  },
+  {
+   "slug": "quiet-on-streaming",
+   "title": "Too quiet on a streaming service",
+   "section": "faults",
+   "page": "faults/quiet-on-streaming.html",
+   "data": "data/quiet-on-streaming.json",
+   "summary": "The song plays softer than its neighbours in an app although the file seemed loud enough. Four numbers tell whether the file, one peak, the album or a switch is the reason, and what a new master could change.",
+   "chains": 0,
+   "terms": [
+    "too quiet",
+    "quieter than other songs",
+    "normalisation",
+    "loudness penalty",
+    "turned down",
+    "Spotify",
+    "Apple Music",
+    "YouTube",
+    "volume",
+    "playlist"
+   ]
+  },
+  {
+   "slug": "different-elsewhere",
+   "title": "It sounds different elsewhere",
+   "section": "faults",
+   "page": "faults/different-elsewhere.html",
+   "data": "data/different-elsewhere.json",
+   "summary": "Right at the desk, wrong in the car, on the phone, in the club or after the upload. This page separates four causes: another file, something left on the output, the other system, or your own room.",
+   "chains": 0,
+   "terms": [
+    "car test",
+    "translation",
+    "phone",
+    "laptop",
+    "earbuds",
+    "club",
+    "does not translate",
+    "other speakers",
+    "bluetooth",
+    "sounds wrong"
+   ]
+  }
+ ]
+}

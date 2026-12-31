@@ -1,0 +1,270 @@
+{
+ "slug": "clipping",
+ "title": "Clipping",
+ "section": "loud",
+ "summary": "A clipper cuts the wave off at a set level. It has no attack and no release: what lies above the line is flattened, everything under it stays exactly as it was.",
+ "choose": "Take it for short tips: kick clicks, snares, hats, percussion, and the few highest peaks of a dense mix. Leave it out when the limiter hardly moves, and on voices, piano, strings and held bass, where a flat top is heard as a rasp. A clipper is never the last stage, because the true peak rises again behind it: a limiter has to follow, see clip-then-limit. For colour instead of level see saturation.",
+ "why": "Drum hits are noisy and short. Flattening their first fraction of a millisecond adds overtones, but these fall together with a burst of noise that hides them. On a held low note the flat top comes back with each wave, so the added overtones form a steady tone of their own. Because the gain never moves, nothing around the hit is ducked. That is why a clipper leaves the rest of the music alone where a limiter pulls it down.",
+ "steps": [
+  "Put the clipper after tone and compression, right before the limiter. Oversampling 4 to 8 times.",
+  "Bring the music up to working level and play the loudest 20 s. Set the ceiling of the clipper just above the highest peak, so that it does nothing.",
+  "Lower the ceiling (or raise the drive with the output turned down by the same amount) until the strongest hits lose 0.5 to 2 dB. Read it from the peaks before and after, or from the waves laid over each other.",
+  "Look at the wave. The body of kick and bass has to stay round, only the tips may be flat. Look at one channel, not at a drawing of both averaged.",
+  "In code count samples in a row over the line, per channel. Under 48 in a row at 48 kHz is 1 ms. Longer runs belong to a bass note: go up with the ceiling.",
+  "Listen to the difference between input and output at equal gain. Dry ticks are right. A tone or a word in there is too much.",
+  "Try the knee: hard for the cleanest cut, 2 to 3 dB of soft knee if the edge is heard. Give the soft one a line that is higher by the width of the knee.",
+  "Compare on and off at equal loudness, first on drums, then on the quietest passage with a bass note.",
+  "Read the true peak behind it. It lies over the line you set, and the limiter takes care of that."
+ ],
+ "settings": [
+  {
+   "name": "Taken off the tips of a mix",
+   "sweet": "0.5 to 2 dB",
+   "range": "0 to 4 dB",
+   "below": "the limiter has to do it",
+   "above": "cymbals blur, bass thickens, a rasp on loud notes",
+   "moves": "up to 3 dB on dense club music, 0 on voice and piano",
+   "basis": "published"
+  },
+  {
+   "name": "Shape of the cut",
+   "sweet": "hard, then soft if you hear the edge",
+   "range": "hard to 6 dB of knee",
+   "below": "sharpest cut, least change under the line",
+   "above": "bends the whole wave, colour more than control",
+   "moves": "2 to 3 dB of knee on a mix",
+   "basis": "several"
+  },
+  {
+   "name": "Longest flat stretch",
+   "sweet": "under 1 ms, 48 samples at 48 kHz",
+   "range": "up to 2 ms",
+   "below": "not noticed on hits",
+   "above": "heard as distortion",
+   "moves": "many close together are heard sooner than one",
+   "basis": "published"
+  },
+  {
+   "name": "Oversampling",
+   "sweet": "4 to 8 times",
+   "range": "2 to 16 times",
+   "below": "false tones that don't belong to the music",
+   "above": "nothing gained, a slightly higher peak behind the filter",
+   "moves": "highest setting for the render. See oversampling",
+   "basis": "estimate"
+  },
+  {
+   "name": "On a snare or hat group in the mix",
+   "sweet": "about 5 dB",
+   "range": "0 to 8 dB",
+   "below": "tips go on to the sum and trigger the limiter",
+   "above": "the crack is gone",
+   "moves": "least on kick and bass, most on uneven percussion",
+   "basis": "once"
+  },
+  {
+   "name": "Kick, tip against body",
+   "sweet": "down to 4 to 5 dB over the body",
+   "range": "3 to 12 dB",
+   "below": "a dull push with no click",
+   "above": "one click eats the room of the whole mix",
+   "moves": "done on the channel, not on the sum",
+   "basis": "once"
+  },
+  {
+   "name": "True peak over the line behind an oversampled clipper",
+   "sweet": "0.6 dB at 2 dB of drive",
+   "range": "0 to 3 dB",
+   "below": "no oversampling, false tones instead",
+   "above": "nothing wrong, leave room for it",
+   "moves": "1.3 to 2 dB at 8 dB of drive",
+   "basis": "measured"
+  },
+  {
+   "name": "What was changed, against the music",
+   "sweet": "-28 dB or lower",
+   "range": "up to -20 dB",
+   "below": "nothing happens",
+   "above": "roughness that stays",
+   "moves": "-31 to -28 at 4 dB of drive in our two mixes",
+   "basis": "estimate"
+  }
+ ],
+ "tests": [
+  {
+   "title": "Clipper against limiter at the same drive",
+   "text": "Two test mixes of ours, brought up until the highest peak stood 4 to 10 dB over the line, then either clipped (hard, 8 times oversampled) or limited (ceiling -1 dBTP, release 60 ms). The change is measured against the untouched music at equal level: nearer to 0 means more was altered. The two kinds of change don't sound alike, since a clipper adds overtones and a limiter mostly moves the level.",
+   "head": [
+    "Peak over the line by",
+    "Dance, clipped",
+    "Dance, limited",
+    "Song, clipped",
+    "Song, limited"
+   ],
+   "rows": [
+    [
+     "4 dB",
+     "-12.1 LUFS, change -28 dB",
+     "-13.1 LUFS, -18 dB",
+     "-10.9 LUFS, -31 dB",
+     "-11.4 LUFS, -20 dB"
+    ],
+    [
+     "6 dB",
+     "-10.3, -22",
+     "-12.2, -15",
+     "-9.0, -25",
+     "-10.1, -16"
+    ],
+    [
+     "8 dB",
+     "-8.7, -17",
+     "-11.5, -13",
+     "-7.2, -20",
+     "-9.2, -14"
+    ],
+    [
+     "10 dB",
+     "-7.3, -14",
+     "-10.8, -11.5",
+     "-5.6, -15.5",
+     "-8.6, -12.6"
+    ]
+   ]
+  },
+  {
+   "title": "A clipper is no ceiling",
+   "text": "True peak behind the clipper over the line it was set to (-1.2 dB). The filter that takes the oversampling back lets the flat tops swing over.",
+   "head": [
+    "Drive over the line",
+    "True peak over the line by"
+   ],
+   "rows": [
+    [
+     "2 dB",
+     "0.6 dB"
+    ],
+    [
+     "8 dB",
+     "1.3 to 2.0 dB"
+    ],
+    [
+     "12 dB",
+     "2.0 to 2.9 dB"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "The loudness hardly changes when you switch it in without make-up gain: it takes about 0.2 LU or less while the peak falls by 1 to 2 dB.",
+  "The body of kick and bass is round in the wave.",
+  "The difference signal has no pitch.",
+  "The limiter after it shows clearly smaller dips than before."
+ ],
+ "faults": [
+  {
+   "hear": "A rasp on every long bass note",
+   "cause": "the line cuts into the bass wave",
+   "fix": "raise the line, or clip kick and percussion in their own groups. See crackle-and-distortion"
+  },
+  {
+   "hear": "Hats and cymbals turn to sand",
+   "cause": "too many clipped hits close together, or no oversampling",
+   "fix": "8 times oversampling, half the amount"
+  },
+  {
+   "hear": "A whistling or ringing that isn't in the song",
+   "cause": "false tones: overtones above the range of the file folded back",
+   "fix": "more oversampling"
+  },
+  {
+   "hear": "Only the upper half of the wave is flat",
+   "cause": "the wave is lopsided",
+   "fix": "see lopsided-waves, then clip"
+  },
+  {
+   "hear": "Still over the ceiling after rendering",
+   "cause": "a clipper is no ceiling, its filters let the wave swing over the line",
+   "fix": "true peak limiter behind it"
+  },
+  {
+   "hear": "Loud but without weight",
+   "cause": "everything was clipped by the same amount, the kick too",
+   "fix": "less on kick and bass, more on snare, hats and side percussion"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Many small clippers on the groups",
+   "change": "0.5 to 5 dB on drums, percussion, leads and effects each, very little on kick and bass, then hardly anything on the sum. You choose where each dB goes, and the limiter moves evenly. Wins when the mix is open to change. See tame-the-mix-first."
+  },
+  {
+   "name": "Highs only",
+   "change": "Split at 2 to 4 kHz and clip just the upper part by 1 to 3 dB. High sounds stand far more of it than lows. The split itself turns the phase, see filter-phase."
+  },
+  {
+   "name": "Parallel to the dry sound",
+   "change": "For a cut you want to hear on drums: clip a copy hard and add it 10 to 15 dB under the dry one, sample by sample in time. On a whole master only as an effect."
+  },
+  {
+   "name": "Drive into a fixed line",
+   "change": "Turning the level up into a clipper that stays at 0 dBFS is the same as lowering the line. Loudness is then set by one gain in front of it."
+  }
+ ],
+ "notes": [
+  "A clipper reached -12.1 LUFS on our dance mix with 4 dB of drive, the limiter needed 6 dB for the same.",
+  "Overdrive it by 10 dB for a moment. What breaks up first is the sound to mend in the mix.",
+  "Saturator, clipper, very fast limiter and compressor are one family. They differ in how long they hold on and in how many overtones they add.",
+  "The figure of 1 ms goes back to old broadcast research that we have not seen ourselves. Take it as a guide for hits, not as a licence for notes."
+ ],
+ "sources": [
+  {
+   "name": "Newfangled Audio (2026): when to clip and when to limit",
+   "url": "https://www.newfangledaudio.com/post/when-to-clip-vs-when-to-limit-and-why-order-matters",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (2012): loud mixes that sound good",
+   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Native Instruments: Nihil Young on mastering",
+   "url": "https://blog.native-instruments.com/mastering-with-nihil-young/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "clip-then-limit",
+  "limiter",
+  "oversampling",
+  "saturation",
+  "tame-the-mix-first",
+  "lopsided-waves",
+  "crackle-and-distortion",
+  "loud-and-clean"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/group-clipping",
+   "title": "Clipping on groups"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/saturation-and-clipping",
+   "title": "Saturation and clipping"
+  }
+ ],
+ "terms": [
+  "clipper",
+  "hard clip",
+  "soft clip",
+  "knee",
+  "clip to zero",
+  "aliasing",
+  "flat top",
+  "transient",
+  "waveshaper"
+ ]
+}

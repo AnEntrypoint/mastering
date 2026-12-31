@@ -1,0 +1,201 @@
+{
+ "slug": "matching-eq",
+ "title": "Matching equalisers",
+ "section": "tone",
+ "summary": "Tools that measure the average spectrum of a reference and of your mix and draw the curve that turns one into the other. Very good at pointing, poor at deciding.",
+ "choose": "As a second opinion when you don't trust the room, for songs of an album that must stand side by side, and for a program that has no ears. Don't use it to copy the sound of a record: tone comes from parts, notes and arrangement, and the curve knows none of them. Reading the curve by hand is in tonal-curve, the choice of songs in reference-tracks.",
+ "why": "An average spectrum mixes two things: how a mix is balanced, and what was played. If the reference has a bass on E and yours on G, the tool sees a lack at 41 Hz and a surplus at 49 and corrects your key. Broad differences over an octave or more come from balance. So smooth, limit and halve the curve, and the useful part remains.",
+ "steps": [
+  "Take three to five finished masters of the style, only their fullest section, 20 to 40 s each. Bring all to one loudness and average them.",
+  "Measure your own fullest section the same way.",
+  "Smooth the difference strongly: half an octave to one octave. Peaks narrower than that are notes.",
+  "Set the borders: nothing below 100 Hz, little above 10 kHz.",
+  "Look before you apply. Write down the two largest areas with sign, centre and width, for example +2.5 dB at 1.5 to 2 kHz.",
+  "Ask for each: which sound of mine lives there? If it is one sound and the mix is open, correct it there and measure again.",
+  "If the whole range is off, copy the area by hand with one wide bell or shelf at a third to a half of the shown value, 2 dB at most.",
+  "Turn the tool off. Measure again: it should have less to say. That is the proof that the work was right.",
+  "If you do apply the curve itself: strength 20 to 40 %, smoothing one octave, limits of plus and minus 2 dB, normal phase, then compare at equal loudness with it off."
+ ],
+ "settings": [
+  {
+   "name": "Use",
+   "sweet": "pointer, then off",
+   "range": "apply at reduced strength",
+   "below": "you go without a second opinion",
+   "above": "your record sounds like an average",
+   "moves": "album songs are the best case for applying",
+   "basis": "several"
+  },
+  {
+   "name": "Strength when applied",
+   "sweet": "25 to 35 %",
+   "range": "10 to 50 %",
+   "below": "no effect",
+   "above": "unnatural, notes change level",
+   "moves": "most tools stand at 100 % by default",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lower border",
+   "sweet": "100 Hz",
+   "range": "80 to 150 Hz",
+   "below": "it corrects the key and the kick",
+   "above": "less than half of the fault is seen",
+   "moves": "the lows are set by hand, see low-end",
+   "basis": "once"
+  },
+  {
+   "name": "Upper border",
+   "sweet": "10 kHz, soft above",
+   "range": "8 to 14 kHz",
+   "below": "misses dullness",
+   "above": "lifts hiss and hats",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Smoothing",
+   "sweet": "one octave",
+   "range": "half to one and a half octaves",
+   "below": "it copies single notes",
+   "above": "only tilt is left",
+   "moves": "a third of an octave only for looking",
+   "basis": "estimate"
+  },
+  {
+   "name": "Largest gain",
+   "sweet": "2 dB either way",
+   "range": "1 to 3 dB",
+   "below": "the curve has no effect",
+   "above": "something else is wrong than tone",
+   "moves": "over 3 dB: mix or wrong reference",
+   "basis": "estimate"
+  },
+  {
+   "name": "Number of references",
+   "sweet": "3 to 5",
+   "range": "2 to 10",
+   "below": "copies the key and the quirks of one",
+   "above": "the curve says nothing",
+   "moves": "your last masters for a series",
+   "basis": "several"
+  },
+  {
+   "name": "Dynamic variants, each band in motion",
+   "sweet": "up to 1 to 2 dB of movement",
+   "range": "up to 3 dB",
+   "below": "a still equaliser does the same",
+   "above": "pumps, in fast music at once",
+   "moves": "longer times for the top",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the material",
+   "sweet": "equal within 0.5 dB, same kind of section",
+   "range": "within 1 dB",
+   "below": "finer than needed",
+   "above": "the whole curve is shifted",
+   "moves": "full part with full part",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "On the second measuring the curve is flatter than on the first, and you did it with your own moves.",
+  "Bypassed at equal loudness the difference is small and clearly for the better.",
+  "No bass note became louder or softer than its neighbours.",
+  "You can say which sound each correction was for."
+ ],
+ "faults": [
+  {
+   "hear": "Boomy or thin after applying",
+   "cause": "it worked below 100 Hz",
+   "fix": "lower border at 100 Hz"
+  },
+  {
+   "hear": "Hissing top",
+   "cause": "the reference has cymbals and yours has none",
+   "fix": "upper border, or no lift above 8 kHz"
+  },
+  {
+   "hear": "Hollow, notes of uneven strength",
+   "cause": "too fine a curve",
+   "fix": "one octave of smoothing"
+  },
+  {
+   "hear": "It wants to change everything",
+   "cause": "wrong style, other kind of section, or a voice in only one of them",
+   "fix": "other references, like with like"
+  },
+  {
+   "hear": "Intro too bright with it on",
+   "cause": "it takes a thin section for a dull one",
+   "fix": "measure and judge only the full part, one setting for all"
+  },
+  {
+   "hear": "Reports nothing wrong, still no sub",
+   "cause": "its built-in target is made for average pop",
+   "fix": "use references of your own style"
+  },
+  {
+   "hear": "Pumping with the dynamic kind",
+   "cause": "fast bands against a fast beat",
+   "fix": "longer times, smaller range, or the still version"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Between songs of an album",
+   "change": "The song that turned out best is the reference for the others. Same players, same sounds, so the curve means something: 30 to 50 % strength, up to 1.5 dB. See album-tone."
+  },
+  {
+   "name": "Noise as a go-between",
+   "change": "Play steady noise through a chain of equaliser and analyser, and shape it until its curve lies on the average of the references. Store this as a drawing to compare with, not as a preset to apply."
+  },
+  {
+   "name": "Before and after a new mix",
+   "change": "Match the new version to the approved old one. A flat line proves that nothing else changed."
+  },
+  {
+   "name": "For a program",
+   "change": "Third-octave levels of both in the full part, difference, smoothed over an octave, zero below 100 Hz, times 0.35, cut off at 2 dB. Then fit two or three wide bells to it. Better than a filter with a thousand points."
+  }
+ ],
+ "notes": [
+  "The common advice is the same everywhere: let it show the place, then equalise the track that causes it. A surplus at 1.5 to 2 kHz, for example, may be a drum with a wide spectrum and a rough synth. Then both get a cut in their channel and the master gets none.",
+  "Applied as it stands the curve usually goes much too far, since it corrects arrangement as well as balance.",
+  "Its best field is the middle, 200 Hz to 5 kHz, where it finds boxiness that one has got used to.",
+  "Linear phase is often the default in these tools. With fine curves that rings before hits. With one octave of smoothing it hardly matters.",
+  "Don't match a mix before limiting to masters after limiting too closely at the top: clipping and limiting change the highs by some tenths by themselves. Leave the last half dB until the chain is complete."
+ ],
+ "related": [
+  "tonal-curve",
+  "reference-tracks",
+  "tonal-balance",
+  "broad-eq",
+  "automatic-mastering",
+  "album-tone",
+  "low-end",
+  "back-to-the-mix"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/reference-listening",
+   "title": "Reference listening"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/eq-and-masking",
+   "title": "EQ and masking"
+  }
+ ],
+ "terms": [
+  "match EQ",
+  "matching",
+  "target curve",
+  "spectral balance",
+  "automatic EQ",
+  "reference",
+  "spectrum"
+ ]
+}

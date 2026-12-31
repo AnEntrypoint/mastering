@@ -1,0 +1,249 @@
+{
+ "slug": "oversampling",
+ "title": "Oversampling",
+ "section": "colour",
+ "summary": "The processor works at a multiple of the sample rate and comes back down at its end. Overtones that it makes above the range of the file are then filtered out and don't fold back as false tones.",
+ "choose": "Use it in everything that bends the wave: clipper, saturator, fast limiter, modelled equipment. It brings nothing in plain gain, in clean equalisers and in slow compressors. If you hear a rasp, more oversampling will not cure it: the rasp is the distortion itself, see crackle-and-distortion. For the rate of the file see sample-rate.",
+ "why": "A digital file at 48 kHz can hold tones up to 24 kHz. A clipped 5 kHz tone has overtones at 15, 25, 35 and 45 kHz. Those above 24 are mirrored down: 25 becomes 23, 35 becomes 13, 45 becomes 3 kHz. The mirrored ones stand in no relation to the music, which makes them more unpleasant than true overtones. At four times the rate the mirror lies at 96 kHz. By then most overtones are weak, and a filter removes them before the rate goes down again. The filter has a price: it lets the wave swing a little over the flat top.",
+ "steps": [
+  "List the stages that bend the wave: clipper, saturation, limiter, modelled compressor or equaliser.",
+  "While working set clippers and saturators to 4 times, the limiter to 4 times with true peak on.",
+  "For the final render set all of them to 8 times or the highest value that the machine can carry. Use the separate render setting if the program has one.",
+  "Test each stage once: a 5 kHz sine 6 dB into it, long enough for a fine spectrum. Tones that are no multiple of 5 kHz are false. They should lie 55 dB or more under the tone.",
+  "In code: raise the rate with a good low-pass, bend, low-pass again, lower the rate. A common resampling routine with 8 times is enough. Never bend at the file's own rate.",
+  "Measure loudness and true peak after the change of setting, since the peaks move by some tenths.",
+  "Compare the render with the working version at equal loudness. If they differ clearly, some stage reacts to the setting: listen again before you deliver.",
+  "If five or more stages oversample one after another, think of a 96 kHz session instead, with one conversion in and one out."
+ ],
+ "settings": [
+  {
+   "name": "Clipper, hard",
+   "sweet": "8 times",
+   "range": "4 to 32 times",
+   "below": "false tones 46 dB under the tone and louder at 2 times",
+   "above": "slow, nothing gained",
+   "moves": "4 times while working",
+   "basis": "estimate"
+  },
+  {
+   "name": "Saturation, soft curve",
+   "sweet": "4 times",
+   "range": "2 to 8 times",
+   "below": "-41 dB at 1 time, 6 dB of knee",
+   "above": "no gain past 8 in our test",
+   "moves": "strong drive needs one step more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter",
+   "sweet": "4 to 8 times",
+   "range": "2 to 32 times",
+   "below": "peaks between samples are missed",
+   "above": "16 and 32 only for the render",
+   "moves": "more for short look-ahead and hard drive",
+   "basis": "several"
+  },
+  {
+   "name": "Bus compressor, slow",
+   "sweet": "off",
+   "range": "off to 2 times",
+   "below": "no harm: slow gain makes hardly any new tones",
+   "above": "load and delay for nothing",
+   "moves": "2 to 4 if it is a coloured model or its attack is under 1 ms",
+   "basis": "once"
+  },
+  {
+   "name": "Equaliser",
+   "sweet": "off",
+   "range": "off to 2 times",
+   "below": "curves near 20 kHz are a bit narrower in simple designs",
+   "above": "no gain to notice",
+   "moves": "on if it adds colour",
+   "basis": "estimate"
+  },
+  {
+   "name": "False tones against a 5 kHz tone, at 8 times",
+   "sweet": "-69 dB",
+   "range": "-55 dB or lower",
+   "below": "clean",
+   "above": "audible on solo high notes and bells",
+   "moves": "hard clip, 6 dB of drive",
+   "basis": "measured"
+  },
+  {
+   "name": "Setting while working, setting for the render",
+   "sweet": "4 times, then 8 or more",
+   "range": "2 times, then 4 to 16",
+   "below": "you judge false tones",
+   "above": "delay makes work slow",
+   "moves": "listen to the render once",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stages that oversample in a row",
+   "sweet": "up to 4",
+   "range": "1 to 8",
+   "below": "no problem",
+   "above": "filters add up, the top is softened, peaks grow",
+   "moves": "or the session at 96 kHz",
+   "basis": "estimate"
+  },
+  {
+   "name": "True peak over the line of an oversampled clipper",
+   "sweet": "0.6 dB at 2 dB of drive",
+   "range": "0 to 3 dB",
+   "below": "none, but false tones instead",
+   "above": "normal, a true peak limiter follows",
+   "moves": "see clipping",
+   "basis": "measured"
+  }
+ ],
+ "tests": [
+  {
+   "title": "False tones of a clipper by oversampling",
+   "text": "A 5 kHz sine pushed 6 dB into the clipper at 48 kHz. The value is the loudest false tone below 20 kHz against the tone itself: lower is cleaner. Each doubling gives the hard cut 11 to 15 dB. The soft one is clean from 4 times on.",
+   "head": [
+    "Oversampling",
+    "Hard cut",
+    "Soft, 6 dB knee"
+   ],
+   "rows": [
+    [
+     "none",
+     "-32 dB",
+     "-41 dB"
+    ],
+    [
+     "2 times",
+     "-46.5 dB",
+     "-63.5 dB"
+    ],
+    [
+     "4 times",
+     "-57.5 dB",
+     "-93 dB"
+    ],
+    [
+     "8 times",
+     "-69 dB",
+     "-99 dB"
+    ],
+    [
+     "16 times",
+     "-81 dB",
+     "-99 dB"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "The 5 kHz test shows overtones at 10, 15 and 20 kHz and nothing between them down to -55 dB.",
+  "The render reads the same loudness as the working version, within 0.1 LU.",
+  "High bells, whistles and hats sound the same with the stage on, apart from what you meant to add.",
+  "True peak was measured after the last render setting, not before."
+ ],
+ "faults": [
+  {
+   "hear": "A tone that moves down when the melody moves up",
+   "cause": "mirrored overtones",
+   "fix": "8 times, or less drive"
+  },
+  {
+   "hear": "Sandy, grainy hats after the clipper",
+   "cause": "no oversampling",
+   "fix": "4 to 8 times"
+  },
+  {
+   "hear": "The limiter shows more reduction since oversampling was turned on",
+   "cause": "the filters of the stage before it raised the peaks",
+   "fix": "normal, up to about 1 dB. Lower the drive by that"
+  },
+  {
+   "hear": "Hollow sound with a parallel path",
+   "cause": "one path is delayed by the oversampling",
+   "fix": "the same setting in both, or delay compensation"
+  },
+  {
+   "hear": "Render differs from what you had",
+   "cause": "a higher setting is used only for the render",
+   "fix": "render, measure, compare, then deliver"
+  },
+  {
+   "hear": "Computer stutters",
+   "cause": "high setting in every stage",
+   "fix": "2 times while working in all but the clipper"
+  },
+  {
+   "hear": "Rasp stays at 16 times",
+   "cause": "it is plain distortion",
+   "fix": "less drive"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Session at 96 kHz",
+   "change": "The mirror moves to 48 kHz for all stages with one conversion each way. The same as about 2 times in every stage. Wins with many coloured stages, needs a clean conversion at the end, before the limiter. See sample-rate."
+  },
+  {
+   "name": "Softer curve",
+   "change": "A knee of 6 dB at 2 times gave weaker false tones than a hard cut at 4 times. If the machine is slow, soften the corner."
+  },
+  {
+   "name": "Steep or gentle filter",
+   "change": "Linear phase: tops intact, a very faint ring before hits. Minimum phase: no ring before, some turn of phase in the top. Take linear for the master and minimum when delay must be short."
+  },
+  {
+   "name": "Stem or group",
+   "change": "A clipped hat group is the most sensitive of all. There 8 times pays more than on the sum."
+  }
+ ],
+ "notes": [
+  "Published advice: 4 or 8 times removes most of it at normal settings, 16 and 32 are meant for offline rendering. In practice the difference is mostly not audible and grows with the drive. It costs little on one stereo file, so set it high for the render and forget it.",
+  "It doesn't help against sums and differences between two notes. Those lie inside the range from the start.",
+  "A warning from practice: avoid combining it with linear phase in the same multiband tool: the faint ramps before hits add up.",
+  "It also shows the limiter the wave between the samples, which is why true peak detection rests on it. With 4 times and at least 0.1 ms of look-ahead one maker states an error of about 0.1 dB.",
+  "Music hides much of what a test tone shows. The numbers rank settings, they don't say what will be heard."
+ ],
+ "sources": [
+  {
+   "name": "FabFilter Pro-L 2 manual: oversampling",
+   "url": "https://fabfilter.com/help/pro-l/using/oversampling",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sam Fischmann, Sound On Sound: when should you use oversampling? (2023)",
+   "url": "https://www.soundonsound.com/techniques/when-should-you-use-oversampling",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "FabFilter Pro-L 2 manual: true peak limiting",
+   "url": "https://www.fabfilter.com/help/pro-l/using/truepeaklimiting",
+   "read": "2026-12-31"
+  }
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/saturation-and-clipping",
+   "title": "Saturation and clipping"
+  }
+ ],
+ "related": [
+  "clipping",
+  "saturation",
+  "limiter",
+  "sample-rate",
+  "true-peak",
+  "clip-then-limit",
+  "crackle-and-distortion",
+  "compressor-kinds"
+ ],
+ "terms": [
+  "aliasing",
+  "foldback",
+  "Nyquist",
+  "8x",
+  "upsampling",
+  "false tones"
+ ]
+}

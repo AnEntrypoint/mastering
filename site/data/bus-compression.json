@@ -1,0 +1,330 @@
+{
+ "slug": "bus-compression",
+ "title": "Bus compression",
+ "section": "dynamics",
+ "summary": "A compressor on the whole mix that turns the loudest moments down by 1 to 2 dB and lets go again in time with the music. The parts then move together a little, which is called glue.",
+ "choose": "Take it when kick, bass and music feel like separate layers, or when a chorus or drop jumps out by 1 to 2 dB. Leave it out when the mix was already made through a bus compressor, when its peaks stand less than 9 dB over the loudness, or when bypassing it at equal loudness changes nothing you want. It is no tool for loudness: it didn't lower the peaks against the music in our tests. For that see loud-and-clean. If only the lows are uneven see low-band-compression, if one section is too loud see level-rides.",
+ "why": "The gain follows the strongest sound, and everything else follows the same gain. For a moment after each hit the whole mix dips and returns together, and the ear takes sounds that move together for one body. The attack (how long the compressor waits before it has turned down) lets the front of the hit pass. What follows the front is lowered, so the front stands out a little more: at 30 ms by 0.85 dB in our test. That is also why the peaks don't get smaller.",
+ "chains": [
+  {
+   "name": "Two light compressors on a song",
+   "basis": "estimate",
+   "start": {
+    "lufs": -18.6,
+    "tp": -4.7
+   },
+   "text": "Dynamics part of a master for a song at 96 beats a minute, already at working level. Loudness falls through both and is given back once at the end. The distance to the peak stays about the same.",
+   "stages": [
+    {
+     "name": "Equaliser",
+     "set": "-0.7 dB at 220 Hz, Q 0.7",
+     "does": "less low middle that would steer the compressor",
+     "change": "0.7 dB",
+     "lufs": -18.8,
+     "tp": -4.7
+    },
+    {
+     "name": "Slow compressor",
+     "set": "1.25:1, 40 ms, 400 ms, detector cut 80 Hz",
+     "does": "holds the louder lines",
+     "change": "1 dB at most",
+     "lufs": -19.4,
+     "tp": -5.2
+    },
+    {
+     "name": "Quicker compressor",
+     "set": "1.5:1, 25 ms, 150 ms, detector cut 100 Hz",
+     "does": "binds drums and band",
+     "change": "1 dB at most",
+     "lufs": -19.9,
+     "tp": -5.6
+    },
+    {
+     "name": "Gain",
+     "set": "+1.3 dB",
+     "does": "back to the working level",
+     "change": "+1.3 dB",
+     "lufs": -18.6,
+     "tp": -4.3
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Bring the loudest section to -18 LUFS short-term, so that thresholds mean the same as on the last song. See levels-through-the-chain.",
+  "Set ratio 2:1 (1.5:1 for open music), attack 30 ms, soft knee about 6 dB, left and right linked, detector filter at 100 Hz. The detector is the part that listens and steers, the filter keeps the deepest lows from steering.",
+  "Set the release to about a third of a beat to a half: 20000 to 30000 divided by the tempo, in ms. At 142 beats a minute that is 140 to 210 ms.",
+  "Lower the threshold until the strongest hits show 1 to 2 dB. A first guess: just above the steady level of the bass, so that only moments where hits meet go over it.",
+  "To hear the times, exaggerate: 4:1 and 6 dB of reduction. Turn the release until the way back falls in with the groove, then the attack until the kick has its front. Then return to 2:1 and 1 to 2 dB.",
+  "Watch the meter: it dips with the kick and is back at 0 before the next one, at least on every second beat.",
+  "Give the lost loudness back with a plain gain, mostly 0.5 to 1 dB, and match to 0.2 dB.",
+  "Compare on and off in the loudest section, in a quiet one and at the first hit after a break.",
+  "In code: reduction = height over the threshold times (1 minus 1 / ratio), smoothed with attack and release. Log the deepest and the average value over the loudest 30 s."
+ ],
+ "settings": [
+  {
+   "name": "Reduction at the loudest hits",
+   "sweet": "1 to 2 dB",
+   "range": "0.5 to 4 dB",
+   "below": "nothing changes",
+   "above": "the groove flattens, sections lose their distance",
+   "moves": "0.5 to 1 dB when the groups were compressed already",
+   "basis": "published"
+  },
+  {
+   "name": "Average reduction over the loud part",
+   "sweet": "0.5 to 1 dB",
+   "range": "0.2 to 3 dB",
+   "below": "it works on single hits only",
+   "above": "it never lets go and just lowers the level",
+   "moves": "rises with the release time at the same depth",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "1.5:1 to 2:1",
+   "range": "1.1:1 to 4:1",
+   "below": "needs a very low threshold",
+   "above": "one hard hit bends the mix",
+   "moves": "1.25:1 for classical and jazz, 4:1 only with a high threshold",
+   "basis": "published"
+  },
+  {
+   "name": "Attack",
+   "sweet": "30 ms, anywhere from 20 to 40",
+   "range": "10 to 100 ms",
+   "below": "fronts of the drums go down",
+   "above": "only the tail of long notes is caught",
+   "moves": "longer if the kick loses its front, see compressor-timing",
+   "basis": "published"
+  },
+  {
+   "name": "Release",
+   "sweet": "100 to 300 ms",
+   "range": "50 to 800 ms",
+   "below": "it follows the bass wave and roughens it",
+   "above": "the next hit arrives while the gain is still down",
+   "moves": "shorter in fast music, about a third to a half of a beat",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detector low cut",
+   "sweet": "100 Hz",
+   "range": "off to 150 Hz",
+   "below": "sub steers the whole mix",
+   "above": "the bass grows unchecked",
+   "moves": "60 to 120 Hz by style, see detector-filter",
+   "basis": "several"
+  },
+  {
+   "name": "Threshold",
+   "sweet": "just above the steady level of the bass",
+   "range": "from there to 6 dB lower",
+   "below": "every note is pressed",
+   "above": "only one or two hits are caught",
+   "moves": "1 to 3 dB lower once the detector is filtered",
+   "basis": "once"
+  },
+  {
+   "name": "Knee",
+   "sweet": "soft, about 6 dB",
+   "range": "0 to 12 dB",
+   "below": "a clear edge when it sets in",
+   "above": "works before you notice, hard to dose",
+   "moves": "harder if only peaks are meant",
+   "basis": "estimate"
+  },
+  {
+   "name": "Link of left and right",
+   "sweet": "100 %",
+   "range": "50 to 100 %",
+   "below": "the middle leans away from a loud side",
+   "above": "a hit on one side ducks the other",
+   "moves": "less for wide pads, full for clubs",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of the compressed sound",
+   "sweet": "100 %",
+   "range": "50 to 100 %",
+   "below": "see parallel-compression for less",
+   "above": "full effect",
+   "moves": "70 % turns a 2 dB setting into about 1.4",
+   "basis": "estimate"
+  }
+ ],
+ "tests": [
+  {
+   "title": "What the attack does to the front of the kick",
+   "text": "Our dance test mix, 142 beats a minute. 2:1, soft knee 6 dB, release 150 ms, threshold set each time for 2 dB at the deepest. The value says how much the front of the kick gained against its body. The peak to loudness ratio changed by only +0.1 to +0.4 dB in all cases: the compressor shapes, it doesn't win level.",
+   "head": [
+    "Attack",
+    "Front of the kick against its body"
+   ],
+   "rows": [
+    [
+     "0.3 ms",
+     "0.0 dB"
+    ],
+    [
+     "1 ms",
+     "+0.25 dB"
+    ],
+    [
+     "3 ms",
+     "+0.45 dB"
+    ],
+    [
+     "10 ms",
+     "+0.7 dB"
+    ],
+    [
+     "30 ms",
+     "+0.85 dB"
+    ],
+    [
+     "60 ms",
+     "+0.8 dB"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "At equal loudness it feels closer together, and nobody could say that something was turned down.",
+  "The meter dances with the kick between 0 and 2 dB. It doesn't hang.",
+  "Kick and snare still have their front.",
+  "The quiet section is unchanged, the loud one moved by less than 1 dB."
+ ],
+ "faults": [
+  {
+   "hear": "The whole mix breathes with the kick",
+   "cause": "sub in the detector, or a release close to the length of a beat",
+   "fix": "detector filter 100 Hz, release down to 100 to 150 ms. See pumping"
+  },
+  {
+   "hear": "The kick is duller than before",
+   "cause": "attack too short",
+   "fix": "30 ms or more, then less reduction. See lost-kick"
+  },
+  {
+   "hear": "Bass turns rough",
+   "cause": "release under 50 ms follows its wave",
+   "fix": "100 ms or longer"
+  },
+  {
+   "hear": "The first hit after a break jumps out",
+   "cause": "the compressor was at rest and the attack let it pass",
+   "fix": "1 dB down on that hit by hand, see level-rides"
+  },
+  {
+   "hear": "Verse and chorus are equally loud",
+   "cause": "threshold so low that it works everywhere",
+   "fix": "raise it until only the loudest section is touched"
+  },
+  {
+   "hear": "It is louder, therefore better",
+   "cause": "make-up gain adds 1 dB too much",
+   "fix": "match by meter, compare again"
+  },
+  {
+   "hear": "Dips at moments with no kick",
+   "cause": "a snare on a kick, a loud voice or a sharp lead steers it",
+   "fix": "find it with the difference signal, mend it in the mix"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two light ones in a row",
+   "change": "First 1.25:1, 40 ms, 400 ms, up to 1 dB. Second 1.5:1, 25 ms, 150 ms, up to 1 dB. Each stays gentle, the sum binds more. Wins on songs with long sections and hard drums."
+  },
+  {
+   "name": "Very low ratio, deep",
+   "change": "1.1:1 to 1.2:1 with a threshold far down and 4 to 5 dB of reduction all the time. Raises density without a pump. The average reduction is high here on purpose. Wins on dense guitars and choirs."
+  },
+  {
+   "name": "Peaks only",
+   "change": "4:1 to 10:1 with a high threshold and a fast attack, 2 dB at most. It works like a slow limiter. For a few loud hits, if a clipper is not wanted."
+  },
+  {
+   "name": "Middle and sides apart",
+   "change": "Middle: soft knee, 1 dB or less, since kick, bass and voice sit there. Sides: 3:1 and 2 dB, which brings the space forward. Check mono, where that gain is gone."
+  },
+  {
+   "name": "None",
+   "change": "A psytrance or techno mix that arrives with 9 to 10 dB between peak and loudness is held together already. Half a dB of movement or no compressor at all."
+  }
+ ],
+ "notes": [
+  "Published advice differs widely: attack from 5 to 150 ms, release from 50 to 800 ms. The short values come from electronic music and want movement, the long ones from songs and want level control. Our pick sits between them and leans on the tempo.",
+  "In our dance test the peak to loudness ratio even rose by 0.1 to 0.4 dB. Don't count on this stage for headroom.",
+  "In a listening test with clips at equal loudness moderate compression was hardly rewarded or punished by listeners. So use it for a reason you can name.",
+  "Don't change times on a dense, steady dance mix once they fit. A shift of 20 ms there changes the feel of the groove.",
+  "A curve inside the attack that lets still more of the hit through suits a single drum. On a mix it makes new peaks for the limiter.",
+  "A compressor that adds low end by its own colour is answered by 0.5 dB less at 60 to 100 Hz before it, not by an equaliser behind."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio: 8 tips for compression in mastering (2017)",
+   "url": "https://waves.com/8-tips-for-compression-in-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Adam Kagan, Sonarworks: Pro mastering tips, compression part 1 (2020)",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-compression-pt-i",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Marcus Lux: mastering compressor settings for electronic music (2025)",
+   "url": "https://mastrng.substack.com/p/mastering-compressor-setting",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "MusicRadar: master bus compression explained by a mastering engineer (2015)",
+   "url": "https://musicradar.com/news/tech/master-bus-compression-explained-by-a-mastering-engineer-629292",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound: crafting loud mixes that sound great (2012)",
+   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Westfall and Condit-Schultz, Georgia Tech (2022): compression and rated mix quality",
+   "url": "https://ccml.gtcmt.gatech.edu/projects/Westfall_DynamicRange.html",
+   "read": "2026-12-31"
+  }
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/compression-and-transients",
+   "title": "Compression and transients"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/compressor-types",
+   "title": "Compressor types"
+  }
+ ],
+ "related": [
+  "compressor-timing",
+  "detector-filter",
+  "compressor-kinds",
+  "levels-through-the-chain",
+  "parallel-compression",
+  "pumping",
+  "punch",
+  "gain-reduction-meters"
+ ],
+ "terms": [
+  "glue",
+  "bus compressor",
+  "mix bus",
+  "2:1",
+  "threshold",
+  "ratio",
+  "knee",
+  "gain reduction",
+  "make-up"
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "slug": "mono-lows",
+ "title": "Lows in mono",
+ "section": "colour",
+ "summary": "Keeping the lowest range equal in both channels, so that kick and bass hit from the centre, survive in mono and can be cut on vinyl. In a master this is a low cut on the sides, and only where the sides hold lows at all.",
+ "choose": "Look at it in every master, act when the sides below 100 Hz lie less than about 15 dB under the middle, or when the lows get weaker in mono. Always look for club music and vinyl. Leave it out when the lows are already central: then a filter only adds phase. Leave it out for an organ, a double bass to one side of a jazz trio, or an orchestra, where the place of the low instrument is part of the recording. When one sound causes it, filter that sound in the mix.",
+ "why": "A low wave is metres long: 90 Hz measures 3.8 m. In a room the ear can hardly tell where it comes from, so stereo down there brings little. It costs much, though. If left and right differ in phase, they work against each other: one loudspeaker pushes while the other pulls. Clubs often drive all subwoofers with one signal, and there the difference is simply gone. In a groove it moves the needle up and down instead of sideways. When both channels carry the same lows, both amplifiers do the same work and the limiter meets one clear wave.",
+ "steps": [
+  "Make the side signal: (left - right) / 2. Low-pass it at 120 Hz and measure its level in the loudest section. Do the same with the middle, (left + right) / 2.",
+  "Compare. 20 dB or more between them: central, stop here. 15 to 20 dB: fine for most uses. Under 15 dB: act. Then do the same for 30 to 60, 60 to 90 and 90 to 150 Hz, to see from where on it is wide.",
+  "Find moments. Take the correlation (1 means equal, 0 unrelated, below 0 opposite) under 120 Hz in windows of 1 s and list every place under 0.8.",
+  "If you have the mix, mute groups at those places. Most often pads, atmospheres and voices with lows in their sides are guilty, not the bass. Filter these sounds one by one at 100 to 200 Hz and stop.",
+  "With only the stereo file: low cut on the sides, 100 Hz, 12 dB per octave. That leaves the middle untouched. Club: 90 to 120 Hz. Open music: 75 Hz or nothing.",
+  "Compare at equal loudness. The bass must not get thinner. If it does, it was a stereo bass and lost its half: lower the corner to 75 Hz or go back to the mix.",
+  "Measure again: under the corner the correlation should read 0.95 or more, and folding to mono should change the lows by less than 0.5 dB.",
+  "Place the filter before compressor and limiter. Read the true peak afterwards, since any filter can move it."
+ ],
+ "settings": [
+  {
+   "name": "Corner for club music",
+   "sweet": "100 Hz",
+   "range": "90 to 150 Hz",
+   "below": "wide lows remain",
+   "above": "toms, low synths and guitars jump to the centre",
+   "moves": "some aim for mono up to 200 when the style has no wide bass",
+   "basis": "several"
+  },
+  {
+   "name": "Corner for songs and open music",
+   "sweet": "75 Hz, or no filter",
+   "range": "50 to 100 Hz",
+   "below": "no effect",
+   "above": "the room of the recording shrinks",
+   "moves": "lower the more acoustic it is",
+   "basis": "published"
+  },
+  {
+   "name": "Corner for metal and dense rock",
+   "sweet": "120 to 150 Hz",
+   "range": "90 to 180 Hz",
+   "below": "low guitars smear the kick",
+   "above": "the wall of guitars gets narrow",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Corner for vinyl",
+   "sweet": "100 Hz, only where a fault is",
+   "range": "none to 250 Hz",
+   "below": "the cutter has to intervene",
+   "above": "instruments change place",
+   "moves": "plants disagree, see vinyl",
+   "basis": "published"
+  },
+  {
+   "name": "Slope",
+   "sweet": "12 dB per octave",
+   "range": "6 to 24 dB per octave",
+   "below": "works far above the corner too",
+   "above": "phase turns around the corner, places blur",
+   "moves": "at 12 dB the sides are 12 dB down one octave below the corner",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sides under the middle below 100 Hz",
+   "sweet": "20 dB or more",
+   "range": "15 dB or more",
+   "below": "needs treatment",
+   "above": "fully mono, fine",
+   "moves": "goes with a correlation of 0.94 at 15 dB and 0.98 at 20",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correlation below 120 Hz",
+   "sweet": "0.95 to 1",
+   "range": "0.8 to 1",
+   "below": "weak in mono, trouble in the groove",
+   "above": "cannot be better",
+   "moves": "single dips from an effect are harmless",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change of loudness by the cut",
+   "sweet": "under 0.1 LU",
+   "range": "up to 0.3 LU",
+   "below": "no real low content was in the sides",
+   "above": "the bass itself was wide",
+   "moves": "our mixes: 0.0 to 0.14 LU",
+   "basis": "measured"
+  },
+  {
+   "name": "Limiter on the low sides instead of a cut",
+   "sweet": "below 150 Hz, 2 to 4 dB on the peaks",
+   "range": "1 to 6 dB",
+   "below": "no use",
+   "above": "pumps from side to side",
+   "moves": "keeps a little width, for records with a wide bass on purpose",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on single sounds in the mix",
+   "sweet": "100 to 200 Hz on pads, voices and atmospheres",
+   "range": "80 to 300 Hz",
+   "below": "lows keep wandering",
+   "above": "the pad gets thin, only heard when it plays alone",
+   "moves": "stronger than any cure on the sum",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Switching to mono changes nothing below 120 Hz, neither level nor length of the notes.",
+  "The side signal alone has no rumble and no pitch in the lows.",
+  "Kick and bass stand still in the centre, on headphones too.",
+  "At equal loudness the cut is not noticed as a loss."
+ ],
+ "faults": [
+  {
+   "hear": "Bass swings from note to note in mono",
+   "cause": "a detuned or chorused bass, or two bass layers with different phase",
+   "fix": "mono the lowest layer in the mix, keep movement above 150 Hz. On the master only a repair is possible"
+  },
+  {
+   "hear": "After the cut the bass is thin",
+   "cause": "it lived in the sides",
+   "fix": "corner down to 75 Hz, or fold the lows: put the bass from one side into both, see the variants"
+  },
+  {
+   "hear": "Low toms or a left hand on the piano suddenly in the middle",
+   "cause": "corner or slope too high",
+   "fix": "80 to 100 Hz, 12 dB per octave"
+  },
+  {
+   "hear": "Lows wander although the bass is mono",
+   "cause": "atmospheres, choirs, recorded noise or reverb with lows in the sides",
+   "fix": "low cut at 150 to 200 Hz on these sounds and on the return of the reverb"
+  },
+  {
+   "hear": "The kick seems louder in mono than in stereo",
+   "cause": "wide parts lose 3 dB and more when folded, the central kick loses nothing",
+   "fix": "normal. Judge against a reference in the same switch position"
+  },
+  {
+   "hear": "Peak went up after the filter",
+   "cause": "the filter turned the phase of the sides",
+   "fix": "up to a few tenths is normal, the limiter comes later. If more, try linear phase"
+  },
+  {
+   "hear": "A soft hole at 100 to 150 Hz off the centre",
+   "cause": "steep filter on the sides only, middle and sides no longer in step there",
+   "fix": "gentler slope, or linear phase"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Fold instead of cut",
+   "change": "Low-pass both channels at 100 Hz, add them with half each, high-pass both at the same corner with 24 dB per octave, join. For a file whose bass sits in one channel only. The result is the same as removing the sides; the difference is that you hear and meter the low band alone. Steep splits change the wave, see filter-phase."
+  },
+  {
+   "name": "As a test only",
+   "change": "Switch the side cut at 90 Hz in and out. If kick and bass suddenly stop fighting, you have proved that something wide lives there. Then remove the filter and clean the guilty sounds. The best way when the project is open."
+  },
+  {
+   "name": "Cut and make good",
+   "change": "Sides out below 100 Hz, middle +0.3 to 0.5 dB in the same range. When the cut took a little weight that belongs there."
+  },
+  {
+   "name": "Leave it to the cutter",
+   "change": "For vinyl send the file unfiltered with a note. The machine room has a filter for exactly this and can listen to its effect on the groove. A filter in the file cannot be undone."
+  }
+ ],
+ "notes": [
+  "Good people disagree. One teacher treats the side cut on the master as a test or last resort and puts the work on single sounds. Guides for dance and metal build it in as a fixed step. A cutting expert calls the rule for vinyl a myth. Our pick: measure first, repair the sound, and use the filter on the sum when the mix is closed.",
+  "What is lost: a tone that sits in one channel only loses 3 dB of its energy when it moves to the centre. A tone in opposite phase disappears completely.",
+  "In our own mixes the lows were central from the start, so cutting the sides at 100, 150 or 250 Hz moved the loudness by 0.14 LU at most. Full table in stereo-width.",
+  "A wide bass is part of some styles. There keep one mono layer below 90 Hz and let everything above move as it likes. The master then needs no filter at all.",
+  "Headphones show stereo lows best, since each ear gets its own channel. In a room you notice them only as weakness."
+ ],
+ "sources": [
+  {
+   "name": "Sage Audio (about 2020): mastering dance music",
+   "url": "https://sageaudio.com/articles/mastering-for-dance-music",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Nail The Mix (2025): questions on mastering modern metal",
+   "url": "https://www.nailthemix.com/mastering-faqs",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound, Eric James (2015): how mastering for vinyl differs",
+   "url": "https://www.soundonsound.com/sound-advice/q-how-does-mastering-differ-vinyl-and-digital-releases",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope: mastering for vinyl, tips for digital mastering engineers",
+   "url": "https://www.izotope.com/en/learn/mastering-for-vinyl-tips-for-digital-mastering-engineers",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "stereo-width",
+  "mono-check",
+  "low-end",
+  "mid-side-eq",
+  "vinyl",
+  "club-and-dj-files",
+  "filter-phase",
+  "width-meters"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "bass/kick-and-bass-fit",
+   "title": "Fitting kick and bass"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/bass-processing",
+   "title": "Processing the bass"
+  }
+ ],
+ "terms": [
+  "mono bass",
+  "elliptical filter",
+  "side low cut",
+  "stereo bass",
+  "sub",
+  "bass mono",
+  "phase",
+  "low end"
+ ]
+}

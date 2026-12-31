@@ -1,0 +1,229 @@
+{
+ "slug": "immersive-audio",
+ "title": "Immersive audio",
+ "section": "outlets",
+ "summary": "Music in Dolby Atmos is mixed from beds (fixed speaker layouts) and objects (single sounds with a place in the room), not from a stereo file. What a master means there, which limits hold, and how it has to fit the stereo release.",
+ "choose": "When a label, a distributor or an artist asks for an immersive version and the multitrack or its stems exist. A stereo file alone is no basis: widening it by software is barred by the services and may be taken down. If nobody asked, put the time into the stereo master, which every listener gets. For the stereo level see streaming.",
+ "why": "The file holds up to 128 separate signals and their positions. The player adds them up only at the listener's end, for headphones, a bar under the television or a room full of speakers. So there is no sum that you could press through an equaliser and a limiter. Each object can be clean and the sum still too high. Loudness is therefore held low by rule, and what mastering does here is trim all parts together, tame single peaks, even out the songs of an album and check that the version runs in step with the stereo one. The low level is also a chance: with 18 dB of room over the average, hits stay whole.",
+ "steps": [
+  "Finish and freeze the stereo master first: edits, fades, length, order. The immersive version follows it to the sample where possible.",
+  "Set up at 48 kHz, 24 bit or float, in a session with a renderer. Load the stereo master on its own output as a reference, turned down until both are equally loud, mostly by 8 to 10 dB.",
+  "Mix from the multitrack or from stems with beds up to 7.1.2 and objects. Keep kick, bass and lead voice in front, and put space and movement around them.",
+  "Send only lows to the LFE channel (the extra bass channel), under about 100 Hz. It isn't counted by the loudness meter and drops out in most headphone versions, so nothing important may live there alone.",
+  "Measure integrated loudness and true peak (the wave between the samples) of the rendered 5.1 fold-down over the whole song. At most -18 LKFS and -1 dBTP. LKFS is the same unit as LUFS.",
+  "Too loud: trim all beds and objects together by the difference. Peak too high: find the bed or object that causes it and take 1 to 3 dB off its tips with a limiter of its own.",
+  "Do the tonal work the same way: a move of 0.5 to 1 dB on the bed that carries the fault, not on everything.",
+  "Listen to the headphone version and to the stereo fold-down. Voice level and bass must hold in both, within 1 to 2 dB of the stereo master.",
+  "Compare all songs of an album at one listening level and trim them against each other, as in stereo. See album-loudness.",
+  "Export one BWF ADM file per song: 24 bit, 48 kHz, same start, same length as the stereo file. Load it into an empty session once and play it through.",
+  "Order a second ISRC for it and hand both over together."
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness",
+   "sweet": "-19 to -18 LKFS",
+   "range": "-24 to -18 LKFS",
+   "below": "quieter than its neighbours, fine for open music",
+   "above": "refused",
+   "moves": "the limit is published, how close to go is our judgement",
+   "basis": "estimate"
+  },
+  {
+   "name": "Highest integrated loudness allowed",
+   "sweet": "-18 LKFS",
+   "range": "this value",
+   "below": "fine",
+   "above": "refused",
+   "moves": "measured on the 5.1 fold-down, sides and rear count about 1.5 dB more",
+   "basis": "published"
+  },
+  {
+   "name": "True peak",
+   "sweet": "at most -1 dBTP",
+   "range": "-3 to -1 dBTP",
+   "below": "fine",
+   "above": "refused",
+   "moves": "the sum of clean objects can pass it",
+   "basis": "published"
+  },
+  {
+   "name": "Below a loud stereo master",
+   "sweet": "8 to 10 dB",
+   "range": "4 to 12 dB",
+   "below": "stereo master is an open one",
+   "above": "expected, the players even it out",
+   "moves": "only disturbs where level evening is off",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction on a single bed or object",
+   "sweet": "0 to 2 dB at the loudest hits",
+   "range": "0 to 4 dB",
+   "below": "fine",
+   "above": "a hit loses its place and its front",
+   "moves": "no limiter over everything exists, so treat the source",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rate and word length",
+   "sweet": "48 kHz, 24 bit",
+   "range": "96 kHz is taken and brought down",
+   "below": "not taken",
+   "above": "no gain",
+   "moves": "all songs of an album alike, with one frame rate",
+   "basis": "published"
+  },
+  {
+   "name": "Signals in all",
+   "sweet": "10 bed channels and up to 118 objects",
+   "range": "8 to 128 channels",
+   "below": "small, still fine",
+   "above": "the format ends here",
+   "moves": "20 to 60 are enough for most songs, our guess",
+   "basis": "published"
+  },
+  {
+   "name": "Largest bed",
+   "sweet": "7.1.2, ten channels",
+   "range": "2.0 to 7.1.2",
+   "below": "no height without objects",
+   "above": "not in the format",
+   "moves": "height above that only by objects",
+   "basis": "published"
+  },
+  {
+   "name": "Length against the stereo file",
+   "sweet": "equal to the sample",
+   "range": "within 50 ms, by some distributors 0",
+   "below": "a jump when the listener switches",
+   "above": "refused",
+   "moves": "same fade, same silence at the end",
+   "basis": "published"
+  },
+  {
+   "name": "Edges of songs that run on",
+   "sweet": "as in the stereo album",
+   "range": "within 0.5 s",
+   "below": "gap",
+   "above": "gap",
+   "moves": "no added silence at the end",
+   "basis": "published"
+  },
+  {
+   "name": "LFE content",
+   "sweet": "only below about 100 Hz, 6 to 12 dB under the main channels",
+   "range": "nothing at all to 120 Hz",
+   "below": "fine, bass still comes from the other channels",
+   "above": "mids from the bass speaker, or bass lost on headphones",
+   "moves": "a bonus, never a carrier",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The meter on the whole song reads -18 LKFS or less and -1 dBTP or less.",
+  "Switching between stereo and immersive at the same position gives no jump in time.",
+  "On headphones the voice is as clear as in the stereo version.",
+  "With the LFE muted the music is still complete.",
+  "The file opens in an empty session with all positions in place."
+ ],
+ "faults": [
+  {
+   "hear": "The immersive version seems weak beside the stereo one",
+   "cause": "8 to 10 dB lower by rule, and you compared without matching",
+   "fix": "compare at equal loudness. If it still seems weak, bring drums and bass to the front"
+  },
+  {
+   "hear": "The renderer clips though no object does",
+   "cause": "sums of many objects",
+   "fix": "trim all by 1 to 2 dB, take the peak off the object that leads"
+  },
+  {
+   "hear": "Bass missing on headphones",
+   "cause": "it was placed in the LFE only",
+   "fix": "put it in the bed or in front as an object, LFE as an addition"
+  },
+  {
+   "hear": "The voice is far away or hollow",
+   "cause": "too much of it in the room or above",
+   "fix": "centre and front, less reverb in height"
+  },
+  {
+   "hear": "Refused: length",
+   "cause": "fade or end differs from the stereo file",
+   "fix": "take the stereo length as the frame, export again"
+  },
+  {
+   "hear": "Refused: not a real immersive mix",
+   "cause": "made from the stereo file or from separated stems",
+   "fix": "go back to the multitrack, or drop the version"
+  }
+ ],
+ "variants": [
+  {
+   "name": "From stems",
+   "change": "5 to 12 stems of the stereo mix as a starting point. Quicker, keeps the character of the record, less freedom. Allowed as long as the stems come from the multitrack."
+  },
+  {
+   "name": "From the multitrack",
+   "change": "Every sound free to place. Takes a day or more a song and needs the stereo master as a guide for balance and effects."
+  },
+  {
+   "name": "Decline",
+   "change": "For club music with a mono low end and for songs without open sessions. A good stereo master beats a forced version."
+  }
+ ],
+ "notes": [
+  "Rules above were read in the guide of Apple, 31 December 2026. Other services and distributors take the same kind of file with small differences, so read their sheet before the export.",
+  "The services' limit is a ceiling. A piano piece may sit at -24.",
+  "Without level evening a listener who switches from a stereo master at -9 LUFS to the immersive version hears a drop of 9 dB. You can't cure that in the file.",
+  "Mastering many songs from different mixers: bring them to one loudness first, then compare voice level, bass and the amount of room, in this order.",
+  "No test of ours stands behind this page. The limits are published, the working values are our judgement."
+ ],
+ "sources": [
+  {
+   "name": "Apple: Dolby Atmos source profile",
+   "url": "https://help.apple.com/itc/videoaudioassetguide/en.lproj/itcf946aaace.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Apple Music partner help: delivering Dolby Atmos audio",
+   "url": "https://itunespartner.apple.com/music/support/5216-delivering-dolby-atmos-audio",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Dolby Atmos master ADM profile, version 1.0 (2019)",
+   "url": "https://developer.dolby.com/globalassets/documentation/technology/dolby_atmos_master_adm_profile_v1.0.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Apple: file rules for stereo and hi-res music",
+   "url": "https://help.apple.com/itc/videoaudioassetguide/en.lproj/static.html",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "streaming",
+  "service-numbers",
+  "album-loudness",
+  "stem-mastering",
+  "tags-and-codes",
+  "speech-film-and-games",
+  "headphones-for-mastering"
+ ],
+ "terms": [
+  "Dolby Atmos",
+  "Atmos",
+  "spatial audio",
+  "ADM",
+  "BWF",
+  "objects",
+  "beds",
+  "binaural",
+  "7.1.4",
+  "5.1",
+  "surround",
+  "LFE",
+  "renderer",
+  "-18 LKFS"
+ ]
+}

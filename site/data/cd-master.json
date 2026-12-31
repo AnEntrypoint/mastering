@@ -1,0 +1,239 @@
+{
+ "slug": "cd-master",
+ "title": "CD master",
+ "section": "outlets",
+ "summary": "A disc takes 44.1 kHz and 16 bit, a track list on a fixed grid, and codes. How to get from finished songs to an image (DDP) that a plant accepts without questions.",
+ "choose": "When a pressing plant makes the disc. For a handful of burnt copies the same files and order will do, written in one go by a disc program. The sound is the album master itself: no separate tone or loudness is needed, see album-loudness. For the gaps see gaps-and-fades, for the noise at 16 bit see bit-depth-and-dither.",
+ "why": "The disc stores 75 frames a second with 588 samples each, in two channels. A track can only start on a frame. If the songs are cut at other points, the program fills up with silence, and music that should run on ticks at the seam. The image, called DDP, is a folder with the sound of the whole disc in one piece, the list of starts and gaps, the codes and a checksum. Nothing in it can shift, and the plant can prove that it arrived unharmed. That is why plants like it better than a disc.",
+ "steps": [
+  "Finish all songs of the album in the session, in order, with the final gaps and fades.",
+  "Convert to 44.1 kHz if the session runs at another rate, before the last limiter. Music that runs through is converted as one piece, never song by song. See sample-rate.",
+  "Ceiling at -0.3 dBTP, or -1 dBTP if the same master is to be streamed. True peak means the wave between the samples.",
+  "Cut to 16 bit with triangular dither as the very last step, once.",
+  "Set the start of each song on the frame grid: position in samples divided by 588 must be a whole number. Move a marker by up to 294 samples (6.7 ms) to get there, into silence where there is some.",
+  "Set gaps: 2 s is the standard, 0 for songs that run on. Each song lasts at least 4 s.",
+  "Add up the total with all gaps. Under 74 minutes no plant asks, under 78 most take it.",
+  "Enter the codes: one ISRC per song, 12 characters with no hyphens, and the product code with 13 digits. A 12 digit code gets a zero in front. Enter titles for all songs and the disc, or for none.",
+  "Write the DDP image with its checksum file (MD5). Open the image in a player for such images and listen to all starts, ends and seams.",
+  "Send the folder packed, with the printed track list, total time and a phone number. Ask for the plant's proof and compare the times."
+ ],
+ "settings": [
+  {
+   "name": "Format",
+   "sweet": "44.1 kHz, 16 bit, stereo",
+   "range": "this alone",
+   "below": "not possible",
+   "above": "not possible",
+   "moves": "a mono recording goes on both channels",
+   "basis": "published"
+  },
+  {
+   "name": "Total time",
+   "sweet": "under 74 minutes",
+   "range": "up to 78 minutes with most plants, 80 by special request",
+   "below": "fine",
+   "above": "the plant refuses or gives no guarantee",
+   "moves": "one plant names 74:30 with gaps, another 78:30",
+   "basis": "published"
+  },
+  {
+   "name": "Ceiling",
+   "sweet": "-0.3 to -0.1 dBTP",
+   "range": "-1 to -0.1 dBTP",
+   "below": "fine",
+   "above": "older players distort when the wave passes full scale between samples",
+   "moves": "-1 is as good if you want one value for all",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dither",
+   "sweet": "triangular, once, last",
+   "range": "triangular or shaped",
+   "below": "quiet tails turn grainy",
+   "above": "noise added twice",
+   "moves": "shaped only for quiet music, see bit-depth-and-dither",
+   "basis": "published"
+  },
+  {
+   "name": "Gap between songs",
+   "sweet": "2 s, or by ear 0 to 4 s",
+   "range": "0 to 10 s",
+   "below": "songs run into each other",
+   "above": "the listener thinks it is over",
+   "moves": "set by the end of the song before, see gaps-and-fades",
+   "basis": "published"
+  },
+  {
+   "name": "Start of a song on the grid",
+   "sweet": "a multiple of 588 samples",
+   "range": "none other",
+   "below": "a tick or a short silence in music that runs on",
+   "above": "the same",
+   "moves": "1/75 s, 13.3 ms",
+   "basis": "published"
+  },
+  {
+   "name": "Lead before the first sound of a song",
+   "sweet": "0.1 to 0.3 s",
+   "range": "0 to 0.5 s",
+   "below": "slow players swallow the attack",
+   "above": "starts seem late",
+   "moves": "0 where music runs on",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shortest song",
+   "sweet": "4 s",
+   "range": "4 s and up",
+   "below": "the disc can't be written",
+   "above": "fine",
+   "moves": "join a short interlude to its neighbour",
+   "basis": "published"
+  },
+  {
+   "name": "Number of songs",
+   "sweet": "as many as the album has",
+   "range": "1 to 99",
+   "below": "fine",
+   "above": "99 is the end of the format",
+   "moves": "one long piece may be split with gaps of 0",
+   "basis": "published"
+  },
+  {
+   "name": "Image",
+   "sweet": "DDP 2.0 or 2.1, unpacked in one folder, with MD5",
+   "range": "WAV files with a list, if the plant allows",
+   "below": "seams and gaps can shift",
+   "above": "fine",
+   "moves": "without the MD5 file one plant waits for a written yes",
+   "basis": "published"
+  },
+  {
+   "name": "Length of a title on the disc (CD-Text)",
+   "sweet": "under 60 characters, plain letters",
+   "range": "up to about 160",
+   "below": "fine",
+   "above": "cut off or refused",
+   "moves": "accents may turn into other signs",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The player for the image shows the right number of songs, times, gaps and codes.",
+  "No tick at any seam where music runs on, checked on headphones.",
+  "The total on the plant's proof equals yours to the second.",
+  "The checksum matches after the transfer."
+ ],
+ "faults": [
+  {
+   "hear": "A tick between two songs of a continuous mix",
+   "cause": "cut off the frame grid, or each song was converted or dithered alone",
+   "fix": "one long file, converted and dithered once, then markers on multiples of 588"
+  },
+  {
+   "hear": "Two seconds of silence in a live recording",
+   "cause": "the program adds the standard gap by itself",
+   "fix": "set the gap to 0 for all songs but the first"
+  },
+  {
+   "hear": "The plant holds the job",
+   "cause": "no checksum, or total time too long",
+   "fix": "add the MD5 file, agree on the time before you master"
+  },
+  {
+   "hear": "Fades end in a rough hiss",
+   "cause": "16 bit without dither, or the fade was made after going to 16 bit",
+   "fix": "fade in the float session, dither last"
+  },
+  {
+   "hear": "Song names don't show on a computer",
+   "cause": "music programs look names up on the net and ignore the text on the disc",
+   "fix": "enter the album in the public databases, that is separate from the master"
+  },
+  {
+   "hear": "A track is missing its code",
+   "cause": "codes were typed with hyphens or 11 characters",
+   "fix": "12 characters, capitals and digits only. See tags-and-codes"
+  }
+ ],
+ "variants": [
+  {
+   "name": "WAV files instead of an image",
+   "change": "44.1 kHz, 16 bit, one file per song, cut on multiples of 588, plus a list with gaps and codes. For small runs of burnt discs and for plants without image support."
+  },
+  {
+   "name": "One 24 bit master for all outlets",
+   "change": "Album at the session's rate and 24 bit for services, then the disc from it: convert, guard limiter at -0.3 dBTP with under 0.5 dB of work, dither. The usual way, and our pick."
+  },
+  {
+   "name": "Shaped dither",
+   "change": "For classical, jazz and ambient with long quiet passages. Moves the noise above 10 kHz, where it is less heard."
+  }
+ ],
+ "notes": [
+  "In a program: total samples of the disc divided by 588 is the number of frames, frames divided by 75 the seconds. 74 minutes are 333,000 frames or 195,804,000 samples.",
+  "The product code belongs to the disc, not to the music: the download and the record can each have another. The codes of the songs stay the same.",
+  "Index 0 of a track is the gap that counts down, index 1 is where it starts when you press skip. Applause or a spoken word can sit in the gap.",
+  "A loud master doesn't need to be made for the disc. Players even nothing out, so the album's own level stands.",
+  "Keep the image and the 24 bit files it came from together. A second pressing years later starts there. See archive-and-recall."
+ ],
+ "sources": [
+  {
+   "name": "Sonopress: specification for master delivery",
+   "url": "https://www.sonopress.de/fileadmin/content/g_Service/Specification_for_Production_Master_Delivery_EN.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Replicat: how to prepare a master for vinyl and CD",
+   "url": "https://replicat.com.au/pages/master-preparation-guidelines",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Wikipedia: Compact Disc Digital Audio",
+   "url": "https://en.wikipedia.org/wiki/CD-DA",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Manual of a disc-writing program: track lengths and codes",
+   "url": "https://manpages.debian.org/jessie/cdrdao/cdrdao.1.en.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Steinberg forum: length of CD-Text entries",
+   "url": "https://forums.steinberg.net/t/cd-text-character-limit/101782",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Recording Academy (2017): how to deliver recorded music",
+   "url": "https://www.barryrudolph.com/recall/pdfs/delivery_recommendations_for_recorded_music_projects_10_10_17.pdf",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "gaps-and-fades",
+  "bit-depth-and-dither",
+  "sample-rate",
+  "tags-and-codes",
+  "album-loudness",
+  "track-order",
+  "vinyl",
+  "quality-control"
+ ],
+ "terms": [
+  "CD",
+  "DDP",
+  "Red Book",
+  "compact disc",
+  "16 bit",
+  "44.1 kHz",
+  "PQ",
+  "ISRC",
+  "UPC",
+  "EAN",
+  "CD-Text",
+  "pressing plant",
+  "MD5",
+  "588 samples",
+  "index"
+ ]
+}

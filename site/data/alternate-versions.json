@@ -1,0 +1,226 @@
+{
+ "slug": "alternate-versions",
+ "title": "Other versions of the master",
+ "section": "delivery",
+ "summary": "The files made beside the main master: without voice, voice only, clean words, short edit, long club version, and a master without limiting. All come from the same session with the same settings, so they can be swapped in the middle of a bar.",
+ "choose": "Ask for the list before the mix is closed, because each version needs its own mix file. For a small release the main master and one without voice are enough. For film, television and advertising take the full set. Versions with voice or lead half a dB up and down are mixes to choose from and not versions to publish. Files for other outlets, such as vinyl or 16 bit, are no versions in this sense: see bit-depth-and-dither, for the record see vinyl.",
+ "why": "Compressor, clipper and limiter react to what comes in. Take the voice out and they work less, so the rest gets a little louder and freer than in the song. If you master the instrumental on its own to the same loudness, it ends up at another tone, and an editor who cuts from one to the other hears a step. With the settings held still, the difference stays as small as it can be. The band then plays at the level it has in the song, only without the voice.",
+ "steps": [
+  "Write the list with the client: which versions, for whom, which names, which get published. Published ones need a code of their own, see tags-and-codes.",
+  "Ask for every version as a mix file from the same project state: same start, same length, same rate, bus processing alike. The clean version mutes or replaces words, nothing else moves.",
+  "Check them: lay all under the main mix, sample for sample. Instrumental plus voice alone should give the main mix, with a rest at least 40 dB lower. If not, the bus processing reacted, which is usual, or a wrong state was exported.",
+  "Finish the main master until it is approved. Freeze its settings and note every value, see archive-and-recall.",
+  "Run each version through the same chain with the same gain, threshold and ceiling. No matching of loudness. The instrumental will read about 0.5 to 2 LU lower than the song.",
+  "Check only the ceiling and the reduction. The limiter must not work harder than in the song. If a voice alone sets off nothing at all, that is right.",
+  "Make the edits from the finished master, not from the mix: cut the short version at a bar line with a crossfade of 5 to 20 ms, a new fade at the end after the limiter.",
+  "Render all with the same range, so that every file has the same length to the sample. Exceptions are the short and the long version.",
+  "Listen to each file to the end once. In the version without voice listen for leftovers: breaths, echoes, doubles. In the clean one look for the word itself in echoes and backing voices.",
+  "Name them: artist, title, version, rate and bits, as in AB_Title_MI03_Instrumental_48k24.wav. Hand over a list with name, length, loudness, code."
+ ],
+ "settings": [
+  {
+   "name": "Settings for all versions",
+   "sweet": "identical to the main master",
+   "range": "threshold up to 1 dB apart",
+   "below": "no harm",
+   "above": "the versions no longer match when cut together",
+   "moves": "a voice alone may pass with the limiter as a guard only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the instrumental against the song",
+   "sweet": "0.5 to 2 LU lower, left as it falls",
+   "range": "0 to 3 LU lower",
+   "below": "the voice was hardly there",
+   "above": "much of the song was voice, still leave it",
+   "moves": "raise it only if it is sold as a piece of its own",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spare mixes to choose from",
+   "sweet": "voice or lead +0.5 and -0.5 dB",
+   "range": "-0.7 to +1.4 dB",
+   "below": "no difference",
+   "above": "a balance nobody wanted",
+   "moves": "ask for them with the mix, not after the master",
+   "basis": "published"
+  },
+  {
+   "name": "Usual set for a song",
+   "sweet": "main, without voice, voice only",
+   "range": "1 to 6 files",
+   "below": "a request later means opening the session again",
+   "above": "work nobody asked for",
+   "moves": "film and television: add one without lead but with backing voices",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shorter or longer by",
+   "sweet": "less than 10 s: same recording code",
+   "range": "10 s or more: new code",
+   "below": "no paperwork",
+   "above": "counts as another recording",
+   "moves": "also new for added or removed verses",
+   "basis": "published"
+  },
+  {
+   "name": "Short version for radio",
+   "sweet": "3:00 to 3:30 minutes",
+   "range": "2:30 to 4:00",
+   "below": "the song seems cut off",
+   "above": "some stations fade it out themselves",
+   "moves": "voice within the first 15 s",
+   "basis": "estimate"
+  },
+  {
+   "name": "Club version",
+   "sweet": "16 or 32 bars of drums at both ends, drums from the first bar",
+   "range": "8 to 64 bars",
+   "below": "hard to blend in",
+   "above": "dull without a DJ",
+   "moves": "arranged in the project, not glued on in mastering",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crossfade at an edit",
+   "sweet": "5 to 20 ms on a hit",
+   "range": "1 ms to half a bar",
+   "below": "a click",
+   "above": "two hits side by side",
+   "moves": "longer when a chord sounds through",
+   "basis": "estimate"
+  },
+  {
+   "name": "Safety master",
+   "sweet": "the mix as it came, no gain, no dither, own rate",
+   "range": "with tone, without clipper and limiter",
+   "below": "cannot be less than untouched",
+   "above": "not a safety copy any more",
+   "moves": "for later releases in other forms",
+   "basis": "published"
+  },
+  {
+   "name": "Difference in length between versions",
+   "sweet": "0 samples",
+   "range": "up to 50 ms",
+   "below": "can be swapped anywhere",
+   "above": "slips out of time in a film session",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Main master and instrumental run side by side, and switching between them changes the voice and nothing else.",
+  "All files start with the same sample of silence and have the same length.",
+  "No version is louder than the main one.",
+  "The list names for each file what it is for."
+ ],
+ "faults": [
+  {
+   "hear": "The instrumental is louder than the song",
+   "cause": "it was mastered on its own, or an automatic gain was on",
+   "fix": "same chain, same values, all automatics off"
+  },
+  {
+   "hear": "The band swells where the voice used to be",
+   "cause": "the compressor has nothing to hold there",
+   "fix": "normal up to 1 dB. More: feed the compressor from the main mix as an outside detector, so it moves as in the song"
+  },
+  {
+   "hear": "A ghost of the voice in the instrumental",
+   "cause": "reverb, echo or a backing track not muted",
+   "fix": "back to the mix project, mute the returns as well"
+  },
+  {
+   "hear": "Versions drift apart",
+   "cause": "different start point or a free running modulation",
+   "fix": "align at the first hit. For modulation print the effect once and use it in all mixes"
+  },
+  {
+   "hear": "The bleep in the clean version is louder than the song",
+   "cause": "a test tone was put in after the limiter",
+   "fix": "reverse or mute the word in the mix, or 6 dB under the voice"
+  },
+  {
+   "hear": "Short version loses its punch at the cut",
+   "cause": "the limiter was still recovering when the mix was cut before it",
+   "fix": "cut the finished master instead"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Detector from the main mix",
+   "change": "Give compressor and limiter the full mix as their detector while the version passes through. The gain then moves exactly as in the song, and instrumental plus voice add up to the master, apart from what a clipper did. Wins for film and for stems of a finished master. Few limiters can do it; as a program: compute the gain curve from the main mix, then multiply every version with it."
+  },
+  {
+   "name": "Instrumental as a release",
+   "change": "When it stands on its own in a list, treat it as a separate master: up to 2 dB more gain, maybe 0.5 dB at 1 to 3 kHz to fill the hole of the voice. Then keep the synchronous one too."
+  },
+  {
+   "name": "Stems of the master",
+   "change": "Groups, each multiplied by the gain curve of the main master. Their sum gives the master again, except for the clipped tips. For live use and remixes. See stem-mastering."
+  },
+  {
+   "name": "One file and a mute list",
+   "change": "For a small budget: only the main master and the instrumental, clean words by swapping to the instrumental for the length of the word, crossfades of 10 ms."
+  }
+ ],
+ "notes": [
+  "Half a dB sounds petty. Yet a master moves the voice by about that much, since compression and a lift near 3 kHz both change its place. One engineer in print asks for +0.5, +1 and -0.5 dB, another for +0.7, +1.4 and -0.7. Our pick is the plain pair of 0.5.",
+  "Anything the listener hears as another recording gets another code: remix, live take, added verse, immersive mix. Polishing the sound does not.",
+  "Two versions in one list are put side by side by the service. Mark them in the title in brackets, such as (Instrumental) or (Extended Mix), and in the field for versions.",
+  "Versions are cheap on the day and expensive a year later, when a library asks for the song without words by tomorrow.",
+  "An instrumental made by splitting the finished master with software is an emergency measure. Echoes of the voice stay in it, and cymbals get watery."
+ ],
+ "sources": [
+  {
+   "name": "Tape Op 68 (2008): mastering focus",
+   "url": "https://tapeop.com/tutorials/68/mastering-focus",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Recording Academy (2017): how to deliver recorded music",
+   "url": "https://www.barryrudolph.com/recall/pdfs/delivery_recommendations_for_recorded_music_projects_10_10_17.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "IFPI (2021): ISRC handbook, 4th edition",
+   "url": "https://www.ifpi.org/wp-content/uploads/2021/02/ISRC_Handbook.pdf",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "archive-and-recall",
+  "tags-and-codes",
+  "quality-control",
+  "stem-mastering",
+  "file-for-mastering",
+  "speech-film-and-games",
+  "revisions-and-briefs",
+  "gaps-and-fades"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "sections/intro-for-the-dj",
+   "title": "Intro for the DJ"
+  },
+  {
+   "guide": "arrangement",
+   "page": "live/dj-friendly-tracks",
+   "title": "Tracks that DJs can mix"
+  }
+ ],
+ "terms": [
+  "instrumental",
+  "a cappella",
+  "clean version",
+  "radio edit",
+  "extended mix",
+  "TV mix",
+  "vocal up",
+  "alternate",
+  "versions",
+  "stems"
+ ]
+}

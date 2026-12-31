@@ -1,0 +1,209 @@
+{
+ "slug": "headphones-for-mastering",
+ "title": "Mastering on headphones",
+ "section": "listen",
+ "summary": "What headphones show better than any speaker, what they hide, and how to make a whole master on them when there is no room that can be trusted.",
+ "choose": "As the second system beside speakers in every master: for clicks, noise, starts and ends, and for the lowest octave in a room that lies. As the only system when the room is worse than the headphones. Then keep every move small, take tone from references, and have width and loudness confirmed on speakers before delivery, see translation.",
+ "why": "A headphone takes the room away, so the lows are free of its holes and peaks, and small sounds are close to the ear. It takes away something needed as well. From speakers each ear hears both sides, and the bass is felt in the body. On headphones left stays left, so everything seems wider, a voice sits inside the head, and sounds in opposite polarity do not cancel. That is why width, the level of the centre and faults in mono are easily misjudged on them.",
+ "steps": [
+  "Take an open or half-open pair that sits without pressure. If a correction curve exists for the model, put it on a listening channel of its own, not on the master.",
+  "Set the level: play a finished master at -18 LUFS on the speakers at the fixed mark, then on the headphones, and turn until the voice seems equally loud. Mark the knob. Without speakers: loud speech at arm's length.",
+  "Spend 10 minutes with three finished masters of the style, turned to the same loudness. Note how much bass, top and width is normal on this pair.",
+  "Judge tone only against them, in steps of 0.5 to 1 dB.",
+  "For width and panning switch on crossfeed, which gives each ear a little of the other side: 700 Hz, 4.5 or 6 dB. Decide, then switch it off again.",
+  "Sum to mono by a switch or by computing the average of left and right. Headphones do not do this by themselves, see mono-check.",
+  "Balance the lowest octave by the meter as well: 25 to 60 Hz against 60 to 120 Hz, next to the same two numbers of the references.",
+  "Without crossfeed, play the whole file and write down clicks, hiss, cut tails and distortion in quiet parts.",
+  "Pause after 30 minutes. Listen on any pair of speakers at the end, even small ones, and compare with a reference there."
+ ],
+ "settings": [
+  {
+   "name": "Level",
+   "sweet": "as loud as the speakers at their mark, about 70 to 76 dB",
+   "range": "62 to 82 dB",
+   "below": "too much bass and top set",
+   "above": "thin masters and harm to the ear, the source is close",
+   "moves": "mark the knob for each pair",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time in one go",
+   "sweet": "20 to 30 minutes",
+   "range": "up to 60 minutes",
+   "below": "no harm",
+   "above": "pressure, warmth and closeness dull the judgement",
+   "moves": "light, large cups allow more",
+   "basis": "once"
+  },
+  {
+   "name": "Crossfeed",
+   "sweet": "700 Hz, 4.5 dB (strong) or 6 dB (medium)",
+   "range": "off up to 650 Hz, 9.5 dB (mild)",
+   "below": "everything seems too wide, you narrow it",
+   "above": "stronger than 4.5 dB: the picture falls into the middle",
+   "moves": "the number says how much softer the other side is",
+   "basis": "published"
+  },
+  {
+   "name": "Bass and top against speakers",
+   "sweet": "allow for about 2 dB less of both being preferred here",
+   "range": "0 to 4 dB",
+   "below": "masters with little bass and top on speakers",
+   "above": "boomy, sharp on speakers",
+   "moves": "taste and model spread widely, a reference decides",
+   "basis": "published"
+  },
+  {
+   "name": "Correction curve of the model",
+   "sweet": "60 to 100 % strength",
+   "range": "0 to 100 %",
+   "below": "the tilt of the model goes into the master",
+   "above": "none above 100, strong lifts add distortion",
+   "moves": "cuts help more than lifts in the top",
+   "basis": "estimate"
+  },
+  {
+   "name": "Single tone moves on headphones alone",
+   "sweet": "0.5 to 1 dB",
+   "range": "up to 1.5 dB",
+   "below": "smaller than the pair can show",
+   "above": "the fault may lie in the pair",
+   "moves": "up to 2 dB if speakers agree",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pairs in use",
+   "sweet": "1 for work, 1 closed or in-ear pair for the check",
+   "range": "1 to 3",
+   "below": "no second opinion",
+   "above": "you mix for none of them",
+   "moves": "the second should be of the common kind, not another studio model",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of the work",
+   "sweet": "clicks, noise, edits, lows on headphones. Width, centre and loudness on speakers",
+   "range": "headphones for all with references",
+   "below": "faults of the file slip through",
+   "above": "width and centre are guesses",
+   "moves": "the worse the room, the more on headphones",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "Tone set on headphones needs no change of more than 1 dB when it is played on speakers next to a reference.",
+  "The voice stands as near on speakers as the voice of the reference does.",
+  "Folded to mono nothing important disappears.",
+  "The list from the last pass holds no click, no cut tail and no hiss that starts or stops."
+ ],
+ "faults": [
+  {
+   "hear": "On speakers the master is narrow and the voice is too loud",
+   "cause": "width was judged on headphones without crossfeed",
+   "fix": "redo sides and centre with crossfeed on, then in mono, then on speakers"
+  },
+  {
+   "hear": "On speakers the reverb is missing",
+   "cause": "every tail is close on headphones, so it was held down",
+   "fix": "compare the space with a reference, not with the feeling"
+  },
+  {
+   "hear": "Boomy on speakers",
+   "cause": "the pair is short of bass, you added it",
+   "fix": "correction curve, and the numbers of the lowest octave against references"
+  },
+  {
+   "hear": "A lead vanishes on a phone or in a club",
+   "cause": "opposite polarity on both sides, hidden on headphones",
+   "fix": "see mono-check"
+  },
+  {
+   "hear": "It sounds crackly, but only on the headphones",
+   "cause": "the output of a laptop is overloaded by a low-impedance pair, or a wireless link codes the sound again",
+   "fix": "use a cable and an interface, compare at lower level"
+  },
+  {
+   "hear": "The export sounds hollow or narrow",
+   "cause": "crossfeed or the correction curve was printed",
+   "fix": "both belong on the listening channel, render again"
+  },
+  {
+   "hear": "Everything needs more top after an hour",
+   "cause": "tired ears",
+   "fix": "stop for 20 minutes, undo the last top move, listen again"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two listening channels",
+   "change": "One for speakers with the room curve, one for headphones with theirs, both fed from the master and both live. Changing over means only putting the headphones on, and no curve can be forgotten."
+  },
+  {
+   "name": "Open or closed",
+   "change": "Open pairs for judging: closer to speakers, less pressure. Closed pairs for noise and for how it is in a loud place or a DJ booth. Bass of closed pairs depends on the seal, glasses alone can cost several decibels."
+  },
+  {
+   "name": "Simulated room",
+   "change": "A program that imitates speakers in a studio room. Helps with panning and centre. It adds its own tone, so references have to go through it as well."
+  },
+  {
+   "name": "A shaker or a small sub at low level",
+   "change": "Gives back what the body misses. Helps to judge a long sub note, not its level."
+  }
+ ],
+ "notes": [
+  "Bluetooth codes the sound with loss, often after a stream was coded already. Never judge the top of a master through it. As a check of how many people listen it is worth one play.",
+  "An analyser and an oscilloscope show the length and the level of the lowest notes, which small speakers do not play and headphones make you underrate.",
+  "The strongest of the three common crossfeed settings has the smallest number: 4.5 dB means the other side comes only 4.5 dB softer.",
+  "The preferred difference of 2 dB comes from a listening test with headphones brought to the same curve at the eardrum as the speakers. Your pair adds its own difference to it.",
+  "The pair whose sound you know best is worth more than a better one that you got last week."
+ ],
+ "sources": [
+  {
+   "name": "AES 135 (2013), abstract: preferred bass and treble on loudspeakers and headphones",
+   "url": "https://aes.org/publications/elibrary-page/?id=17042",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Bauer stereophonic-to-binaural, project page: crossfeed settings",
+   "url": "https://bs2b.sourceforge.net/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Tape Op 68 (2008): Mastering Focus, with mastering engineer Arnie Acosta",
+   "url": "https://tapeop.com/tutorials/68/mastering-focus",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, January 2021: when is a master done",
+   "url": "https://www.izotope.com/en/learn/mastering-when-is-a-track-done",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "room-for-mastering",
+  "mono-check",
+  "reference-tracks",
+  "translation",
+  "listening-level",
+  "stereo-width",
+  "quality-control",
+  "cleaning-and-repair"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/room-and-monitoring",
+   "title": "Room, headphones and listening path"
+  }
+ ],
+ "terms": [
+  "headphones",
+  "crossfeed",
+  "open-back",
+  "in-ears",
+  "headphone correction",
+  "binaural",
+  "monitoring without speakers"
+ ]
+}

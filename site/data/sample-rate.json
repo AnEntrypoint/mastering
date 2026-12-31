@@ -1,0 +1,249 @@
+{
+ "slug": "sample-rate",
+ "title": "Sample rate",
+ "section": "delivery",
+ "summary": "How many times a second the wave is stored, and what happens when that number is changed. Which rate to work at, which to deliver, how to convert without loss, and why the peaks have to be measured again.",
+ "choose": "Stay at the rate of the mix from start to end, and convert only where an outlet can't take it: 44.1 kHz for discs and DJ shops, 48 for picture, games and immersive audio. If the outlet takes the session's rate, don't convert at all. Raising the rate of a finished song wins nothing and is barred by services as a hi-res claim. For the word length see bit-depth-and-dither.",
+ "why": "A rate of 44.1 kHz holds everything up to 22.05 kHz, 48 kHz up to 24. To go down, a filter must first remove what lies above the new limit, or it folds back as false tones. Then the wave is worked out at the new points in time. Good filters keep all up to 20 kHz and take away 100 dB or more above the limit. The steeper they are, the longer they ring next to the limit, at 20 to 22 kHz, where few people hear. A flattened master has edges that hold content above that limit. Take it away and the tops swing over: that is why a file limited to the ceiling can come out of the converter higher.",
+ "steps": [
+  "Read the rate of the mix from the file and open the session at exactly that rate. A 48 kHz file in a 44.1 session plays 1.47 semitones too low if it isn't converted.",
+  "Keep every step in 32 bit float at that rate.",
+  "List what the outlets want. Give each the session's rate where it is taken.",
+  "Where a conversion is needed, do it on the music before the last limiter. Take the unlimited chain output, convert, then limit at the new rate with the same settings.",
+  "If you only have the limited file, leave it in float, turn it down by 3 dB, convert, measure the true peak (the wave between the samples) and bring it to the ceiling by gain.",
+  "Set the converter to its best quality: linear phase, flat to 20 kHz, at least 100 dB of rejection.",
+  "With the free tool ffmpeg, built with the soxr library: ffmpeg -i in.wav -af volume=-3dB,aresample=44100:resampler=soxr:precision=28 -c:a pcm_f32le out.wav. Its built-in converter dulls the top slightly unless you change its settings.",
+  "Convert music that runs through several songs as one file, and cut it afterwards. Converted one by one the songs click at the seams.",
+  "Test the converter once: send a sweep from 20 Hz to the limit of the source through it at -6 dBFS. In a spectrum over time there should be one rising line and nothing that comes back down.",
+  "Measure loudness and true peak of the new file, check its length (new samples = old samples times new rate through old rate), then go on to word length and dither."
+ ],
+ "settings": [
+  {
+   "name": "Rate while you master",
+   "sweet": "that of the mix",
+   "range": "44.1 to 192 kHz",
+   "below": "under 44.1 the top is missing",
+   "above": "slow, large files, no gain to hear",
+   "moves": "songs of one album in different rates: bring all to the highest",
+   "basis": "published"
+  },
+  {
+   "name": "Rate for a new production",
+   "sweet": "48 kHz",
+   "range": "44.1 to 96 kHz",
+   "below": "44.1 is just as fine for music alone",
+   "above": "double work for the computer",
+   "moves": "96 spares part of the oversampling and gives hi-res files",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rate for streaming",
+   "sweet": "that of the session",
+   "range": "44.1 to 192 kHz",
+   "below": "under 44.1 it is refused",
+   "above": "converted at the service",
+   "moves": "one large service brings all to 44.1 kHz, so leave room for its peaks",
+   "basis": "published"
+  },
+  {
+   "name": "Rate for a disc and for DJ shops",
+   "sweet": "44.1 kHz",
+   "range": "this alone for the disc, 48 in some shops",
+   "below": "not possible",
+   "above": "refused or converted by others",
+   "moves": "see cd-master and club-and-dj-files",
+   "basis": "published"
+  },
+  {
+   "name": "Rate for picture, games, immersive audio",
+   "sweet": "48 kHz",
+   "range": "48 to 96 kHz",
+   "below": "sync problems",
+   "above": "brought down to 48",
+   "moves": "see speech-film-and-games",
+   "basis": "published"
+  },
+  {
+   "name": "Conversion",
+   "sweet": "before the last limiter",
+   "range": "after it, with a new peak check",
+   "below": "fine",
+   "above": "the ceiling is broken by up to a few tenths",
+   "moves": "always before dither",
+   "basis": "published"
+  },
+  {
+   "name": "Room for a conversion after the limiter",
+   "sweet": "3 dB in a fixed format, none needed in float",
+   "range": "1 to 6 dB",
+   "below": "tops are cut",
+   "above": "only level given away",
+   "moves": "take the room out again by gain afterwards",
+   "basis": "published"
+  },
+  {
+   "name": "Rise of the true peak to reckon with",
+   "sweet": "0 to 0.3 dB",
+   "range": "0 to 1 dB",
+   "below": "open music",
+   "above": "dense, bright, clipped masters",
+   "moves": "in our tests -0.07 to +0.26 dB from 48 to 44.1 kHz",
+   "basis": "measured"
+  },
+  {
+   "name": "Rejection of what folds back",
+   "sweet": "120 dB",
+   "range": "96 to 150 dB",
+   "below": "false tones that fall while the melody rises",
+   "above": "slower, no gain",
+   "moves": "the sweep shows it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Flat up to",
+   "sweet": "20 kHz within 0.1 dB",
+   "range": "18 to 21 kHz",
+   "below": "duller air",
+   "above": "longer ringing near the limit",
+   "moves": "older programs and quick modes differ widely",
+   "basis": "estimate"
+  },
+  {
+   "name": "Number of conversions in all",
+   "sweet": "0 or 1",
+   "range": "0 to 2",
+   "below": "fine",
+   "above": "filters add up",
+   "moves": "keep a parent file at the first rate",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The length in seconds is the same to the sample period.",
+  "True peak and loudness of the new file are within 0.3 dB and 0.1 LU of the old one before you correct them.",
+  "The spectrum is the same up to 20 kHz.",
+  "The sweep leaves one clean line.",
+  "The file's header states the rate that the music really has."
+ ],
+ "faults": [
+  {
+   "hear": "Pitch and speed are wrong",
+   "cause": "the header was changed without converting, or a file was opened at another rate",
+   "fix": "convert properly from the original. 48 read as 44.1 is 8 % slow"
+  },
+  {
+   "hear": "The ceiling is broken after export",
+   "cause": "conversion after the limiter",
+   "fix": "convert first, limit after. Or trim by the excess"
+  },
+  {
+   "hear": "Whistling or metallic tones in the top, moving against the music",
+   "cause": "poor converter, content folds back",
+   "fix": "another converter or a better mode, check with the sweep"
+  },
+  {
+   "hear": "Duller than the session",
+   "cause": "gentle filter or two conversions",
+   "fix": "steeper setting, one conversion from the parent file"
+  },
+  {
+   "hear": "Clicks at the seams of a continuous album",
+   "cause": "each song was converted alone",
+   "fix": "convert the whole, then cut"
+  },
+  {
+   "hear": "Loudness of a 96 kHz file reads higher than its 48 kHz copy",
+   "cause": "noise or a tone above 24 kHz counts in",
+   "fix": "believe the 48 kHz reading, cut what lies above 24 kHz if it has no purpose"
+  },
+  {
+   "hear": "A 96 kHz file ends dead at 22 kHz",
+   "cause": "it was raised from 44.1",
+   "fix": "ask for the original rate, don't sell it as hi-res"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Minimum phase filter",
+   "change": "Rings only after a hit and not before. Turns the phase near the limit. A matter of taste for percussive music at 44.1 kHz, linear phase stays our pick."
+  },
+  {
+   "name": "Let the outlet convert",
+   "change": "Deliver 24 bit at the session's rate with -1 dBTP. Large services use good converters in float. Wins for simplicity, costs a few tenths of safety."
+  },
+  {
+   "name": "Raise the session to 96 kHz for the work",
+   "change": "Clippers and limiters alias less. With 4 to 8 times oversampling inside the tools the gain is gone, see oversampling. Convert once up, once down."
+  }
+ ],
+ "notes": [
+  "Hi-res means at least 24 bit and 88.2 kHz at one large service, 24 bit at 44.1 kHz at another. Neither is better sound by itself.",
+  "Archive at the first rate, 24 bit or float. Make the others from that.",
+  "From 88.2 to 44.1 kHz is no easier than from 96 with today's converters. Don't choose 88.2 for that reason.",
+  "The newest edition of the loudness standard, December 2026, keeps everything above 24 kHz out of the reading. Many meters don't yet. So for a hi-res file also measure a copy at 48 kHz.",
+  "A true peak meter needs 4 times the points at 44.1 and 48 kHz, 2 times at 96.",
+  "In a check of ours on one version of ffmpeg its built-in converter took 1.3 dB off a tone at 20 kHz on the way to 44.1 kHz. The soxr one took nothing."
+ ],
+ "sources": [
+  {
+   "name": "Sound On Sound (April 2015): the best way to downsample",
+   "url": "https://www.soundonsound.com/sound-advice/q-whats-best-way-downsample",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope RX 9 manual: resample",
+   "url": "https://s3.amazonaws.com/izotopedownloads/docs/rx9/en/resample/index.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Spotify for Artists: audio file formats",
+   "url": "https://support.spotify.com/artists/article/audio-file-formats/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Apple: file rules for stereo and hi-res music",
+   "url": "https://help.apple.com/itc/videoaudioassetguide/en.lproj/static.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Ian Stewart (2024): how to master an album",
+   "url": "https://www.izotope.com/en/learn/how-to-master-an-album",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Recording Academy (2017): how to deliver recorded music",
+   "url": "https://www.barryrudolph.com/recall/pdfs/delivery_recommendations_for_recorded_music_projects_10_10_17.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "ITU-R BS.1770-6 (December 2026): how loudness and true peak are measured",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-6-202612-I!!PDF-E.pdf",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "bit-depth-and-dither",
+  "true-peak",
+  "oversampling",
+  "cd-master",
+  "quality-control",
+  "file-for-mastering",
+  "order-of-the-chain"
+ ],
+ "terms": [
+  "sample rate",
+  "44.1 kHz",
+  "48 kHz",
+  "88.2 kHz",
+  "96 kHz",
+  "192 kHz",
+  "resampling",
+  "SRC",
+  "conversion",
+  "hi-res",
+  "aliasing",
+  "upsampling",
+  "ffmpeg",
+  "soxr"
+ ]
+}

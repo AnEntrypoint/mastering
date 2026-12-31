@@ -1,0 +1,243 @@
+{
+ "slug": "session-setup",
+ "title": "Setting up the session",
+ "section": "prep",
+ "summary": "An empty session with the mix, a few references, a chain that passes audio untouched until you switch something on, fixed meters, and a listening path that never gets into the file.",
+ "choose": "Set it up once, save it as a template and use it for every master, so that levels and meters always mean the same. A coding agent keeps the same thing as a folder and a script. For an album put all songs into one session, see album-loudness. Don't master inside the mix project: too many knobs, too little computing power, no fixed starting point.",
+ "why": "Mastering is about differences of a few tenths of a dB. They can only be judged when everything else stays put: same listening level, same meters, same loudness of what you compare. The commonest accidents of the whole trade also come from the setup and not from the sound: room correction printed into the file, a wrong sample rate, a limiter left on the listening path that hides an over. A clean layout makes each of them impossible or visible.",
+ "steps": [
+  "Open a new session at the sample rate of the mix file. Read the rate from the file. Processing in 32 bit float or better, no automatic stretching or normalising at import.",
+  "Lay out the tracks: 1 mix, working copy; 2 mix, untouched; 3 to 5 references; last, the finished master once it is rendered. Only one sounds at a time.",
+  "Put the chain on track 1 only, in the order given in order-of-the-chain, every stage switched off. References and the untouched mix must not run through it.",
+  "Send the sum to a separate listening path. Room or headphone correction, a safety limiter for the speakers, mono switch and dimmer live there. The file is rendered before this path.",
+  "Prove it: render 30 seconds with every stage off and subtract the mix file. The rest must be silence. If it isn't, something is on.",
+  "Set the levels: loudest 3 seconds of the mix to -18 LUFS with one gain at the start of the chain. Turn the references and the untouched mix down to the same loudness, a finished record usually by 6 to 12 dB.",
+  "Place the meters after the chain, before the listening path: loudness (short-term and integrated), true peak, spectrum with a fixed tilt and averaging, correlation of left and right. Always the same ones.",
+  "Test the meter once: a 997 Hz sine with peaks at -20 dBFS in both channels must read -20.0 LUFS. If it reads -23, the channels were averaged in place of added.",
+  "Set the volume knob to your marked position and leave it there. See listening-level.",
+  "Save as song_master01. A new number for each version, never an overwrite. Keep a text file beside it with the date, the mix file, all values and what was changed."
+ ],
+ "settings": [
+  {
+   "name": "Sample rate of the session",
+   "sweet": "that of the mix file",
+   "range": "44.1 to 192 kHz",
+   "below": "converting costs a change in peaks, for nothing",
+   "above": "slower, no gain from converting up",
+   "moves": "for an album with mixed rates the highest of them",
+   "basis": "published"
+  },
+  {
+   "name": "Internal precision",
+   "sweet": "32 bit float",
+   "range": "32 or 64 bit float",
+   "below": "fixed 24 bit clips between stages",
+   "above": "no difference that matters",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Working level",
+   "sweet": "-18 LUFS in the loudest 3 seconds",
+   "range": "-23 to -16 LUFS",
+   "below": "colouring tools stay idle",
+   "above": "they colour before you ask",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Match between tracks to compare",
+   "sweet": "within 0.5 dB, 0.2 dB for a verdict",
+   "range": "0.1 to 1 dB",
+   "below": "takes time, needed only at the end",
+   "above": "the louder one wins",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "References turned down by",
+   "sweet": "about 8 dB against an untouched mix",
+   "range": "4 to 14 dB",
+   "below": "they are louder and seem better",
+   "above": "they are quieter and seem dull",
+   "moves": "measure, don't guess",
+   "basis": "published"
+  },
+  {
+   "name": "Number of references",
+   "sweet": "3",
+   "range": "1 to 6",
+   "below": "one record's taste is copied",
+   "above": "no firm picture",
+   "moves": "same style, mastered, lossless files",
+   "basis": "several"
+  },
+  {
+   "name": "Meters in view",
+   "sweet": "4: loudness, true peak, spectrum, correlation",
+   "range": "2 to 6",
+   "below": "an over or a phase fault goes unseen",
+   "above": "you watch in place of listening",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Listening tools in the file",
+   "sweet": "none",
+   "range": "none",
+   "below": "nothing to fear",
+   "above": "correction is printed, wrong everywhere else",
+   "moves": "the most frequent accident",
+   "basis": "several"
+  },
+  {
+   "name": "Oversampling while working",
+   "sweet": "2 to 4 times",
+   "range": "1 to 8 times",
+   "below": "false tones while you judge",
+   "above": "delay and load",
+   "moves": "8 times or more for the final render, see oversampling",
+   "basis": "estimate"
+  },
+  {
+   "name": "Work before a break",
+   "sweet": "45 to 60 minutes, then 5 to 10 off",
+   "range": "20 to 90 minutes",
+   "below": "no flow",
+   "above": "ears adapt",
+   "moves": "",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "With all stages off, input and output cancel completely.",
+  "Switching between mix, chain and reference takes one key and changes tone, not volume.",
+  "Muting the listening path changes nothing in a rendered file.",
+  "Another person could open the session and tell which version went out."
+ ],
+ "faults": [
+  {
+   "hear": "Master sounds thin or odd on every other system",
+   "cause": "room or headphone correction was rendered with it",
+   "fix": "move it to the listening path, render again"
+  },
+  {
+   "hear": "References sound squashed",
+   "cause": "they run through your chain or through a limiter on the output",
+   "fix": "route them past the chain"
+  },
+  {
+   "hear": "Everything seems quieter than in the player",
+   "cause": "the program starts new paths at -10 dB, or the correction lowers the level",
+   "fix": "set the listening path to 0 dB and note its loss. Some correction tools take 6 dB"
+  },
+  {
+   "hear": "Pitch or tempo is off",
+   "cause": "session and file have different rates",
+   "fix": "session at the rate of the file"
+  },
+  {
+   "hear": "Hollow sound with a parallel path",
+   "cause": "one path comes later",
+   "fix": "switch on delay compensation, check by inverting a copy: it has to vanish"
+  },
+  {
+   "hear": "Render differs from what you heard",
+   "cause": "a stage in preview quality, a bypass forgotten, automation left",
+   "fix": "render, load the file on its own track and compare it with the live chain"
+  },
+  {
+   "hear": "A click at the start of the render",
+   "cause": "processors had no time to settle",
+   "fix": "start the render 1 to 2 seconds before the music, trim afterwards"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Folder and script",
+   "change": "One folder per song: in (mix, never changed), ref, work, out, notes. The script reads a small text file with all settings, writes each stage as a 32 bit float file, and logs loudness, true peak and peak to loudness ratio after each. The same input and settings must always give the same file."
+  },
+  {
+   "name": "Two listening paths",
+   "change": "One for speakers and one for headphones, each with its own correction, both live. You only put the headphones on. Set both to the same loudness."
+  },
+  {
+   "name": "Analyser on a silent side path",
+   "change": "A copy of the sum feeds the analyser and is never heard. It can't change the sound, even if it is a trial version with noise."
+  },
+  {
+   "name": "With outside equipment",
+   "change": "Send at -18 dBFS average, record the return at 24 bit on a new track, note the knob positions or take a picture. Then go on inside the computer."
+  }
+ ],
+ "notes": [
+  "One published engineer lowers every incoming mix by 2 to 3 dB before anything else. It is the same thought: a known starting level.",
+  "No dither anywhere in the session. It is switched on only for a 16 bit export, see bit-depth-and-dither.",
+  "Close mail and messages, and turn the screen away for the verdict. A curve in view changes what one believes to notice.",
+  "A fast render can send bursts to the speakers. Keep the safety limiter on the listening path for that.",
+  "Keep the template lean: five stages switched off are better than fifteen."
+ ],
+ "sources": [
+  {
+   "name": "Sonarworks: six tips for masters that translate (2019)",
+   "url": "https://www.sonarworks.com/blog/learn/6-tips-for-creating-masters-that-translate-well-to-all-systems",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope: how to master an album (2024)",
+   "url": "https://www.izotope.com/en/learn/how-to-master-an-album",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Produce Like A Pro: mastering in the box with Warren Sokol (2025)",
+   "url": "https://producelikeapro.com/blog/mastering-in-the-box-with-warren-sokol-making-loud-mixes-musical/amp/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "DPA Microphones: 32 bit floating point and other conversions",
+   "url": "https://www.dpamicrophones.com/mic-university/technology/32-bit-floating-point-and-other-conversions/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "ITU-R BS.1770-6 (2026): measuring loudness and true peak",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-6-202612-I!!PDF-E.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Apple Video and Audio Asset Guide: stereo delivery",
+   "url": "https://help.apple.com/itc/videoaudioassetguide/en.lproj/static.html",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "file-for-mastering",
+  "order-of-the-chain",
+  "listening-level",
+  "reference-tracks",
+  "equal-loudness",
+  "first-listen",
+  "archive-and-recall",
+  "levels-through-the-chain"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/room-and-monitoring",
+   "title": "Room, headphones and listening path"
+  },
+  {
+   "guide": "arrangement",
+   "page": "work/reference-tracks",
+   "title": "Reference tracks"
+  }
+ ],
+ "terms": [
+  "template",
+  "monitor path",
+  "routing",
+  "monitoring chain",
+  "project",
+  "bypass",
+  "null test"
+ ]
+}

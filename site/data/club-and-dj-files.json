@@ -1,0 +1,259 @@
+{
+ "slug": "club-and-dj-files",
+ "title": "Files for clubs and DJs",
+ "section": "outlets",
+ "summary": "The master that a DJ loads: which format every player reads, how loud and how high the peaks, what the mixer and the system do with it, and what the shops ask for.",
+ "choose": "For dance music that is sold in DJ shops, sent as a promo or played in your own set. For listeners at home the same piece may want a more open file, see streaming. How dense each style is taken stands in how-loud, the low end in low-end and mono-lows.",
+ "why": "In a set nothing evens out the level but the DJ. The file runs at its own loudness into a mixer, together with a second one, and then into a sound system with its own limiter. Three things follow. A file 3 dB under its neighbours needs gain that the DJ may not have. Two loud files at once add 3 dB, or up to 6 where their kicks fall together, and drive the output into limiting. And the limiter of the system presses a dense master a second time: its hits are gone already, so it only gets duller. The aim is loud enough to sit beside others, with as much hit left as that allows. Large systems play the lows from one summed signal, so stereo down there is lost or cancels.",
+ "steps": [
+  "Fix the loudness: the zone of the style from how-loud, its upper half if others will play it. For your own sets stay 1 to 3 LU lower and keep the hits.",
+  "Check the lows: below 120 Hz left and right have to agree, correlation 0.95 or more. Fold to mono and measure: the loss should stay under 0.5 LU. See mono-check.",
+  "Ceiling: -0.3 dBTP (true peak, the wave between the samples) if the file stays lossless, -1 dBTP if the shop also streams it or sells MP3.",
+  "Convert to 44.1 kHz before the limiter if the session runs at another rate. It is the rate that every player and every shop takes. See sample-rate.",
+  "Render WAV or AIFF with 24 bit, or 16 bit with dither where the shop asks for it.",
+  "Give the WAV a plain PCM header. Some command-line tools and editors write the extended kind for 24 bit, and older players refuse that. How to look: see quality-control.",
+  "Cut the start so that the first beat falls within 10 ms of the file's start, or exactly one bar after it. Keep the last tail whole.",
+  "Write the tags into the AIFF: title with the mix name in brackets, artist, tempo, key, code of the recording. See tags-and-codes.",
+  "Test the blend: play your file over a finished one of the same tempo, both at the same gain, 3 to 6 dB under full scale. Listen whether your kick still stands.",
+  "Load it once on a real player or in DJ software and jump to the drop. Then send it."
+ ],
+ "settings": [
+  {
+   "name": "Loudness for files others play",
+   "sweet": "upper half of the style's zone, for most club styles -9 to -7 LUFS",
+   "range": "-12 to -5 LUFS",
+   "below": "the DJ has to reach for the gain",
+   "above": "the system presses it a second time and it gets dull",
+   "moves": "see how-loud for each style",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness for your own sets",
+   "sweet": "1 to 3 LU under that",
+   "range": "up to 5 LU under",
+   "below": "your set seems weak after another DJ",
+   "above": "fine",
+   "moves": "only if the person at the desk knows and no loud file follows",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ceiling, lossless only",
+   "sweet": "-0.3 to -0.1 dBTP",
+   "range": "-1 to -0.1 dBTP",
+   "below": "a little softer, no harm",
+   "above": "converters and mixers clip",
+   "moves": "-1 dBTP when one file serves shops, streams and MP3",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sample rate",
+   "sweet": "44.1 kHz",
+   "range": "44.1 to 48 kHz, 96 only for newer players",
+   "below": "none",
+   "above": "older players show an error",
+   "moves": "48 kHz plays on every model of the largest maker in the table we read, shops want 44.1",
+   "basis": "published"
+  },
+  {
+   "name": "Word length",
+   "sweet": "24 bit, or 16 with dither",
+   "range": "16 to 24 bit",
+   "below": "quiet tails grow coarse without dither",
+   "above": "32 bit float isn't read",
+   "moves": "one shop names 16 bit in one help page and 24 in another: ask the distributor",
+   "basis": "published"
+  },
+  {
+   "name": "Format",
+   "sweet": "AIFF or WAV",
+   "range": "those, FLAC, or MP3 at 320 kbit/s",
+   "below": "lower rates lose the top, more so when slowed down",
+   "above": "nothing",
+   "moves": "AIFF holds tags and cover better. FLAC only on newer players",
+   "basis": "published"
+  },
+  {
+   "name": "Mono below",
+   "sweet": "90 to 120 Hz",
+   "range": "none to 200 Hz",
+   "below": "cancelling lows on a mono sub",
+   "above": "kick and bass seem small at home",
+   "moves": "see mono-lows",
+   "basis": "several"
+  },
+  {
+   "name": "Peak to loudness ratio (true peak minus integrated loudness)",
+   "sweet": "6 to 8 dB",
+   "range": "5 to 12 dB",
+   "below": "a flat block",
+   "above": "more gain needed",
+   "moves": "higher for your own sets",
+   "basis": "estimate"
+  },
+  {
+   "name": "Room in DJ software for two decks",
+   "sweet": "3 dB, 6 with effects",
+   "range": "0 to 12 dB",
+   "below": "its limiter works in each blend, kicks go first",
+   "above": "quieter, no harm",
+   "moves": "more with each further deck",
+   "basis": "published"
+  },
+  {
+   "name": "First beat after the start of the file",
+   "sweet": "0 to 10 ms, or exactly 1 bar",
+   "range": "0 to 2 bars",
+   "below": "a clipped attack",
+   "above": "beat grids are set wrong, cueing takes longer",
+   "moves": "no fade over the first beat",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tempo in the tags",
+   "sweet": "exact, whole numbers where the piece allows",
+   "range": "one decimal",
+   "below": "an empty field, the DJ has to measure",
+   "above": "a grid that drifts over 7 minutes",
+   "moves": "one distributor asks for one decimal, the tag standard for whole numbers",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "Beside three club masters of the style the gain knob stays where it is, within 1 dB.",
+  "In a blend with another loud file both kicks still have a front.",
+  "In mono the low end is as strong as in stereo.",
+  "The file opens at once on the oldest player you can find, with title and tempo shown."
+ ],
+ "faults": [
+  {
+   "hear": "A player shows an error or skips the file",
+   "cause": "extended WAV header, 32 bit float, 96 kHz or FLAC on an older model",
+   "fix": "44.1 kHz AIFF or WAV with a plain header, 16 or 24 bit"
+  },
+  {
+   "hear": "Loud and small on the big system",
+   "cause": "dense master, pressed again by the system's limiter",
+   "fix": "2 to 3 dB more peak ratio, or a version for your own sets. See smaller-than-before"
+  },
+  {
+   "hear": "The kick disappears when two tracks run",
+   "cause": "both at 0 dBTP, the software's limiter ducks them",
+   "fix": "3 to 6 dB of room in the software, ceiling at -0.3 and not over 0"
+  },
+  {
+   "hear": "Bass vanishes on one system",
+   "cause": "stereo or out of phase below 120 Hz",
+   "fix": "sides out below 100 to 120 Hz. See mono-lows"
+  },
+  {
+   "hear": "Hats hurt at high level",
+   "cause": "2 to 10 kHz seems louder the louder you play",
+   "fix": "check at 85 dB for 2 minutes, take 0.5 to 1 dB off at 6 to 9 kHz. See presence-and-harshness"
+  },
+  {
+   "hear": "The shop returns the file",
+   "cause": "mono file, wrong rate, peaks over 0 dBFS or missing fields",
+   "fix": "44.1 kHz stereo, peaks under 0, all fields filled"
+  },
+  {
+   "hear": "A long quiet opening is missed by the DJ",
+   "cause": "30 s of soundscape before the first kick",
+   "fix": "offer an extended mix with drums from the first bar, see alternate-versions"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One file for shop, promo and stream",
+   "change": "44.1 kHz, 24 bit, -1 dBTP, middle of the style's zone. Loses 0.7 dB in the club and saves a second delivery. Our pick when in doubt."
+  },
+  {
+   "name": "Version for your own sets",
+   "change": "2 to 3 dB more peak ratio, same average loudness by the gain knob. On a system with room above it the kick hits the chest. Needs an engineer who knows, and no louder file after it."
+  },
+  {
+   "name": "MP3 at 320 kbit/s for promos",
+   "change": "Ceiling -1 dBTP, coded from the 24 bit master. In a blind quiz at home people picked the WAV hardly more often than by chance. We found no controlled test on a club system. Fine for a first listen, lossless for the set."
+  },
+  {
+   "name": "Stems for a live set",
+   "change": "Don't master them. Render at equal levels with 6 dB of room and put one limiter on the sum of the set."
+  }
+ ],
+ "notes": [
+  "Automatic gain in DJ software brings loud and soft files to one level. Then a master that is 3 dB louder ends up equally loud and only flatter. Many DJs switch it off, and players without prepared files don't have it, so the level of the file still counts.",
+  "Finished masters have no room left. When you play them, keep the channel gain at or under the file's own level and let the equaliser only cut.",
+  "What one shop asks, read 31 December 2026: WAV, stereo, 44.1 kHz, 16 or 24 bit, no loudness rule. A distributor adds tempo with one decimal, key, mix name and separate fields for remixers. The shop's DJ stream is AAC at 128 or 256 kbit/s, or lossless, so the same master is heard both ways.",
+  "The low end of a club master is judged in a club or on good headphones, never on 5 inch speakers. See translation.",
+  "A system plays far louder than your desk. What is slightly sharp at 78 dB is painful at 100."
+ ],
+ "sources": [
+  {
+   "name": "Table of file formats read by club players, collected from their manuals",
+   "url": "https://github.com/joeselway/Pioneer-DJ-File-Formats",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Beatport support: creating new releases",
+   "url": "https://greenroomsupport.beatport.com/hc/en-us/articles/9444795955732-Create-New-Releases",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "LabelGrid: Beatport requirements",
+   "url": "https://help.labelgrid.com/en/distribution/beatport-requirements/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Native Instruments support: levels in DJ software",
+   "url": "https://support.native-instruments.com/support/solutions/articles/69000879489-digital-djing-and-sound-quality-handling-levels-in-traktor",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Native Instruments: DJ software manual, headroom setting",
+   "url": "https://docs.native-instruments.com/online-guides/traktor-pro-manual/en/preferences",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Digital DJ Pool (2026): MP3 against WAV for DJs",
+   "url": "https://digitaldjpool.com/blog/mp3-vs-wav-for-djs/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "how-loud",
+  "ceiling",
+  "mono-lows",
+  "psytrance-master",
+  "techno-and-house-master",
+  "tags-and-codes",
+  "sample-rate",
+  "lossy-coding"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "live/dj-friendly-tracks",
+   "title": "Tracks a DJ can use"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "work/dj-mixing",
+   "title": "Mixing finished tracks"
+  }
+ ],
+ "terms": [
+  "DJ",
+  "club master",
+  "CDJ",
+  "USB",
+  "AIFF",
+  "WAV",
+  "Beatport",
+  "promo",
+  "PA",
+  "sound system",
+  "auto gain",
+  "extended mix",
+  "320 kbps",
+  "headroom DJ"
+ ]
+}

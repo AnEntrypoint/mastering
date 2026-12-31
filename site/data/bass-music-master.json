@@ -1,0 +1,382 @@
+{
+ "slug": "bass-music-master",
+ "title": "Mastering bass music",
+ "section": "styles",
+ "summary": "Dubstep, glitch hop, midtempo and their relatives: slow drums, large gaps, and a bass that is distorted, changes by the half beat and fills the whole middle. The loudest music there is, because its sounds have almost no peaks left before it reaches you.",
+ "choose": "Take the first chain for drops built dense from distorted basses, the second for slower, roomier kinds with rests between the hits. If the drums run at double speed over a held sub, take drum-and-bass-master. If the voice is the main thing and the bass an 808, take hip-hop-master. A drop with more than 10 dB between peak and loudness isn't built for -6 LUFS: don't force it, choose the second chain.",
+ "why": "A folded or clipped growl is flat on top already, so it can be loud at a low peak and it hides further clipping, because new overtones land among its own. Under it lies a clean sine as sub, and that hides nothing. When both reach the clipper as one wave, the sub is cut whenever the growl rides on its crest, and a rasp comes with the rhythm of the low note. So the art is to clip the drums and the growl and leave the sine whole. The second half is silence. A drop with a gap of half a beat feels huge because of that gap. Limiters with a slow release and upward compression fill the gap with noise, and then the hit after it has nothing to stand against.",
+ "chains": [
+  {
+   "name": "Dubstep drop, dense, 140 beats a minute felt at 70",
+   "basis": "estimate",
+   "start": {
+    "lufs": -10.5,
+    "tp": -2.5
+   },
+   "text": "The mix was clipped in its groups and arrives with 8 dB of ratio. Two clippers with a different edge do more than the limiter. For lossless club files, loudness of the drop.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds near -17 LUFS",
+     "does": "so that filters and meters read normally",
+     "change": "-7.3 dB",
+     "lufs": -17.8,
+     "tp": -9.8
+    },
+    {
+     "name": "Mud of the growls",
+     "set": "-0.7 dB at 250 Hz, Q 0.8",
+     "does": "the basses change, this range stays full",
+     "change": "0.7 dB",
+     "lufs": -18.0,
+     "tp": -9.9
+    },
+    {
+     "name": "Highs",
+     "set": "dynamic band at 4 kHz, Q 1, up to -1.5 dB",
+     "does": "only the screaming notes give way",
+     "change": "0.5 dB on average",
+     "lufs": -18.1,
+     "tp": -10.0
+    },
+    {
+     "name": "Sub",
+     "set": "below 70 Hz, 3:1, 10 ms, 200 ms",
+     "does": "no sub note stands over the others",
+     "change": "1 dB at most",
+     "lufs": -18.1,
+     "tp": -9.9
+    },
+    {
+     "name": "Soft clipper",
+     "set": "+8.5 dB of gain into it, 4 dB knee, 8 times oversampled",
+     "does": "rounds drums and growl together",
+     "change": "1 dB off the tips",
+     "lufs": -9.7,
+     "tp": -2.2
+    },
+    {
+     "name": "Hard clipper",
+     "set": "+1.8 dB of gain into it, 8 times oversampled",
+     "does": "kick and snare fronts",
+     "change": "1 dB off the tips",
+     "lufs": -8.1,
+     "tp": -1.0
+    },
+    {
+     "name": "Limiter",
+     "set": "+2.1 dB, ceiling -0.3 dBTP, release 40 ms, look-ahead 1 ms",
+     "does": "holds the ceiling",
+     "change": "1.4 dB at the loudest hits",
+     "lufs": -6.4,
+     "tp": -0.3
+    }
+   ]
+  },
+  {
+   "name": "Glitch hop, 100 beats a minute, one file for streams",
+   "basis": "estimate",
+   "start": {
+    "lufs": -16.0,
+    "tp": -5.0
+   },
+   "text": "Single hits with air around them, many small sounds. More glue, less clipping, and a ceiling of -2 dBTP, because coders lift the peaks of loud, bright files. Ends under the zone of dubstep, by intention.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds near -18 LUFS",
+     "does": "starting point",
+     "change": "-2 dB",
+     "lufs": -18.0,
+     "tp": -7.0
+    },
+    {
+     "name": "Kick and bass apart",
+     "set": "+0.5 dB at 60 Hz, -0.8 dB at 180 Hz, Q 0.8",
+     "does": "weight for the big hit, room above it",
+     "change": "up to 0.8 dB",
+     "lufs": -18.2,
+     "tp": -7.0
+    },
+    {
+     "name": "Sides",
+     "set": "low cut at 120 Hz, +0.7 dB shelf from 6 kHz",
+     "does": "the small sounds move outwards",
+     "change": "0.7 dB",
+     "lufs": -18.2,
+     "tp": -6.9
+    },
+    {
+     "name": "Glue",
+     "set": "2:1, 30 ms, 200 ms, detector cut below 100 Hz, output +0.6 dB",
+     "does": "the changing basses become one voice",
+     "change": "1 dB at most",
+     "lufs": -18.1,
+     "tp": -6.6
+    },
+    {
+     "name": "Clipper",
+     "set": "+7 dB of gain into it, 2 dB knee, 8 times oversampled",
+     "does": "the big hit every second bar",
+     "change": "2 dB off the tips",
+     "lufs": -11.3,
+     "tp": -1.2
+    },
+    {
+     "name": "Limiter",
+     "set": "+2.1 dB, ceiling -2 dBTP, release 80 ms",
+     "does": "last level and the ceiling",
+     "change": "2.9 dB at the loudest hits",
+     "lufs": -9.7,
+     "tp": -2.0
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Cut out the first 16 bars of the drop and measure them alone. Do the same with the second drop. A whole-file value says nothing here, since half the piece is intro and break.",
+  "Split off everything under 80 Hz for a look, not for the render. If its wave is a clean sine, protect it from clipping. If it is already squared, expect 1 dB less room.",
+  "Mark each gap in the drop. In code: find stretches of 80 ms or more that lie 20 dB under the neighbours. Note their level now, to compare at the end.",
+  "Lower what screams by a dynamic band between 2.5 and 6 kHz. A fixed cut would dull the hats in the bars where no growl plays.",
+  "Clip softly first, hard second, about 1 dB each. After each stage play the sub alone through a high cut at 80 Hz. A buzz with the pitch of the note is too much.",
+  "Set the limiter to 2 dB at most. Its release must be over before the gap ends, so 40 to 60 ms.",
+  "Compare the gaps with your list. If they came up by more than the music did, by over 3 dB, find the reverb or noise in them and lower it in the mix.",
+  "Play the last bar of the build into the drop. If the drop reads less than 3 LU over the build, lower the build by 1 to 2 dB. See level-rides.",
+  "Make the stream file from the same chain with 2 dB less drive and a ceiling of -2 dBTP, and check it through a coder, see lossy-coding."
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness, drops",
+   "sweet": "-7 to -5 LUFS",
+   "range": "-9 to -3 LUFS",
+   "below": "the drop doesn't stand up to its neighbours",
+   "above": "distortion takes over",
+   "moves": "glitch hop and midtempo -10 to -8, with room between the hits",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio of the drop as it arrives",
+   "sweet": "7 to 9 dB",
+   "range": "6 to 11 dB",
+   "below": "nothing left to do but level",
+   "above": "too peaky for this loudness, go to the drums",
+   "moves": "dense growls 7, single hits with rests 11",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio after limiting",
+   "sweet": "5 to 6 dB",
+   "range": "4 to 8 dB",
+   "below": "all hits are equal",
+   "above": "soft in a set",
+   "moves": "6 is the last clean value for most mixes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clipping in all",
+   "sweet": "2 dB in two steps",
+   "range": "0 to 4 dB",
+   "below": "fine if the groups were clipped",
+   "above": "sub buzzes",
+   "moves": "hides in distorted basses, shows on clean ones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Knee of the first clipper",
+   "sweet": "3 to 5 dB",
+   "range": "0 to 6 dB",
+   "below": "edges on the sub",
+   "above": "works all the time, dulls",
+   "moves": "harder when no clean sub is there",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter at the loudest hits",
+   "sweet": "1 to 2 dB",
+   "range": "0.5 to 3 dB",
+   "below": "fine",
+   "above": "gaps fill, drums sink",
+   "moves": "smallest of all club styles",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter release",
+   "sweet": "40 to 60 ms",
+   "range": "25 to 100 ms",
+   "below": "bends the sub",
+   "above": "runs into the gaps",
+   "moves": "80 ms at 100 beats a minute",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the sub against the rest",
+   "sweet": "equal to your references within 2 dB below 60 Hz",
+   "range": "within 4 dB",
+   "below": "small on a system",
+   "above": "eats 1 to 2 LU of loudness",
+   "moves": "lower the longer its notes are",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dynamic band on the scream",
+   "sweet": "-1 to -2 dB at 2.5 to 6 kHz",
+   "range": "0 to -4 dB",
+   "below": "tires in one drop",
+   "above": "growl without teeth",
+   "moves": "needs to rest between the notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gaps after mastering",
+   "sweet": "at least 20 dB under the hits",
+   "range": "12 dB to silence",
+   "below": "the drop is one block",
+   "above": "real silence is right",
+   "moves": "measured in 50 ms windows",
+   "basis": "estimate"
+  },
+  {
+   "name": "Step from build to drop",
+   "sweet": "3 to 6 LU",
+   "range": "2 to 8 LU",
+   "below": "no impact",
+   "above": "the build is lost",
+   "moves": "over 1 s before and after",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ceiling for streams",
+   "sweet": "-2 dBTP",
+   "range": "-3 to -1 dBTP",
+   "below": "level given away",
+   "above": "the coder clips",
+   "moves": "this loudness is where coding lifts peaks most",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "The gaps are still gaps: at the same volume the room falls silent between two hits.",
+  "Through a high cut at 80 Hz the sub is a plain tone without buzz, in the loudest bar too.",
+  "The drums are one step in front of the growl, not inside it.",
+  "The second drop is as strong as the first when you listen to the whole piece."
+ ],
+ "faults": [
+  {
+   "hear": "A rasp that follows the sub notes",
+   "cause": "sub and growl are clipped as one wave",
+   "fix": "softer knee, 1 dB less, or a sub stem that joins after the clipper. See crackle-and-distortion"
+  },
+  {
+   "hear": "Loud but lifeless",
+   "cause": "gaps are filled, ratio under 5 dB",
+   "fix": "2 dB less drive, shorter release"
+  },
+  {
+   "hear": "The snare is a dull thump",
+   "cause": "it went through group clipper, two master clippers and the limiter",
+   "fix": "take one stage out, start with the hard one"
+  },
+  {
+   "hear": "On the phone there is only fizz",
+   "cause": "growls live over 2 kHz, sub under 60 Hz, nothing between",
+   "fix": "+0.7 dB at 400 to 800 Hz, wide. See translation"
+  },
+  {
+   "hear": "One bass sound jumps out by 3 dB",
+   "cause": "each sound was made alone at full level",
+   "fix": "turn that clip down in the mix. A bus compressor would press its neighbours too"
+  },
+  {
+   "hear": "Streams crackle, the file doesn't",
+   "cause": "coder adds 1 to 3 dB of peak at this loudness",
+   "fix": "ceiling -2 dBTP and 1 to 2 LU less for that file"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sub kept out",
+   "change": "Sub as its own stem: growl and drums through the clippers, sub added after them at its final level, then the limiter with 1 dB. Wins every time a clean sine lies under distortion. Costs one more file from the maker."
+  },
+  {
+   "name": "Clipper alone, limiter as a guard",
+   "change": "3 dB of clipping in two steps and 0.5 dB of limiting. Keeps gaps clean. Wins with short, hard sounds, loses with chords and voices."
+  },
+  {
+   "name": "Melodic kinds",
+   "change": "Saw chords and a sung part over half-time drums. Take slow and fast limiting from trance-master, stay at -8 to -7 LUFS, and duck the chords in the mix, not here."
+  },
+  {
+   "name": "Halftime at 85 with real space",
+   "change": "-10 to -9 LUFS, no hard clipper, glue 1.5 dB with 250 ms. Wins at home and in long sets."
+  }
+ ],
+ "notes": [
+  "No firm published loudness for dubstep was found. The zone is our judgement from the neighbouring styles, whose drops are put at -5 to -4 LUFS over 3 seconds.",
+  "Turned down to -14 LUFS a -6 master loses 8 dB. On such a service the version at -9 with 3 dB more peak wins at the same volume. Two files are worth the time here.",
+  "Every sound was distorted by design. Before you take a crackle out, ask whether it belongs. A fault is random, a design repeats with the pattern.",
+  "Upward compression (which lifts the quiet parts) is often in each sound already. On the master stay at 10 % or leave it.",
+  "Oversample the clippers 8 times in the final render. Bright, hard-clipped growls are the worst case for false tones, see oversampling.",
+  "Check the low end at 33 to 45 Hz: many drops sit there, and small rooms and headphones hide faults in that octave."
+ ],
+ "sources": [
+  {
+   "name": "Mastering The Mix (2026): how loud should you master",
+   "url": "https://www.masteringthemix.com/pages/how-loud-should-you-master",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Mastering The Mix (2024): how releases stand out",
+   "url": "https://www.masteringthemix.com/blogs/learn/secrets-to-making-your-music-stand-out",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Spotify for Artists: loudness normalisation",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Native Instruments: Nihil Young on mastering",
+   "url": "https://blog.native-instruments.com/mastering-with-nihil-young/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "how-loud",
+  "clipping",
+  "loud-and-clean",
+  "ceiling",
+  "lossy-coding",
+  "drum-and-bass-master",
+  "low-end",
+  "stem-mastering"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "styles/glitch-hop-and-bass-music",
+   "title": "Glitch hop and bass music"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "bass/growl-bass",
+   "title": "Growl bass"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/distortion-chains",
+   "title": "Distortion chains"
+  }
+ ],
+ "terms": [
+  "dubstep",
+  "glitch hop",
+  "bass music",
+  "midtempo",
+  "riddim",
+  "growl",
+  "half-time",
+  "drop",
+  "sub",
+  "loudest style"
+ ]
+}

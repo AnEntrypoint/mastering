@@ -1,0 +1,204 @@
+{
+ "slug": "low-mids",
+ "title": "The low mids",
+ "section": "tone",
+ "summary": "The range from about 150 to 800 Hz: warmth, body and the first overtones of the bass. Too much of it makes a mix muddy or boxy, too little makes it hollow. It is the range most often lowered in mastering.",
+ "choose": "When bass, voice and drums blur together, or when the whole seems to sit in a box, in every section. Not when just one pad or the reverb fills the range: then its channel is the place. If it only builds up in the full passages use a dynamic band, see dynamic-eq. If the lows below 120 Hz are the trouble, see low-end.",
+ "why": "Nearly every sound has energy here: bass overtones, voice, snare, guitars, pads, room. Each may be right alone, and the sum is too much. Because the ear is already fairly sensitive in this range and the meter counts it almost fully, a small cut moves loudness more than any other wide move of its size. What it uncovers above and below makes the mix sound clearer though nothing was added there.",
+ "steps": [
+  "Level the loudest section to -18 LUFS short-term, reference beside it at the same loudness.",
+  "Listen to 150 to 800 Hz alone through a band filter on the listening path, first the reference, then the mix. Ask whether it is a steady hum of everything or separate sounds.",
+  "Compute the level of 150 to 350 Hz and of 350 to 800 Hz against the whole for the fullest 30 s, compared with three references. Over 2 dB more counts.",
+  "Mud: bell at 250 Hz, Q 0.7 to 1, down 2 dB for the search only. Move the centre between 150 and 350 Hz until the voice or lead steps forward and the kick keeps its chest. Then come back to -0.5 to -1 dB.",
+  "Box: the same between 400 and 800 Hz, final cut -0.5 to -1 dB.",
+  "One tone of the bass that is always there: search 200 to 300 Hz with Q 2 to 4, cut 1 to 2 dB. Check the root: overtones lie at whole multiples of it, for a 49 Hz bass at 98, 147, 196 and 245 Hz.",
+  "Give back the loudness, 0.2 to 0.6 dB, and compare in and out. Do this before you judge: without it the cut always sounds thin.",
+  "Play on a small speaker or through a low cut at 200 Hz. If the bass line or the warmth of the voice has gone, take half of the cut back.",
+  "Try the same cut in the middle only and in the sides only. Keep the version that clears most with the least amount."
+ ],
+ "settings": [
+  {
+   "name": "Cut against mud",
+   "sweet": "-0.5 to -1 dB at 200 to 350 Hz",
+   "range": "-0.25 to -2 dB, 150 to 400 Hz",
+   "below": "stays foggy",
+   "above": "no body, the voice gets nasal",
+   "moves": "Q 0.7 to 1",
+   "basis": "published"
+  },
+  {
+   "name": "Cut against a boxy sound",
+   "sweet": "-0.5 to -1 dB at 400 to 800 Hz",
+   "range": "-0.25 to -2 dB",
+   "below": "cardboard",
+   "above": "thin snare, distant voice",
+   "moves": "often heard near 500 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift for body",
+   "sweet": "+0.5 dB at 400 to 500 Hz",
+   "range": "+0.25 to +1.5 dB",
+   "below": "stays thin",
+   "above": "boxy at once",
+   "moves": "Q 0.5 to 0.7, only if the curve has room there",
+   "basis": "published"
+  },
+  {
+   "name": "One overtone of the bass",
+   "sweet": "-1 to -2 dB near 260 Hz, Q 2 to 4",
+   "range": "200 to 300 Hz, -0.5 to -3 dB",
+   "below": "it covers its neighbours",
+   "above": "the bass line has a missing note",
+   "moves": "the place follows the key, the bass has to stay on few notes",
+   "basis": "once"
+  },
+  {
+   "name": "Dip against a straight slope in dance music",
+   "sweet": "2 to 4 dB somewhere in 200 to 500 Hz",
+   "range": "0 to 6 dB",
+   "below": "kick and bass hidden",
+   "above": "hollow",
+   "moves": "less with a voice. The dip is taught often, its depth is our figure",
+   "basis": "several"
+  },
+  {
+   "name": "Dynamic band for build-up",
+   "sweet": "300 Hz to 1 kHz, 1 to 2 dB at most",
+   "range": "250 Hz to 1.2 kHz, up to 3 dB",
+   "below": "nothing happens",
+   "above": "pads breathe, the sound thins out in the drop",
+   "moves": "active only in full passages. The amount is ours",
+   "basis": "several"
+  },
+  {
+   "name": "Sides only",
+   "sweet": "low shelf -0.5 to -1 dB at 200 Hz",
+   "range": "-0.5 to -2 dB, corner 120 to 300 Hz",
+   "below": "no more air in the picture",
+   "above": "the picture gets thin and cold",
+   "moves": "see mid-side-eq",
+   "basis": "published"
+  },
+  {
+   "name": "Gain given back after the cut",
+   "sweet": "a quarter to a third of the cut",
+   "range": "0.1 to 0.7 dB",
+   "below": "the cut version loses by level",
+   "above": "it wins by level",
+   "moves": "measured: 2 dB cut cost about half a dB of loudness",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level against references",
+   "sweet": "within 1.5 dB per octave",
+   "range": "1 to 3 dB",
+   "below": "you copy the others",
+   "above": "a clear fault",
+   "moves": "3 dB more is normal for voice and guitar music against club music",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Bass notes have a pitch, not only a push.",
+  "The voice or lead came forward though its own range was not touched.",
+  "On a small speaker the piece is still warm.",
+  "Between the hits there is less, not nothing."
+ ],
+ "faults": [
+  {
+   "hear": "Clearer, but cold",
+   "cause": "cut too deep or too wide",
+   "fix": "half the amount, or only in the sides"
+  },
+  {
+   "hear": "Still muddy after 2 dB",
+   "cause": "one sound or its reverb fills the range",
+   "fix": "find it in the mix: low cut on pads and reverb, see back-to-the-mix"
+  },
+  {
+   "hear": "The snare lost its body",
+   "cause": "its ground tone lies at 150 to 250 Hz",
+   "fix": "centre up to 300 to 350 Hz, or down to 140"
+  },
+  {
+   "hear": "One bass note disappears",
+   "cause": "the narrow cut sits on a note, not on an overtone all notes share",
+   "fix": "wider and shallower, or a dynamic band"
+  },
+  {
+   "hear": "Boxy only in the drop",
+   "cause": "layers add up",
+   "fix": "dynamic band, or turn a layer down there"
+  },
+  {
+   "hear": "Boxy on headphones, fine on speakers",
+   "cause": "the room swallows 300 to 500 Hz at your seat",
+   "fix": "believe the headphones and the references, see room-for-mastering"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Lift the presence instead",
+   "change": "+0.5 dB at 3 kHz makes the low mids seem less. Wins on a mix that is dark but not thick. Loses on one that is already hard."
+  },
+  {
+   "name": "Shape with the low lift",
+   "change": "A lift at 40 Hz and a cut at 160 to 200 Hz in one go when the mix needs both. See broad-eq."
+  },
+  {
+   "name": "Change the reverb",
+   "change": "If groups are at hand: low cut at 250 to 400 Hz on the reverb return. Clears more than 1 dB on the sum."
+  }
+ ],
+ "notes": [
+  "Schools differ on the place of the dip in dance music: one says 200 to 300 Hz, another 200 to 800. We start at 250 and let the search decide, because kick and bass of each piece leave a different gap.",
+  "There is also a warning against carving that dip into the finished mix just because others have it. We share it. If the parts there sound good together, the curve may stay full.",
+  "A tone that rubs against a minor key can be the overtone at five times the root of the bass: it is a major third, two octaves up. The one at three times the root is the fifth of the key and hides better. Compute both before you search, and test each with the same cut.",
+  "After any change below 120 Hz listen to this range anew. A stronger bottom makes the low mids of the bass appear fuller, though nothing changed in them.",
+  "Our figures on the loudness of such a cut stand in broad-eq."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "B&H Explora: four tips for equalising in mastering",
+   "url": "https://www.bhphotovideo.com/explora/node/47371",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "low-end",
+  "tonal-balance",
+  "broad-eq",
+  "dynamic-eq",
+  "mid-side-eq",
+  "single-resonances",
+  "boomy-or-thin",
+  "back-to-the-mix"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/eq-and-masking",
+   "title": "EQ and masking"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/bass-processing",
+   "title": "Bass processing"
+  }
+ ],
+ "terms": [
+  "mud",
+  "boxy",
+  "body",
+  "warmth",
+  "lower midrange",
+  "250 Hz",
+  "nasal"
+ ]
+}

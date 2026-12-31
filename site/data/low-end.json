@@ -1,0 +1,307 @@
+{
+ "slug": "low-end",
+ "title": "The low end",
+ "section": "tone",
+ "summary": "Everything below about 150 Hz: sub, the fundamentals of kick and bass, and the first step above them. It holds most of the power of a modern mix, counts least on a loudness meter and is the range where rooms lie most.",
+ "choose": "When kick and bass are too weak, too strong or run together in every section against references of the style. Use a wide move of up to 1.5 dB here. If kick and bass are wrong against each other, no equaliser on the sum can part them: go back to the mix. If single notes jump out, use low-band-compression or dynamic-eq. For inaudible rumble see low-cut, for stereo lows see mono-lows.",
+ "why": "A 50 Hz wave needs a large swing to seem as loud as the middle of the range, so lows set the peaks and drive every compressor and limiter behind them. The loudness meter follows the ear and gives a 50 Hz tone 4.6 dB less than a 1 kHz tone of the same level. More bass therefore costs headroom and adds little on the meter. The range just above, 150 to 350 Hz, covers the bass from the top: often the bass gets clearer when that part goes down, not when the bass goes up.",
+ "chains": [
+  {
+   "name": "Light but clean club mix gets a bottom",
+   "basis": "estimate",
+   "start": {
+    "lufs": -18.2,
+    "tp": -4.0
+   },
+   "text": "Tone first, then control, then the level goes back. The compressor works only below 120 Hz. Stop after the second line if the lows are even.",
+   "stages": [
+    {
+     "name": "Low lift",
+     "set": "+1.5 dB wide at 40 Hz",
+     "does": "weight under the kick",
+     "change": "+1.5 dB",
+     "lufs": -18.0,
+     "tp": -3.6
+    },
+    {
+     "name": "Cut above it",
+     "set": "-1 dB at 180 Hz, Q 0.8",
+     "does": "keeps the bass clear of mud",
+     "change": "-1 dB",
+     "lufs": -18.3,
+     "tp": -3.7
+    },
+    {
+     "name": "Low band",
+     "set": "below 120 Hz, 2:1, 30 ms attack, 200 ms release",
+     "does": "evens out bass notes",
+     "change": "1 to 1.5 dB off at most",
+     "lufs": -18.4,
+     "tp": -3.3
+    },
+    {
+     "name": "Gain",
+     "set": "+0.2 dB",
+     "does": "back to the working level",
+     "change": "+0.2 dB",
+     "lufs": -18.2,
+     "tp": -3.1
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Listen on speakers that reach 40 Hz, or on headphones you know, at your fixed level. If you have neither, trust figures and references more than ears here.",
+  "Compute the level of 20 to 60 Hz and of 60 to 120 Hz against the whole for the fullest 30 s, for the mix and for three references at equal loudness. Up to 4 dB apart below 60 Hz can be the key alone. Between 60 and 120 Hz 2 dB is a fault.",
+  "Play mix and references through a high cut at 100 to 120 Hz on the listening path. This is what one hears outside the club door. The start of each bass note should be clear, kick and bass should take turns.",
+  "Read kick against bass on a level meter: the kick's 50 to 60 Hz should stand slightly over the bass. We put that at 1 to 3 dB. If they are equal, the low end turns into one long rumble. Send that back to the mix.",
+  "Too much of everything: low shelf -0.5 to -1.5 dB, corner at 80 to 100 Hz. Too little: first try -0.5 to -1 dB at 160 to 250 Hz, then a shelf of +0.5 to +1 dB from 60 to 80 Hz.",
+  "Set the level back and listen at a normal and at a low volume. Then listen to the mids again: more lows make the bass sound more present higher up as well.",
+  "If the lows are uneven, not wrong, control them after the equaliser with 1 to 2 dB of compression below 120 Hz. See low-band-compression.",
+  "Push the limiter for a moment, matched in level, and watch what sets it off. Kick and bass should lead it. When the shelf makes it work more than 1 dB harder at the same loudness, take half of the shelf back.",
+  "Check in mono and, for club music, against two finished records on a large system."
+ ],
+ "settings": [
+  {
+   "name": "Move on the whole low range",
+   "sweet": "0.5 to 1 dB",
+   "range": "0.25 to 2 dB",
+   "below": "no change to hear",
+   "above": "the balance of kick and bass to everything else was wrong in the mix",
+   "moves": "cut a little more freely than you lift",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shelf corner",
+   "sweet": "70 to 100 Hz",
+   "range": "50 to 150 Hz",
+   "below": "only sub, small systems never show it",
+   "above": "mud comes up too",
+   "moves": "near the lower edge for low keys",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift with a cut above it",
+   "sweet": "up to +2 dB at 40 Hz and about -1 dB at 160 to 200 Hz",
+   "range": "+0.5 to +3 dB, -0.5 to -2 dB",
+   "below": "not worth two bands",
+   "above": "the middle of the bass is gone on small speakers",
+   "moves": "for clean club mixes that are light at the bottom",
+   "basis": "once"
+  },
+  {
+   "name": "Kick over bass at 50 to 60 Hz",
+   "sweet": "1 to 3 dB, slightly over it",
+   "range": "0 to 5 dB",
+   "below": "one dull rumble",
+   "above": "the bass is missing between the kicks",
+   "moves": "the direction is taught, the figure is ours",
+   "basis": "estimate"
+  },
+  {
+   "name": "Boom",
+   "sweet": "-0.5 to -1 dB at 100 to 150 Hz, Q about 1",
+   "range": "-0.5 to -2 dB",
+   "below": "stays boomy",
+   "above": "the kick loses its chest",
+   "moves": "one long note only: go for the note",
+   "basis": "published"
+  },
+  {
+   "name": "Tidying the bass in house music",
+   "sweet": "-0.5 to -1 dB at 160 Hz or 320 Hz",
+   "range": "-0.5 to -2 dB",
+   "below": "bass covers voice and snare",
+   "above": "thin on small speakers",
+   "moves": "these are octaves of an 80 Hz tone. Use the overtones of your own root",
+   "basis": "published"
+  },
+  {
+   "name": "Stereo content",
+   "sweet": "none below 90 to 120 Hz",
+   "range": "mono below 70 to 200 Hz",
+   "below": "the bass moves about and vanishes in mono",
+   "above": "wide basses fall together",
+   "moves": "see mono-lows",
+   "basis": "several"
+  },
+  {
+   "name": "Allowed distance from references below 60 Hz",
+   "sweet": "up to 4 dB",
+   "range": "3 to 6 dB",
+   "below": "you correct the key",
+   "above": "a missing sub is passed over",
+   "moves": "long notes read higher than short ones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the averaged section",
+   "sweet": "20 to 40 s, full groove",
+   "range": "8 s to the whole piece",
+   "below": "one note decides",
+   "above": "breaks pull the value down",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "High cut for the check",
+   "sweet": "100 to 120 Hz",
+   "range": "80 to 150 Hz",
+   "below": "only rumble",
+   "above": "mids hide the answer",
+   "moves": "on the listening path, never in the render",
+   "basis": "once"
+  }
+ ],
+ "tests": [
+  {
+   "title": "What the limiter has to do for the lows, and for the tips",
+   "text": "Our sub-heavy dance mix, peak 15 dB over its loudness, brought to two loudness values at a ceiling of -0.3 dBTP. Each pair is deepest and average reduction. Taming tips at the sources helps far more than turning down the whole bottom. Even so a mix this peaky is not ready for -8.5 LUFS.",
+   "head": [
+    "Version of the mix",
+    "To -10 LUFS: deepest, average",
+    "To -8.5 LUFS: deepest, average"
+   ],
+   "rows": [
+    [
+     "As it was",
+     "10.5 dB, 3.4 dB",
+     "14.7 dB, 5.8 dB"
+    ],
+    [
+     "Kick and bass 4 dB down",
+     "9.9 dB, 2.8 dB",
+     "13.9 dB, 5.0 dB"
+    ],
+    [
+     "The same, with 4 dB clipped off kick, snare and lead on their channels",
+     "7.9 dB, 2.2 dB",
+     "12.1 dB, 4.6 dB"
+    ],
+    [
+     "Kick and bass level left alone, tips tamed on all groups (kick 4, snare 6, hats 5, lead 4, bass 2 dB)",
+     "7.3 dB, 2.1 dB",
+     "11.9 dB, 4.7 dB"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "With only the range under 120 Hz playing you can still tap to the groove.",
+  "Kick and bass can be told apart at a low volume.",
+  "The lows are the highest part of the curve, and no other tone rises above them.",
+  "The limiter shows its deepest dips on the kick and returns to 0 before the next one."
+ ],
+ "faults": [
+  {
+   "hear": "Big in the studio, boomy in the car",
+   "cause": "the lift lies at 80 to 150 Hz, not in the sub",
+   "fix": "lower that range by 0.5 to 1 dB. See different-elsewhere"
+  },
+  {
+   "hear": "Heavy, but the loudness stays low",
+   "cause": "energy that the meter counts little and the limiter counts fully",
+   "fix": "low shelf -1 dB, or shorter kick and bass tails in the mix"
+  },
+  {
+   "hear": "No bass on a phone",
+   "cause": "there are no overtones at 150 to 500 Hz",
+   "fix": "a little saturation instead of more sub, see saturation"
+  },
+  {
+   "hear": "Single notes boom",
+   "cause": "a note meets a room mode, or the bass is uneven",
+   "fix": "compare on headphones. If it is in the file: dynamic bell on that note, 1 to 2 dB"
+  },
+  {
+   "hear": "The kick lost weight after the lift",
+   "cause": "the shelf raised the bass more than the kick",
+   "fix": "no shelf, cut at 160 to 200 Hz instead, or go back to the mix"
+  },
+  {
+   "hear": "The bass covers all else in a sad key",
+   "cause": "one overtone of the bass, often at 200 to 300 Hz",
+   "fix": "-1 to -2 dB on that overtone, see low-mids"
+  },
+  {
+   "hear": "Round in the morning, thin at night",
+   "cause": "the ear got used to a lot of bass",
+   "fix": "reference first, then judge"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Turn the source down",
+   "change": "When the mix is still open: kick and bass together down by a few tenths up to 1 dB before anyone equalises. Always the first choice."
+  },
+  {
+   "name": "Level of the low band as a shelf",
+   "change": "A splitter at 120 Hz with only the output of the low band moved by 0.5 to 1 dB. The same as a shelf, and handy when the band is compressed there anyway. The split turns the wave, see filter-phase."
+  },
+  {
+   "name": "Shorten instead of cutting",
+   "change": "A track that is heavy in the lowest octave often has notes that are too long. Shorter decays on kick and bass give more room than any shelf. Only possible in the mix."
+  },
+  {
+   "name": "Lows for vinyl",
+   "change": "A steady, centred low end is cut louder. Leave the last decision to the cutter, see vinyl."
+  }
+ ],
+ "notes": [
+  "In our test a cut of 4 dB on kick and bass saved the limiter only 0.6 to 0.8 dB, while 4 dB clipped off kick, snare and lead on their own channels saved about 2 more. Tips cost more than lows once a mix is as peaky as this one.",
+  "Compressors with a tone of their own often add a small bump in the bass. Go back after the compressor stage and lower the shelf by 0.5 dB rather than add another filter behind it.",
+  "In a small room some notes are missing at the seat and double at the wall. If one note is weak on speakers and right on headphones, it is the room. See room-for-mastering.",
+  "Lows that wander between the speakers mostly come from pads and voices with rumble in their sides, seldom from the bass itself.",
+  "A program can find the lowest note: take the spectrum of a bass-only passage with blocks of 32768 samples at 48 kHz (1.5 Hz per step) and pick the lowest peak that lies within 12 dB of the highest."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "UJAM with Mastering The Mix (2021): mastering house music",
+   "url": "https://www.ujam.com/tutorials/tips-for-mastering-house-music/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "ITU-R BS.1770-6 (2026): how loudness is measured",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-6-202612-I!!PDF-E.pdf",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "low-cut",
+  "low-mids",
+  "low-band-compression",
+  "mono-lows",
+  "boomy-or-thin",
+  "tame-the-mix-first",
+  "tonal-balance",
+  "psytrance-master"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "bass/kick-and-bass-fit",
+   "title": "Kick and bass fit"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/bass-processing",
+   "title": "Bass processing"
+  }
+ ],
+ "terms": [
+  "sub",
+  "bass",
+  "kick",
+  "808",
+  "low shelf",
+  "fundamental",
+  "weight",
+  "boom",
+  "rumble"
+ ]
+}

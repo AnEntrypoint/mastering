@@ -1,0 +1,226 @@
+{
+ "slug": "presence-and-harshness",
+ "title": "Presence and harshness",
+ "section": "tone",
+ "summary": "The range from 1 to 8 kHz carries words, attack and closeness, and it is where the ear is most sensitive. Half a dB decides between clear and tiring.",
+ "choose": "Lift here when voice or lead stands behind the rest in every section and the mix is not already bright. Cut here when the piece gets unpleasant as you turn it up. When only esses, a crash or a sharp lead hurts, a fixed cut dulls everything for the sake of moments: use a dynamic band. When a single part is too loud, its fader is the tool. For the range above 8 kHz see air.",
+ "why": "The ear canal rings at around 3 kHz, so little power there is heard as a lot. Pain, alarm and speech live there. Dense music fills it with leads, snares, voices and the overtones that clipping adds. As long as peaks are short they sound like attack. When the range is full without a pause, the ear tires. A limiter makes it worse, since it brings up what lies between the peaks.",
+ "steps": [
+  "Set your normal level. Harshness judged too softly is missed: the ear's extra sensitivity here changes with level.",
+  "Give the fault its name. Short peaks at 2 to 4 kHz: snare, claps, plucks. A steady hardness near 3 kHz: voices, leads, guitars. A scratch at 5 to 6 kHz: esses, hats, distortion. A nagging tone near 1.2 kHz: telephone, horn.",
+  "Check whether it is always there. Play three sections and note the time of each sore spot. Compute the 2 to 6 kHz level against the whole every 0.4 s: a steady high value calls for a fixed cut, single jumps of 3 dB or more for a dynamic one.",
+  "Always there: bell at the named place, Q 0.7 to 1, -0.5 dB, then -1 dB. Match the loudness and stop at the first value where you want to turn up instead of down.",
+  "Comes and goes: dynamic band on the same place, 1 to 3 dB at most, resting in between. See dynamic-eq for the times.",
+  "Voice or lead too far back: first try -0.5 dB at 250 to 350 Hz. If that is not enough, +0.5 dB at 3 to 4 kHz, Q 0.7.",
+  "Test it in the middle alone: voice and snare sit there, wide synths don't. A cut only where the fault is leaves the rest alone.",
+  "Switch clipper and limiter on at matched loudness and listen again. If the hardness comes back, it is made there: less drive, not more equaliser.",
+  "Last check 5 to 6 dB louder than normal for ten seconds. It may be loud, it must not hurt."
+ ],
+ "settings": [
+  {
+   "name": "Cut against hardness",
+   "sweet": "-0.5 to -1 dB at 3 to 5 kHz",
+   "range": "-0.25 to -2 dB, 2 to 8 kHz",
+   "below": "still tiring",
+   "above": "words and attack go, the mix steps back",
+   "moves": "Q 0.7 to 1",
+   "basis": "published"
+  },
+  {
+   "name": "Lift for presence",
+   "sweet": "+0.5 dB at 3 to 5 kHz",
+   "range": "+0.25 to +1.5 dB",
+   "below": "voice stays behind",
+   "above": "sharp as soon as it is played loud",
+   "moves": "less before heavy limiting",
+   "basis": "published"
+  },
+  {
+   "name": "Edge of the kick",
+   "sweet": "leave 1 to 5 kHz alone",
+   "range": "+0.5 dB at 2 to 4 kHz",
+   "below": "soft front",
+   "above": "hard and boxy",
+   "moves": "a peak at 6 to 8 kHz is sharp, not punchy",
+   "basis": "once"
+  },
+  {
+   "name": "Upper-mid dip in dance music",
+   "sweet": "1 to 3 dB somewhere in 2 to 5 kHz",
+   "range": "0 to 5 dB",
+   "below": "tires on a large system",
+   "above": "leads vanish",
+   "moves": "small with vocals. The dip is taught often, its depth is our figure",
+   "basis": "several"
+  },
+  {
+   "name": "Dynamic band for esses",
+   "sweet": "2 to 8 kHz, under 1 to 5 ms attack, about 25 ms release, 2 to 3 dB off",
+   "range": "4:1 to 10:1, 1 to 5 dB off",
+   "below": "esses still jump",
+   "above": "lisping, dull hats",
+   "moves": "longer release if it crackles. The depth is our figure",
+   "basis": "published"
+  },
+  {
+   "name": "Dynamic band for a sharp part",
+   "sweet": "-1 to -3 dB while it plays, 5 to 20 ms attack, 80 to 150 ms release",
+   "range": "-0.5 to -4 dB",
+   "below": "not caught",
+   "above": "other sounds duck with it",
+   "moves": "attack longer if the front may stay",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shift in 2 to 6 kHz that counts against references",
+   "sweet": "1.5 dB",
+   "range": "1 to 2.5 dB",
+   "below": "chasing taste",
+   "above": "too hard or too dull in any playlist",
+   "moves": "lower limit than elsewhere, as the ear is finer here",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the hard spot over its surroundings",
+   "sweet": "under 3 dB in a third of an octave",
+   "range": "up to 5 dB for a lead",
+   "below": "flat, no part leads",
+   "above": "it draws the ear all the time",
+   "moves": "read off the fullest 30 s",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loud test",
+   "sweet": "5 to 6 dB over your working level, 10 s",
+   "range": "3 to 8 dB",
+   "below": "no new answer",
+   "above": "dulls the ear for the next hour",
+   "moves": "once, at the end",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You want to turn it up.",
+  "Words can be followed at low volume, and no single one jumps out at high volume.",
+  "The snare cracks and then is gone.",
+  "With the dynamic band's meter in view, it moves only on the sore spots."
+ ],
+ "faults": [
+  {
+   "hear": "Tires after a minute, though nothing sticks out",
+   "cause": "the whole range is full, or the limiter filled it",
+   "fix": "-0.5 to -1 dB wide at 3 to 4 kHz, less drive. See loud-and-clean"
+  },
+  {
+   "hear": "Esses whistle",
+   "cause": "the voice, or a top shelf that lifts them",
+   "fix": "dynamic band on esses in the middle only. Then lower the shelf"
+  },
+  {
+   "hear": "The hat bites at 6 to 8 kHz",
+   "cause": "too loud in the mix, or the range under it too weak",
+   "fix": "-0.5 to -1 dB at 7 kHz, or +0.5 dB at 4 to 6 kHz if the mids are thin"
+  },
+  {
+   "hear": "After the cut everything is far away",
+   "cause": "too wide or too deep",
+   "fix": "half of it, or only on the sound that hurts"
+  },
+  {
+   "hear": "Hard in the centre only",
+   "cause": "voice, snare or lead",
+   "fix": "the same cut on the middle only, see mid-side-eq"
+  },
+  {
+   "hear": "Harsh after coding",
+   "cause": "low data rates turn dense highs into gurgling",
+   "fix": "less in the top, see lossy-coding"
+  },
+  {
+   "hear": "It scratches in rhythm with the kick",
+   "cause": "clipping in the mix or in your chain",
+   "fix": "see crackle-and-distortion"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Fill below instead of cutting",
+   "change": "A thin mix seems harsh. +0.5 dB at 400 to 500 Hz can cure it with nothing taken from the words."
+  },
+  {
+   "name": "Many narrow bands that follow",
+   "change": "A tool with hundreds of small bands that pulls down whatever stands out. Limit it to the sore range, 1 to 2 dB at most, and listen to what it removes. Wins on dense mixes with many small peaks. Loses when it runs all the time: then all attacks turn soft."
+  },
+  {
+   "name": "Soft saturation",
+   "change": "Peaks are rounded and the top falls by some tenths. In our test driving peaks to the end of the curve took 0.3 dB from 6 to 16 kHz. See saturation."
+  },
+  {
+   "name": "For discs cut in lacquer",
+   "change": "Treat an ess that might be a problem as one: dynamic band at 5 to 9 kHz. See vinyl."
+  }
+ ],
+ "notes": [
+  "A loudness meter counts 3 kHz about 3 dB stronger than 1 kHz. A hard mix therefore reads loud and is turned down more by a service than a round one.",
+  "Where to look first differs between texts: 3 to 5 kHz for some, up to 8 for others, 2 to 6 in dance music. Our pick is to start at 3 kHz with a wide band and move upwards, since the ear's peak is there.",
+  "Harshness that was in one sound can't be removed from the sum without a price. A dip of a couple of dB on that channel costs nothing.",
+  "Fixed cuts before the limiter save it work only when snares or leads set it off. See push-test.",
+  "If you cut here in every master you make, check the speakers and the room before the music."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Bob Macciochi, mastering engineer (2025): interview",
+   "url": "https://www.izotope.com/en/learn/bob-macciochi",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Adam Kagan, mastering engineer (2020): multiband compression in mastering",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-compression-pt-ii-multiband-compression",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Tiki Horea, mastering engineer (2020): stereo equaliser techniques",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-stereo-eq-techniques",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "air",
+  "dynamic-eq",
+  "tonal-balance",
+  "dull-or-sharp",
+  "mid-side-eq",
+  "broad-eq",
+  "loud-and-clean",
+  "listening-level"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/dynamic-eq",
+   "title": "EQ that follows: harsh sweeps and hiss"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/eq-and-masking",
+   "title": "EQ and masking"
+  }
+ ],
+ "terms": [
+  "presence",
+  "harsh",
+  "shrill",
+  "sibilance",
+  "esses",
+  "de-esser",
+  "upper mids",
+  "3 kHz",
+  "fatigue",
+  "bite"
+ ]
+}

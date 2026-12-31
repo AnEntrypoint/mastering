@@ -1,0 +1,210 @@
+{
+ "slug": "album-tone",
+ "title": "One tone for the album",
+ "section": "album",
+ "summary": "Making songs that were mixed on different days, in different rooms or by different people sound like one record, with small tilts and wide moves against one song that serves as the measure.",
+ "choose": "When songs side by side jump in colour: one dull, the next sharp, one with twice the bass. Skip it when the jump is meant, such as an acoustic piece between two electronic ones: there only lows and top should stay in the same world. If a song is more than 2 dB off over a wide range, the mix is the place. Do tone before the final levels, see album-loudness.",
+ "why": "Alone, each song can seem right, because the ear gets used to its colour in half a minute. At the join it still carries the old colour, and the new song is judged against it. So songs of one album need less perfection each and more kinship. The ear is most sensitive to wide shifts here, to the balance of low, middle and high. That is why one tilt of half a dB does more than five precise bands. Arrangements differ, so the curves must differ too: a song without cymbals has less at 10 kHz and still belongs.",
+ "steps": [
+  "Bring the loudest parts of all songs to the same loudness, within 0.5 dB.",
+  "Choose the measure: the song that sounds best to you and to the client and has the full line-up. Check it against 2 or 3 outside references first, or the whole album takes over its fault.",
+  "Compute the long-term spectrum of the fullest 30 to 60 s of each song in thirds of an octave, all at equal loudness. Subtract the measure from each. Look at three wide ranges: 40 to 120 Hz, 200 to 800 Hz, 4 to 12 kHz.",
+  "Mark ranges that are off by more than 1.5 dB over an octave or more. Under that leave it to the ear.",
+  "Ask why before you turn: another key moves the bass, a missing hat empties the top, a sung chorus fills the middle. What the arrangement explains stays.",
+  "Begin with a tilt around 700 Hz to 1 kHz: 0.25 to 1 dB up at one end and down at the other. Then at most one or two wide bands of 0.5 to 1 dB. Correct a third to a half of the difference.",
+  "Compare at the joins: 10 s before the end of one, 20 s from the full part of the next. Then jump at random between the full parts of all songs, 5 s each. The one that sticks out is next.",
+  "Use the same compressor, colour and limiter for all songs and set only the gain in front of them. Shared character binds more than equal curves.",
+  "Write down the moves for each song. If all have the same sign, the fault lies in the measure or in the chain: put the common part into one equaliser for all.",
+  "Rest an hour, then listen to the album in order once, without looking."
+ ],
+ "settings": [
+  {
+   "name": "Tilt for one song",
+   "sweet": "0.25 to 0.5 dB at each end",
+   "range": "up to 1 dB",
+   "below": "not noticed",
+   "above": "the song loses its own colour",
+   "moves": "around 700 Hz to 1 kHz",
+   "basis": "estimate"
+  },
+  {
+   "name": "One wide band",
+   "sweet": "0.5 to 1 dB, Q 0.5 to 0.8",
+   "range": "up to 1.5 dB",
+   "below": "no change",
+   "above": "seems treated, moves the limiter",
+   "moves": "lows and top first",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of the difference to correct",
+   "sweet": "a third to a half",
+   "range": "a quarter to three quarters",
+   "below": "the jump stays",
+   "above": "a song without hats gets hiss, a thin arrangement gets boomy",
+   "moves": "more when the line-ups are equal",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference that needs action",
+   "sweet": "over 1.5 dB across an octave",
+   "range": "1 to 3 dB",
+   "below": "chasing arrangement",
+   "above": "the jump is plain to all",
+   "moves": "narrow peaks do not count here",
+   "basis": "estimate"
+  },
+  {
+   "name": "Curves of neighbours after the work",
+   "sweet": "within 1.5 dB from 100 Hz to 8 kHz",
+   "range": "within 3 dB",
+   "below": "everything alike, dull",
+   "above": "two records",
+   "moves": "below 100 Hz the key decides",
+   "basis": "estimate"
+  },
+  {
+   "name": "Matching equaliser, strength",
+   "sweet": "30 to 50 %",
+   "range": "20 to 60 %",
+   "below": "no use",
+   "above": "copies the arrangement along with the tone",
+   "moves": "not under 100 Hz, light over 8 kHz, at most 1.5 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Songs that serve as the measure",
+   "sweet": "1, later the 2 or 3 finished ones",
+   "range": "1 to 3",
+   "below": "no anchor",
+   "above": "an average without character",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chain for all songs",
+   "sweet": "the same, only the gain in between differs",
+   "range": "one stage switched off or added",
+   "below": "fine",
+   "above": "the songs drift apart in character",
+   "moves": "level into the compressor must match",
+   "basis": "once"
+  },
+  {
+   "name": "Width from song to song",
+   "sweet": "side level within 3 dB",
+   "range": "within 6 dB",
+   "below": "fine",
+   "above": "the room seems to change its size",
+   "moves": "see stereo-width",
+   "basis": "estimate"
+  },
+  {
+   "name": "Section to measure",
+   "sweet": "fullest 30 to 60 s",
+   "range": "10 s to the whole song",
+   "below": "chance decides",
+   "above": "intros and breaks pull the curve down",
+   "moves": "the same kind of section in each",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Jumping between full parts you notice other music, not other speakers.",
+  "The voice of one singer has the same colour in all songs.",
+  "No song needs more than three moves for its place in the album.",
+  "In the car one setting of bass and treble serves for the whole record."
+ ],
+ "faults": [
+  {
+   "hear": "Every song is fine, together they don't fit",
+   "cause": "each was done alone on its own day",
+   "fix": "put them into one session, one measure, go through the joins"
+  },
+  {
+   "hear": "One song stays dull whatever is added on top",
+   "cause": "too much at 200 to 400 Hz covers the top",
+   "fix": "-0.5 to -1 dB there, take the shelf back"
+  },
+  {
+   "hear": "After matching, the acoustic song hisses",
+   "cause": "the curve of a full band was laid over it",
+   "fix": "switch the matching off, tilt of 0.25 dB at most"
+  },
+  {
+   "hear": "Bass jumps from song to song though the curves agree",
+   "cause": "other keys: one root at 41 Hz, the next at 55 Hz",
+   "fix": "judge by ear at equal loudness, up to 1 dB as a shelf below 100 Hz"
+  },
+  {
+   "hear": "The album gets brighter towards the end",
+   "cause": "tired ears want more top each hour",
+   "fix": "compare with song one again, undo what was added late"
+  },
+  {
+   "hear": "A song from another studio stands apart in depth",
+   "cause": "another room and less or more reverb",
+   "fix": "tone will not cure it. A short room at -26 dB on the dry one, or let it be the exception and place it at an edge, see track-order"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Tilt alone",
+   "change": "One knob for each song, 0.25 to 1 dB. Done in ten minutes, never does harm. The best way when all mixes come from one hand."
+  },
+  {
+   "name": "Two groups",
+   "change": "Album of two halves, electronic and acoustic: one measure for each, and only lows and top aligned between them."
+  },
+  {
+   "name": "Change the chain, not the curve",
+   "change": "A song that is too smooth gets 1 dB more into the colour stage, a rough one 1 dB less. Brings them together in density when the curves already agree."
+  },
+  {
+   "name": "Back to one mix",
+   "change": "If one song needs over 2 dB, ask for it again with the measure as its reference. Cheaper than bending ten good songs towards it."
+  },
+  {
+   "name": "By program",
+   "change": "For each song compute the difference curve in one octave bands from 63 Hz to 8 kHz, multiply by 0.4, limit to 1 dB, fit a tilt first and at most two wide bells to the rest. Then list the songs by what remains: the largest one gets the ears."
+  }
+ ],
+ "notes": [
+  "Play all songs through the same speakers at the same knob position. If the level changes between songs, the ear reads it as tone.",
+  "Keep a stored curve of each finished song on the analyser. After three songs the album is its own best reference, better than foreign records.",
+  "Older and new recordings on one release: move the modern ones a little towards the old, not the old ones all the way up. A shelf over 2 dB on an old tape brings up its noise.",
+  "Songs that do not stand next to each other may differ more. Only the join is heard directly.",
+  "The same limiter depth in all songs also makes tone equal. If one is pressed 3 dB more, its top gets smaller, see limiter-timing."
+ ],
+ "sources": [
+  {
+   "name": "iZotope, Ian Stewart (2024): how to master an album",
+   "url": "https://www.izotope.com/en/learn/how-to-master-an-album",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, December 2025: interview with mastering engineer Joe Caithness",
+   "url": "https://izotope.com/en/learn/joe-caithness",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "album-loudness",
+  "tonal-balance",
+  "matching-eq",
+  "reference-tracks",
+  "tonal-curve",
+  "broad-eq",
+  "track-order",
+  "back-to-the-mix"
+ ],
+ "terms": [
+  "album",
+  "consistency",
+  "cohesion",
+  "tilt",
+  "matching",
+  "sound of the record",
+  "tone between songs"
+ ]
+}

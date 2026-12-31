@@ -1,0 +1,208 @@
+{
+ "slug": "single-resonances",
+ "title": "Single resonances",
+ "section": "tone",
+ "summary": "One narrow frequency that rings, whistles or drones through the piece. On a whole mix it is treated with a small narrow cut, or better at its source, since the cut hits every sound that passes there.",
+ "choose": "When you can hear one tone that stays while the chords change: a room mode in a recording, a ringing snare, a whistling synth, a hum, a bass overtone. Not when the tone moves with the notes, for then the notch would stand in the wrong place most of the time. Not when you only see a peak: every note is a peak. If the project exists, cut it in the channel, see back-to-the-mix.",
+ "why": "A resonance stores energy and gives it back late, so it draws the ear although it is weak. The ear also takes a narrow peak much more seriously than a narrow gap of the same size, which is why a small cut on the exact spot is enough and why a slightly wrong one is not missed but doesn't help either. A very narrow filter itself rings: the higher the Q, the longer. A cut takes ringing away if it sits exactly on the tone, beside it it adds some.",
+ "steps": [
+  "Listen for the tone at matched level against a reference. Hum it, and note where it is worst. If you can't hear it without help, there is nothing to do.",
+  "Find the figure: a spectrum of 10 to 20 s with blocks of 32768 samples at 48 kHz. Look for a line that stands 6 dB or more over its neighbours in every chord. A program compares several sections and keeps lines that stay within 1 % of the same frequency.",
+  "Check it against the key. If it is the root, its octave or the fifth, it is probably music. Compute: 440 x 2 to the power of (n / 12), n in half tones from A.",
+  "Test with a bell of -6 dB, Q 8, on the figure. If the tone goes and little else, you have it. Move by 1 % up and down until it is weakest.",
+  "Go back to -1 dB, Q 4 to 8. Add in steps of 0.5 dB. Stop when the tone no longer calls, not when it is gone. Seldom more than 3 dB.",
+  "If it is only there at times, make the same band dynamic, 0.5 to 2 dB. See dynamic-eq.",
+  "Try it in the middle only and in the sides only.",
+  "Listen to all sections, in and out, at equal loudness. In a section without the tone nothing should be missing.",
+  "At most two such cuts on a master. If there are more, the list belongs to the mix."
+ ],
+ "settings": [
+  {
+   "name": "Depth of a fixed cut",
+   "sweet": "-1 to -2 dB",
+   "range": "-0.5 to -3 dB",
+   "below": "tone still calls",
+   "above": "other sounds lose a note",
+   "moves": "a constant hum outside the music can take more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width",
+   "sweet": "Q 4 to 8, a third to a sixth of an octave",
+   "range": "Q 3 to 12",
+   "below": "neighbours lose level",
+   "above": "rings itself, misses when the tone moves by a few Hz",
+   "moves": "wider in the lows",
+   "basis": "estimate"
+  },
+  {
+   "name": "Search boost",
+   "sweet": "none, listen first",
+   "range": "5 to 10 dB for a few seconds",
+   "below": "the way we prefer",
+   "above": "anything sounds bad with a strong boost",
+   "moves": "published tips use it, we look with a cut",
+   "basis": "estimate"
+  },
+  {
+   "name": "Step while setting",
+   "sweet": "0.5 dB",
+   "range": "0.25 to 1 dB",
+   "below": "not heard",
+   "above": "the right depth is skipped",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Dynamic cut on ringing",
+   "sweet": "0.5 to 1 dB",
+   "range": "up to 3 dB",
+   "below": "no change",
+   "above": "moves with the music",
+   "moves": "attack 10 to 30 ms, release 100 to 200 ms, our figures",
+   "basis": "published"
+  },
+  {
+   "name": "One overtone of the bass",
+   "sweet": "-1 to -2 dB near 260 Hz",
+   "range": "200 to 300 Hz",
+   "below": "it covers its neighbours",
+   "above": "missing note",
+   "moves": "a bass on few notes, see low-mids",
+   "basis": "once"
+  },
+  {
+   "name": "Deep notches",
+   "sweet": "none on a moving piece",
+   "range": "one, on a steady hum",
+   "below": "fine",
+   "above": "the notes leave the notch and it only does harm",
+   "moves": "hum: 50 or 60 Hz and only those multiples that show",
+   "basis": "once"
+  },
+  {
+   "name": "Peak over its neighbours that deserves a listen",
+   "sweet": "6 dB in every section",
+   "range": "4 to 10 dB",
+   "below": "you hunt notes",
+   "above": "the whistle is through",
+   "moves": "measured finely, about 1.5 Hz per step",
+   "basis": "estimate"
+  },
+  {
+   "name": "Number of narrow cuts",
+   "sweet": "0 or 1",
+   "range": "up to 2",
+   "below": "the normal case",
+   "above": "the sum turns phasy and thin",
+   "moves": "more only in repair of old recordings",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The tone no longer calls, and yet you could still find it.",
+  "Changes of chord sound even: no note louder or softer than the others.",
+  "With the cut bypassed the old tone is back in the first second.",
+  "The curve in the area is as rough as in the references, not smooth."
+ ],
+ "faults": [
+  {
+   "hear": "One note of the bass or melody is missing",
+   "cause": "the notch sits on a note",
+   "fix": "less depth, dynamic, or out with it"
+  },
+  {
+   "hear": "The whistle is still there in other bars",
+   "cause": "it moves with pitch",
+   "fix": "treat the source, or a following tool in that range"
+  },
+  {
+   "hear": "Sounds like a tube or a phone line",
+   "cause": "several narrow cuts side by side",
+   "fix": "remove them, one wide cut instead"
+  },
+  {
+   "hear": "Everything you search sounds bad",
+   "cause": "search with a strong boost",
+   "fix": "stop, listen for five minutes to a reference, search with a cut"
+  },
+  {
+   "hear": "Drone only on your speakers",
+   "cause": "a mode of the room",
+   "fix": "walk a metre to the side and use headphones. If it is gone there: no cut. See room-for-mastering"
+  },
+  {
+   "hear": "A note before the hits",
+   "cause": "high Q in linear phase",
+   "fix": "normal phase for narrow bands"
+  },
+  {
+   "hear": "Hum returns in the pauses",
+   "cause": "overtones of the mains were left",
+   "fix": "see cleaning-and-repair"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Spectral repair",
+   "change": "For a whistle or a chair squeak that sounds once: remove it in the picture of time and frequency, just there. No filter over the whole piece."
+  },
+  {
+   "name": "Cover it",
+   "change": "+0.5 dB wide on the range next to it. The tone sinks in without a gap. Wins when it lies a little above its neighbours only."
+  },
+  {
+   "name": "Two half cuts",
+   "change": "-1 dB on the tone and -0.5 dB, Q 1, on its surroundings. Sounds more even than -2 dB in one narrow place."
+  },
+  {
+   "name": "Follow the note",
+   "change": "A band whose centre is tied to the bass note, set by the key of each section. Only for a program or for a mix with stems."
+  }
+ ],
+ "notes": [
+  "Finding a fault by sweeping a narrow boost has a trap: it makes any place ring. If you use it, keep it to seconds and check that the tone can be heard with the band off.",
+  "Some low tones are the room of the recording. They sit in one instrument at one frequency through every chord. A cut on the sum helps there since the sum of other sounds at that place is small.",
+  "Cutting a resonance before the compressor also stops it from driving the compressor. That gain is often larger than the change in tone.",
+  "In electronic music with a fixed root a strong line at a multiple of the root is part of the sound. Ask what covers what before you cut.",
+  "A cut of 2 dB with Q 8 reaches only about 6 % to each side. If the tuning of the piece drifts by a quarter tone, that is 3 %: still inside."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Ian Stewart, mastering engineer (2021): dynamic equalisers in mastering",
+   "url": "https://www.izotope.com/en/learn/how-to-use-dynamic-eq-in-mastering",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "dynamic-eq",
+  "low-mids",
+  "filter-phase",
+  "cleaning-and-repair",
+  "back-to-the-mix",
+  "broad-eq",
+  "room-for-mastering"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/repair-eq",
+   "title": "Repair EQ: finding bad tones"
+  }
+ ],
+ "terms": [
+  "resonance",
+  "notch",
+  "ringing",
+  "whistle",
+  "narrow cut",
+  "surgical EQ",
+  "room mode",
+  "hum"
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "slug": "clip-then-limit",
+ "title": "Clipper before limiter",
+ "section": "loud",
+ "summary": "Two stages share the peaks: the clipper cuts the shortest tips, the limiter behind it catches the rest and holds the ceiling. The same loudness then costs less of either fault.",
+ "choose": "Use the pair when a limiter alone has to take 3 dB or more on drums. Leave the clipper out when the limiter takes less than that, and with voices, piano and open acoustic music. If both together have to take more than about 6 dB, the mix is the place to work: see tame-the-mix-first. For the first device on its own see clipping; for the second see limiter.",
+ "why": "The two fail in different ways. A clipper changes only the tip, but does so roughly, and it gets audible once the flat part grows long. A limiter is smooth, but turns down all that sounds at the same time, and it gets audible once the dips grow deep or long. Kept small, each stays under the point where its own fault is heard. The order matters: the clipper takes the short tips that would make the limiter dive, and the limiter afterwards removes the overshoot that the clipper leaves.",
+ "chains": [
+  {
+   "name": "Dense dance mix, last three stages",
+   "basis": "estimate",
+   "start": {
+    "lufs": -18,
+    "tp": -5
+   },
+   "text": "Starts after tone and glue, at working level, with 13 dB between peak and loudness. Of about 4 dB taken from the peaks 3 are won as loudness. For a lossless club file.",
+   "stages": [
+    {
+     "name": "Gain",
+     "set": "+6 dB",
+     "does": "brings the hits up to the clipper",
+     "change": "6 dB",
+     "lufs": -12.0,
+     "tp": 1.0
+    },
+    {
+     "name": "Clipper",
+     "set": "line at -1 dBFS, 2 dB knee, 8 times oversampled",
+     "does": "flattens the tips of kick, snare and hats",
+     "change": "2 dB off the peaks",
+     "lufs": -12.2,
+     "tp": -0.4
+    },
+    {
+     "name": "Limiter",
+     "set": "2.3 dB of drive, ceiling -0.3 dBTP, look-ahead 1.5 ms, release 60 ms",
+     "does": "holds the ceiling and adds the last bit",
+     "change": "2.2 dB at the deepest, about 0.4 on average",
+     "lufs": -10.2,
+     "tp": -0.3
+    }
+   ]
+  },
+  {
+   "name": "Song with a voice, last three stages",
+   "basis": "estimate",
+   "start": {
+    "lufs": -18,
+    "tp": -4.5
+   },
+   "text": "The clipper only touches the snare. At this loudness streaming services would like to see -2 dBTP: lower the ceiling by 1 dB and accept 1 LU less if you follow that, see ceiling.",
+   "stages": [
+    {
+     "name": "Gain",
+     "set": "+5 dB",
+     "does": "brings the snare up to the clipper",
+     "change": "5 dB",
+     "lufs": -13.0,
+     "tp": 0.5
+    },
+    {
+     "name": "Clipper",
+     "set": "line at -0.5 dBFS, 3 dB knee, 8 times oversampled",
+     "does": "takes the crack off the loudest snare hits",
+     "change": "1 dB off the peaks",
+     "lufs": -13.1,
+     "tp": -0.1
+    },
+    {
+     "name": "Limiter",
+     "set": "1.5 dB of drive, ceiling -1 dBTP, look-ahead 2 ms, release 120 ms",
+     "does": "holds the ceiling, keeps words even",
+     "change": "2.4 dB at the deepest, about 0.3 on average",
+     "lufs": -11.8,
+     "tp": -1.0
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Set the limiter alone first: true peak detection on, the output at its final value (see ceiling), drive until the loudness is where you want it. Note its deepest dip.",
+  "Under 3 dB: stop, no clipper needed.",
+  "Switch the limiter off. Put the clipper before it, 4 to 8 times oversampled, hard or with 2 dB of knee.",
+  "Drive the clipper until the highest hits lose 1 dB, at most 2. The body of the bass must stay round.",
+  "Switch the limiter on again with the same total drive. Its deepest dip should now be 1 to 3 dB.",
+  "Move 0.5 dB of the work from one to the other, both ways, and compare at equal loudness. More clipping if the kick has gone soft, more limiting if there is a rasp.",
+  "Shorten the look-ahead of the limiter to 1 to 2 ms, since the sharpest tips are gone already.",
+  "Set the loudness by one gain in front of the clipper and leave both lines where they are.",
+  "Render and measure: true peak at the ceiling, peak to loudness ratio, and the change against the limiter alone at equal loudness."
+ ],
+ "settings": [
+  {
+   "name": "Clipper, off the tips",
+   "sweet": "0.5 to 2 dB",
+   "range": "0 to 4 dB",
+   "below": "the limiter still gets the tips",
+   "above": "rasp on bass and voices, sandy hats",
+   "moves": "up to 3 dB in dense club music",
+   "basis": "published"
+  },
+  {
+   "name": "Limiter behind it, deepest dip",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 5 dB",
+   "below": "the clipper is doing it all",
+   "above": "ducking comes back",
+   "moves": "less when the clipper takes 2 dB and more",
+   "basis": "published"
+  },
+  {
+   "name": "Limiter reading at which a clipper pays",
+   "sweet": "3 to 4 dB",
+   "range": "2 to 5 dB",
+   "below": "one more stage for nothing",
+   "above": "overdue",
+   "moves": "sooner on drums, later on voices",
+   "basis": "published"
+  },
+  {
+   "name": "Share of the clipper",
+   "sweet": "a third to half of the whole",
+   "range": "0 to two thirds",
+   "below": "the limiter ducks",
+   "above": "distortion leads",
+   "moves": "half for drums, a quarter for songs with a voice in front",
+   "basis": "estimate"
+  },
+  {
+   "name": "Both together",
+   "sweet": "2 to 5 dB",
+   "range": "0 to 8 dB",
+   "below": "mild, a limiter alone will do",
+   "above": "no setting hides it",
+   "moves": "from 6 dB on go back to the groups",
+   "basis": "estimate"
+  },
+  {
+   "name": "Line of the clipper over the point where the limiter starts",
+   "sweet": "1 to 2 dB",
+   "range": "0 to 4 dB",
+   "below": "the limiter has nothing left but the overshoot",
+   "above": "the limiter gets the tips after all",
+   "moves": "the limiter starts at its ceiling minus its drive: -0.3 with 2.3 dB of drive is -2.6 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Look-ahead of the limiter",
+   "sweet": "1 to 2 ms",
+   "range": "0.1 to 5 ms",
+   "below": "it clips too",
+   "above": "it rounds the fronts that you wanted to keep",
+   "moves": "longer for soft music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Won against a limiter alone at the same drive",
+   "sweet": "0.4 to 1.1 LU",
+   "range": "0 to 2 LU",
+   "below": "mix without sharp tips",
+   "above": "check that the ceiling is the same",
+   "moves": "more with more drive and more drums",
+   "basis": "measured"
+  }
+ ],
+ "tests": [
+  {
+   "title": "Half clipped, half limited, against the limiter alone",
+   "text": "Our dance test mix with the peaks pushed over by 6 to 12 dB, either all into the limiter or half of it into a clipper first. Ceiling -1 dBTP. Change is measured against the untouched music, nearer to 0 is more. The pair is a little louder, dips far less and alters less.",
+   "head": [
+    "Total over the ceiling",
+    "Pair: loudness",
+    "Louder than the limiter alone by",
+    "Deepest dip of the limiter in the pair",
+    "Change, pair",
+    "Change, limiter alone"
+   ],
+   "rows": [
+    [
+     "6 dB",
+     "-11.8 LUFS",
+     "0.4 LU",
+     "3.7 dB",
+     "-18 dB",
+     "-15 dB"
+    ],
+    [
+     "8 dB",
+     "-10.9 LUFS",
+     "0.6 LU",
+     "4.8 dB",
+     "-16.5 dB",
+     "-13 dB"
+    ],
+    [
+     "10 dB",
+     "-10.0 LUFS",
+     "0.8 LU",
+     "5.9 dB",
+     "-15 dB",
+     "-11.5 dB"
+    ],
+    [
+     "12 dB",
+     "-9.0 LUFS",
+     "1.1 LU",
+     "7.0 dB",
+     "-13 dB",
+     "-10 dB"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "The limiter moves less and more evenly than it did alone.",
+  "At equal loudness the kick has more front than with the limiter alone, and the bass has no rasp.",
+  "With either stage off you miss it a little. If one makes no difference, leave it out.",
+  "The true peak of the file is at the ceiling and not above."
+ ],
+ "faults": [
+  {
+   "hear": "Kick still soft",
+   "cause": "the limiter takes the larger part, or its look-ahead is long",
+   "fix": "0.5 to 1 dB more into the clipper, look-ahead 1 ms. See lost-kick"
+  },
+  {
+   "hear": "Bass got thick and buzzy",
+   "cause": "the clipper cuts into its wave",
+   "fix": "less clipping, or 2 to 3 dB of knee"
+  },
+  {
+   "hear": "No louder than before",
+   "cause": "the clipper's output was turned down and the limiter's drive left as it was",
+   "fix": "set one gain in front of both and count from there"
+  },
+  {
+   "hear": "The limiter dips as deep as before",
+   "cause": "one long loud sound steers it, not a tip",
+   "fix": "find it, see push-test. Clipping can't help there"
+  },
+  {
+   "hear": "The rendered file peaks over the ceiling",
+   "cause": "the clipper stands last",
+   "fix": "change the order"
+  },
+  {
+   "hear": "It gets louder on hits and quieter in between",
+   "cause": "two stages plus a compressor all work on the kick",
+   "fix": "take one out, start with the compressor"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Limiter, clipper, limiter",
+   "change": "A slow limiter takes 1 dB of level, the clipper 1 dB of tips, the last limiter 1 dB and the ceiling. Wins in dense club music where two stages start to be heard."
+  },
+  {
+   "name": "Clipper after the limiter",
+   "change": "Some chains for electronic music end that way, with the clipper at 0 dBFS as a stop. It gives a hard edge and is fine as a rough check while writing. We don't advise it for files: with oversampling the true peak stood 0.6 dB and more over the line, without it false tones come in."
+  },
+  {
+   "name": "Clipping on the groups instead",
+   "change": "Same idea one step earlier, see clipping. Better control, needs the mix."
+  },
+  {
+   "name": "Soft saturation in place of the clipper",
+   "change": "Peaks at the end of a soft curve lose 1 to 2 dB with more warmth. Wins with songs and soft drums. See saturation."
+  }
+ ],
+ "notes": [
+  "The more drive, the more the pair wins over a limiter alone. At 2 dB in all there is nothing to win.",
+  "Equal numbers for the change don't mean equal sound: the clipped part is new overtones, the limited part is movement of the level.",
+  "Release and clipper work together. With the tips gone the limiter stays down for shorter times, so the release can be 20 to 30 % longer without pumping, which cleans up the bass."
+ ],
+ "sources": [
+  {
+   "name": "Newfangled Audio (2026): when to clip and when to limit",
+   "url": "https://www.newfangledaudio.com/post/when-to-clip-vs-when-to-limit-and-why-order-matters",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Native Instruments: Nihil Young on mastering",
+   "url": "https://blog.native-instruments.com/mastering-with-nihil-young/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "clipping",
+  "limiter",
+  "limiter-timing",
+  "loud-and-clean",
+  "tame-the-mix-first",
+  "ceiling",
+  "punch",
+  "lost-kick"
+ ],
+ "terms": [
+  "clipper before limiter",
+  "serial",
+  "shared reduction",
+  "clip and limit",
+  "loudness chain",
+  "two stages"
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "slug": "downtempo-and-ambient-master",
+ "title": "Mastering downtempo and ambient",
+ "section": "styles",
+ "summary": "Slow music in two halves: with a beat and a dub bass, or without any beat at all. Here tails, noise and slow swells are the content, so the master protects what is quiet instead of pushing what is loud.",
+ "choose": "Use the first chain for beatless pieces, drones and beds, the second for psydub, trip hop, chill-out and other slow grooves. If the slow track is meant for the middle of a dance floor at 110 and up, take techno-and-house-master and stay 2 LU lower. For an acoustic guitar or a singer in the same mood take acoustic-and-jazz-master.",
+ "why": "In a dense club track a hit hides whatever the limiter does. A pad hides nothing. When the gain moves by one dB within a second, the pad itself seems to move, and a noise under it moves too. The same holds for noise: at -14 LUFS the hiss of an old synthesiser or a room recording has been raised by 5 to 10 dB and is all that is left when the piece fades. Slow music with a beat has another trap. A bass note of one or two seconds under a long echo holds the level up for so long that a compressor set for songs never comes back between the hits, and the groove sinks into it.",
+ "chains": [
+  {
+   "name": "Ambient piece, pads and bells, no beat, measured",
+   "basis": "measured",
+   "start": {
+    "lufs": -18.8,
+    "tp": -6.0
+   },
+   "text": "Our quiet test piece at 70 beats a minute with pads, bells and a soft sub, processed and measured stage by stage. The limiter is only a guard and never moves. The distance between peak and loudness ends at 12.2 dB.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "-2.1 dB of gain",
+     "does": "working level for a piece with wide swells",
+     "change": "-2.1 dB",
+     "lufs": -20.9,
+     "tp": -8.1
+    },
+    {
+     "name": "Broad equaliser",
+     "set": "-0.8 dB at 300 Hz, +1 dB shelf from 7 kHz",
+     "does": "takes the veil off the pads, opens the bells",
+     "change": "up to 1 dB",
+     "lufs": -21.2,
+     "tp": -8.4
+    },
+    {
+     "name": "Sides",
+     "set": "low cut at 120 Hz, +1 dB",
+     "does": "space around a firm low tone",
+     "change": "+1 dB",
+     "lufs": -21.1,
+     "tp": -8.9
+    },
+    {
+     "name": "Gain and guard",
+     "set": "+5 dB, limiter at -1 dBTP",
+     "does": "playing level",
+     "change": "never touches",
+     "lufs": -16.0,
+     "tp": -3.8
+    }
+   ]
+  },
+  {
+   "name": "Psydub, 90 beats a minute, long echoes",
+   "basis": "estimate",
+   "start": {
+    "lufs": -19.0,
+    "tp": -5.5
+   },
+   "text": "A groove with holes. The compressors are slow so that echoes die at their own speed, and tape-like saturation takes the tips of rim shots. No clipper. Whole groove, breaks left out.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds near -17.5 LUFS",
+     "does": "starting point",
+     "change": "+0.9 dB",
+     "lufs": -18.1,
+     "tp": -4.6
+    },
+    {
+     "name": "Echo build-up",
+     "set": "-0.8 dB at 120 Hz, Q 1, +0.5 dB at 1.5 kHz, Q 0.7",
+     "does": "dub echoes pile up low, the snare needs its knock",
+     "change": "up to 0.8 dB",
+     "lufs": -18.2,
+     "tp": -4.7
+    },
+    {
+     "name": "Long bass notes",
+     "set": "below 110 Hz, 1.5:1, 40 ms, 300 ms",
+     "does": "one height for held and short notes",
+     "change": "1 dB at most",
+     "lufs": -18.3,
+     "tp": -4.6
+    },
+    {
+     "name": "Glue",
+     "set": "1.5:1, 40 ms, 350 ms, detector cut below 90 Hz, output +0.5 dB",
+     "does": "leans the parts on the beat",
+     "change": "0.8 dB at most",
+     "lufs": -18.2,
+     "tp": -4.4
+    },
+    {
+     "name": "Colour",
+     "set": "soft saturation, output matched",
+     "does": "warmth, rounds rim and percussion",
+     "change": "1.3 dB off the peaks",
+     "lufs": -18.2,
+     "tp": -5.7
+    },
+    {
+     "name": "Limiter",
+     "set": "+7.4 dB, ceiling -1 dBTP, release automatic, about 200 ms",
+     "does": "last level and the ceiling",
+     "change": "2.7 dB at the loudest hits",
+     "lufs": -11.3,
+     "tp": -1.0
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Listen to the first and last 30 s and the quietest passage on headphones, 10 dB louder than you will ever play it. Write down hiss, hum, clicks and stops of loops. Nothing will cover them later.",
+  "Repair before all else. Noise reduction of 3 to 6 dB, not more, on the sections that need it. In code: compare the spectrum of the removed part with the music. If you find the chord in it, take half. See cleaning-and-repair.",
+  "Decide which half you are in: with no hits, plan no compressor and no clipper. With a beat, plan slow ones.",
+  "Measure the loudness range (LRA, the spread between quiet and loud over the piece in LU). Over 15 LU a listener on the move loses the quiet part: raise that passage by 1 to 3 dB with a slow ride of 10 s or more.",
+  "Tone in half-dB steps. Judge at a low volume too, since this music is mostly played softly, and there the lows seem weaker.",
+  "Beat: set the release so long that no echo is pulled up. Mute the drums in your mind, watch the meter: it should come back slower than the echo dies.",
+  "Raise the level by plain gain until the highest peak reaches the ceiling. For a beatless piece you may be done here. With a beat go on until the loudest hits lose 2 to 3 dB.",
+  "Draw the fades after the limiter, 10 s and longer in an S or a straight line, and listen to the end down into silence.",
+  "For 16 bit use dither, here with a real reason: rounding follows a slow fade as a rough edge. See bit-depth-and-dither."
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness, ambient and drone",
+   "sweet": "-18 to -14 LUFS",
+   "range": "-22 to -10 LUFS",
+   "below": "hard to follow on the move",
+   "above": "swells turn into a wall",
+   "moves": "-20 with wide swells, -12 with a soft pulse. No engineer's number was found in print",
+   "basis": "estimate"
+  },
+  {
+   "name": "Integrated loudness, downtempo with a beat",
+   "sweet": "-13 to -10 LUFS",
+   "range": "-16 to -8 LUFS",
+   "below": "thin in a mixed list",
+   "above": "deep bass and echo tails pump",
+   "moves": "-10 for the danceable end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio after mastering",
+   "sweet": "beatless 12 to 15 dB, with a beat 9 to 12",
+   "range": "9 to 18 dB",
+   "below": "space is gone",
+   "above": "percussion pops out of soft pads",
+   "moves": "bells and single drops read high",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter at the loudest hits",
+   "sweet": "beatless 0 to 0.5 dB, beat 1.5 to 3 dB",
+   "range": "0 to 4 dB",
+   "below": "right for pads",
+   "above": "pads dip",
+   "moves": "bells: turn the single bell down by hand instead",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor",
+   "sweet": "none for beatless, 0.5 to 1 dB at 1.5:1 with a beat",
+   "range": "0 to 2 dB",
+   "below": "fine",
+   "above": "echoes swell between hits",
+   "moves": "attack 40 ms, release 300 ms and longer",
+   "basis": "estimate"
+  },
+  {
+   "name": "Noise under the quietest passage",
+   "sweet": "40 dB and more under it",
+   "range": "30 dB to none",
+   "below": "hiss is a part of the piece",
+   "above": "no fault",
+   "moves": "unless the noise is meant, then treat it as an instrument",
+   "basis": "estimate"
+  },
+  {
+   "name": "Noise reduction",
+   "sweet": "3 to 6 dB",
+   "range": "0 to 10 dB",
+   "below": "fine",
+   "above": "pads get watery, reverbs break off",
+   "moves": "several light passes, never one heavy one",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side level",
+   "sweet": "0 to +1 dB",
+   "range": "-1 to +2 dB",
+   "below": "fine",
+   "above": "hollow, weak in mono",
+   "moves": "these mixes start wide, read correlation first",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness range of the whole piece",
+   "sweet": "6 to 12 LU",
+   "range": "3 to 18 LU",
+   "below": "one flat state",
+   "above": "the quiet part drowns in traffic",
+   "moves": "long pieces for headphones may keep more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "none",
+   "range": "none to 25 Hz",
+   "below": "a low drone may be the point",
+   "above": "a sub drone loses its floor",
+   "moves": "rumble in field recordings goes on their own channel",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speed of any level move",
+   "sweet": "10 s and longer",
+   "range": "3 to 60 s",
+   "below": "the listener notices a hand",
+   "above": "too late for the place",
+   "moves": "shorter only at a clear new event",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Played softly at night the piece holds together, and nothing makes you reach for the volume.",
+  "The gain reduction meter rests during pads. With a beat it returns before the next hit.",
+  "The last note ends in silence, not in hiss, and without a step.",
+  "In mono the pads lose at most 1.5 LU, and no tone vanishes."
+ ],
+ "faults": [
+  {
+   "hear": "The pad breathes",
+   "cause": "compressor or limiter follows a soft drum or a bell",
+   "fix": "lower that sound by 1 to 2 dB, take the compressor out"
+  },
+  {
+   "hear": "Hiss comes and goes",
+   "cause": "gain moves with the music",
+   "fix": "no compression, or noise reduction before it. See pumping"
+  },
+  {
+   "hear": "Dub bass covers the snare's echo",
+   "cause": "long low notes and echoes meet at 100 to 200 Hz",
+   "fix": "-0.8 dB at 120 Hz, or low cut in the echo's own path in the mix"
+  },
+  {
+   "hear": "Fine at home, vanishes in the car",
+   "cause": "wide loudness range, few mids",
+   "fix": "ride quiet parts up 2 dB, +0.5 dB at 1 to 2 kHz"
+  },
+  {
+   "hear": "A bell pierces",
+   "cause": "single peak at 2 to 5 kHz over soft ground",
+   "fix": "1 to 3 dB down by hand on that bell. See single-resonances"
+  },
+  {
+   "hear": "The piece got darker with level",
+   "cause": "saturation dulls the top a little",
+   "fix": "shelf of +0.5 dB from 9 kHz after it"
+  },
+  {
+   "hear": "Clicks every few bars",
+   "cause": "a loop or a grain without a fade",
+   "fix": "find the period, repair in the mix or draw it out"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Seamless album",
+   "change": "Pieces that run into each other are mastered as one long file and cut afterwards, one setting for all. See continuous-mix."
+  },
+  {
+   "name": "Lo-fi and worn beats",
+   "change": "Dust and dull top are wanted. Leave noise, no air shelf, saturate 1 to 2 dB, -13 to -11 LUFS. For a rapper over it see hip-hop-master."
+  },
+  {
+   "name": "Ambient with a loud climax",
+   "change": "Two swells of 8 LU: ride the climax down by 1 to 2 dB over 20 s before the gain, and let the rest lie. Gives 1 to 2 dB more level without any limiter."
+  },
+  {
+   "name": "For sleep, yoga and rooms",
+   "change": "-20 to -18 LUFS, top end down by 0.5 to 1 dB from 6 kHz, no single peak more than 10 dB over the bed. People play it all night at a fixed volume."
+  }
+ ],
+ "notes": [
+  "A quiet master is not punished: one service raises soft files until the peak reads -1 dBTP. With 12 dB of ratio at -16 LUFS our test piece would be lifted by 2 dB and play at -14.",
+  "The same piece forced to -9 LUFS cost 6.6 dB of limiting, against 0.2 dB at -14. Nothing in the style asks for that.",
+  "More width costs mono: +2 dB of sides on this piece raised the loss from 0.85 to 1.3 LU and the true peak by 0.6 dB. See stereo-width.",
+  "Pads made by two slightly shifted copies can cancel in mono at single notes only. Check the longest chords, not just the average.",
+  "Very quiet intros don't enter the integrated value, since the meter leaves out what lies 10 LU under the mean. Judge them by ear and by short-term values.",
+  "Keep the delivery at the project's rate and 24 bit. This music is bought by people who own good headphones."
+ ],
+ "sources": [
+  {
+   "name": "iZotope, Jett Galindo (2020): mastering ambient music without drums",
+   "url": "https://www.izotope.com/en/learn/mastering-ambient-music-without-drums",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Spotify for Artists: loudness normalisation",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "how-loud",
+  "cleaning-and-repair",
+  "level-rides",
+  "bit-depth-and-dither",
+  "low-band-compression",
+  "gaps-and-fades",
+  "continuous-mix",
+  "width-meters"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "styles/psydub-and-psybient",
+   "title": "Psydub and psybient"
+  },
+  {
+   "guide": "arrangement",
+   "page": "styles/ambient",
+   "title": "Ambient"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "bass/dub-bass",
+   "title": "Dub bass"
+  }
+ ],
+ "terms": [
+  "ambient",
+  "drone",
+  "downtempo",
+  "psydub",
+  "psybient",
+  "chill-out",
+  "trip hop",
+  "dub",
+  "lo-fi",
+  "fade",
+  "noise"
+ ]
+}

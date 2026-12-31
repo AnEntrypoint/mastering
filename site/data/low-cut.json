@@ -1,0 +1,257 @@
+{
+ "slug": "low-cut",
+ "title": "The low cut",
+ "section": "tone",
+ "summary": "A filter that removes everything below a corner, on the whole mix. It takes out rumble and offset that nobody hears and that every later stage reacts to. Many masters need none.",
+ "choose": "Only when there is something to remove: rumble from recordings, wind, traffic, a sub bent too low by a synthesiser, or an offset of the zero line. Leave it out when the producer has already filtered kick and bass, on sub-heavy club music with low roots, and as a cure for too much sub: that is a job for a shelf or shorter notes, see low-end. Never put it behind the limiter.",
+ "why": "Waves below about 25 Hz are felt more than heard, and most speakers don't play them. They still swing, so compressors and limiters duck for them. A filter removes them, but a normal one also delays what lies just above its corner. At 50 Hz the shift of a 12 dB per octave cut at 20 Hz is about 34 degrees, at 30 Hz about 53. Kick partials that peaked together no longer do. The shape changes and the highest point may rise, though energy was taken away.",
+ "steps": [
+  "Compute the power below 25 Hz and from 25 to 120 Hz in the loudest 30 s. If the lower part lies more than 20 dB under the upper one, there is hardly anything to cut. Leave the filter out.",
+  "Look at the quiet passages as well: a steady level below 25 Hz that goes on when kick and bass rest is rumble. Listen to it an octave or two higher by speeding a copy up, if you want to know what it is.",
+  "Find the lowest note of the piece. Kick or bass at 41 Hz is E, 37 D, 33 C, 31 B. The corner stays at or below 0.7 times that frequency, better 0.6: 25 to 29 Hz at most for a low E, 20 to 23 for a low C.",
+  "Set 12 dB per octave at 20 Hz, normal (minimum) phase, before the first compressor, clipper and limiter.",
+  "Read true peak and loudness in and out. Keep it if the peak falls or stays within 0.2 dB and the kick keeps its weight at equal loudness.",
+  "If the peak rises by more than 0.3 dB, move the corner by 3 to 5 Hz, take 6 dB per octave, or use linear phase for this one filter.",
+  "Listen to kick and longest bass note, in and out, matched. If the note is softer or the kick later and rounder, go down with the corner.",
+  "If the real aim was less boom, remove the cut and lower a shelf at 70 to 80 Hz by 0.5 to 1 dB.",
+  "After the limiter measure once more: no filter may follow it."
+ ],
+ "settings": [
+  {
+   "name": "Use",
+   "sweet": "only if there is something to cut",
+   "range": "never to always at 20 Hz",
+   "below": "right for a clean mix",
+   "above": "a habit that costs weight",
+   "moves": "rumble, offset and live recordings are the usual reasons",
+   "basis": "several"
+  },
+  {
+   "name": "Corner",
+   "sweet": "20 Hz",
+   "range": "18 to 30 Hz, 40 for speech and thin acoustic music",
+   "below": "no effect",
+   "above": "low notes shrink, the kick turns round and late",
+   "moves": "at most 0.7 times the lowest note",
+   "basis": "published"
+  },
+  {
+   "name": "Slope",
+   "sweet": "12 dB per octave",
+   "range": "6 to 24 dB per octave",
+   "below": "reaches far up: 6 dB per octave at 18 Hz takes 0.5 dB at 50 Hz",
+   "above": "rings, turns the phase far up",
+   "moves": "6 with a very low corner is a published favourite",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loss at the lowest note",
+   "sweet": "under 0.3 dB",
+   "range": "up to 1 dB",
+   "below": "nothing lost, the aim",
+   "above": "the bass gets lighter from note to note",
+   "moves": "12 dB per octave at 20 Hz takes 0.24 dB at 41 Hz, at 30 Hz it takes 1.1",
+   "basis": "estimate"
+  },
+  {
+   "name": "Energy below 25 Hz that calls for a cut",
+   "sweet": "less than 20 dB under the range of 25 to 120 Hz",
+   "range": "15 to 25 dB under it",
+   "below": "so little of it that the filter does nothing useful",
+   "above": "other stages duck for something nobody hears",
+   "moves": "a deep sub drop may be there on purpose",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rise of the true peak you accept",
+   "sweet": "up to 0.2 dB",
+   "range": "up to 0.5 dB",
+   "below": "a fall is a gift, not the rule",
+   "above": "you paid headroom for removing something",
+   "moves": "before the limiter only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Corner for deep bass at 30 to 35 Hz",
+   "sweet": "none, or 15 to 18 Hz",
+   "range": "up to 20 Hz",
+   "below": "nothing changes",
+   "above": "the lowest note is weakened",
+   "moves": "check the lowest note in the file, not in the key signature",
+   "basis": "estimate"
+  },
+  {
+   "name": "Offset only",
+   "sweet": "a cut at 2 to 5 Hz",
+   "range": "1 to 10 Hz, 6 dB per octave",
+   "below": "slow settling at the start",
+   "above": "begins to turn the sub",
+   "moves": "or subtract the mean value, see lopsided-waves",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on the sides only",
+   "sweet": "100 Hz",
+   "range": "70 to 150 Hz",
+   "below": "lows go on wandering",
+   "above": "wide basses lose their width",
+   "moves": "another job than rumble, see mono-lows",
+   "basis": "published"
+  }
+ ],
+ "tests": [
+  {
+   "title": "Does a low cut win headroom?",
+   "text": "Low cut of 12 dB per octave in front of everything, on three test mixes of ours. The figure is the change of the true peak; loudness fell by 0.0 to 0.4 LU. With linear phase the dance mix stayed at 0.0 dB. So the cut can help, do nothing or cost a little, and only the measurement tells which.",
+   "head": [
+    "Mix",
+    "20 Hz",
+    "30 Hz",
+    "40 Hz"
+   ],
+   "rows": [
+    [
+     "Dance, heavy sub",
+     "+0.2 dB",
+     "+0.2 dB",
+     "+0.2 dB"
+    ],
+    [
+     "Song",
+     "-0.7 dB",
+     "-0.3 dB",
+     "-0.3 dB"
+    ],
+    [
+     "Quiet pads and bells",
+     "+0.2 dB",
+     "-0.1 dB",
+     "-0.7 dB"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "With the filter in and out at equal loudness kick and longest bass note are the same.",
+  "The true peak did not rise by more than 0.2 dB.",
+  "The gain reduction no longer moves when nothing audible happens.",
+  "The spectrum falls away below the lowest note, and the note itself has kept its height."
+ ],
+ "faults": [
+  {
+   "hear": "The kick is softer and seems late",
+   "cause": "corner too high or slope too steep",
+   "fix": "20 Hz and 12 dB per octave, or no filter"
+  },
+  {
+   "hear": "Peaks went up",
+   "cause": "partials were moved in time",
+   "fix": "other corner, 6 dB per octave, or linear phase"
+  },
+  {
+   "hear": "The master clips though the limiter was set right",
+   "cause": "the cut stands after the limiter",
+   "fix": "put it at the front and render again. See order-of-the-chain"
+  },
+  {
+   "hear": "Low notes get weaker the lower they are",
+   "cause": "corner in the range of the notes",
+   "fix": "0.6 to 0.7 times the lowest note at most"
+  },
+  {
+   "hear": "Rumble is still there",
+   "cause": "it lies at 30 to 60 Hz: hum, traffic, stand noise",
+   "fix": "repair it, see cleaning-and-repair"
+  },
+  {
+   "hear": "A soft tone before each kick",
+   "cause": "linear phase with a steep slope",
+   "fix": "12 dB per octave at most, or normal phase"
+  },
+  {
+   "hear": "Limiter works for no reason in an intro",
+   "cause": "sub that nobody hears",
+   "fix": "exactly the case for the cut"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Soft shelf with it",
+   "change": "A cut near 20 Hz plus a shelf of -0.5 to -1 dB below 70 Hz. Tames a heavy bottom with less turning of the phase than a higher corner. Wins when both rumble and too much sub are there."
+  },
+  {
+   "name": "Cut with a small lift above",
+   "change": "12 dB per octave with a lift of 0.5 to 1 dB at one and a half times the corner. The low end seems tighter, not smaller. Read the peak: the lift raises it."
+  },
+  {
+   "name": "Do it on the sources",
+   "change": "Each channel that has no job below 80 Hz gets its own cut in the mix. Cleaner than any filter on the sum, and kick and bass stay untouched."
+  },
+  {
+   "name": "For discs",
+   "change": "A cut at 20 to 30 Hz is welcome before cutting. Leave steeper filters to the cutter. See vinyl."
+  }
+ ],
+ "notes": [
+  "Published advice disagrees: one engineer stays at 18 to 20 Hz with 6 dB per octave, others go to 30 to 40 Hz and tell you to leave it out for bass-heavy club music. We side with the low corner, because a cut at 30 Hz already takes 1 dB from a low E and more than 2 dB from a C.",
+  "A gentle slope is not always the gentler choice. Worked out for 50 Hz: 6 dB per octave at 20 Hz takes 0.6 dB, 12 dB per octave 0.1. The steeper one turns the phase more, 34 degrees against 22.",
+  "After a limiter the same filter was the worst offender in our test: a cut at 20 Hz lifted the peak from -1.0 to as much as +1.4 dBTP. The table is in order-of-the-chain.",
+  "A detector filter in a compressor often solves the pumping without touching the sound. See detector-filter.",
+  "A low cut is a repair. If you find it in your start-up template, take it out and add it when the figures ask for it."
+ ],
+ "sources": [
+  {
+   "name": "Tiki Horea, mastering engineer (2020): stereo equaliser techniques",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-stereo-eq-techniques",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Jett Galindo, mastering engineer (2022): how to equalise your master",
+   "url": "https://www.izotope.com/en/learn/how-to-eq-your-master",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Splice (2018): how to master hip-hop",
+   "url": "https://splice.com/blog/how-to-master-hip-hop/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Tuts+: mastering for vinyl",
+   "url": "https://music.tutsplus.com/mastering-for-vinyl--cms-29480t",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "low-end",
+  "order-of-the-chain",
+  "filter-phase",
+  "mono-lows",
+  "cleaning-and-repair",
+  "lopsided-waves",
+  "limiter",
+  "boomy-or-thin"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/band-splits-and-phase",
+   "title": "Band splits and phase"
+  }
+ ],
+ "terms": [
+  "high-pass",
+  "low cut",
+  "rumble",
+  "subsonic",
+  "DC offset",
+  "corner frequency",
+  "slope",
+  "20 Hz",
+  "30 Hz"
+ ]
+}

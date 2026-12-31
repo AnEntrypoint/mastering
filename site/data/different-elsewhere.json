@@ -1,0 +1,225 @@
+{
+ "slug": "different-elsewhere",
+ "title": "It sounds different elsewhere",
+ "section": "faults",
+ "summary": "Right at the desk, wrong in the car, on the phone, in the club or after the upload. This page separates four causes: another file, something left on the output, the other system, or your own room.",
+ "choose": "When a finished master disappoints in a second place. For the round of checks before anyone complains see translation. If it is only softer in an app see quiet-on-streaming. If it crackles elsewhere see crackle-and-distortion. If it is wrong in the same way at home and away, the other system is not the cause: see fault-finder.",
+ "why": "Between your session and another ear lie a render, perhaps a coder, a player with settings of its own, a speaker and a room. Each changes something, and good records pass through the same. So the only fair question is whether yours changes more than a good record does. If it does, something in the master leans on a range that this system does not carry in the same way: very deep bass, wide sides, a narrow peak in the top, or density that a second limiter presses again.",
+ "steps": [
+  "Same file? Fetch the file that was played in the other place and compare it with your render: length, rate, loudness within 0.1 LU, true peak within 0.1 dB, name and date. A wrong version is the cheapest cause of all.",
+  "Same as the session? Play the render in a plain player next to the session. If they differ, a room or headphone correction, a listening tool or a stage that was off in the render is in the way. Subtract one from the other to be sure.",
+  "Take a reference to the same place, at the same loudness as yours. If it changes in the same way, the system does it. Stop here, change nothing.",
+  "Look at the device: equaliser presets, bass boost, spatial or sound enhancement, one earbud, a mono switch, a wireless link. Switch all of it off and listen again.",
+  "Copy the condition at your desk. Mono: average of left and right. Phone: low cut 200 Hz and high cut 10 kHz. Low bit rate: a copy at 128 kbit/s. Quiet: 20 dB lower. Club: only the part under 120 Hz. The version in which you hear the complaint names the cause.",
+  "Compare numbers with the reference in that condition: loudness lost in mono, loudness lost through the phone filter, share below 60 Hz. More than 1 LU of difference to the reference is a finding.",
+  "Collect two or three places. The same direction everywhere (always boomy, always dull) points to your room or your listening level and not to them. See room-for-mastering.",
+  "Correct the cause with one move of 0.5 to 1 dB, or in the mix. Then go back to the same place with reference and new version."
+ ],
+ "settings": [
+  {
+   "name": "Places that must agree before the file changes",
+   "sweet": "2",
+   "range": "2 to 3",
+   "below": "you master for one car",
+   "above": "a true fault stays",
+   "moves": "1 is enough for a click or a wrong version",
+   "basis": "estimate"
+  },
+  {
+   "name": "Render against session",
+   "sweet": "nothing left when subtracted, or only dither",
+   "range": "under -80 dBFS",
+   "below": "the same sound",
+   "above": "another chain was rendered",
+   "moves": "free-running effects never cancel, compare by ear there",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness lost in mono",
+   "sweet": "under 0.5 LU dance and pop, under 1 LU open music",
+   "range": "up to 1.5 LU",
+   "below": "nearly mono already, safe",
+   "above": "parts go missing on one speaker",
+   "moves": "compare with the reference",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness lost through the phone filter",
+   "sweet": "within 1 LU of the reference",
+   "range": "within 2 LU",
+   "below": "carries well",
+   "above": "too much of the weight lies under 200 Hz",
+   "moves": "mono, 200 Hz to 10 kHz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of the energy below 60 Hz",
+   "sweet": "within 3 dB of three references",
+   "range": "within 4 to 6 dB",
+   "below": "thin on a big system",
+   "above": "booms in cars, works limiters hard",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass and top, headphones against speakers",
+   "sweet": "allow about 2 dB",
+   "range": "0 to 4 dB",
+   "below": "both seem alike, nothing to allow for",
+   "above": "the headphones are at fault, not the file",
+   "moves": "people prefer that much more of both on speakers",
+   "basis": "published"
+  },
+  {
+   "name": "Move after the finding",
+   "sweet": "0.5 to 1 dB",
+   "range": "up to 2 dB",
+   "below": "no change to hear",
+   "above": "the next system is wrong now",
+   "moves": "larger ones belong to mix or room",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift found in ordinary cars, 50 to 100 Hz",
+   "sweet": "reckon with 3 to 6 dB",
+   "range": "0 to 12 dB",
+   "below": "the car tells you nothing about bass",
+   "above": "every record booms there",
+   "moves": "the reference in the same car is the only measure",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rise of peaks in a coded copy",
+   "sweet": "about 1 dB",
+   "range": "0 to 3 dB",
+   "below": "nothing to fear",
+   "above": "crackle in the stream only",
+   "moves": "see lossy-coding",
+   "basis": "measured"
+  }
+ ],
+ "right": [
+  "In each place your master and the reference change in the same way.",
+  "File, session and upload have the same length, loudness and peak.",
+  "The remarks from three places no longer point in one direction.",
+  "You can name the one thing that was mended, and it was in the file."
+ ],
+ "faults": [
+  {
+   "hear": "Boomy in the car, right at the desk",
+   "cause": "the car lifts 50 to 100 Hz, or your room swallows it",
+   "fix": "reference in the same car. If yours is worse: -0.5 to -1 dB at 60 to 120 Hz, see boomy-or-thin"
+  },
+  {
+   "hear": "No bass on phone and laptop",
+   "cause": "nothing above 100 Hz tells of the bass",
+   "fix": "overtones at 150 to 600 Hz, see saturation. More sub does not help"
+  },
+  {
+   "hear": "A lead, pad or guitar is missing",
+   "cause": "the system plays mono, or only one side",
+   "fix": "see mono-check"
+  },
+  {
+   "hear": "Dull and flat in the club",
+   "cause": "a dense master meets the limiter of the system",
+   "fix": "1 to 2 LU less loudness for the club file, see club-and-dj-files"
+  },
+  {
+   "hear": "Thin in the club, full at home",
+   "cause": "the sides carry the lows, or a low cut set too high",
+   "fix": "lows to the middle, see mono-lows. Low cut off"
+  },
+  {
+   "hear": "Sharp on earphones",
+   "cause": "many lift 3 to 8 kHz",
+   "fix": "if the reference is fine: -0.5 dB at 3 to 6 kHz, see dull-or-sharp"
+  },
+  {
+   "hear": "Thin or bent everywhere since the last export",
+   "cause": "a correction curve for room or headphones was rendered in",
+   "fix": "bypass it, move it to a listening output, render again, see session-setup"
+  },
+  {
+   "hear": "Watery hats after the upload",
+   "cause": "low bit rate, or a second coding by wireless headphones",
+   "fix": "less noise-like top above 12 kHz, see lossy-coding"
+  },
+  {
+   "hear": "Slightly faster and higher",
+   "cause": "a 44.1 kHz file played as 48",
+   "fix": "read the rate in the header, see sample-rate"
+  },
+  {
+   "hear": "It moves in level only in the app",
+   "cause": "a level control in the player",
+   "fix": "see streaming"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Nobody can describe the place",
+   "change": "Ask for a short phone recording of your song and a well-known one, one after the other, from the same spot. Compare only the difference between the two songs, by bands. Crude, but it settles whether it is your song or the place."
+  },
+  {
+   "name": "The complaint comes from one person",
+   "change": "Send your master and a reference at equal loudness, with no names. If they mark both, it is their system."
+  },
+  {
+   "name": "Calibrate your habit",
+   "change": "Note for ten masters what was said elsewhere. If seven say too bright, your desk is dark by about the amount you had to change. Correct the listening place, not each song."
+  },
+  {
+   "name": "Before a club night",
+   "change": "Play the file on a large system with two other records, before the doors open, and look only at kick against bass and at the hats. Leave tone to the person at the desk of the house."
+  }
+ ],
+ "notes": [
+  "A correction plug-in on the output changed the level by several dB in one reported case. It also shifts the readings of every meter behind it.",
+  "Headphones show clicks, noise and lows without the room, but they split left and right, so width and the level of the voice seem different. See headphones-for-mastering.",
+  "Small speakers with one box and a limiter of their own turn everything dense. A master with a PLR of 10 dB suffers less there than one with 6.",
+  "Do not compare a memory with a sound. Without the reference on the spot the car test is only an opinion about the car.",
+  "When a fault turns up in a single place and nothing in the numbers is odd, write it down and leave the master alone."
+ ],
+ "sources": [
+  {
+   "name": "Olive and others, AES 135 (2013), abstract: bass and treble people prefer on speakers and headphones",
+   "url": "https://aes.org/publications/elibrary-page/?id=17042",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Tape Op 68 (2008): Mastering Focus, on checking three systems before writing notes",
+   "url": "https://tapeop.com/tutorials/68/mastering-focus",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "translation",
+  "room-for-mastering",
+  "headphones-for-mastering",
+  "mono-check",
+  "lossy-coding",
+  "session-setup",
+  "quality-control",
+  "club-and-dj-files"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/room-and-monitoring",
+   "title": "Room and monitoring"
+  }
+ ],
+ "terms": [
+  "car test",
+  "translation",
+  "phone",
+  "laptop",
+  "earbuds",
+  "club",
+  "does not translate",
+  "other speakers",
+  "bluetooth",
+  "sounds wrong"
+ ]
+}

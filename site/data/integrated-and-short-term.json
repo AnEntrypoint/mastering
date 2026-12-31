@@ -1,0 +1,235 @@
+{
+ "slug": "integrated-and-short-term",
+ "title": "Integrated and short-term loudness",
+ "section": "measure",
+ "summary": "One loudness meter gives several numbers. Integrated is one value for the whole piece, short-term is a running value over the last 3 seconds. Each answers another question, and a master needs both.",
+ "choose": "Read integrated to know what a streaming service will do with the file, and to compare it with how-loud. Read short-term on the loudest section to set levels while you work and to compare two pieces that are built differently. Don't steer by integrated while a song plays: it moves more slowly the longer it runs. For the units and why lows count little see loudness-units, for how far peaks stand over loudness see peak-to-loudness.",
+ "why": "A whole piece holds silence, breaks and full parts, so a plain average would mostly measure how long the breaks are. The integrated value therefore uses a gate. It takes blocks of 0.4 s, one every 0.1 s, drops all under -70 LUFS, averages the rest, then drops every block more than 10 LU under that average and averages once more. What is left is close to what a listener would call the level of the piece. Short-term has no gate and no memory beyond 3 s, which is about the time it takes to form an impression of a section.",
+ "steps": [
+  "Check the meter once. A 997 Hz tone with its peak at -20 dBFS in both channels must read -20.0 LUFS. If it reads -23.0, the channels are averaged and not summed, and every number will be 3 dB off.",
+  "Measure the file from the first to the last sample in one go and note integrated loudness. A meter that keeps running from an earlier pass has to be reset first.",
+  "Compute the short-term value every 0.1 s over windows of 3 s. Note the highest one and its time: that is your loudest section.",
+  "Mark all full parts, for example every drop or chorus, and measure the integrated value of these alone, joined end to end. This is the number that the ranges in how-loud are meant for.",
+  "Compare. Within 1 LU the piece is even. If the whole file reads 2 LU or more under its full parts, long middling passages pull it down, and you should judge the master by the full parts.",
+  "Set the level into the chain by short-term: loudest section near -18 LUFS while you work, and back to it after each stage. See levels-through-the-chain.",
+  "After the limiter measure integrated, highest short-term, loudness range and true peak again, from the rendered file and not from the running session.",
+  "Write the four numbers down next to those of your three references, measured with the same meter."
+ ],
+ "settings": [
+  {
+   "name": "Highest short-term over integrated",
+   "sweet": "2 to 4 LU",
+   "range": "1 to 10 LU",
+   "below": "the piece is equally full from start to end, or limited flat",
+   "above": "one short part is much louder than everything else",
+   "moves": "about 1 LU in club tools, more in songs with quiet verses",
+   "basis": "published"
+  },
+  {
+   "name": "Loudest section while working",
+   "sweet": "-18 LUFS short-term, within 1 dB",
+   "range": "-23 to -14 LUFS",
+   "below": "stages that react to level do too little",
+   "above": "they do too much, and fixed-point stages may clip",
+   "moves": "keep it the same after every stage",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudest section of a finished master, moderate school",
+   "sweet": "at most -10 LUFS short-term",
+   "range": "-16 to -4 LUFS",
+   "below": "quiet beside other releases where nothing evens them out",
+   "above": "peaks are gone, the piece only gets denser",
+   "moves": "club styles run 3 to 5 dB louder, see how-loud",
+   "basis": "published"
+  },
+  {
+   "name": "Whole piece against its full parts",
+   "sweet": "0 to 1 LU lower",
+   "range": "0 to 3 LU lower",
+   "below": "can't be: check which parts were marked",
+   "above": "breaks or verses count into the value, judge the full parts alone",
+   "moves": "grows with long breaks that lie less than 10 LU under the average",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness range (spread of the 3 s values without the extremes)",
+   "sweet": "3.7 to 6.8 LU in charting songs",
+   "range": "2 to 20 LU",
+   "below": "no movement between sections",
+   "above": "quiet parts vanish in a car or a kitchen",
+   "moves": "1 to 4 in club tools, 10 and more in classical",
+   "basis": "published"
+  },
+  {
+   "name": "Shortest piece for a loudness range",
+   "sweet": "1 minute",
+   "range": "30 s",
+   "below": "the value jumps with a single breath or gap",
+   "above": "no upper end",
+   "moves": "use the highest short-term instead",
+   "basis": "published"
+  },
+  {
+   "name": "Reading step",
+   "sweet": "0.1 s",
+   "range": "0.05 to 0.5 s",
+   "below": "only costs time",
+   "above": "the loudest moment falls between two readings",
+   "moves": "the same step for every file you compare",
+   "basis": "published"
+  },
+  {
+   "name": "Disagreement between two meters",
+   "sweet": "up to 0.2 LU",
+   "range": "0 to 0.5 LU",
+   "below": "fine",
+   "above": "one of them has another gate, another filter or averages the channels",
+   "moves": "test both with the tone of the first step",
+   "basis": "published"
+  }
+ ],
+ "tests": [
+  {
+   "title": "What the gate leaves out",
+   "text": "Our dance test piece as a whole, with a break in the middle. The gate keeps a quiet start from pulling the value down, but the break is only 5 LU under the full parts, so it still counts and costs 1 LU.",
+   "head": [
+    "What was measured",
+    "Reading"
+   ],
+   "rows": [
+    [
+     "Full parts only",
+     "-21.3 LUFS"
+    ],
+    [
+     "Break only",
+     "-26.5 LUFS"
+    ],
+    [
+     "Whole piece, integrated",
+     "-22.3 LUFS"
+    ],
+    [
+     "Loudest 3 seconds",
+     "-21.1 LUFS"
+    ],
+    [
+     "Whole piece with 27 s of the same music 25 dB lower in front, integrated",
+     "-22.3 LUFS"
+    ],
+    [
+     "The same, plain average of all readings, no gate",
+     "-29.5 LUFS"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "The loudest 3 seconds lie where you would point if asked for the biggest moment.",
+  "Adding 30 s of near silence to the file leaves the integrated value unchanged to 0.1 LU.",
+  "The rendered file and the session give the same numbers.",
+  "Two songs whose loudest sections read alike in short-term sound about equally loud at their peaks, even if their integrated values differ by 3 LU."
+ ],
+ "faults": [
+  {
+   "hear": "The number still falls after the song has ended",
+   "cause": "the meter keeps running through the tail and into the gap",
+   "fix": "stop at the last sample of the file, or measure offline"
+  },
+  {
+   "hear": "A quiet song and a dense one show the same integrated value, and the quiet one seems too loud",
+   "cause": "whole-piece values were matched although the songs are built differently",
+   "fix": "match the voice or the main part by ear, then read short-term. See album-loudness"
+  },
+  {
+   "hear": "The loudest chorus jumps out after a service has evened the level",
+   "cause": "a wide distance between short-term and integrated",
+   "fix": "nothing, if it is wanted. Otherwise raise the verses by 0.5 to 1 dB, see level-rides"
+  },
+  {
+   "hear": "The master hits its integrated target but the drop is small",
+   "cause": "long breaks were turned up to reach the number",
+   "fix": "judge the full parts alone and leave the breaks down"
+  },
+  {
+   "hear": "Reading is 3 dB off against another meter",
+   "cause": "one averages left and right, or measures one channel of a mono file",
+   "fix": "test tone, then use two equal channels for mono material"
+  },
+  {
+   "hear": "A 96 kHz file reads louder than its 48 kHz copy",
+   "cause": "noise above hearing is counted",
+   "fix": "measure the 48 kHz copy as well and trust that one"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Momentary value",
+   "change": "The same measure over 0.4 s. Use it for single hits and shouts, and to find the bar where a limiter works hardest. In rhythmic music it often reads 1 to 3 LU over short-term."
+  },
+  {
+   "name": "Plan by the loudest section",
+   "change": "Set the loudest section of every piece to one short-term value, for instance -10 LUFS, and let everything else fall below it by ear. The integrated value is then a result and no goal. Wins on albums and wherever songs differ in build."
+  },
+  {
+   "name": "Loudest 30 seconds",
+   "change": "Integrated loudness of the loudest 30 s in one piece. For a program this is the steadiest number to compare a mix with references: one hit doesn't move it, and no break gets in."
+  }
+ ],
+ "notes": [
+  "A platform works with the integrated value of the whole file. A long intro more than 10 LU under the average costs nothing there, one 6 LU under it does.",
+  "In the global top ten of early 2024 the loudest section averaged -6 LUFS against -8.3 integrated.",
+  "Loudness range tells about sections, not about punch. Heavy limiting can leave it almost untouched, because it takes the peaks and not the distance between verse and chorus.",
+  "The newest edition of the measuring standard changed nothing for stereo at 44.1 or 48 kHz. It adds that content above 24 kHz should stay out of the reading.",
+  "Different programs name the values M, S and I. LKFS and LUFS are the same unit."
+ ],
+ "sources": [
+  {
+   "name": "ITU-R BS.1770-6 (December 2026): how loudness and true peak are measured",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-6-202612-I!!PDF-E.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "EBU Tech 3342, version 4 (2023): loudness range",
+   "url": "https://tech.ebu.ch/docs/tech/tech3342.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Ian Stewart (2024): loudness of the global top ten",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (2023): Ian Shepherd on loudness and dynamics",
+   "url": "https://www.soundonsound.com/techniques/ian-shepherd-loudness-dynamics",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "EBU R 128, version 5 (2023): loudness and peak for broadcast",
+   "url": "https://tech-qual.ebu.ch/files/live/sites/tech/files/shared/r/r128v5_0.pdf",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "loudness-units",
+  "peak-to-loudness",
+  "how-loud",
+  "streaming",
+  "level-rides",
+  "album-loudness"
+ ],
+ "terms": [
+  "integrated",
+  "short-term",
+  "momentary",
+  "LUFS",
+  "LKFS",
+  "LU",
+  "gate",
+  "loudness range",
+  "LRA",
+  "programme loudness",
+  "BS.1770"
+ ]
+}

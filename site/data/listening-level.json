@@ -1,0 +1,241 @@
+{
+ "slug": "listening-level",
+ "title": "Listening level",
+ "section": "listen",
+ "summary": "One fixed position of the monitor knob, set once with noise and a sound level meter, and used for every master. It makes the ear a measuring tool, because bass and top only sound right at one level.",
+ "choose": "Set it before the first master in a room, and again after any change of speakers, seat or interface. If you have no meter, use a phone with a C-weighted reading as a stopgap and a finished master you know well as proof. On headphones the numbers do not apply, see headphones-for-mastering.",
+ "why": "The ear is less open to bass the softer it gets. At a moderate 80 phon a tone of 100 Hz needs about 10 dB more than one at 1000 Hz to seem equal, at a very soft 20 phon about 25 dB more. So tone set at a whisper comes out with too much bass and top, and tone set very loud comes out thin. A fixed level removes this error. It also tells you loudness without a meter: when the knob never moves, a master that is too dense soon feels too loud.",
+ "steps": [
+  "Work out the volume of the room in cubic metres: length by width by height.",
+  "Make pink noise (equal energy in each octave) at -20 dBFS RMS and play it from the left speaker only.",
+  "Put the sound level meter at the place of your head, microphone to the ceiling, C weighting, slow.",
+  "Turn the monitor up until it shows the value for your room: 74 dB under 42 m3, 76 up to 142, 78 up to 283, 80 up to 566, 83 above that.",
+  "Do the same with the right speaker. Trim until both read the same within 0.5 dB, better 0.2 dB.",
+  "Mark this position of the knob. It is the only one for judging tone.",
+  "Bring the music to it, not the knob to the music: loudest section at -18 LUFS short-term, and finished masters turned down to the same number, see equal-loudness.",
+  "If finished masters have to play at their own level, make a second mark 9 to 12 dB lower for them.",
+  "Once per master, turn down by 15 to 20 dB for 2 or 3 minutes: voice, snare and the notes of the bass should all still be there. Change nothing in bass or top at this level.",
+  "Rest 5 to 10 minutes in each hour, in silence and not with other music."
+ ],
+ "settings": [
+  {
+   "name": "Each speaker alone, room of 42 to 142 m3",
+   "sweet": "76 dB C, slow, pink noise at -20 dBFS RMS",
+   "range": "72 to 80 dB",
+   "below": "too much bass and top set",
+   "above": "thin masters, tired ears",
+   "moves": "a room of 4 by 6 by 2.5 m has 60 m3",
+   "basis": "published"
+  },
+  {
+   "name": "Each speaker alone, small room under 42 m3",
+   "sweet": "74 dB C",
+   "range": "70 to 78 dB",
+   "below": "as above",
+   "above": "the room itself starts to answer",
+   "moves": "nearer speakers need less",
+   "basis": "published"
+  },
+  {
+   "name": "Each speaker alone, 143 to 283 m3",
+   "sweet": "78 dB C",
+   "range": "74 to 82 dB",
+   "below": "as above",
+   "above": "as above",
+   "moves": "80 dB up to 566 m3, 83 dB only in larger ones",
+   "basis": "published"
+  },
+  {
+   "name": "Left against right",
+   "sweet": "equal within 0.5 dB",
+   "range": "0 to 1 dB",
+   "below": "no harm at this end",
+   "above": "the centre leans, and you then correct a mix that was right",
+   "moves": "measure at the seat with the same noise",
+   "basis": "published"
+  },
+  {
+   "name": "Loudest section at this setting",
+   "sweet": "-18 LUFS short-term",
+   "range": "-20 to -16 LUFS",
+   "below": "you reach for the knob",
+   "above": "peaks of an open mix pass full scale",
+   "moves": "within 1 dB for all pieces and references",
+   "basis": "several"
+  },
+  {
+   "name": "Second mark for finished masters",
+   "sweet": "9 to 12 dB lower",
+   "range": "6 to 15 dB",
+   "below": "masters seem crushed because they are too loud",
+   "above": "the loss of bass tricks you",
+   "moves": "published advice says 12 to 15 dB for masters that touch full scale",
+   "basis": "estimate"
+  },
+  {
+   "name": "Quiet check",
+   "sweet": "15 to 20 dB lower, 2 to 3 minutes",
+   "range": "10 to 30 dB lower",
+   "below": "no other picture than before",
+   "above": "only the voice is left",
+   "moves": "balance and groove, never bass or top",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loud check",
+   "sweet": "up to 88 dBA, once, under 10 minutes",
+   "range": "0 to 10 minutes",
+   "below": "nothing lost, low end and energy are then judged on another system",
+   "above": "dulls the ear for an hour of fine work",
+   "moves": "for low end and energy, before the detail work",
+   "basis": "published"
+  },
+  {
+   "name": "Sound dose in a day",
+   "sweet": "under 85 dBA for 8 hours",
+   "range": "88 dBA 4 h, 91 dBA 2 h, 94 dBA 1 h",
+   "below": "no harm",
+   "above": "damage adds up and does not go away",
+   "moves": "concerts and headphones on the way home count as well",
+   "basis": "published"
+  },
+  {
+   "name": "Rest",
+   "sweet": "5 to 10 minutes each hour",
+   "range": "5 to 30 minutes",
+   "below": "top and level creep up over the day",
+   "above": "no harm",
+   "moves": "20 to 30 minutes for a final verdict, after the same time of listening",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "You have not touched the knob for a whole session.",
+  "References from different years sit at the same distance once they are matched, with no wish to turn.",
+  "At the quiet check the same thing leads as at the normal level.",
+  "Masters from this month and from half a year ago have the same amount of bass and top, measured on the same analyser."
+ ],
+ "faults": [
+  {
+   "hear": "Your masters are boomy and sharp elsewhere",
+   "cause": "worked too softly, bass and top were added to make up for the ear",
+   "fix": "set the level with noise and redo the tone. See boomy-or-thin"
+  },
+  {
+   "hear": "Your masters are thin and dull elsewhere",
+   "cause": "worked too loud, everything was there already",
+   "fix": "lower the knob, check at the mark"
+  },
+  {
+   "hear": "It has to be louder every hour",
+   "cause": "tired ears",
+   "fix": "stop, rest 20 minutes, go back to the mark and undo the last hour if it does not hold"
+  },
+  {
+   "hear": "The centre pulls to one side",
+   "cause": "speakers unequal by half a decibel or more, or one closer to a wall",
+   "fix": "noise on each side, trim, then see left-right-balance"
+  },
+  {
+   "hear": "The noise reads right, the music is far too loud",
+   "cause": "the music is a finished master near -8 LUFS",
+   "fix": "turn the file down to -18 LUFS, or use the second mark"
+  },
+  {
+   "hear": "The meter shows other values each time",
+   "cause": "it moves, is held close to the body or reads A weighting",
+   "fix": "put it on a stand at head height, C weighting, slow, and wait 10 s"
+  }
+ ],
+ "variants": [
+  {
+   "name": "By a master you know",
+   "change": "Without a meter: play an open, well-made recording at -18 LUFS, turn until voices have the size of a person talking across the table, mark it. Good to a few decibels, which beats a new level every day."
+  },
+  {
+   "name": "The international listening test level",
+   "change": "78 dBA for each channel, whatever the room. Meant for test rooms of 20 to 60 m2 of floor. Wins when you want to compare with published tests."
+  },
+  {
+   "name": "The 83 dB school",
+   "change": "83 dB for each speaker, from film and from large rooms with 2.7 m to the speakers. In small rooms the same school goes 3 to 5 dB lower. For near speakers we take the table by room size."
+  },
+  {
+   "name": "Soft as a rule",
+   "change": "Neighbours or thin walls: work at 65 to 68 dB with the references at the very same level, correct tone only against them, and do one check at full level or on headphones."
+  }
+ ],
+ "notes": [
+  "Published tables differ by a few decibels for the same room. That matters less than keeping one value.",
+  "The limit for 8 hours is a rule for workplaces that lowers the risk. It does not promise that nothing happens below it.",
+  "The hours at 88 dBA and more are worked out from that rule: half the time for each 3 dB.",
+  "Both speakers together read about 3 dB more than one with unrelated noise. The table is for one at a time.",
+  "A knob with steps or a printed scale is worth more than a good-looking one. Digital volume in 32 bit is fine too, if it shows a number."
+ ],
+ "sources": [
+  {
+   "name": "Sound On Sound, May 2014: reference monitoring levels for project studios",
+   "url": "https://www.soundonsound.com/techniques/establishing-project-studio-reference-monitoring-levels?page=3",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, August 2022: equal-loudness curves explained",
+   "url": "https://www.izotope.com/en/learn/what-is-fletcher-munson-curve-equal-loudness-curves",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Recommendation ITU-R BS.1116-3 (2015): conditions for critical listening tests",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1116-3-201502-I!!PDF-E.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound, December 2018: interview with mastering engineer Piper Payne",
+   "url": "https://www.soundonsound.com/people/piper-payne",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "CDC and NIOSH: understand noise exposure (2026)",
+   "url": "https://www.cdc.gov/niosh/noise/prevent/understand.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, March 2024: how to master an album",
+   "url": "https://www.izotope.com/en/learn/how-to-master-an-album",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Digital Domain, December 2020: monitor level in rooms of different size",
+   "url": "https://www.digido.com/?p=3245",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "equal-loudness",
+  "room-for-mastering",
+  "headphones-for-mastering",
+  "reference-tracks",
+  "left-right-balance",
+  "first-listen",
+  "tonal-balance",
+  "loudness-units"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/room-and-monitoring",
+   "title": "Room, headphones and listening path"
+  }
+ ],
+ "terms": [
+  "monitor level",
+  "calibration",
+  "dB SPL",
+  "pink noise",
+  "83 dB",
+  "K-System",
+  "fixed gain",
+  "equal-loudness curves",
+  "phon",
+  "ear fatigue"
+ ]
+}

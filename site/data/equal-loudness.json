@@ -1,0 +1,219 @@
+{
+ "slug": "equal-loudness",
+ "title": "Comparing at equal loudness",
+ "section": "listen",
+ "summary": "Before and after, version against version, master against reference: always turned to the same loudness first. Otherwise the louder one wins, whatever else was done to it.",
+ "choose": "At every decision in a master, from the first equaliser to the choice of a limiter. The one exception is the last question, whether the file is loud enough beside others: there leave the levels as they are, see how-loud. For finding out whether you hear a change at all, go on to hearing-the-difference.",
+ "why": "At a higher level the ear takes in more bass and more top, so louder seems fuller, clearer and closer. This starts at steps too small to be noticed as louder: at about half a decibel people say better, not louder. Nearly every stage of a master changes the level a little. A lift of 1 dB in the presence range, a compressor with make-up gain, sides raised by 4 dB, 6 dB into a limiter: each arrives with a bonus that has nothing to do with its worth.",
+ "steps": [
+  "Choose the passage: 10 to 30 s of the loudest part. Use the same passage for both versions.",
+  "Measure the integrated loudness of just this passage in both versions, by BS.1770. In a program with no such meter use the loudest 3 s.",
+  "Work out the difference. Turn the louder one down by it. Never turn the quieter one up, it could pass full scale.",
+  "Do this with plain gain after the stage you test: last in the row, or in the player. Not with the drive of the stage itself.",
+  "For quick work within 0.5 dB is enough. For a verdict go to 0.1 or 0.2 dB.",
+  "Check with the ear on the part that did not change, for example the voice after a lift of the bass. If it jumps in level when you switch, match by that part and not by the number.",
+  "Switch while the music runs, without a gap and without a look at which one is on. Compare 5 to 10 s at a time.",
+  "Name in words what changed: front of the kick, length of the bass, distance of the voice. If louder or fuller is the only word you find, the levels are off or nothing was gained.",
+  "Keep the match in the session: a gain stage after each processor that brings the level back, and one after the whole chain that makes up for the limiter. Switch the last one off for the render."
+ ],
+ "settings": [
+  {
+   "name": "Tolerance while working",
+   "sweet": "within 0.5 dB",
+   "range": "0.2 to 1 dB",
+   "below": "slower than the work needs",
+   "above": "you choose the louder one",
+   "moves": "finer as the moves get smaller",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tolerance for a verdict",
+   "sweet": "0.1 to 0.2 dB",
+   "range": "0 to 0.3 dB",
+   "below": "no gain past the resolution of the meter",
+   "above": "a tone change of half a decibel can not be told from level",
+   "moves": "always the finest for two limiters or two converters",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length measured",
+   "sweet": "10 to 30 s of the loudest part",
+   "range": "3 s to the whole piece",
+   "below": "jumps with each beat",
+   "above": "quiet sections decide the match",
+   "moves": "whole piece only for songs of one album",
+   "basis": "estimate"
+  },
+  {
+   "name": "A finished reference beside an open mix",
+   "sweet": "turn the reference down by about 8 dB, then trim",
+   "range": "5 to 14 dB",
+   "below": "the reference seems better at everything",
+   "above": "the mix seems better at everything",
+   "moves": "the exact figure is the difference of the two loudness values",
+   "basis": "published"
+  },
+  {
+   "name": "Loudness to work at",
+   "sweet": "loudest part near -18 LUFS for both",
+   "range": "-23 to -14 LUFS",
+   "below": "the monitor has to go up, noise comes along",
+   "above": "no room for peaks of the open mix",
+   "moves": "the same number for months, so that the knob stays put",
+   "basis": "several"
+  },
+  {
+   "name": "Make-up after a limiter",
+   "sweet": "minus the loudness it added, often 3 to 6 dB",
+   "range": "0 to 10 dB",
+   "below": "the limited one still wins",
+   "above": "the limited one seems dull",
+   "moves": "not minus the drive: 8 dB of drive gave 4.5 to 5.7 LU in our test, see limiter",
+   "basis": "measured"
+  },
+  {
+   "name": "Time on each side before switching",
+   "sweet": "5 to 10 s",
+   "range": "2 to 30 s",
+   "below": "you hear the switch, not the sound",
+   "above": "the first one has left the memory",
+   "moves": "whole phrases for movement, single hits for attack",
+   "basis": "estimate"
+  },
+  {
+   "name": "Versions in one comparison",
+   "sweet": "2",
+   "range": "2 to 3",
+   "below": "one alone can not be judged",
+   "above": "the last one heard wins. With more than three play pairs, the winner stays",
+   "moves": "more than three: play them as pairs, winner stays",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "When you switch, voice or snare stays at the same distance.",
+  "With names hidden you make the same choice twice in a row.",
+  "At least now and then the untreated version wins. If it never does, the levels are not matched.",
+  "The meter shows the same loudness for both passages to 0.2 LU."
+ ],
+ "faults": [
+  {
+   "hear": "Each added stage is an improvement",
+   "cause": "every stage adds level",
+   "fix": "put a gain after each one and bring it back to where it was"
+  },
+  {
+   "hear": "The master is clearly better than the mix, until the next day",
+   "cause": "master and mix were compared at their own levels",
+   "fix": "bring the mix up, or the master down, to the same loudness and decide again"
+  },
+  {
+   "hear": "Matched by number, yet one jumps out",
+   "cause": "the meter counts deep bass very little and presence strongly",
+   "fix": "match by the sound that did not change, most often voice or snare. The size of the effect stands in loudness-units"
+  },
+  {
+   "hear": "The automatic level matching of a processor favours it",
+   "cause": "it follows the drive or an average of its own, not the loudness",
+   "fix": "switch it off and set the gain from a meter"
+  },
+  {
+   "hear": "The wide version wins",
+   "cause": "more side level is more level: 4 dB on the sides of our quiet piece added 1 LU",
+   "fix": "match again after each change of width, then fold to mono, see mono-check"
+  },
+  {
+   "hear": "The limited version seems flat and dull at once",
+   "cause": "you matched peaks, so it is now too loud or too soft",
+   "fix": "match loudness, peaks may lie anywhere"
+  },
+  {
+   "hear": "The choice changes with each round",
+   "cause": "the difference is smaller than you can hear",
+   "fix": "take the version with less processing. See hearing-the-difference"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Match by ear alone",
+   "change": "Turn a knob with no numbers, eyes closed, until voice and snare stay put, then note the value. Do it three times and take the middle. Wins when the two versions differ much in bass."
+  },
+  {
+   "name": "Output tied to input",
+   "change": "Many limiters can lower the output by the same amount as the drive goes up. Good for setting the times. It turns down too far once the limiter works hard, since drive then gives less than its number in loudness."
+  },
+  {
+   "name": "Everything at the reference level",
+   "change": "Bring mix, master and three references to -18 LUFS on five tracks. Each switch is then fair, with no further sums."
+  },
+  {
+   "name": "Work on files",
+   "change": "Render both versions, measure, write two new files with plain gain in 32 bit float, and compare those. For a coding agent this is the normal way: measure, scale, measure again."
+  }
+ ],
+ "notes": [
+  "Measured steps from our own tests, as a warning of how fast it adds up: 1 dB of low shelf at 100 Hz raised the reading by 0.2 to 0.34 LU, a wide 2 dB cut at 250 Hz lowered it by 0.5 to 0.66 LU. The full list is in broad-eq.",
+  "Our tolerance of 0.1 dB for the last verdict has no standard behind it. It rests on two facts: practised listeners notice 0.1 dB between songs, and in the laboratory a wide change of tone is heard from 0.25 dB.",
+  "Match before you judge an equaliser through a limiter. The limiter changes level and tone with each move in front of it.",
+  "Peak level is no measure for this. Two versions with the same peak can be 6 LU apart.",
+  "Listeners and clients compare without matching. Send the new version and the old one at equal loudness too, and say which is which, see revisions-and-briefs."
+ ],
+ "sources": [
+  {
+   "name": "Audioholics, April 2005: how small a change in level the ear can hear",
+   "url": "https://www.audioholics.com/room-acoustics/human-hearing-amplitude-sensitivity-part-1",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sonarworks, June 2019: tips for masters that translate, by a mastering engineer",
+   "url": "https://www.sonarworks.com/blog/learn/6-tips-for-creating-masters-that-translate-well-to-all-systems",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Universal Audio: interview with a jazz mastering engineer (Paul Blakemore)",
+   "url": "https://uaudio.de/blog/artist-interview-paul-blakemore",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, October 2021: how loud should a master be",
+   "url": "https://www.izotope.com/en/learn/how-loud-should-my-master-be",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, December 2025: interview with a mastering engineer on levelling mixes to -18 LUFS first",
+   "url": "https://izotope.com/en/learn/joe-caithness",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "hearing-the-difference",
+  "reference-tracks",
+  "loudness-units",
+  "limiter",
+  "listening-level",
+  "how-loud",
+  "levels-through-the-chain",
+  "smaller-than-before"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/reference-listening",
+   "title": "Reference listening"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/levels-and-loudness",
+   "title": "Levels and loudness"
+  }
+ ],
+ "terms": [
+  "level matching",
+  "gain matching",
+  "A/B",
+  "bypass",
+  "loudness bias",
+  "before and after",
+  "fair comparison"
+ ]
+}

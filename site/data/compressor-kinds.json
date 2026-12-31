@@ -1,0 +1,204 @@
+{
+ "slug": "compressor-kinds",
+ "title": "Kinds of compressor",
+ "section": "dynamics",
+ "summary": "Compressors differ in the part that does the turning down: a clean digital gain, a fast transistor circuit, a valve, a lamp with a light sensor. The part decides how quickly it reacts, how the ratio behaves and how much colour it adds.",
+ "choose": "Read this when you have several to choose from or when a compressor with the right values still feels wrong. For a master two are enough: a clean one with free times, and a slow one with colour. Don't choose by name or looks. If the one you have offers 1.5:1 to 2:1, attack from 10 to 100 ms, release from 100 to 500 ms and a detector filter, it can do the job. For the values themselves see bus-compression.",
+ "why": "A digital compressor computes its gain and can follow any curve. An older circuit has a weight of its own: a valve whose gain is shifted by a slow voltage can't jump, so fronts pass even at deep reduction. A lamp needs time to glow and to fade, and that time depends on what came before. These circuits also bend the wave slightly, which adds overtones and body. A model of one brings both along, timing and colour, so choosing a type is choosing a timing first.",
+ "steps": [
+  "Write down the task in one line: bind the mix, hold a loud section, catch single hits, or add body.",
+  "Look up the type in the settings below. Bind: VCA or digital. Hold and add body: valve type. Single hits: clean digital with a fast attack, or better a clipper.",
+  "Check the working level at the input. Modelled circuits expect about -18 dBFS on average. See levels-through-the-chain.",
+  "Measure the colour before you use it: send a 100 Hz and a 1 kHz sine at -18 dBFS through with the threshold out of reach, and look for overtones and for a change of level across the spectrum. Up to about 0.5 % is mild.",
+  "Set 1 to 2 dB of reduction at the loudest hits, whatever the scale on the knob says.",
+  "Set a second candidate to the same reduction and the same loudness. Push both to 5 dB for a moment to bring out how they differ, then go back.",
+  "Compare three spots: front of the kick, the bass note after it, the end of a loud section.",
+  "Keep the one that you notice least for binding, or the one whose body you miss when it is off. Remove the other."
+ ],
+ "settings": [
+  {
+   "name": "Clean digital, ratio and times",
+   "sweet": "1.5:1 to 2:1, 30 ms, 150 ms",
+   "range": "1.1:1 to 10:1, 0.1 to 200 ms, 20 ms to 2 s",
+   "below": "no character, which is the point",
+   "above": "it obeys bad settings too",
+   "moves": "first choice when you are unsure",
+   "basis": "estimate"
+  },
+  {
+   "name": "VCA bus type, ratio",
+   "sweet": "1.5:1 or 2:1",
+   "range": "1.5:1 to 4:1",
+   "below": "older units start at 2:1 or 4:1, then only touch the peaks",
+   "above": "4:1 with more than 2 dB is heard as grip",
+   "moves": "quick and even, joins kick and bass well",
+   "basis": "published"
+  },
+  {
+   "name": "Valve type with sliding ratio, reduction",
+   "sweet": "0.5 to 1 dB",
+   "range": "0.2 to 3 dB",
+   "below": "only the colour of the circuit is left",
+   "above": "soft and slow, the level lags behind the music",
+   "moves": "the ratio rises by itself from about 1.2:1 to 3:1 with depth",
+   "basis": "published"
+  },
+  {
+   "name": "Valve type, attack and release",
+   "sweet": "fastest attack to 100 ms, release 0.3 to 1 s",
+   "range": "60 to 640 ms, 0.2 to 4 s",
+   "below": "there is no faster setting",
+   "above": "holds sections, not hits",
+   "moves": "some old designs need over 10 s to come back",
+   "basis": "estimate"
+  },
+  {
+   "name": "Discrete mastering type, times",
+   "sweet": "30 ms and 150 to 300 ms",
+   "range": "under 1 to 150 ms, 60 ms to 1.8 s",
+   "below": "fronts go, as with any fast setting",
+   "above": "holds sections and leaves the groove alone",
+   "moves": "the unit we have figures for runs from 1:1 to 2.5:1, made for this job",
+   "basis": "estimate"
+  },
+  {
+   "name": "FET type on a master",
+   "sweet": "leave it out, or 10 % as a squeezed copy",
+   "range": "0 to 25 % in parallel",
+   "below": "nothing lost",
+   "above": "attack under 1 ms and high ratio flatten every front",
+   "moves": "at home on drum and percussion groups",
+   "basis": "published"
+  },
+  {
+   "name": "Optical type on a master",
+   "sweet": "leave it out for peaks, 1 dB for a slow voice-led song",
+   "range": "0 to 2 dB",
+   "below": "no harm",
+   "above": "some peaks are caught, others not",
+   "moves": "its timing follows the music, often without knobs",
+   "basis": "once"
+  },
+  {
+   "name": "Added overtones, tone at -18 dBFS",
+   "sweet": "0.1 to 0.5 %",
+   "range": "0 to 2 %",
+   "below": "clean",
+   "above": "lows thicken, dense chords blur",
+   "moves": "counts together with every other coloured stage",
+   "basis": "estimate"
+  },
+  {
+   "name": "Colour stages in the whole chain",
+   "sweet": "1 or 2",
+   "range": "0 to 3",
+   "below": "clean master, no fault",
+   "above": "the haze can't be traced to one tool",
+   "moves": "see saturation",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At equal loudness and equal reduction you can say in words what this one does better.",
+  "The front of the kick is there.",
+  "A test tone at working level shows only the overtones you decided to accept.",
+  "With the threshold out of reach the spectrum of the mix changes by no more than 0.5 dB anywhere, unless you want that."
+ ],
+ "faults": [
+  {
+   "hear": "Mix gets thick and slow",
+   "cause": "valve type driven too hot, or used for its colour twice",
+   "fix": "input 3 to 6 dB lower, one coloured stage only"
+  },
+  {
+   "hear": "Drums are flat at once",
+   "cause": "FET type or attack under 5 ms",
+   "fix": "another type, 30 ms"
+  },
+  {
+   "hear": "Single hits slip through, others are crushed",
+   "cause": "optical type, or a valve type on sharp drums",
+   "fix": "clean digital or VCA, or a clipper for the tips"
+  },
+  {
+   "hear": "Lows are louder with the device switched on but idle",
+   "cause": "the model has a low lift",
+   "fix": "0.5 to 1 dB less at 60 to 100 Hz before it"
+  },
+  {
+   "hear": "Whistling tones in the top",
+   "cause": "the model bends the wave without oversampling",
+   "fix": "switch it on, or change the tool. See oversampling"
+  },
+  {
+   "hear": "Scale says 2 dB, but it feels like 5",
+   "cause": "meters and knobs of models follow their originals",
+   "fix": "subtract input from output level and read the true reduction, see gain-reduction-meters"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One tool for all",
+   "change": "A clean digital compressor with free times, knee and detector filter can imitate the timing of the others: 60 to 100 ms and 600 ms with a soft knee and 1.3:1 behaves like a valve type without the colour. Add colour with one separate stage that you can switch off."
+  },
+  {
+   "name": "Slow, then quick",
+   "change": "Valve type 1 dB, then VCA type 1 dB. The first holds the sections and adds body, the second binds the drums."
+  },
+  {
+   "name": "Spectral compressor with very many bands",
+   "change": "Works as tone and level at once. Listen to what it takes away, set its amount until it no longer draws attention, then a quarter less. 1 to 2 dB at most. It is close to a dynamic equaliser, see dynamic-eq."
+  },
+  {
+   "name": "Outside equipment",
+   "change": "Send at -18 dBFS average, return at 24 bit, note the knobs. Match the return in level and time before you compare."
+  }
+ ],
+ "notes": [
+  "Repairing with a coloured compressor stamps its colour on everything. Repair clean, colour on purpose.",
+  "The idea that valve types don't suit electronic music doesn't hold: slow, with 1 dB, they work there too. They don't suit a drum group with high peaks.",
+  "All ratio buttons of a FET type pressed at once is close to limiting and still lets some peaks through. It belongs into a parallel path.",
+  "Optical types are a poor choice on the sum: in one trial some peaks got past. On single voices they are liked for the same uneven motion.",
+  "Makers' names for attack and release mean different things. Set by the movement, see compressor-timing.",
+  "The times in the table are those of single well-known units of each type. Others of the same type differ."
+ ],
+ "sources": [
+  {
+   "name": "Adam Kagan, Sonarworks: Pro mastering tips, compression part 1 (2020)",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-compression-pt-i",
+   "read": "2026-12-31"
+  }
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/compressor-types",
+   "title": "Compressor types"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/tape-colour",
+   "title": "Tape colour and a bed of noise"
+  }
+ ],
+ "related": [
+  "bus-compression",
+  "compressor-timing",
+  "saturation",
+  "parallel-compression",
+  "levels-through-the-chain",
+  "detector-filter",
+  "dynamic-eq",
+  "punch"
+ ],
+ "terms": [
+  "VCA",
+  "FET",
+  "vari-mu",
+  "valve",
+  "tube",
+  "optical",
+  "opto",
+  "colour"
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "slug": "tonal-balance",
+ "title": "Tonal balance",
+ "section": "tone",
+ "summary": "How lows, middle and highs of a finished mix stand to each other, and how to decide which of them to move. The decision comes before any equaliser: which range, up or down, how much, and on the master or in the mix.",
+ "choose": "At the start of every tone stage, before a single band is switched on. Skip the whole stage when two passes at matched loudness give you nothing to write down: a mix that is right needs no equaliser. If the fault sits in one sound, don't bend everything else for it, see back-to-the-mix. How to draw and read the curve is in tonal-curve, how to set the bands is in broad-eq.",
+ "why": "The ear hears relations, not amounts. Too much in one range covers its neighbours, so a mix with too much at 200 Hz seems to lack presence, and one with a sharp top seems to lack body. That is why each fault has two cures: less of the one or more of the other. It is also why one right move often removes three complaints, and why several moves at once can cancel each other out.",
+ "steps": [
+  "Bring the loudest 3 s of the mix to -18 LUFS short-term (loudness over a sliding 3 seconds) and three finished masters of the style to the same number.",
+  "Play mix, reference, mix, reference, 10 to 20 s each, fullest section only. Write one word for the lows, one for the middle, one for the top: too much, right, too little.",
+  "Compute five numbers for the mix and for each reference over the same kind of section: level of 20 to 60, 60 to 250, 250 to 2000, 2000 to 6000 and 6000 to 16000 Hz in dB against the whole. Subtract the mean of the references.",
+  "Keep only what ear and numbers agree on, and only if it is more than 1.5 dB off in the numbers. Strike the rest.",
+  "Name the largest deviation. Ask of it: is it one sound (then mix), one moment (then dynamic-eq), one note (then single-resonances), only the middle or only the sides (then mid-side-eq), or everything (stay here)?",
+  "Choose the direction. Prefer the cut of what is too much. If a cut would leave a hole, lift the neighbour instead. Plan a third to a half of the deviation, at most 2 dB.",
+  "Make this one move with a wide band, set the loudness back to where it was, and repeat the comparison from step 2. In half of the cases the second item on the list has gone.",
+  "Make a second and if need be a third move. If a fourth seems needed, undo all and start from the largest deviation again.",
+  "Check the setting in the thinnest section and in the one with the main voice or lead. If it is wrong there, take a third of the amount away instead of automating.",
+  "Bypass the whole tone stage at equal loudness, within 0.2 dB. Keep it only if you can say in one sentence what is better."
+ ],
+ "settings": [
+  {
+   "name": "Moves in the tone stage",
+   "sweet": "1 to 3",
+   "range": "0 to 5",
+   "below": "right when the mix is right",
+   "above": "the moves fight each other, the phase turns add up",
+   "moves": "more on an old recording or a rescue",
+   "basis": "estimate"
+  },
+  {
+   "name": "Size of the plan",
+   "sweet": "a third to a half of the deviation",
+   "range": "a quarter to all of it",
+   "below": "no change to hear",
+   "above": "the piece loses what makes it itself",
+   "moves": "all of it only when the client asks for that very sound",
+   "basis": "estimate"
+  },
+  {
+   "name": "Largest single move",
+   "sweet": "1 dB, up to 1.5",
+   "range": "0.25 to 2 dB, 3 as the last line",
+   "below": "at the edge of hearing",
+   "above": "every sound bends, the mix has to be redone",
+   "moves": "a wide shelf carries a little more than a bell",
+   "basis": "published"
+  },
+  {
+   "name": "Deviation that counts",
+   "sweet": "1.5 to 2 dB over an octave",
+   "range": "1 to 3 dB",
+   "below": "you correct the key and the arrangement",
+   "above": "a clear fault is let through",
+   "moves": "4 dB below 60 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tilt of the whole piece",
+   "sweet": "0.5 dB down on one side, 0.5 up on the other, turning at 700 Hz to 1 kHz",
+   "range": "0.25 to 1 dB each way",
+   "below": "not heard",
+   "above": "voice and drums change place",
+   "moves": "a tilt is one filter that lowers one half and lifts the other",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low mids in dance music",
+   "sweet": "a shallow dip somewhere in 200 to 500 Hz",
+   "range": "0 to 6 dB under a straight slope",
+   "below": "kick and bass are covered",
+   "above": "hollow on small speakers",
+   "moves": "fuller with voices and live players",
+   "basis": "several"
+  },
+  {
+   "name": "Upper mids in dance music",
+   "sweet": "a shallow dip somewhere in 2 to 5 kHz",
+   "range": "0 to 5 dB under a straight slope",
+   "below": "tiring when loud",
+   "above": "the lead steps back",
+   "moves": "hardly any with a sung lead",
+   "basis": "several"
+  },
+  {
+   "name": "Fall of the curve from 100 Hz to 4 kHz",
+   "sweet": "like your references, usually 3 to 5 dB per octave",
+   "range": "2 to 6 dB per octave",
+   "below": "hard",
+   "above": "dull",
+   "moves": "electronic music and hip-hop flatter, folk and jazz steeper",
+   "basis": "published"
+  },
+  {
+   "name": "Sections the setting must suit",
+   "sweet": "3: fullest, thinnest, main voice",
+   "range": "2 to 5",
+   "below": "fits the drop only",
+   "above": "no decision comes out",
+   "moves": "the fullest one decides",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time for the decision",
+   "sweet": "10 to 15 minutes",
+   "range": "5 to 30 minutes",
+   "below": "you treat the first detail",
+   "above": "the ear has taken the fault for normal",
+   "moves": "pause of 5 minutes, then one last comparison",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Mix and references can be swapped at matched loudness and nobody points at a range.",
+  "The same words fit all three sections: not boomy in the drop and thin in the break.",
+  "With the stage bypassed the old fault comes back at once, and nothing else is missed.",
+  "It holds 15 to 20 dB softer: voice or lead, kick and bass keep their order."
+ ],
+ "faults": [
+  {
+   "hear": "Muddy, as if behind a curtain",
+   "cause": "too much at 150 to 350 Hz",
+   "fix": "-0.5 to -1 dB there before you touch the top. See low-mids"
+  },
+  {
+   "hear": "Boomy, one long rumble",
+   "cause": "too much at 100 to 150 Hz, or notes that are too long",
+   "fix": "-0.5 to -1 dB wide, or shorter notes in the mix. See boomy-or-thin"
+  },
+  {
+   "hear": "Thin and small",
+   "cause": "too little around 500 Hz, or too much top",
+   "fix": "+0.5 dB around 500 Hz, or a shelf of -0.5 dB from 8 kHz"
+  },
+  {
+   "hear": "Hard, tires within minutes",
+   "cause": "too much at 3 to 8 kHz",
+   "fix": "-0.5 to -1 dB, wide. See presence-and-harshness"
+  },
+  {
+   "hear": "Dull",
+   "cause": "too little above 10 kHz, or too much around 250 Hz",
+   "fix": "try the low-mid cut first, then +0.5 to 1 dB from 10 kHz. See dull-or-sharp"
+  },
+  {
+   "hear": "Right today, wrong tomorrow",
+   "cause": "ears or listening level have drifted",
+   "fix": "fixed knob position, references first thing in the morning. See listening-level"
+  },
+  {
+   "hear": "The drop is right, the break is shrill",
+   "cause": "one setting for two different mixes",
+   "fix": "a compromise of two thirds, or change the break in the mix"
+  }
+ ],
+ "variants": [
+  {
+   "name": "From the lows upward",
+   "change": "Judge only what is under 120 Hz, then 120 to 500 Hz, 500 Hz to 4 kHz and above, each through a filter on the listening path, always against the reference. Wins in club music, where each range has few and known parts. An imbalance between ranges can slip through, so finish with everything open."
+  },
+  {
+   "name": "From the voice outward",
+   "change": "Set the main voice right by its own range, 200 Hz to 5 kHz, then place lows and top around it. Wins in songs. The voice is what the listener compares from record to record."
+  },
+  {
+   "name": "One tilt and nothing else",
+   "change": "A single tilt of 0.25 to 1 dB. Wins when the mix is good inside itself and only darker or brighter than its neighbours, for example on an album. See album-tone."
+  },
+  {
+   "name": "Leave it as it came",
+   "change": "When maker and mix clearly mean the odd balance, such as an open middle or a dark top, keep it. Ask if you can. A correction of a choice is a fault."
+  }
+ ],
+ "notes": [
+  "If you always make masters too dark or too bright against others, note how many tenths you had to go back on the last five and allow for it. A steady habit is easier to subtract than to unlearn.",
+  "Bass and top seem to grow when you turn up. Something judged at a whisper gets too much of both, something judged very loud too little. The mechanism with figures stands in listening-level.",
+  "A range comes forward without a lift when the range just below it is lowered a little. For more of a 60 Hz kick try -0.5 dB at 160 to 200 Hz first, for more voice -0.5 dB at 300 Hz.",
+  "Words help to find the place. Woolly points to 80 to 200 Hz without movement, a nagging tone often sits near 1.2 kHz, a shrill one near 3 kHz.",
+  "Loudness and tone hang together: a meter counts 3 kHz about 3 dB stronger and 50 Hz more than 4 dB weaker than 1 kHz, see loudness-units. A dark master reads softer at the same peak.",
+  "For a coding agent: the five band numbers and their distance from the references are a sound start. Correct at most the two largest, half of each, then compute again. Don't loop until the distance is zero."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Pestana and others (2013): spectra of number ones from 1950 to 2010",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (2012): loud mixes that sound good",
+   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Tiki Horea, mastering engineer (2020): stereo equaliser techniques",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-stereo-eq-techniques",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Bob Macciochi, mastering engineer (2025): interview",
+   "url": "https://www.izotope.com/en/learn/bob-macciochi",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "tonal-curve",
+  "reference-tracks",
+  "broad-eq",
+  "low-end",
+  "low-mids",
+  "presence-and-harshness",
+  "air",
+  "dull-or-sharp"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/eq-and-masking",
+   "title": "EQ and masking"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "work/reference-listening",
+   "title": "Reference listening"
+  }
+ ],
+ "terms": [
+  "tonal balance",
+  "spectral balance",
+  "bright",
+  "dark",
+  "warm",
+  "muddy",
+  "tilt",
+  "frequency balance"
+ ]
+}

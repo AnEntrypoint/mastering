@@ -1,0 +1,190 @@
+{
+ "slug": "width-meters",
+ "title": "Width meters",
+ "section": "measure",
+ "summary": "Three readings describe the stereo picture: the correlation between left and right, the level of the sides against the middle, and both of these band by band. They show what will survive in mono.",
+ "choose": "Read them when a mix sounds oddly wide or hollow, before and after every width move, and as a routine check of the lows. They can't tell whether a picture is pleasant or well filled, so decide with speakers and in mono, see mono-check. For changing width see stereo-width, for the lows see mono-lows, for a picture that leans see left-right-balance.",
+ "why": "Every stereo signal can be written as a middle (half of left plus right) and a side (half of left minus right). What both speakers share is in the middle. Correlation compares the two channels sample by sample: +1 is the same signal, 0 is unrelated, -1 is the same signal upside down. In mono the side disappears altogether. So the more energy sits in the side, the more is lost there, and at a correlation under 0 more is lost than kept.",
+ "steps": [
+  "Compute the correlation over the loudest section: the sum of left times right, divided by the root of (sum of left squared times sum of right squared). Then as a running value over windows of 0.4 to 3 s.",
+  "Compute mid and side, and the level of the side minus the level of the mid in dB over the same section.",
+  "Split into bands with steep filters, for instance under 120 Hz, 120 to 500, 500 to 2500, 2500 to 8000, above 8000 Hz, and take both numbers per band.",
+  "Fold to mono (half of left plus right on both channels) and measure the integrated loudness again. The difference is the loss.",
+  "Compare each band with references of the style. Look first at the lowest band, it should read close to +1.",
+  "Look for moments under 0 that last longer than a second. Find the sound that causes them by muting groups in the mix.",
+  "Repeat all readings after each width move and after the limiter."
+ ],
+ "settings": [
+  {
+   "name": "Correlation over a full section",
+   "sweet": "+0.6 to +0.95",
+   "range": "+0.3 to +1",
+   "below": "large parts of the sound vanish in mono",
+   "above": "as good as mono",
+   "moves": "ambient may lie near +0.5, club music near +0.9",
+   "basis": "estimate"
+  },
+  {
+   "name": "Running correlation",
+   "sweet": "0 to +1",
+   "range": "single dips to -0.3",
+   "below": "a sound in opposite phase, gone in mono and hollow on speakers",
+   "above": "all in the middle",
+   "moves": "short dips from echoes and wide effects do no harm",
+   "basis": "once"
+  },
+  {
+   "name": "Correlation under 120 Hz",
+   "sweet": "+0.95 to +1",
+   "range": "+0.8 to +1",
+   "below": "weak bass in mono clubs and trouble on vinyl",
+   "above": "can't be better",
+   "moves": "free for home listening music with wide low strings or organ",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correlation above 5 kHz",
+   "sweet": "+0.2 to +0.8",
+   "range": "0 to +1",
+   "below": "hats and air vanish in mono",
+   "above": "narrow and dry top",
+   "moves": "wide tops are usual",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side level against mid, whole section",
+   "sweet": "-14 to -8 dB",
+   "range": "-20 to -5 dB",
+   "below": "narrow",
+   "above": "the centre gets weak, voice and kick step back",
+   "moves": "-14 dB goes with about +0.93, -8 dB with about +0.74, if both channels are equally loud",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness lost in mono",
+   "sweet": "0.1 to 0.9 LU",
+   "range": "0 to 2 LU",
+   "below": "mono already",
+   "above": "clearly quieter and other in tone on a phone or a mono system",
+   "moves": "see the figures in stereo-width",
+   "basis": "measured"
+  },
+  {
+   "name": "Left against right over the piece",
+   "sweet": "within 0.5 dB",
+   "range": "within 1.5 dB",
+   "below": "perfectly even, no need",
+   "above": "the middle is pulled to one side",
+   "moves": "longer sections of a live recording may lean",
+   "basis": "estimate"
+  },
+  {
+   "name": "Window of the running value",
+   "sweet": "1 s",
+   "range": "0.05 to 3 s",
+   "below": "needle jumps, nothing to read",
+   "above": "short faults are hidden",
+   "moves": "short for hunting, long for judging",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The lowest band stays at or near +1 through the whole piece.",
+  "No band sits under 0 for longer than a moment.",
+  "In mono the loss is under 1 LU, and no part of the arrangement is missing.",
+  "The numbers of your master lie between those of your references."
+ ],
+ "faults": [
+  {
+   "hear": "Correlation dips under 0 on every chord",
+   "cause": "a widener or a delay of one side, 5 to 30 ms",
+   "fix": "turn it down or replace it by two different takes or voices. See stereo-width"
+  },
+  {
+   "hear": "The meter is fine, the lead still vanishes in mono",
+   "cause": "the drums hold the total value up",
+   "fix": "read the band of the lead, 500 Hz to 5 kHz, or solo its group"
+  },
+  {
+   "hear": "Bass band at +0.6",
+   "cause": "stereo effect on the bass, or pads and atmospheres with lows in their sides",
+   "fix": "filter those sounds one by one in the mix, see mono-lows"
+  },
+  {
+   "hear": "The picture on the scope leans",
+   "cause": "one side is louder, or a wide sound has more level on one side",
+   "fix": "see left-right-balance"
+  },
+  {
+   "hear": "The dot cloud on the scope is a thin upright line",
+   "cause": "nearly mono",
+   "fix": "check that the file wasn't folded down by mistake, then see stereo-width"
+  },
+  {
+   "hear": "After the limiter the picture is narrower",
+   "cause": "both sides are ducked in step while the middle is dense, or the sides are limited harder",
+   "fix": "less drive, link the channels. See limiter"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Dot cloud (goniometer)",
+   "change": "Each sample is a dot, turned by 45 degrees: an upright line is mono, a round cloud is wide, a lying one is out of phase. Best for seeing one odd sound while it plays. Useless for comparing two files."
+  },
+  {
+   "name": "Difference against the mono fold per band",
+   "change": "Measure the level of stereo and mono in thirds of an octave and draw the gap. It shows directly which range suffers. The best form for a program."
+  },
+  {
+   "name": "Listen to the side alone",
+   "change": "No number, but quickest to find lows, clicks or a voice in the wrong place. Mute the middle and play half a minute."
+  }
+ ],
+ "notes": [
+  "Our raw test mixes read +0.93 (dance), +0.97 (song) and +0.74 (pads and bells), and lost 0.2, 0.1 and 0.85 LU in mono. One side delayed by 12 ms brought the value below -0.2 and cost over 3 LU.",
+  "With equally loud channels the loss in power can be worked out from the correlation: half of (1 plus the value). At 0 that is 3 dB, at +0.5 1.2 dB, at +0.9 0.2 dB. The loss in LUFS is larger when the wide sounds are high ones.",
+  "A single hard-panned sound gives a correlation near 0 for its own band and is still safe: in mono it only drops in level, nothing cancels.",
+  "Two speakers that differ by 0.5 dB already pull the middle aside. Check them before you correct a master that seems to lean.",
+  "A width move that raises the sides also makes the piece louder, so compare it at equal loudness. See equal-loudness."
+ ],
+ "sources": [
+  {
+   "name": "Sound On Sound (2014): monitoring levels for small studios",
+   "url": "https://www.soundonsound.com/techniques/establishing-project-studio-reference-monitoring-levels?page=3",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "stereo-width",
+  "mono-check",
+  "mono-lows",
+  "left-right-balance",
+  "mid-side-eq",
+  "translation",
+  "quality-control",
+  "vinyl"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/stereo-width",
+   "title": "Stereo width"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/middle-and-sides",
+   "title": "Middle and sides"
+  }
+ ],
+ "terms": [
+  "correlation",
+  "phase meter",
+  "goniometer",
+  "vectorscope",
+  "mid",
+  "side",
+  "mono compatibility",
+  "phantom centre",
+  "width"
+ ]
+}

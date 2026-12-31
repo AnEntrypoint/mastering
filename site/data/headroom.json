@@ -1,0 +1,187 @@
+{
+ "slug": "headroom",
+ "title": "Headroom",
+ "section": "prep",
+ "summary": "Headroom is the distance between the highest peak and the ceiling. What a master really needs is something else: peaks that are not flattened, seen as the distance between peak and loudness.",
+ "choose": "Read this when someone asks for -6 dB, when a mix clips, or when you want to know beforehand how hard the limiter will have to work. If your peaks are too high, turn the mix down and you are done. If the peaks stand too far above the music, turning down doesn't help: see tame-the-mix-first. For levels between stages see levels-through-the-chain.",
+ "why": "In a digital file level is only a number. A 24 bit file has about 144 dB between full scale and its smallest step, so a mix that peaks at -12 dBFS loses nothing that anyone could notice. A limiter that made the peaks flat has changed the wave itself, and lowering it afterwards gives a flat wave at a lower level. Two mixes with the same peak can therefore behave in opposite ways. What decides is how far the peaks stand over the loudness: that distance has to shrink until it fits between the wanted loudness and the ceiling.",
+ "steps": [
+  "Read three values of the whole mix: true peak in dBTP (the height of the wave including what lies between the samples), integrated loudness in LUFS (the average as the ear weighs it), and their difference, the peak to loudness ratio (PLR).",
+  "If the peak is at or over 0 dBFS in a fixed format, go back and export again. In 32 bit float lower the file by the excess plus 3 dB.",
+  "Turn the mix down until the loudest 3 seconds read -18 LUFS. Peaks now usually lie between -8 and -3 dBTP, which leaves room for equaliser lifts.",
+  "Work out what is coming: wanted PLR = ceiling minus wanted loudness. Example: -1 minus -10 gives 9 dB.",
+  "Take the PLR of the mix minus the wanted one: with 13 dB that is 4 dB. So much has to go from the peaks at the very least, by clipper, limiter or in the mix.",
+  "Add a third to that figure if it is 3 dB or less, half at 5, and double it at 7 or more: that is how deep the limiter will really go, because loudness also drops while it works.",
+  "Up to 4 dB in total: go on. From 4 to 7: share it between clipper and limiter, see clip-then-limit. More: back to the groups.",
+  "Keep 3 dB or more of free room before each stage that raises something, and look at the meter only once more: at the ceiling of the final file."
+ ],
+ "settings": [
+  {
+   "name": "Highest peak of the mix file",
+   "sweet": "-6 to -3 dBFS",
+   "range": "-18 to -0.1 dBFS",
+   "below": "no harm at 24 bit",
+   "above": "clips in a fixed file",
+   "moves": "over 0 only in float",
+   "basis": "published"
+  },
+  {
+   "name": "PLR of the mix",
+   "sweet": "10 to 14 dB",
+   "range": "8 to 18 dB",
+   "below": "flat already, leave the limiter nearly idle",
+   "above": "the limiter has to do the work of the mix",
+   "moves": "15 dB is normal for untreated drums and sub",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudest 3 seconds while working",
+   "sweet": "-18 LUFS",
+   "range": "-23 to -14 LUFS",
+   "below": "fine",
+   "above": "an equaliser lift may clip a fixed stage",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Room before an equaliser",
+   "sweet": "6 dB",
+   "range": "3 to 12 dB",
+   "below": "a wide lift of 2 dB can raise a peak by more than 2",
+   "above": "no harm",
+   "moves": "no matter in float",
+   "basis": "estimate"
+  },
+  {
+   "name": "Room before a rate conversion",
+   "sweet": "3 dB",
+   "range": "1 to 6 dB",
+   "below": "new samples pass full scale",
+   "above": "no harm",
+   "moves": "or stay in float and set the final level after it",
+   "basis": "published"
+  },
+  {
+   "name": "Reduction still to come",
+   "sweet": "up to 4 dB",
+   "range": "0 to 7 dB",
+   "below": "an open master",
+   "above": "go back to the mix",
+   "moves": "shared between clipper and limiter",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter gain with hardly any reduction",
+   "sweet": "6 to 7 dB",
+   "range": "3 to 12 dB",
+   "below": "single peaks are in the way",
+   "above": "the mix was simply low",
+   "moves": "depends on where the peaks lay",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The highest peaks of the mix differ in height. None form a line.",
+  "The loudness of the finished master comes out within 1 LU of your forecast.",
+  "Nothing between input and limiter shows an over in a stage that works with fixed numbers.",
+  "You can say why the mix has its PLR: open drums, a heavy sub, a single loud hit."
+ ],
+ "faults": [
+  {
+   "hear": "There are 6 dB of room, yet the master gets small at once",
+   "cause": "the room was made by turning down a limited mix",
+   "fix": "ask for the file without the limiter, see file-for-mastering"
+  },
+  {
+   "hear": "The limiter works from the first dB",
+   "cause": "one or two peaks stand far above all others",
+   "fix": "find them with push-test, turn these hits down by 2 to 4 dB in the mix"
+  },
+  {
+   "hear": "The mix is at -20 LUFS and peaks at -1 dBFS",
+   "cause": "PLR of 19 dB: drum tips or sub",
+   "fix": "clip the tips on their groups, check the level of the sub"
+  },
+  {
+   "hear": "Distortion appears before any limiter",
+   "cause": "a processor that imitates equipment is driven too hot",
+   "fix": "bring the level to -18 LUFS before it and back up after it"
+  },
+  {
+   "hear": "The peak rose though something was cut",
+   "cause": "a filter shifted the phase of the lows",
+   "fix": "normal for low cuts and band splits. Do it before the limiter. See filter-phase"
+  },
+  {
+   "hear": "Peaks are fine in samples and over in true peak",
+   "cause": "the wave between the samples is higher",
+   "fix": "read dBTP. See true-peak"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Peak at -1 and nothing flattened",
+   "change": "As good as -6. Lower it by 3 to 5 dB on arrival and start."
+  },
+  {
+   "name": "Mix that is loud already",
+   "change": "PLR 8 or less with no other version to be had: tone only, limiter 0 to 1 dB, keep the loudness it has or go lower."
+  },
+  {
+   "name": "Fixed target of the peak",
+   "change": "If a studio asks for -6 dBFS, do it with the output fader. It costs nothing and saves a mail."
+  },
+  {
+   "name": "Room for later",
+   "change": "For a safety copy without loudness work keep the peaks at -3 dBTP and mark the file. See archive-and-recall."
+  }
+ ],
+ "notes": [
+  "The surcharge in the steps comes from our limiter test: two mixes with 14 to 15 dB PLR needed 4 dB of reduction to lose 3 to 4 dB of PLR, and 14 dB to lose 6 to 7. For the full table see limiter.",
+  "A lift of the top costs headroom out of proportion to its loudness. In our tests a 1 dB shelf from 8 kHz raised the loudness by less than 0.1 LU and the peak by up to 0.25 dB.",
+  "Dynamics and headroom are often mixed up. A quiet intro and a loud drop are range between sections. Headroom only knows the single highest moment.",
+  "Fault of old habits: people used to record as hot as possible because 16 bit was noisy. At 24 bit there is no reason left."
+ ],
+ "sources": [
+  {
+   "name": "DJ Mag: a beginner's guide to preparing for mastering (2021)",
+   "url": "https://djmag.com/longreads/beginner-s-guide-preparing-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "DPA Microphones: 32 bit floating point and other conversions",
+   "url": "https://www.dpamicrophones.com/mic-university/technology/32-bit-floating-point-and-other-conversions/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound: the best way to downsample (2015)",
+   "url": "https://www.soundonsound.com/sound-advice/q-whats-best-way-downsample",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "peak-to-loudness",
+  "file-for-mastering",
+  "levels-through-the-chain",
+  "tame-the-mix-first",
+  "true-peak",
+  "limiter",
+  "how-loud"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/levels-and-loudness",
+   "title": "Levels and loudness"
+  }
+ ],
+ "terms": [
+  "peak",
+  "-6 dB",
+  "PLR",
+  "crest factor",
+  "clipping",
+  "gain staging",
+  "dBFS"
+ ]
+}

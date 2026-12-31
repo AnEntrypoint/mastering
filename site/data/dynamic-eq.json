@@ -1,0 +1,228 @@
+{
+ "slug": "dynamic-eq",
+ "title": "The dynamic equaliser",
+ "section": "tone",
+ "summary": "An equaliser band that moves only when the level in its range passes a threshold. On a master it removes what is wrong at times and leaves the rest of the piece alone.",
+ "choose": "For esses, a booming bass note, a lead that turns sharp in two places, or low mids that pile up in the drop. If the fault is there all the time, take a fixed cut: a dynamic band that never rests is only an equaliser with a worse sound. If the fault is the loudest thing in its range and also the wanted thing, like a hat that shares its place with the kick's click, no band can tell them apart: back to the mix.",
+ "why": "A fixed cut has to be deep enough for the worst moment and so is too deep for all others. A band that follows is deep only there. It reacts to level in its own range, not to who makes it. Everything in this range goes down together for that moment. That works if the fault is louder there than all its neighbours, and stays unheard if it lasts shorter than the ear needs to miss the others.",
+ "steps": [
+  "Mark the times where the fault occurs. Fewer than about ten in the piece: treat these spots singly with a short automated cut. More: use the band.",
+  "Find out where it lives: middle, sides or both, and which other sounds share the range. Put the band only there.",
+  "Set the bell on the fault, Q 1 to 2 for a range, 3 to 6 for a note. Listen to the band alone.",
+  "Lower the threshold until the band moves 6 dB or more on purpose. Hear what else goes down with it. If a wanted sound goes down each time, stop: this tool won't do it.",
+  "Raise the threshold until only the marked spots move it. The meter must return to 0 between them.",
+  "Limit the depth to 1 to 2 dB, 3 at most. Ratio about 2:1, up to 4:1 for a single note.",
+  "Times: esses 1 to 5 ms attack and about 25 ms release. Mids 10 to 30 ms and 80 to 150 ms. Bass notes 20 to 50 ms and 100 to 250 ms.",
+  "Once it sounds right, take the depth back by a quarter to a half.",
+  "Listen to the difference (input minus output). It should contain the fault and little music.",
+  "Read the share of time in which the band works. Over 30 % means: use a fixed cut of half the depth and let the band do the rest."
+ ],
+ "settings": [
+  {
+   "name": "Depth",
+   "sweet": "1 to 2 dB",
+   "range": "0.5 to 4 dB",
+   "below": "not worth a band",
+   "above": "a hole opens with each event",
+   "moves": "0.5 to 1 dB is enough for ringing notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of time in which it works",
+   "sweet": "under 20 %",
+   "range": "1 to 40 %",
+   "below": "treat the few spots by hand",
+   "above": "it is a fixed cut with movement added",
+   "moves": "esses 5 to 10 %",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width",
+   "sweet": "Q 1 to 2 for a range, 3 to 6 for a note",
+   "range": "Q 0.7 to 10",
+   "below": "a compressor for half the mix",
+   "above": "misses when the note moves",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack and release for esses",
+   "sweet": "1 to 5 ms, about 25 ms",
+   "range": "under 1 to 10 ms, 20 to 80 ms",
+   "below": "crackles",
+   "above": "the start of the ess slips through",
+   "moves": "longer release if it distorts",
+   "basis": "published"
+  },
+  {
+   "name": "Attack and release for one note",
+   "sweet": "20 to 50 ms, 50 to 250 ms",
+   "range": "5 to 80 ms, 40 to 400 ms",
+   "below": "bends the bass wave",
+   "above": "the note has already boomed",
+   "moves": "slower the lower it is",
+   "basis": "published"
+  },
+  {
+   "name": "Ratio",
+   "sweet": "2:1",
+   "range": "1.3:1 to 10:1",
+   "below": "no hold on it",
+   "above": "flat, the band shows",
+   "moves": "4:1 for one note, up to 10:1 for the tips of esses",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low mids that pile up",
+   "sweet": "300 Hz to 1 kHz, 1 to 2 dB",
+   "range": "250 Hz to 1.2 kHz, up to 3 dB",
+   "below": "stays boxy",
+   "above": "thins out in the drop",
+   "moves": "the zone is taught, the depth is ours",
+   "basis": "several"
+  },
+  {
+   "name": "Kick click or hats at 8 kHz",
+   "sweet": "-1 to -2 dB on the middle only",
+   "range": "-0.5 to -3 dB",
+   "below": "click still sharp",
+   "above": "hats duck audibly",
+   "moves": "second choice after the mix",
+   "basis": "once"
+  },
+  {
+   "name": "Backing off after setting",
+   "sweet": "by a quarter to a half",
+   "range": "none to three quarters",
+   "below": "the correction itself is heard",
+   "above": "the fault is back",
+   "moves": "always at matched loudness",
+   "basis": "published"
+  },
+  {
+   "name": "Upward band on kick or snare tone",
+   "sweet": "+1 dB on its ground tone",
+   "range": "+0.5 to +2 dB",
+   "below": "no more punch",
+   "above": "the limiter meets it at once",
+   "moves": "for example 48 Hz and 132 Hz, take those of your piece",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "The meter of the band stands still most of the time and moves exactly on the marked spots.",
+  "With the band in and out only those spots differ.",
+  "The removed part sounds like the fault, not like a thinner copy of the piece.",
+  "No other sound dips in rhythm with it."
+ ],
+ "faults": [
+  {
+   "hear": "Hats or voice duck now and then",
+   "cause": "they share the range with the fault",
+   "fix": "band on middle or sides only, narrower, or repair in the mix"
+  },
+  {
+   "hear": "The voice lisps",
+   "cause": "too deep or too low",
+   "fix": "2 dB less, centre up by 1 kHz"
+  },
+  {
+   "hear": "The bass buzzes",
+   "cause": "release shorter than the wave",
+   "fix": "over 80 ms below 100 Hz"
+  },
+  {
+   "hear": "All became duller",
+   "cause": "threshold too low, the band never rests",
+   "fix": "raise it. If the range is really too strong, use a fixed cut"
+  },
+  {
+   "hear": "The fault starts and then goes away",
+   "cause": "attack too slow",
+   "fix": "half the attack, or a look-ahead (the tool sees the sound some ms early) of 1 to 5 ms"
+  },
+  {
+   "hear": "Works in the chorus, misses it in the verse",
+   "cause": "a fixed threshold and two different levels",
+   "fix": "threshold relative to the whole level, if the tool has it, or one setting for each section"
+  },
+  {
+   "hear": "The low end lost its drive",
+   "cause": "band on the kick's own tone",
+   "fix": "see low-band-compression for evening out, or leave it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Tools that follow by themselves",
+   "change": "Hundreds of narrow bands lower whatever sticks out. Restrict it to the sore range, 250 Hz to 1 kHz for boxy, 2 to 6 kHz for sharp, and 1 to 2 dB. Quick, and good on dense music. Used wide and deep it takes the life out of attacks."
+  },
+  {
+   "name": "Band that waits for something",
+   "change": "A slow attack of about 100 ms lets short hits pass and moves only on held notes. Wins for voice presence: consonants stay."
+  },
+  {
+   "name": "Multiband compressor",
+   "change": "Fixed borders instead of bells and no gain at rest outside its bands. Better for a whole region such as everything below 120 Hz. See multiband-compression."
+  },
+  {
+   "name": "Short automation",
+   "change": "Three spots in five minutes: draw a cut of 1 to 3 dB there by hand with ramps of 10 to 20 ms. No detector can be wrong."
+  }
+ ],
+ "notes": [
+  "Most dynamic equalisers work without a fixed band split, so at rest they leave the wave as it is. That is their advantage over a splitter, see filter-phase.",
+  "Published examples for control of sharp hits in club masters use 2 to 8 kHz, and 80 to 200 Hz for the build-up of damped low guitars.",
+  "Upward use is possible: the band lifts when a sound is there. Best before the compressor, 1 dB, and check the peak.",
+  "Two dynamic bands on a master are plenty. Three say that the mix is not finished.",
+  "For a coding agent: filter the band, take its level with the attack and release above, compute the gain from threshold and ratio, limit it to the depth, and add the band back times (gain minus 1). With gain 1 nothing changes."
+ ],
+ "sources": [
+  {
+   "name": "Adam Kagan, mastering engineer (2020): multiband compression in mastering",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-compression-pt-ii-multiband-compression",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Ian Stewart, mastering engineer (2021): dynamic equalisers in mastering",
+   "url": "https://www.izotope.com/en/learn/how-to-use-dynamic-eq-in-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Nail The Mix (2025): questions on mastering modern metal",
+   "url": "https://www.nailthemix.com/mastering-faqs",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Nihil Young, mastering engineer: interview on club masters",
+   "url": "https://blog.native-instruments.com/mastering-with-nihil-young/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "single-resonances",
+  "presence-and-harshness",
+  "low-mids",
+  "multiband-compression",
+  "low-band-compression",
+  "broad-eq",
+  "mid-side-eq",
+  "back-to-the-mix"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/dynamic-eq",
+   "title": "EQ that follows: harsh sweeps and hiss"
+  }
+ ],
+ "terms": [
+  "dynamic EQ",
+  "de-esser",
+  "threshold",
+  "resonance suppressor",
+  "band",
+  "relative threshold",
+  "upward expansion"
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "slug": "mid-side-eq",
+ "title": "Equalising middle and sides",
+ "section": "tone",
+ "summary": "The stereo file is turned into two others: the middle (what both channels share) and the sides (what differs). Each gets its own equaliser, then both are turned back. It reaches things that a normal equaliser can't part.",
+ "choose": "When the fault lives in one of the two only: a hard voice or snare in the centre, mud in wide pads, lows in the sides, a picture that is dull at the edges. When the fault is in both, use one normal equaliser: it is safer and keeps the picture. It is not a way to make a mono mix wide, for that see stereo-width.",
+ "why": "Voice, kick, bass and snare usually sit in the middle, so they are strong in the sum of left and right and vanish from the difference. Reverb, wide synths and doubled guitars are strong in the difference. A filter on one of them changes that group with little effect on the other. But anything placed half left is made of both. If middle and sides are treated differently, its tone and its place shift a little.",
+ "steps": [
+  "Compute middle as (left + right) / 2 and sides as (left - right) / 2. Many equalisers do it inside, with a switch for each band.",
+  "Listen to the sides alone for 30 s, then to the middle alone. Write down what lives in each and where the fault is louder. In a mono-like mix the sides may be 15 dB or more down: then stay with a normal equaliser.",
+  "Lows first: look at the sides below 100 Hz. If they lie less than 15 dB under the middle, cut the sides there with 12 dB per octave. See mono-lows for the corner by outlet.",
+  "Mud in the width: low shelf on the sides, corner 200 Hz, -0.5 to -1 dB.",
+  "Room for the voice: bell on the sides at 500 to 1000 Hz or at about 2 kHz, -0.5 dB. The voice itself is not touched.",
+  "Open edges: high shelf on the sides from 8 kHz, +0.5 dB, at most 1.",
+  "Hard centre: bell on the middle at the sore place, -0.5 to -1 dB.",
+  "Join again: left = middle + sides, right = middle - sides. Check that with all bands at 0 the output equals the input.",
+  "Compare at equal loudness in stereo, then in mono. The mono version may change by the middle's own moves only. Read the correlation (how alike left and right are, +1 to -1): it should stay above 0.3 in the full parts.",
+  "Read the true peak: more side level can raise it."
+ ],
+ "settings": [
+  {
+   "name": "Difference between the two at one frequency",
+   "sweet": "0.5 to 1 dB",
+   "range": "0.25 to 2 dB",
+   "below": "not heard",
+   "above": "sounds between centre and edge wander and change tone",
+   "moves": "the same move on both is no mid/side move",
+   "basis": "published"
+  },
+  {
+   "name": "Low cut on the sides",
+   "sweet": "100 Hz, 12 dB per octave",
+   "range": "75 to 150 Hz, 6 to 24 dB per octave",
+   "below": "lows go on wandering",
+   "above": "wide basses fall flat",
+   "moves": "up to 150 for metal and club, 75 for open music",
+   "basis": "published"
+  },
+  {
+   "name": "Low shelf on the sides against mud",
+   "sweet": "-0.5 to -1 dB below 200 Hz",
+   "range": "-0.5 to -2 dB, corner 120 to 300 Hz",
+   "below": "no more air",
+   "above": "the picture gets cold",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Dip on the sides for the voice",
+   "sweet": "-0.5 dB at 500 to 1000 Hz",
+   "range": "-0.25 to -1.5 dB, 500 Hz to 2.5 kHz",
+   "below": "voice still covered",
+   "above": "a hole at the edges",
+   "moves": "dance music with voice: 1.8 to 2.5 kHz",
+   "basis": "published"
+  },
+  {
+   "name": "High shelf on the sides",
+   "sweet": "+0.5 dB from 7 to 8 kHz",
+   "range": "+0.25 to +2 dB",
+   "below": "no more open",
+   "above": "hats at the edges, watery after coding",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Bell on the middle against hardness",
+   "sweet": "-0.5 to -1 dB at 2 to 5 kHz",
+   "range": "-0.25 to -2 dB",
+   "below": "voice still cuts",
+   "above": "the singer steps behind the band",
+   "moves": "see presence-and-harshness",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side level against the middle",
+   "sweet": "as it came, up to +1 dB",
+   "range": "-2 to +1.5 dB",
+   "below": "narrow",
+   "above": "weak centre, loses in mono",
+   "moves": "see stereo-width",
+   "basis": "published"
+  },
+  {
+   "name": "Bands in use",
+   "sweet": "1 to 2 on the sides, 0 to 1 on the middle",
+   "range": "0 to 4",
+   "below": "fine",
+   "above": "the picture falls apart",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phase of the filters",
+   "sweet": "linear when the two get different steep filters, normal for wide moves up to 1 dB",
+   "range": "either",
+   "below": "places smear where the two curves differ",
+   "above": "pre-ringing with steep slopes in the lows",
+   "moves": "see filter-phase",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With eyes closed voice, kick and bass stand still in the centre, before and after.",
+  "In mono the balance is that of the mix, only cleaner.",
+  "The two halves are treated differently for a reason you can say in a sentence.",
+  "The correlation is about where it was, within 0.1."
+ ],
+ "faults": [
+  {
+   "hear": "Instruments seem to lean or smear",
+   "cause": "different filters for middle and sides at the same place",
+   "fix": "less difference, wider bands, or linear phase"
+  },
+  {
+   "hear": "Wide and impressive, weak in mono",
+   "cause": "sides raised",
+   "fix": "back to 0, see mono-check"
+  },
+  {
+   "hear": "Bass thinner though only the sides were cut",
+   "cause": "the bass was stereo and lost half of itself",
+   "fix": "lower corner, 75 to 80 Hz, or repair in the mix"
+  },
+  {
+   "hear": "The voice changed though only the sides were treated",
+   "cause": "the voice is doubled, or its reverb is wide",
+   "fix": "smaller move, or let it be"
+  },
+  {
+   "hear": "Hats at the edges sound like foil",
+   "cause": "side shelf too strong or too low",
+   "fix": "+0.5 dB, corner 10 kHz"
+  },
+  {
+   "hear": "Peak went up by half a dB",
+   "cause": "the sum of middle and louder sides in one channel",
+   "fix": "normal, limiter follows"
+  },
+  {
+   "hear": "Everything twice as loud after joining",
+   "cause": "no halving in one of the two steps",
+   "fix": "use the formulas of steps 1 and 8"
+  }
+ ],
+ "variants": [
+  {
+   "name": "All the way through",
+   "change": "Split at the start, equalise and compress both apart, join before clipper and limiter. Wins when centre and edges need different treatment in tone and dynamics. Costs overview. See order-of-the-chain."
+  },
+  {
+   "name": "A normal left and right processor",
+   "change": "Put the split in front and the join behind any device with separate left and right controls: its two channels are now middle and sides."
+  },
+  {
+   "name": "Only one band split",
+   "change": "Middle and sides are treated apart above 200 Hz or so and together below. Keeps the lows safe."
+  },
+  {
+   "name": "Left and right apart",
+   "change": "When one channel is dull or thick because of a wrong placement in the mix: 0.5 dB on that channel only. See left-right-balance."
+  },
+  {
+   "name": "A dynamic band on one of them",
+   "change": "Hard voice in the middle, only when it is hard. See dynamic-eq."
+  }
+ ],
+ "notes": [
+  "Sounds that sit fully left or right are half in the middle and half in the sides. For them a mid/side move is always half a move plus a small shift of place.",
+  "A cut in the middle's lows seems to widen a mix: the background stays wide and the centre opens. That is good on a pad group. On a whole master it takes the kick, so keep it above 200 Hz and under 1 dB.",
+  "If middle and sides lose their link in one range, the sum of the two channels can turn against itself there. Watch a correlation meter that works by bands.",
+  "In our tests a side low cut at 100 to 250 Hz changed loudness by 0.0 to 0.14 LU, so where the lows are already central it costs nothing. Full tables on width stand in stereo-width.",
+  "The loudness meter reads left and right. After a move on one half set the level again by integrated loudness, not by ear."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "B&H Explora: four tips for equalising in mastering",
+   "url": "https://www.bhphotovideo.com/explora/node/47371",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sage Audio (about 2020): mastering dance music",
+   "url": "https://sageaudio.com/articles/mastering-for-dance-music",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Nail The Mix (2025): questions on mastering modern metal",
+   "url": "https://www.nailthemix.com/mastering-faqs",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Splice (2018): how to master hip-hop",
+   "url": "https://splice.com/blog/how-to-master-hip-hop/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "stereo-width",
+  "mono-lows",
+  "mono-check",
+  "width-meters",
+  "broad-eq",
+  "presence-and-harshness",
+  "filter-phase",
+  "left-right-balance"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/middle-and-sides",
+   "title": "Treating middle and sides apart"
+  }
+ ],
+ "terms": [
+  "mid/side",
+  "M/S",
+  "middle",
+  "sides",
+  "side channel",
+  "mono",
+  "correlation",
+  "matrix"
+ ]
+}

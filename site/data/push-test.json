@@ -1,0 +1,189 @@
+{
+ "slug": "push-test",
+ "title": "The push test",
+ "section": "prep",
+ "summary": "Drive a limiter far too hard for a moment, with the volume held equal, and listen and look for what breaks first. That sound is what stands between the mix and its loudness.",
+ "choose": "Do it on every mix that has to be loud, before you master and again after each repair. It takes five minutes. It is a test and never a setting: afterwards the limiter goes back to 1 to 3 dB or comes off. For open acoustic or classical music use it only to find a stray peak. To judge the final setting see limiter, to act on the result see tame-the-mix-first.",
+ "why": "A limiter turns the whole mix down for the length of its loudest peak. At normal drive that is a few tenths of a dB and hard to catch. At 8 to 10 dB too much each trigger tears an audible hole, so the culprit gives itself away: the kick that sinks on every snare, the pad that ducks to one stab. The volume stays equal because the output is lowered by as much as the input is raised. Without that everything simply seems better, as louder always does.",
+ "steps": [
+  "Pick the loudest 20 to 30 seconds and loop them. Later repeat with the first bars after the break.",
+  "Put a limiter last on the output: ceiling -1 dBTP, release 60 ms or automatic, look-ahead 1 to 5 ms. Switch on output matched to input, or lower a gain after it by the same number of dB as you raise the drive.",
+  "First reading: raise the drive from 0 until the meter just starts to show dips of 1 dB. Note the gain. If 6 to 7 dB went in by then, the mix is in good order. If dips come from the first dB, a few peaks stand alone.",
+  "Now overdrive: 8 to 10 dB of reduction at the loudest hits.",
+  "Listen for three things: what disappears, what stands in front of it at that moment, what starts to crackle. Watch the reduction curve: on which beats do the dips fall?",
+  "Name the trigger. Mute one group after the other. The one whose absence makes the dips fall by the most is the first to be treated.",
+  "Repair it at the source by 1 to 3 dB: level, a clipper on its tip, a shorter tail, a cut of its lows, a shift of a few ms. One repair at a time.",
+  "Repeat until kick and bass trigger the limiter evenly and nothing else chokes them.",
+  "Take the limiter off, or back to 1 to 3 dB. Export without it."
+ ],
+ "settings": [
+  {
+   "name": "Overdrive",
+   "sweet": "8 to 10 dB of reduction",
+   "range": "6 to 14 dB",
+   "below": "faults stay hidden",
+   "above": "everything breaks, nothing can be told apart",
+   "moves": "6 dB for open music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Volume match",
+   "sweet": "within 0.5 dB",
+   "range": "within 1 dB",
+   "below": "closer costs time only",
+   "above": "louder wins, the test is worthless",
+   "moves": "by the matching switch or by hand",
+   "basis": "several"
+  },
+  {
+   "name": "Gain with hardly any reduction, for a mix that is ready",
+   "sweet": "6 to 7 dB",
+   "range": "3 to 12 dB",
+   "below": "single peaks in the way",
+   "above": "ready, or handed over low",
+   "moves": "depends on where the peaks of the mix lay",
+   "basis": "once"
+  },
+  {
+   "name": "What should trigger it in dance music",
+   "sweet": "kick and bass",
+   "range": "kick with a little snare",
+   "below": "a mix without lows, or drums too soft",
+   "above": "hat, snare or lead leads, repair that",
+   "moves": "in songs also the voice, by up to 1 dB",
+   "basis": "several"
+  },
+  {
+   "name": "Dips that follow the beat",
+   "sweet": "9 of 10",
+   "range": "7 of 10 and up",
+   "below": "stray peaks or hidden lows",
+   "above": "even wear, the test is passed",
+   "moves": "breaks in the rhythm lower the share",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release during the test",
+   "sweet": "60 ms",
+   "range": "30 to 150 ms",
+   "below": "bass distortion covers the finding",
+   "above": "dips run into each other",
+   "moves": "the same in every test, so that results compare",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the loop",
+   "sweet": "20 to 30 seconds",
+   "range": "8 to 60 seconds",
+   "below": "one bar isn't the piece",
+   "above": "ears adapt",
+   "moves": "two places: fullest part and first hit after the break",
+   "basis": "estimate"
+  },
+  {
+   "name": "Improvement worth keeping",
+   "sweet": "1 dB less reduction at the same drive",
+   "range": "0.5 dB and more",
+   "below": "leave the sound as it was",
+   "above": "very good, check the balance",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At 8 dB of reduction the mix is dense and dull but steady: nothing jumps out and nothing vanishes.",
+  "The reduction curve looks like the rhythm of the kick.",
+  "Muting the snare or the lead changes the reduction by less than 1 dB.",
+  "The second test at the same drive shows less reduction than the first."
+ ],
+ "faults": [
+  {
+   "hear": "Only the snare is left on 2 and 4",
+   "cause": "its peak lands on the kick's, both add up",
+   "fix": "3 dB off its tip, or 1 to 3 ms of fade-in"
+  },
+  {
+   "hear": "The kick vanishes when the lead plays",
+   "cause": "sharp attacks or a peak at 1 to 3 kHz in the lead",
+   "fix": "clip or soften its attack, lower it by 1 dB, see tame-the-mix-first"
+  },
+  {
+   "hear": "Dips with nothing to hear",
+   "cause": "rumble below 30 Hz, or a stereo bass",
+   "fix": "find it with a low-pass at 100 Hz for the test, then cut it on its channel"
+  },
+  {
+   "hear": "The first hit after the break is small",
+   "cause": "a riser or a reversed sound ends at full level just before it",
+   "fix": "end it 1/16 earlier or 3 dB lower"
+  },
+  {
+   "hear": "All sinks to the bass",
+   "cause": "long sub notes or a long kick tail",
+   "fix": "shorten the tail, 1 to 2 dB less sub. See low-end"
+  },
+  {
+   "hear": "Crackle on held sounds",
+   "cause": "fast release and lows, a fault of the test",
+   "fix": "60 ms or more, then test again"
+  },
+  {
+   "hear": "The mix seems better while overdriven",
+   "cause": "volume isn't matched",
+   "fix": "match by loudness, the output is too high"
+  }
+ ],
+ "variants": [
+  {
+   "name": "With a clipper",
+   "change": "Drive a clipper 6 dB too hard in place of the limiter. What distorts first is the sound with the longest high peaks, often bass or a lead. Wins when crackle is the worry and not ducking."
+  },
+  {
+   "name": "On one channel",
+   "change": "Overdrive a single sound: ringing and harsh tones jump forward and are easy to find with an equaliser before the limiter. Mend, then take it off."
+  },
+  {
+   "name": "Extreme multiband compression",
+   "change": "For seconds only: it lifts tails, clicks and noise between the notes that nobody noticed. For cleaning, not for level."
+  },
+  {
+   "name": "In numbers, for a coding agent",
+   "change": "Compute the reduction curve of a limiter at 8 dB past the ceiling, one value per ms. Take the 40 deepest dips at least 100 ms apart. For each note the place within the beat and the energy in the 20 ms around it below 120 Hz, 120 to 500, 500 to 2000, 2000 to 8000 Hz and above, compared with the median of the loop. The range that stands highest over its median names the culprit. With group files: leave one out at a time and rank them by how much the average reduction falls."
+  }
+ ],
+ "notes": [
+  "Large reduction isn't the finding. The finding is who causes it.",
+  "The first dB of drive count most: in our limiter test 4 dB past the ceiling brought about 3 dB of loudness, the last 4 dB only 0.6 to 1.4 dB. For the numbers see limiter. If a mix behaves worse than that, a repair will pay.",
+  "Do it early, when kick, bass and drums stand. A stack that chokes the limiter is easier to loosen before 40 more channels lean on it.",
+  "The limiter's own display of input over output shows the same thing: rounded tips are fine, a changed body isn't."
+ ],
+ "related": [
+  "tame-the-mix-first",
+  "limiter",
+  "headroom",
+  "gain-reduction-meters",
+  "back-to-the-mix",
+  "lost-kick",
+  "equal-loudness",
+  "low-end"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/group-clipping",
+   "title": "Peak control group by group"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/time-alignment",
+   "title": "Aligning by tiny delays"
+  }
+ ],
+ "terms": [
+  "overdrive test",
+  "stress test",
+  "limiter as a diagnostic",
+  "trigger",
+  "matched gain"
+ ]
+}

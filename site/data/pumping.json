@@ -1,0 +1,228 @@
+{
+ "slug": "pumping",
+ "title": "Pumping and breathing",
+ "section": "faults",
+ "summary": "The level of the whole mix sinks after each hit and swells back before the next one. This page tells which device does it, whether it is depth, release or the detector, and which way to turn.",
+ "choose": "When pads, voice, hats or room noise move in time with the drums and it was not meant. A pump that is already in the mix, made on purpose with a side input, is part of the style: leave it. If only the kick has gone soft and nothing else moves see lost-kick. If the bass growls instead of moving see crackle-and-distortion.",
+ "why": "A compressor or limiter has one gain for everything. When the kick pulls it down, the pad goes down too, though nobody asked for that. A dip of a few tenths of a dB, or one that is over within about 50 ms, hides behind the hit. A deep one that takes 100 to 300 ms to come back falls in the gap between two kicks, where nothing covers it. Release therefore decides whether you hear it, and depth decides how much.",
+ "steps": [
+  "Compare with the mix at equal loudness. If the mix moves as well, ask whether it is meant. Listen to one held sound, a pad or a vowel, and not to the drums.",
+  "Measure the swing. Filter mix and master to 500 to 5000 Hz, take the level in 10 ms steps, subtract the mix from the master in dB. The curve should be nearly flat. The distance from its low to its high point within one beat is the swing: under 1 dB passes, over 2 dB is heard.",
+  "Limiter off, level matched. Movement gone: go to step 4. Still there: bus compressor off. Gone: go to step 5. Still there: look for a dynamic equaliser, a multiband or an automatic tone tool, see multiband-compression.",
+  "Limiter: 2 dB less drive first. Then halve the release, but not under 40 ms, or take the automatic one. If one sound sets it off, find it with push-test.",
+  "Compressor: is the depth over 2 dB? Go to 1 dB and listen again. Often this is all.",
+  "Compressor, detector: filter it at 100 Hz, lower the threshold until the depth is as before. If the movement is less, sub was steering. If nothing changes, the kick steers through its click and the filter is no help: go on.",
+  "Compressor, release: choose a side. For less movement go longer, 300 to 800 ms, so that the gain hardly comes back between hits. For movement that fits go to a third of the beat, 100 to 200 ms, so that it is back before the next kick. The short one makes the dip end sooner, not smaller.",
+  "Still moving with 1 dB: use a compressor for the lows alone, or none. A mix with a loud kick may simply not want glue on the sum."
+ ],
+ "settings": [
+  {
+   "name": "Swing of the mids against the mix, within a beat",
+   "sweet": "under 1 dB",
+   "range": "up to 2 dB",
+   "below": "still",
+   "above": "heard as breathing by most people",
+   "moves": "1.5 dB can pass when it falls in with the groove",
+   "basis": "estimate"
+  },
+  {
+   "name": "Depth of the bus compressor",
+   "sweet": "1 to 2 dB",
+   "range": "0.5 to 4 dB",
+   "below": "no glue",
+   "above": "movement whatever the release",
+   "moves": "1 dB when a loud kick steers",
+   "basis": "published"
+  },
+  {
+   "name": "Release for little movement",
+   "sweet": "300 to 800 ms",
+   "range": "200 ms to 1.5 s",
+   "below": "comes back between hits",
+   "above": "one loud hit lowers a whole bar",
+   "moves": "costs loudness: more average reduction",
+   "basis": "published"
+  },
+  {
+   "name": "Release that moves with the beat",
+   "sweet": "a third of the beat, 100 to 200 ms",
+   "range": "50 to 300 ms",
+   "below": "bass gets rough",
+   "above": "back too late, the next kick starts low",
+   "moves": "beat = 60000 divided by the tempo, 423 ms at 142",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detector low cut",
+   "sweet": "100 Hz",
+   "range": "60 to 150 Hz",
+   "below": "sub steers the whole mix",
+   "above": "lows grow unchecked",
+   "moves": "helps only when the kick is mostly sub",
+   "basis": "several"
+  },
+  {
+   "name": "Release of the limiter, fast music",
+   "sweet": "40 to 100 ms, or automatic",
+   "range": "30 to 200 ms",
+   "below": "bass is bent",
+   "above": "a hole after each kick",
+   "moves": "100 to 300 ms in slow music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Way back before the next hit",
+   "sweet": "within 0.5 dB of zero",
+   "range": "half of the dip left",
+   "below": "fine",
+   "above": "reduction adds up over bars",
+   "moves": "see gain-reduction-meters",
+   "basis": "estimate"
+  },
+  {
+   "name": "Swing at 2 dB of depth, release 150 against 800 ms",
+   "sweet": "1.5 against 0.8 dB",
+   "range": "0.8 to 1.6 dB",
+   "below": "longer release still, or less depth",
+   "above": "the depth is over 2 dB",
+   "moves": "measured on our dance mix, all values in compressor-timing",
+   "basis": "measured"
+  },
+  {
+   "name": "Low band alone in place of the full mix",
+   "sweet": "1 to 2 dB below 120 Hz",
+   "range": "0.5 to 4 dB",
+   "below": "uneven lows stay",
+   "above": "the bass itself breathes",
+   "moves": "release 150 to 350 ms",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A held pad stays level from kick to kick, at any volume.",
+  "The reduction meter is back near zero before the next strong hit, or hardly moves at all.",
+  "Room noise and reverb do not get louder in the gaps between hits.",
+  "With the compressor off at equal loudness you miss a little hold and no movement."
+ ],
+ "faults": [
+  {
+   "hear": "Pads and hats duck on each kick",
+   "cause": "one gain for all, kick in charge",
+   "fix": "depth to 1 dB, detector filter, then a longer release"
+  },
+  {
+   "hear": "The detector filter does nothing",
+   "cause": "the kick is the loudest sound above 100 Hz as well",
+   "fix": "release 300 ms and more, or 1 dB less depth"
+  },
+  {
+   "hear": "The mix sinks over several bars and rises in the gap",
+   "cause": "release so long that reduction adds up",
+   "fix": "shorter, until the meter comes back within one bar"
+  },
+  {
+   "hear": "A gasp of room or hiss after loud chords",
+   "cause": "fast release and much make-up gain",
+   "fix": "release 200 ms or longer, less depth"
+  },
+  {
+   "hear": "Pumping at moments with no beat",
+   "cause": "a voice, a low note or a rumble you can not hear",
+   "fix": "listen to the detector signal, see detector-filter, or cut the rumble, see low-cut"
+  },
+  {
+   "hear": "Hats flutter, the rest is calm",
+   "cause": "a high band or an automatic tone tool with fast times",
+   "fix": "times twice as long, or a fixed equaliser"
+  },
+  {
+   "hear": "It pumps only in the coded or played version",
+   "cause": "a running level control in the player or a limiter in the club system",
+   "fix": "nothing in the master. See quiet-on-streaming or club-and-dj-files"
+  },
+  {
+   "hear": "No pumping, but the swing went into the bass",
+   "cause": "low band compressor with a short release",
+   "fix": "200 ms or longer, see low-band-compression"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two slow stages",
+   "change": "Two compressors with 0.5 to 1 dB each, 1.2:1 to 1.5:1, instead of one with 2 dB. Each dip is too shallow to be followed. Wins with songs."
+  },
+  {
+   "name": "Only the middle",
+   "change": "Compress the middle and leave the sides alone, or the sides less. Pads at the edges then stay calm. Check that the picture does not swing in and out with each kick."
+  },
+  {
+   "name": "Low ratio, low threshold",
+   "change": "1.1:1 to 1.2:1 with a threshold so low that it always works, up to 4 dB. The level hardly moves because it never lets go. Wins for density without movement."
+  },
+  {
+   "name": "Keep a little of it",
+   "change": "In house, trance and techno a swing of about 1 dB in time with the kick gives drive. Set the release so that the level arrives exactly at the next kick, and note the tempo with it. A wish for more than that belongs in the mix, with a side input per sound."
+  }
+ ],
+ "notes": [
+  "Published advice splits into two camps: about 100 to 150 ms, and a little longer than a beat up to 800 ms. The first ends the dip early, the second makes it shallower: in our test the swing was the same from 30 to 150 ms and halved at 800. We take the short one for dance music at 1 to 1.5 dB, the long one when pads or voices are in front.",
+  "A longer release is no gift: at the same deepest dip the average reduction in our test rose from 0.9 dB at 150 ms to 1.5 dB at 800 ms.",
+  "Exaggerate to find it. At 6 dB of depth the movement is plain, and the release can be set in half a minute. Then go back to 1 or 2 dB.",
+  "Do not judge pumping by the kick or by the meter alone. The meter shows the same dip for a masked and for an audible one.",
+  "Kick and bass with the same tail length as the release of the compressor hide it well. After the kick was shortened in a new mix, set the release again."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio (2017): tips for compression in mastering",
+   "url": "https://waves.com/8-tips-for-compression-in-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Adam Kagan, Sonarworks (2020): compression in mastering, part 1",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-compression-pt-i",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Nail The Mix (2026): how to stop mix bus pumping",
+   "url": "https://www.nailthemix.com/?p=15228",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Hugh Robjohns, Sound On Sound (2011): release settings for a limiter",
+   "url": "https://www.soundonsound.com/sound-advice/q-what-release-settings-should-use-limiter",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Houghton and White, Sound On Sound (2012): crafting loud mixes",
+   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "bus-compression",
+  "compressor-timing",
+  "detector-filter",
+  "limiter-timing",
+  "gain-reduction-meters",
+  "low-band-compression",
+  "push-test",
+  "lost-kick"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/sidechain-and-pumping",
+   "title": "Sidechain and pumping"
+  }
+ ],
+ "terms": [
+  "breathing",
+  "ducking",
+  "swelling",
+  "level moves",
+  "gain riding",
+  "sucking",
+  "modulation",
+  "release too long"
+ ]
+}

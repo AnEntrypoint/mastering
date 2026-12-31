@@ -1,0 +1,327 @@
+{
+ "slug": "broad-eq",
+ "title": "Broad equalising",
+ "section": "tone",
+ "summary": "Lifts and cuts of half a dB to two dB over an octave or more, on the whole mix. The main tool for tone in mastering, because a wide small move changes the balance and leaves the sounds as they are.",
+ "choose": "When the first listen shows that a whole range is too strong or too weak in every section. Not for a fault that comes and goes, see dynamic-eq, not for a single ringing note, see single-resonances, and not for one instrument, see back-to-the-mix. Which range it should be is decided in tonal-balance.",
+ "why": "A wide filter touches many sounds a little, so their relation stays believable. A narrow one takes a slice out of each and the ear notices the hole. Small wide filters also turn the wave by only a few degrees: worked out for a normal bell of 1 dB at Q 0.7 it is about 3 degrees at most. Below about half a dB the change is at the edge of what people can hear with music in a room, which is the right size when everything changes at once.",
+ "chains": [
+  {
+   "name": "A tone stage with three moves",
+   "basis": "estimate",
+   "start": {
+    "lufs": -18.6,
+    "tp": -4.6
+   },
+   "text": "A slightly muddy and dull mix of a song. Cut first, then the two ends, then the level goes back. Leave out any line your list does not ask for.",
+   "stages": [
+    {
+     "name": "Low-mid bell",
+     "set": "-1 dB at 260 Hz, Q 0.7",
+     "does": "opens the voice and lets the bass be heard",
+     "change": "-1 dB wide",
+     "lufs": -18.9,
+     "tp": -4.8
+    },
+    {
+     "name": "Low shelf",
+     "set": "+0.5 dB below 70 Hz",
+     "does": "gives back the weight the cut took",
+     "change": "up to +0.5 dB",
+     "lufs": -18.8,
+     "tp": -4.7
+    },
+    {
+     "name": "High shelf",
+     "set": "+1 dB from 10 kHz",
+     "does": "air on voice and cymbals",
+     "change": "up to +1 dB",
+     "lufs": -18.8,
+     "tp": -4.5
+    },
+    {
+     "name": "Gain",
+     "set": "+0.2 dB",
+     "does": "same loudness as before for the comparison and for the next stage",
+     "change": "+0.2 dB",
+     "lufs": -18.6,
+     "tp": -4.3
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Set the loudest section to -18 LUFS short-term and take the clipper and limiter out of the path, or match their output. A limiter that works hard hides what the equaliser does.",
+  "Take the largest item of your tone list. Pick a bell for a fault in the middle of the range, a shelf (a filter that moves everything beyond a corner) for the ends.",
+  "Set Q, the width of the filter, to 0.7. That is close to two octaves. Exaggerate to 4 dB for a few seconds and move the centre until the change hits the fault and nothing else.",
+  "Go back to 0 and come up in steps of 0.5 dB. Stop at the first step where you hear what you wanted, then try half a step less.",
+  "Set the output so that loudness is as before, within 0.2 dB. Expect to move it by 0.1 to 0.6 dB.",
+  "Switch it in and out, eyes closed, over 10 s of the fullest and 10 s of the thinnest section. If you can't tell better from worse, remove it.",
+  "Go to the next item, at most three in all. Do cuts before lifts.",
+  "Look at the sum: read the curve of the whole stage. If two bands work against each other within two octaves, merge them into one.",
+  "Switch the later stages on and check once more. A compressor with a tone of its own can ask for half a dB less in the lows going in."
+ ],
+ "settings": [
+  {
+   "name": "Size of one move",
+   "sweet": "0.5 to 1 dB",
+   "range": "0.25 to 2 dB",
+   "below": "nobody hears it, though three of them add up",
+   "above": "the mix should be changed instead, over 3 dB in any case",
+   "moves": "most published advice stops at 1.5 dB",
+   "basis": "published"
+  },
+  {
+   "name": "Step",
+   "sweet": "0.5 dB, 0.25 for the last one",
+   "range": "0.1 to 1 dB",
+   "below": "not to be heard singly",
+   "above": "the best value lies between two steps",
+   "moves": "",
+   "basis": "published"
+  },
+  {
+   "name": "Width for lifts",
+   "sweet": "Q 0.7, about two octaves",
+   "range": "Q 0.4 to 1.4",
+   "below": "it turns into a change of level",
+   "above": "one note or one instrument jumps out",
+   "moves": "shelves for the two ends",
+   "basis": "published"
+  },
+  {
+   "name": "Width for cuts",
+   "sweet": "Q 0.7 to 1.4, two octaves to one",
+   "range": "Q 0.5 to 3",
+   "below": "thins out the neighbours",
+   "above": "a hole that some notes fall into",
+   "moves": "over Q 3 it is a repair, see single-resonances",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bands in use",
+   "sweet": "1 to 3",
+   "range": "0 to 5",
+   "below": "right when the mix is right",
+   "above": "phase and gain add up, nobody knows what does what",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low shelf",
+   "sweet": "corner 60 to 100 Hz, 0.5 to 1 dB",
+   "range": "40 to 150 Hz, up to 2 dB",
+   "below": "only sub, unheard on most systems",
+   "above": "the lower voice and the mud come with it",
+   "moves": "see low-end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-mid bell",
+   "sweet": "200 to 350 Hz, -0.5 to -1 dB",
+   "range": "150 to 500 Hz, up to -2 dB",
+   "below": "takes the weight out of the kick",
+   "above": "takes the body out of voice and snare",
+   "moves": "see low-mids",
+   "basis": "published"
+  },
+  {
+   "name": "Presence bell",
+   "sweet": "2.5 to 4 kHz, 0.5 dB up or down",
+   "range": "2 to 6 kHz, up to 1.5 dB",
+   "below": "voice stays where it was",
+   "above": "sharp, or a voice in the next room",
+   "moves": "a tenth or two of a dB in loudness comes with 1 dB",
+   "basis": "published"
+  },
+  {
+   "name": "High shelf",
+   "sweet": "corner 8 to 12 kHz, 0.5 to 1 dB",
+   "range": "6 to 16 kHz, up to 2 dB",
+   "below": "no gloss",
+   "above": "hiss, cymbals and esses",
+   "moves": "see air for amounts",
+   "basis": "published"
+  },
+  {
+   "name": "Match after the move",
+   "sweet": "within 0.2 dB",
+   "range": "within 0.5 dB",
+   "below": "finer than anyone hears",
+   "above": "the louder side wins",
+   "moves": "by integrated loudness of the same section",
+   "basis": "estimate"
+  }
+ ],
+ "tests": [
+  {
+   "title": "What small equaliser moves do to loudness",
+   "text": "Three test mixes of ours: a dance mix, a song and quiet pads. The span shows lowest and highest result. Loudness hardly follows a lift at either end, while the low mids carry a lot of it: after a cut there you have to add half a dB of gain for a fair comparison.",
+   "head": [
+    "Move",
+    "Loudness changes by",
+    "Remark"
+   ],
+   "rows": [
+    [
+     "+1 dB low shelf at 60 Hz",
+     "+0.12 to +0.19 LU",
+     "the meter hears little of it"
+    ],
+    [
+     "+1 dB low shelf at 100 Hz",
+     "+0.20 to +0.34 LU",
+     "nearly double, for a higher corner"
+    ],
+    [
+     "-2 dB bell at 250 Hz, Q 0.8",
+     "-0.49 to -0.66 LU",
+     "twice the move, and by far the largest effect"
+    ],
+    [
+     "+1 dB bell at 3 kHz, Q 0.8",
+     "+0.09 to +0.17 LU",
+     "small, though the meter weighs this range up"
+    ],
+    [
+     "+1 dB shelf from 8 kHz",
+     "0.0 to +0.08 LU",
+     "true peak up to +0.25 dB"
+    ],
+    [
+     "+2 dB shelf from 12 kHz",
+     "0.0 to +0.14 LU",
+     "true peak up to +0.5 dB"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "In and out at equal loudness you notice a different balance, not a different set of sounds.",
+  "The largest band of the stage is 2 dB or less.",
+  "No instrument became louder than its partners.",
+  "The gain you had to set after the stage is smaller than 1 dB."
+ ],
+ "faults": [
+  {
+   "hear": "It sounds better, but only in the first minute",
+   "cause": "it is louder, not better",
+   "fix": "match by the meter and compare again"
+  },
+  {
+   "hear": "Everything is a little hollow",
+   "cause": "two or three cuts next to each other",
+   "fix": "merge into one of half the size"
+  },
+  {
+   "hear": "One instrument jumps out with the lift",
+   "cause": "the band is too narrow or the sound is too loud in the mix",
+   "fix": "Q 0.5 to 0.7, or repair it in the mix"
+  },
+  {
+   "hear": "The lift of the lows makes the limiter pump",
+   "cause": "more low energy arrives there",
+   "fix": "cut 0.5 dB just above the range instead of lifting it. See low-end"
+  },
+  {
+   "hear": "You keep adding bands",
+   "cause": "the largest fault was missed",
+   "fix": "bypass all, go back to the list and make one move"
+  },
+  {
+   "hear": "Good on the speakers, thin elsewhere",
+   "cause": "you equalised the room",
+   "fix": "check with references and on headphones, see room-for-mastering"
+  },
+  {
+   "hear": "The peak rose although you only cut",
+   "cause": "a filter moves partials in time as well as in level",
+   "fix": "normal. Set the ceiling afterwards. See filter-phase"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Lift and cut of the lows at once",
+   "change": "A low lift at about 40 Hz, up to 2 dB, together with a broad cut of about 1 dB centred at 160 to 200 Hz. The two don't cancel: the bottom gets rounder, and the band that would turn to mud goes down. Wins on club music that is clean but light."
+  },
+  {
+   "name": "Cut below what you want to hear",
+   "change": "Lower the octave under it by 0.5 dB instead of lifting it. Costs no headroom."
+  },
+  {
+   "name": "Two equalisers with half the move each",
+   "change": "One before and one after the compressor. The first takes out what would drive the compressor, the second sets the taste and keeps its full size."
+  },
+  {
+   "name": "Shaped top from far outside",
+   "change": "A bell centred at about 21 kHz, +2 dB, Q near 0.5. Its lower side reaches down: worked out it gives about 1.2 dB at 10 kHz and 0.4 at 5 kHz. Smoother than a shelf, and hiss gets as much as cymbals."
+  },
+  {
+   "name": "Modelled hardware",
+   "change": "Fixed steps and wide curves save you from detail work, and some add faint overtones. Wins when you tend to fiddle. Match its level: many of them are a few tenths louder just by being in the path."
+  }
+ ],
+ "notes": [
+  "Width in figures: Q 0.5 is two and a half octaves, 0.67 two, 1 about one and four tenths, 1.41 one, 2.87 half an octave.",
+  "A shelf reaches half of its gain at the corner in most tools, some mean the start or the end. A lift of 1 dB with the corner at 8 kHz gives 0.5 dB there and about 0.9 at 16 kHz.",
+  "Laboratory listeners noticed a wide change of 0.25 dB on noise. With music in a normal room 0.75 to 1 dB is the practical limit. A move of 0.5 dB is therefore a matter of comparing with care, not of taste in passing.",
+  "No sweeping with a strong narrow boost to find what is bad. Everything sounds bad that way. The fault must be plain without the boost.",
+  "Set it once for the whole piece. Two settings for two sections are heard as a jump unless the mix itself jumps there.",
+  "Minimum phase, the normal mode, is our choice for all of this. The reasons stand in filter-phase."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Tiki Horea, mastering engineer (2020): stereo equaliser techniques",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-stereo-eq-techniques",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "B&H Explora: four tips for equalising in mastering",
+   "url": "https://www.bhphotovideo.com/explora/node/47371",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sage Audio (about 2020): mastering folk music",
+   "url": "https://sageaudio.com/articles/mastering-for-folk-music",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Mark Sanfilipo (2005): the smallest level and tone changes people hear",
+   "url": "https://www.audioholics.com/room-acoustics/human-hearing-amplitude-sensitivity-part-1",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "tonal-balance",
+  "low-end",
+  "low-mids",
+  "presence-and-harshness",
+  "air",
+  "filter-phase",
+  "order-of-the-chain",
+  "equal-loudness"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/eq-and-masking",
+   "title": "EQ and masking"
+  }
+ ],
+ "terms": [
+  "EQ",
+  "equaliser",
+  "bell",
+  "shelf",
+  "Q",
+  "bandwidth",
+  "gain",
+  "octave",
+  "passive EQ"
+ ]
+}

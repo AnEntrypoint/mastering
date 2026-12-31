@@ -1,0 +1,350 @@
+{
+ "slug": "stereo-width",
+ "title": "Stereo width",
+ "section": "colour",
+ "summary": "How wide a finished mix is, and how to open or narrow it a little without losing the centre or the mono version. In a master this means turning the level of the sides against the middle, best in one range only.",
+ "choose": "When a mix is clearly narrower or wider than its references at equal loudness, or when one range alone is too tight. Leave it alone when the mix is only quiet or dull: louder and brighter also seem wider, so settle those first. If single sounds should sit further out, pan or double them in the mix, since the master can only pull on what is already different between left and right. For lows see mono-lows, for tone on the sides see mid-side-eq, for a picture that hangs to one side see left-right-balance.",
+ "why": "The middle is half of left plus right, the sides are half of left minus right. More level on the sides makes the two channels less alike, and the ear reads that as width. Nothing new appears: a mono sound stays in the centre whatever you do. In mono the sides fall away completely, so every dB you add there exists for stereo listeners only. The centre holds kick, bass and voice. When the sides rise, the limiter has less room for them, and the piece gets wide and weak.",
+ "steps": [
+  "Turn 3 references and the mix to the same loudness. Listen to the loudest part of each, then to a break, and say in one word whether the mix is narrower, equal or wider.",
+  "Measure: middle = (left + right) / 2, sides = (left - right) / 2, level of the sides minus level of the middle in dB over the loudest section, and the same in four ranges: under 120 Hz, 120 to 500 Hz, 500 Hz to 5 kHz, above. The references do the same. See width-meters for the reading.",
+  "Decide which range differs. Under 2 dB of difference to the references do nothing.",
+  "Predict before you turn. Let r be 10 to the power of ((sides minus middle in dB + your change) / 10). With both channels equally loud the correlation afterwards is (1 - r) / (1 + r). It should stay above 0.6 in club music and pop, above 0.3 in open music.",
+  "Keep the range below 120 Hz out of it. Then change the sides: shelf from 7 or 8 kHz, +0.5 dB, up to 1. If the whole picture is too tight, raise the sides from 200 Hz up by 0.5 to 1.5 dB. Too wide: lower them by the same amounts.",
+  "Match the loudness again, because more side level is also more level. Switch every 5 to 10 s and listen to voice, kick and snare in the centre, not to the edges.",
+  "Fold to mono and measure the loss of loudness. If it grew by more than 0.5 LU, take half of the move back. See mono-check.",
+  "Read the true peak and set the limiter anew: it comes after all width moves and never before them."
+ ],
+ "settings": [
+  {
+   "name": "Side level, whole range above the lows",
+   "sweet": "0 to +1 dB",
+   "range": "-3 to +2 dB",
+   "below": "narrow, edges missing",
+   "above": "centre weak, hollow in mono, peak up",
+   "moves": "1 dB is a normal move in print. Down is safer than up",
+   "basis": "published"
+  },
+  {
+   "name": "Side shelf in the top",
+   "sweet": "+0.5 dB from 7 or 8 kHz",
+   "range": "+0.25 to +2 dB, corner 5 to 12 kHz",
+   "below": "no change to notice",
+   "above": "hats sit apart from the music, watery after coding",
+   "moves": "the first thing to try, since the top carries most of the width",
+   "basis": "published"
+  },
+  {
+   "name": "Range treated",
+   "sweet": "only the one that is off",
+   "range": "one or two ranges",
+   "below": "the wrong part is moved",
+   "above": "every split turns phase, places start to wander",
+   "moves": "low mids to narrow, tops to widen",
+   "basis": "several"
+  },
+  {
+   "name": "Lowest frequency that may be widened",
+   "sweet": "200 Hz",
+   "range": "120 to 500 Hz",
+   "below": "lows wander and vanish in mono",
+   "above": "only fizz gets wide",
+   "moves": "higher for club music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correlation over the loud section after the move",
+   "sweet": "0.7 to 0.95",
+   "range": "0.3 to 1",
+   "below": "thin on one speaker",
+   "above": "as good as mono",
+   "moves": "open and ambient music may lie at 0.5",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correlation at any moment",
+   "sweet": "0 to 1",
+   "range": "dips to -0.2",
+   "below": "parts cancel on some systems",
+   "above": "no harm",
+   "moves": "read it range by range",
+   "basis": "once"
+  },
+  {
+   "name": "Growth of the mono loss",
+   "sweet": "under 0.3 LU",
+   "range": "up to 0.8 LU",
+   "below": "nothing was changed",
+   "above": "the mono version is another mix",
+   "moves": "dance mix of ours: 0.2 LU more for +2 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side fed back to the middle in a mix that is far too wide",
+   "sweet": "8 to 12 %",
+   "range": "5 to 25 %",
+   "below": "still hollow",
+   "above": "narrow and crowded",
+   "moves": "for the whole range at once",
+   "basis": "published"
+  },
+  {
+   "name": "Delay between the sides as a widener",
+   "sweet": "none",
+   "range": "none in a master",
+   "below": "no harm",
+   "above": "3 dB and more lost in mono, tube sound",
+   "moves": "use two different takes in the mix",
+   "basis": "measured"
+  },
+  {
+   "name": "Added room for a nearly mono recording",
+   "sweet": "-24 dB under the music, only above 300 Hz",
+   "range": "-30 to -18 dB",
+   "below": "still flat",
+   "above": "a second hall around the first",
+   "moves": "length 0.4 to 0.8 s, wet part high passed",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference in width between verse and chorus",
+   "sweet": "the chorus 1 to 2 dB more side level",
+   "range": "0 to 4 dB",
+   "below": "the chorus does not open",
+   "above": "the verse seems broken",
+   "moves": "belongs in the mix, a ride of the sides by 0.5 dB helps a little",
+   "basis": "estimate"
+  }
+ ],
+ "tests": [
+  {
+   "title": "Our three mixes, untouched",
+   "text": "Loudness lost when folded to mono, and correlation over the full part. The quiet piece is made of wide pads and bells.",
+   "head": [
+    "Mix",
+    "Lost in mono",
+    "Correlation"
+   ],
+   "rows": [
+    [
+     "Dance",
+     "0.2 LU",
+     "0.93"
+    ],
+    [
+     "Song",
+     "0.1 LU",
+     "0.97"
+    ],
+    [
+     "Quiet",
+     "0.85 LU",
+     "0.74"
+    ]
+   ]
+  },
+  {
+   "title": "What more side level costs",
+   "text": "Whole sides raised, nothing else changed. The wide piece also gained loudness (0.4, 1.0 and 1.9 LU), so the wider version wins any comparison that is not matched. The correlations agree with the formula in step 4 within 0.01.",
+   "head": [
+    "Sides",
+    "Dance: mono loss",
+    "Dance: correlation",
+    "Dance: true peak",
+    "Quiet: mono loss",
+    "Quiet: correlation",
+    "Quiet: true peak"
+   ],
+   "rows": [
+    [
+     "0 dB",
+     "0.2 LU",
+     "0.93",
+     "as before",
+     "0.85 LU",
+     "0.74",
+     "as before"
+    ],
+    [
+     "+2 dB",
+     "0.4 LU",
+     "0.89",
+     "+0.3 dB",
+     "1.3 LU",
+     "0.62",
+     "+0.6 dB"
+    ],
+    [
+     "+4 dB",
+     "0.6 LU",
+     "0.83",
+     "+0.7 dB",
+     "1.9 LU",
+     "0.45",
+     "+1.2 dB"
+    ],
+    [
+     "+6 dB",
+     "0.9 LU",
+     "0.74",
+     "+1.1 dB",
+     "2.7 LU",
+     "0.25",
+     "+2.0 dB"
+    ]
+   ]
+  },
+  {
+   "title": "Two cheap tricks compared",
+   "text": "One side delayed against cutting only the lows of the sides. The first ruins the mono version of all three mixes, the second costs nothing where the lows already sit in the middle.",
+   "head": [
+    "Move",
+    "Loudness",
+    "Correlation"
+   ],
+   "rows": [
+    [
+     "One side 12 ms late",
+     "3.3 to 3.8 LU lost in mono",
+     "below -0.2"
+    ],
+    [
+     "Sides cut below 100, 150 or 250 Hz",
+     "0.0 to 0.14 LU less in stereo",
+     "the same or a little higher"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "At equal loudness voice, kick and snare are as strong and as central as before.",
+  "Side level per range lies between the lowest and the highest of your references.",
+  "In mono no part is missing and the loss grew by less than 0.5 LU.",
+  "With the move switched off the picture gets smaller, not merely quieter."
+ ],
+ "faults": [
+  {
+   "hear": "Wide and impressive, but the voice has stepped back",
+   "cause": "sides raised over the whole range",
+   "fix": "take the move back to +0.5 dB and keep it above 7 kHz"
+  },
+  {
+   "hear": "A strange pressure in the ears, sound seems to come from behind the head",
+   "cause": "parts in opposite phase, correlation under 0",
+   "fix": "find the range with the band readings, lower the sides there by 2 to 3 dB, or remove the widener in the mix"
+  },
+  {
+   "hear": "The master reaches less loudness than before",
+   "cause": "louder sides take room for the peak: +2 dB gave 0.3 to 0.6 dB more true peak in our mixes",
+   "fix": "half the move, or accept 0.5 LU less"
+  },
+  {
+   "hear": "Hollow and tube-like in mono",
+   "cause": "a delay between the sides, now or earlier in the mix",
+   "fix": "undo it. In the mix use doubled takes, two voices of a synth or a wide echo in its place"
+  },
+  {
+   "hear": "Hard panned guitars or hats leak to the other side, turned upside down",
+   "cause": "sides raised past the point where one channel was empty",
+   "fix": "with +2 dB the ghost lies 19 dB under the sound, with +6 dB only 10 dB. Keep to 1 dB"
+  },
+  {
+   "hear": "Narrow though the numbers look wide",
+   "cause": "one single wide effect carries all the side level",
+   "fix": "judge by range and with the effect muted. The cure is in the mix"
+  },
+  {
+   "hear": "Width collapses on every kick",
+   "cause": "the limiter or compressor turns middle and sides down together while the sides have less to give",
+   "fix": "less drive, or a detector filter on the compressor, see detector-filter"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Press the sides, not raise them",
+   "change": "A gentle compressor on the sides alone, 2:1, 1 to 2 dB, soft knee, level made good. It lifts tails and rooms at the edges while peaks stay. Wins with wide mixes whose edges come and go. Check mono, since quiet side sound gets louder."
+  },
+  {
+   "name": "Lower the middle in one range",
+   "change": "A dip of 0.5 dB on the middle at 300 to 500 Hz opens the picture without any more side level. The mono version gets a little leaner, nothing cancels. Our first choice when the low mids are also full."
+  },
+  {
+   "name": "Width from different tones left and right",
+   "change": "For nearly mono sources: small opposite moves, +0.7 dB at 3 kHz on the left and -0.7 dB on the right, reversed at 5 kHz. In mono they cancel out. Up to 1.5 dB, above 1 kHz only, and only when nothing better exists."
+  },
+  {
+   "name": "Narrow only the low mids",
+   "change": "Sides -1 to -2 dB from 120 to 400 Hz. Wide mixes gain a firm base and still seem wide, because the ear takes the width from the top."
+  }
+ ],
+ "notes": [
+  "Published advice for hip-hop and for dance music starts at the same place: a shelf on the sides from 7 kHz, beginning with 0.5 dB.",
+  "The formula of step 4 in numbers: sides 20 dB under the middle go with a correlation of 0.98, 14 dB with 0.92, 10 dB with 0.82, 6 dB with 0.6, 3 dB with 0.33.",
+  "For a sound that sits fully left, sides changed by the factor g give (1 + g) / 2 on the left and (1 - g) / 2 on the right. Lowering the sides pulls it inwards, raising them can only make a copy in opposite phase.",
+  "On headphones a hard panned sound sits at the ear, on speakers only 30 degrees off the centre. So everything seems wider there. Decide on speakers or with crossfeed, see headphones-for-mastering.",
+  "Small speakers in one box and phones give no width at all. If the piece lives from its edges, it needs something in the centre for those listeners.",
+  "On a service the wide version is measured with its louder sides and turned down for them. Nothing is won there by more side level."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "B&H Explora: four tips for equalising in mastering",
+   "url": "https://www.bhphotovideo.com/explora/node/47371",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Splice (2018): how to master hip-hop",
+   "url": "https://splice.com/blog/how-to-master-hip-hop/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sage Audio (about 2020): mastering dance music",
+   "url": "https://sageaudio.com/articles/mastering-for-dance-music",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, August 2025: interview with mastering engineer Bob Macciochi",
+   "url": "https://www.izotope.com/en/learn/bob-macciochi",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "mono-lows",
+  "mono-check",
+  "width-meters",
+  "mid-side-eq",
+  "left-right-balance",
+  "headphones-for-mastering",
+  "equal-loudness",
+  "lossy-coding"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/stereo-width",
+   "title": "Stereo width"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "leads/wide-lead",
+   "title": "A wide lead"
+  }
+ ],
+ "terms": [
+  "width",
+  "wide",
+  "narrow",
+  "stereo image",
+  "widener",
+  "side level",
+  "mid/side",
+  "imager",
+  "Haas",
+  "correlation",
+  "spread"
+ ]
+}

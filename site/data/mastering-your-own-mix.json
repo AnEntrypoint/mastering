@@ -1,0 +1,211 @@
+{
+ "slug": "mastering-your-own-mix",
+ "title": "Mastering your own mix",
+ "section": "basics",
+ "summary": "How to master music you mixed yourself: get distance, listen like a stranger, repair in the project and keep the chain on the sum small. You have one advantage over any engineer, the open project, and one handicap, your ears know the piece too well.",
+ "choose": "Good for demos, club files, series of releases with one sound, and whenever you hold the project. Give the piece to someone else when it is an important release, when you have worked on it for weeks and no longer notice anything, or when your room hides the lowest octave. For the pass itself use one-hour-master.",
+ "why": "After many hours the ear treats the present balance as normal. What was too much bass on the first day is home on the tenth. Distance in time, another place, another player and a level-matched reference each break that habit a little. The project then does what no processor on the sum can: turn down the one hat that is sharp and nothing else. So most of a self-made master is really the last pass of the mix, and what remains for the sum is level, a little binding and the ceiling.",
+ "steps": [
+  "Finish the mix with nothing on the output that you would miss, or with a light chain that you know and can switch off. Write a file: 24 bit or 32 bit float, no loudness limiter.",
+  "Stop. At least one night, better three days, without playing the piece.",
+  "Open the file outside the project: another player, a phone on a walk, a screen that is switched off. Play it once on speakers and once on headphones without stopping. Write each fault with its time.",
+  "Go back to the project and do only what is on the list. No new ideas. When the list is empty, the mix is done.",
+  "Put a limiter on the output with its volume matched and drive it 6 to 10 dB too hard. Whatever chokes the rest is mended in its own channel. See push-test.",
+  "Write the file again and open an empty session with only that file and three references. Don't master inside the full project: the temptation to turn single knobs never ends, and the computer needs its power for oversampling.",
+  "Make the master with the smallest chain that works: level, at most two equaliser moves, 0 to 1.5 dB of binding, clipper and limiter with 1 to 3 dB. If an equaliser move goes past 1 dB, change the mix in place of it.",
+  "Compare mix, master and references at equal loudness, within 0.2 dB. Let one other person hear them without saying which is which.",
+  "Leave it a night, play it on two other systems, then change one or two things or nothing. Keep the project, the mix file and the master settings together. See archive-and-recall."
+ ],
+ "settings": [
+  {
+   "name": "Pause between mix and master",
+   "sweet": "1 to 3 days",
+   "range": "one night to 2 weeks",
+   "below": "you repeat the choices of the mix",
+   "above": "the feeling for the intent fades",
+   "moves": "an hour's walk helps when there is no time",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time spent on the mix before mastering",
+   "sweet": "30 to 60 minutes with the push test",
+   "range": "15 minutes to 3 hours",
+   "below": "the same fault returns in the master",
+   "above": "you start to mix anew",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Faults on the list",
+   "sweet": "3 to 8",
+   "range": "0 to 15",
+   "below": "listen again tomorrow",
+   "above": "the mix isn't finished, leave mastering for later",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Equaliser on the sum",
+   "sweet": "0 to 2 moves of 0.5 dB",
+   "range": "up to 1 dB",
+   "below": "the mix is already right",
+   "above": "the cause is one channel you own, go there",
+   "moves": "half of what one would allow with a foreign mix",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compression on the sum",
+   "sweet": "0 to 1.5 dB",
+   "range": "0 to 2 dB",
+   "below": "fine if the groups are controlled",
+   "above": "kick and bass that you set with care drift apart",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter at the loudest hits",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 4 dB",
+   "below": "quieter than need be",
+   "above": "you know the project: remove the peak at its source",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Preview chain while mixing",
+   "sweet": "off, switched on now and then at matched level",
+   "range": "none to always on",
+   "below": "no idea how the kick will react to limiting",
+   "above": "decisions are made through the limiter",
+   "moves": "always on works for some who know it well",
+   "basis": "several"
+  },
+  {
+   "name": "References",
+   "sweet": "3 finished pieces of the style",
+   "range": "1 to 6",
+   "below": "you copy one piece",
+   "above": "you hop about and learn nothing",
+   "moves": "your own piece mastered by a professional is the best of them",
+   "basis": "several"
+  },
+  {
+   "name": "Length of one sitting",
+   "sweet": "45 to 60 minutes",
+   "range": "20 to 90 minutes",
+   "below": "too short for a full pass",
+   "above": "moves grow, the top gets sharper",
+   "moves": "5 to 10 minutes of rest an hour",
+   "basis": "published"
+  },
+  {
+   "name": "Versions before you stop",
+   "sweet": "2 or 3",
+   "range": "1 to 5",
+   "below": "no second look on a fresh day",
+   "above": "the later ones differ, they aren't better",
+   "moves": "number them, never overwrite",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The list from the outside listen is empty and no new line was added.",
+  "With the chain bypassed at equal loudness the piece is still fine. The master adds a finish and saves nothing.",
+  "Someone who doesn't know the piece prefers it without being told which one it is.",
+  "Beside your last release it needs no hand on the volume or the tone.",
+  "You could repeat the master from your notes."
+ ],
+ "faults": [
+  {
+   "hear": "Every master of yours is too bright, or too dark",
+   "cause": "a habit, or the room",
+   "fix": "measure your last five against references. Correct the habit in the monitoring or the room. See tonal-curve and room-for-mastering"
+  },
+  {
+   "hear": "You keep changing the master and nothing settles",
+   "cause": "the fault is in the mix, or you are tired",
+   "fix": "stop, name the fault in one sentence, repair one channel"
+  },
+  {
+   "hear": "The file sounds different from the session",
+   "cause": "room correction or a preview limiter was printed, or left out",
+   "fix": "keep listening tools on a separate path. See session-setup"
+  },
+  {
+   "hear": "Loud, and the groove is gone",
+   "cause": "a preview limiter was on the output while you balanced, and now a second one works on top",
+   "fix": "take the first one off, rebalance kick and bass, limit once"
+  },
+  {
+   "hear": "The mix sounds weak beside the references",
+   "cause": "they are finished and louder",
+   "fix": "turn them down to your loudness before you judge. See equal-loudness"
+  },
+  {
+   "hear": "The lows are right at home and wrong everywhere else",
+   "cause": "the room or small speakers hide them",
+   "fix": "look at the lowest octave on an analyser next to references, check on headphones. See translation"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Mixing into the chain",
+   "change": "The chain stays on from the start and the piece is finished when the mix is. Wins for people with a fixed sound and a tested chain. Set it up with 1 dB of compression and 1 to 2 dB of limiting, matched, and don't touch it while you mix. The risk: it hides the real problems of a mix."
+  },
+  {
+   "name": "Exchange with a friend",
+   "change": "Each masters the other's piece. You get fresh ears for free and give yours. Agree on one round of changes."
+  },
+  {
+   "name": "Groups in place of the stereo file",
+   "change": "Four to six group files in the mastering session, when the project is too heavy to keep open. Keep moves under 1 dB, or go back to the project. See stem-mastering."
+  },
+  {
+   "name": "Adviser only",
+   "change": "Let an automatic tool make a master, note what it wants to change, repair that in the mix, then switch it off. See automatic-mastering."
+  }
+ ],
+ "notes": [
+  "Good practitioners disagree about a limiter on the output while writing: some always, some never, some switched on for a moment. Our pick is the last one. You learn early what limiting does to the kick, and still balance without it.",
+  "Another school says that a master without separate ears is no master. For the choice of what to repair that is right, for level and file format it isn't.",
+  "Own the numbers of your last good release: loudness, peak to loudness ratio, spectrum. They are the best start for the next one.",
+  "Boosts made in the first excitement are easily forgotten. Go through each channel once before you write the mix file.",
+  "For a coding agent working for the maker: put the repairs as a list of channel, time, frequency and dB, not as a chain on the sum."
+ ],
+ "sources": [
+  {
+   "name": "iZotope: how to master an album (2024)",
+   "url": "https://www.izotope.com/en/learn/how-to-master-an-album",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "one-hour-master",
+  "back-to-the-mix",
+  "push-test",
+  "tame-the-mix-first",
+  "session-setup",
+  "equal-loudness",
+  "stem-mastering",
+  "first-listen"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "work/listening-pass",
+   "title": "The listening pass"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/mix-in-steps",
+   "title": "A mix in fixed steps"
+  }
+ ],
+ "terms": [
+  "self mastering",
+  "home mastering",
+  "DIY",
+  "fresh ears",
+  "mix into a limiter"
+ ]
+}

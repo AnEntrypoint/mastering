@@ -1,0 +1,281 @@
+{
+ "slug": "loud-and-clean",
+ "title": "Loud and still clean",
+ "section": "loud",
+ "summary": "How to reach a high loudness without the usual price: share the work over many small stages, take away what wastes level, and stop where a further dB of drive hardly gives anything.",
+ "choose": "Use this when the goal from how-loud is more than 2 LU away from what the limiter gives cleanly. It is no way to save a mix with 15 dB of peak over loudness in one pass: that needs work on the groups, see tame-the-mix-first. If the music lives from its open hits, choose a lower goal instead.",
+ "why": "Any single device has a zone in which it is not noticed. Ask it for more and its own fault comes out: rasp from a clipper, ducking from a limiter, blur from saturation. Five stages that each take 1 dB stay in that zone, one that takes 5 leaves it. In addition the peak is often used up by things that add no loudness, such as deep lows, two hits falling together or a single stray tip. Take those away and the same loudness needs less force.",
+ "chains": [
+  {
+   "name": "Tamed dance mix to club level",
+   "basis": "estimate",
+   "start": {
+    "lufs": -19,
+    "tp": -7
+   },
+   "text": "The mix comes with only 12 dB between peak and loudness, since kick, snare and leads were clipped in their groups. No stage takes more than 2.5 dB. With an untamed mix the same settings end 2 to 3 LU lower.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "+1 dB",
+     "does": "loudest section to -18 LUFS",
+     "change": "1 dB",
+     "lufs": -18.0,
+     "tp": -6.0
+    },
+    {
+     "name": "Equaliser",
+     "set": "-0.5 dB at 250 Hz, Q 0.7; +0.5 dB shelf from 9 kHz",
+     "does": "room for the bass, top for what the clipper will take",
+     "change": "0.5 dB",
+     "lufs": -18.1,
+     "tp": -5.9
+    },
+    {
+     "name": "Bus compressor",
+     "set": "1.5:1, attack 30 ms, release 150 ms, detector low cut 100 Hz",
+     "does": "binds, wins no peak",
+     "change": "1 dB at the hits",
+     "lufs": -18.5,
+     "tp": -6.2
+    },
+    {
+     "name": "Soft saturation",
+     "set": "7 dB of drive, 8 times oversampled",
+     "does": "rounds the tips, thickens the body",
+     "change": "1 dB off the peaks",
+     "lufs": -11.7,
+     "tp": -0.2
+    },
+    {
+     "name": "Clipper",
+     "set": "2 dB of gain, line at 0 dBFS, 2 dB knee",
+     "does": "cuts what still sticks out",
+     "change": "1.8 dB off the peaks",
+     "lufs": -9.9,
+     "tp": 0.5
+    },
+    {
+     "name": "Limiter",
+     "set": "1.7 dB of drive, ceiling -0.3 dBTP, look-ahead 1.5 ms, release 60 ms",
+     "does": "last dB and ceiling",
+     "change": "2.5 dB at the deepest, 0.6 on average",
+     "lufs": -8.6,
+     "tp": -0.3
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Measure the mix over its loudest 30 s: loudness, true peak, and the difference. Write down the goal and the ratio that goes with it, for example -9 LUFS at -0.3 dBTP means 8.7 dB.",
+  "Subtract. Mix 12, goal 8.7: 3.3 dB have to go. Over 5 dB, return to the mix.",
+  "Remove waste first: lows under 25 to 30 Hz if there are any, a stray peak by hand, sub that is 1 dB too strong with a wide shelf. Look at the true peak after each, a filter can also raise it. See low-cut.",
+  "Hand out the rest: about 1 dB to soft saturation, 1 to 2 dB to the clipper, 1 to 2.5 dB to the limiter. Deepest dips add up to a little more than the ratio falls.",
+  "Set the stages in that order, each at equal loudness on and off. Each alone should be hard to hear.",
+  "Raise one gain in front of the clipper in steps of 1 dB and write down the loudness after the limiter. The first steps give 0.8 to 0.9 LU each.",
+  "Stop at the step that gives less than 0.5 LU. That is the end of what this mix gives, whatever the goal says.",
+  "Drive 3 dB further for a moment, hear which sound breaks first, and mend that one in the mix or with a dynamic equaliser. Then go back.",
+  "Compare the result with the mix at equal loudness, once at low volume. If the mix wins, take 1.5 dB back and compare again.",
+  "Render, measure, listen to a coded copy."
+ ],
+ "settings": [
+  {
+   "name": "Loudness won per dB of drive at which to stop",
+   "sweet": "0.5 LU",
+   "range": "0.3 to 0.8 LU",
+   "below": "you pay with sound for a number",
+   "above": "loudness left on the table, often a good choice",
+   "moves": "reached after about 5 dB past the ceiling in our dance mix, after about 7 in the song",
+   "basis": "estimate"
+  },
+  {
+   "name": "Most for any single stage",
+   "sweet": "2 dB",
+   "range": "1 to 4 dB",
+   "below": "many stages for little",
+   "above": "its own fault is heard",
+   "moves": "3 for a limiter on drums, 1 on voices",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stages that share the work on the sum",
+   "sweet": "2 to 4",
+   "range": "1 to 6",
+   "below": "one device has to do it all",
+   "above": "phase, noise and time lost, nobody knows which one hurts",
+   "moves": "fewer when the groups are tamed",
+   "basis": "estimate"
+  },
+  {
+   "name": "Two limiters in a row",
+   "sweet": "about 1 dB each",
+   "range": "0.5 to 2 dB each",
+   "below": "no use for the second",
+   "above": "two sets of pumping",
+   "moves": "slow one first, fast one last. See limiter-timing",
+   "basis": "published"
+  },
+  {
+   "name": "Peak ratio of the mix before you start",
+   "sweet": "10 to 12 dB",
+   "range": "9 to 14 dB",
+   "below": "already dense, little left to gain",
+   "above": "too much for the sum, work on groups",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Won by taming drums and lead in their groups",
+   "sweet": "3 dB less for the limiter",
+   "range": "1 to 4 dB",
+   "below": "groups were dense already",
+   "above": "the drums have lost their life",
+   "moves": "5 to 6 dB off snare and hats, 4 off the kick",
+   "basis": "measured"
+  },
+  {
+   "name": "Won by turning kick and bass down",
+   "sweet": "0.6 to 0.8 dB less for the limiter, for 4 dB less of both",
+   "range": "0 to 2 dB",
+   "below": "the low end was in balance",
+   "above": "thin",
+   "moves": "poor trade: do it for the balance, not for level",
+   "basis": "measured"
+  },
+  {
+   "name": "Won by soft saturation",
+   "sweet": "1.9 dB of true peak with the tips at the end of the curve",
+   "range": "0 to 3 dB",
+   "below": "no change",
+   "above": "tops go dull, lows thicken",
+   "moves": "0.3 dB less above 6 kHz at this setting. See saturation",
+   "basis": "measured"
+  },
+  {
+   "name": "Average reduction in the limiter",
+   "sweet": "under 1 dB",
+   "range": "0 to 3 dB",
+   "below": "clean",
+   "above": "dense and tired",
+   "moves": "see gain-reduction-meters",
+   "basis": "estimate"
+  },
+  {
+   "name": "Way back when the result fails",
+   "sweet": "1.5 dB less drive",
+   "range": "0.5 to 3 dB",
+   "below": "nobody hears the difference",
+   "above": "give up the goal and change the mix",
+   "moves": "costs 0.5 to 1 LU only",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The last dB of drive still gave half a LU or more.",
+  "At equal loudness the kick has its front, the bass its note and the space behind them is still there.",
+  "Switching any one stage off changes little, switching all off changes the loudness and not the character.",
+  "With 3 dB more drive it breaks up evenly and not on one sound."
+ ],
+ "faults": [
+  {
+   "hear": "Every stage is harmless, the sum is flat",
+   "cause": "five small losses at the same spot, the kick",
+   "fix": "take out the compressor first, then compare the whole chain on and off"
+  },
+  {
+   "hear": "Louder by the meter, not to the ear",
+   "cause": "the last dB went into lows or into distortion",
+   "fix": "read the gain per step, go back to where it was over 0.5 LU"
+  },
+  {
+   "hear": "One word or one snare breaks up",
+   "cause": "a single sound at the limit",
+   "fix": "ride it down by 1 dB, see level-rides, or mend it in the mix"
+  },
+  {
+   "hear": "Loud, clean and dull",
+   "cause": "saturation and clipping ate the tops",
+   "fix": "0.5 dB of high shelf in front of the clipper, not behind the limiter. See air"
+  },
+  {
+   "hear": "The limiter still dives though the groups are tamed",
+   "cause": "kick and snare fall on the same beat, or sub lasts too long",
+   "fix": "soften the front of the snare, shorten the tail of the kick, in the mix"
+  },
+  {
+   "hear": "It crackles only as a coded file",
+   "cause": "dense and at the ceiling",
+   "fix": "ceiling at -2 dBTP or 1 to 2 LU less. See lossy-coding"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Groups instead of sum",
+   "change": "Clip each group a little in the mix, then the master is a gain and one limiter. The cleanest way of all, and the only one for goals over -8 LUFS. See tame-the-mix-first."
+  },
+  {
+   "name": "Low ratio, long reach",
+   "change": "A compressor at 1.1:1 to 1.2:1 with a low threshold takes 4 to 5 dB off the loud parts without a pumping sound, so that the soft parts come up. Wins with songs and rock. It gives density, not peaks: the limiter still has its work."
+  },
+  {
+   "name": "Rides in place of limiting",
+   "change": "Raise verses and fills by 0.5 to 1 dB by hand. The piece seems louder, no peak is touched. See level-rides."
+  },
+  {
+   "name": "More of what the ear hears",
+   "change": "Loudness meters and ears weigh 2 to 5 kHz most. A wide 1 dB there adds 0.1 to 0.2 LU by the meter and more to the impression, but gets sharp soon. A small help, no strategy."
+  }
+ ],
+ "notes": [
+  "Fewer sounds at the same time leave more level for each. An arrangement in which kick, bass and lead take turns gets loud almost by itself.",
+  "The gain per step is a better guide than any reduction meter, because it holds for every limiter and every mix. A program can find it with ten renders of 30 s.",
+  "Between 10 and 14 dB past the ceiling our song won 0.6 LU for 4 dB more drive.",
+  "A bus compressor didn't win room in our tests: the peak ratio even rose by 0.1 to 0.4 dB. Don't count it as a stage for loudness.",
+  "Half a dB less on each of three stages is heard as better sound, and costs 1 LU at most."
+ ],
+ "sources": [
+  {
+   "name": "Produce Like A Pro (2025): mastering in the box with Warren Sokol",
+   "url": "https://producelikeapro.com/blog/mastering-in-the-box-with-warren-sokol-making-loud-mixes-musical/amp/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (2012): loud mixes that sound good",
+   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "how-loud",
+  "clip-then-limit",
+  "tame-the-mix-first",
+  "limiter",
+  "saturation",
+  "peak-to-loudness",
+  "push-test",
+  "smaller-than-before"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/group-clipping",
+   "title": "Clipping on groups"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/levels-and-loudness",
+   "title": "Levels and loudness"
+  }
+ ],
+ "terms": [
+  "loudness",
+  "maximise",
+  "density",
+  "headroom",
+  "competitive",
+  "transparent",
+  "serial limiting",
+  "clip to zero",
+  "louder"
+ ]
+}

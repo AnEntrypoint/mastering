@@ -1,0 +1,222 @@
+{
+ "slug": "what-mastering-does",
+ "title": "What mastering does",
+ "section": "basics",
+ "summary": "Mastering is the last work on a finished stereo mix: small moves on the whole sum for tone, density and loudness, then a file that fits the place where it will be played. It can raise and polish a mix, it can't rebalance one.",
+ "choose": "Do it when the mix is finished and you would be content to hear it just as it is, only louder. If one sound is too loud, too dull or in the wrong place, go back first, see back-to-the-mix. If you have the project, repair there: it takes minutes and touches nothing else. If you only have the stereo file, this is all there is, so aim lower: name the one or two worst faults and mend those. For the order of the stages see order-of-the-chain, for a complete pass with times see one-hour-master.",
+ "why": "Every processor on the sum acts on all sounds at once. A 1 dB lift at 3 kHz raises voice, snare, lead and hats together. That is why it binds a mix, and why it can't mend a single part without hurting its neighbours. The ear also judges against what it heard before: a song that is 3 dB quieter or a little duller than the one next to it seems weaker, though nothing is wrong with it. Mastering takes that disadvantage away. The third job is a pair of rested ears: whoever has mixed for days no longer notices what a listener hears in ten seconds.",
+ "steps": [
+  "Play the whole mix once without touching anything and write down what disturbs you, with the time. At most five lines. See first-listen.",
+  "Sort the list. A fault that belongs to one sound goes to the mix. A fault that lies on everything (dull, thin, boomy, uneven from section to section) stays with you.",
+  "Load three finished pieces of the same style and turn them down to the loudness of the mix. They show what is normal, see reference-tracks.",
+  "Mend what is broken: clicks, hum, an offset of the wave from the zero line, noise in the gaps. See cleaning-and-repair.",
+  "Correct tone with one to four wide moves of 0.5 to 1 dB. See broad-eq.",
+  "If the loud parts fall apart or jump, bind them with 1 to 2 dB of slow compression. If they don't, leave it out. See bus-compression.",
+  "Raise the loudness with a clipper and a limiter until the limiter takes 1 to 3 dB at the loudest hits. See clip-then-limit.",
+  "Compare with the untouched mix at equal loudness, within 0.5 dB. Take out every stage that you can't defend. See equal-loudness.",
+  "Write the file in the format the outlet wants, measure the file itself, and play it from start to end. See quality-control."
+ ],
+ "settings": [
+  {
+   "name": "Single equaliser move",
+   "sweet": "0.5 to 1 dB",
+   "range": "0.25 to 3 dB",
+   "below": "at the edge of what can be noticed",
+   "above": "the mix is being redone from outside",
+   "moves": "up to 2 dB for a clearly dull or thin mix",
+   "basis": "published"
+  },
+  {
+   "name": "Faults treated",
+   "sweet": "one or two",
+   "range": "0 to 5",
+   "below": "nothing to do is a valid result",
+   "above": "each cure moves something else and the sound gets smaller",
+   "moves": "more when no new mix can be had",
+   "basis": "published"
+  },
+  {
+   "name": "Compression at the loudest moments",
+   "sweet": "1 to 2 dB",
+   "range": "0 to 4 dB",
+   "below": "no harm, many mixes need none",
+   "above": "sections lose their difference",
+   "moves": "0 for dense dance mixes that were compressed in groups",
+   "basis": "published"
+  },
+  {
+   "name": "Limiter reduction at the loudest hits",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "quieter than it could be",
+   "above": "kick and snare lose their front",
+   "moves": "see limiter",
+   "basis": "several"
+  },
+  {
+   "name": "Gain from mix to master",
+   "sweet": "about 10 dB for a dance mix that peaks low",
+   "range": "3 to 14 dB",
+   "below": "the mix came in already limited",
+   "above": "the mix was very quiet, which is harmless, or it is being crushed, which is not",
+   "moves": "judge by the reduction, not by this figure",
+   "basis": "several"
+  },
+  {
+   "name": "Share of the final sound made here",
+   "sweet": "about a twentieth",
+   "range": "0 to a tenth",
+   "below": "the mix was right",
+   "above": "you are mixing, open the project",
+   "moves": "less for your own mixes",
+   "basis": "once"
+  },
+  {
+   "name": "Time for one song",
+   "sweet": "30 to 60 minutes",
+   "range": "15 minutes to 3 hours",
+   "below": "faults slip through",
+   "above": "the ears adapt and moves get bigger",
+   "moves": "longer for the first song of an album, 20 to 30 minutes for the rest",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side level against the middle",
+   "sweet": "0 to 0.5 dB",
+   "range": "-1.5 to +1.5 dB",
+   "below": "narrow, centre heavy",
+   "above": "hollow middle, loss in mono",
+   "moves": "see stereo-width",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness when done",
+   "sweet": "as the style asks",
+   "range": "-24 LUFS (classical) to -4 LUFS (drum and bass)",
+   "below": "seems weak where nothing evens out the level",
+   "above": "peaks and punch are gone, services turn it down",
+   "moves": "the table by style stands in how-loud",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At equal loudness the master is preferred to the mix, and the difference is easy to name in a few words.",
+  "The balance between voice, kick, bass and lead is still the one the mixer made.",
+  "It can follow a finished record of the same style without a hand going to the volume or the tone control.",
+  "Each stage in the chain has a reason that you can say in one sentence.",
+  "The file passes the numbers: peak at or under the ceiling, no clicks at the ends, the right format."
+ ],
+ "faults": [
+  {
+   "hear": "Louder, but flatter and smaller",
+   "cause": "peaks were traded for level past the useful point",
+   "fix": "compare at equal loudness and go back 1 to 2 dB. See smaller-than-before"
+  },
+  {
+   "hear": "Better on your speakers, worse in the car",
+   "cause": "tone was set against the room, not the record",
+   "fix": "check with references and a second system. See translation"
+  },
+  {
+   "hear": "The voice is now too loud or too low",
+   "cause": "equaliser or compression in the middle range moved it",
+   "fix": "halve the move at 1 to 4 kHz, or ask for a mix with the voice 0.5 dB up or down"
+  },
+  {
+   "hear": "The bass was mended and the kick got weak",
+   "cause": "both share the same range on the sum",
+   "fix": "undo it and turn down the bass in the mix"
+  },
+  {
+   "hear": "The maker says it isn't the same piece any more",
+   "cause": "taste was put over intent",
+   "fix": "ask what was on purpose, halve every move, keep the direction the mix already had"
+  },
+  {
+   "hear": "Every section is equally loud",
+   "cause": "too much compression, or level rides in the wrong direction",
+   "fix": "less compression, leave the drop 1 to 3 LU above the part before it. See level-rides"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Level only",
+   "change": "Gain and a limiter at -1 dBTP, nothing else. Wins when the mix already stands beside the references at equal loudness. Try this first: it is the version every further stage has to beat."
+  },
+  {
+   "name": "Polish",
+   "change": "Two wide equaliser moves, 1 dB of compression, clipper and limiter. The usual case."
+  },
+  {
+   "name": "Rescue",
+   "change": "Only a stereo file exists and it has real faults: dynamic equaliser, separate treatment of middle and sides, repair tools, with moves up to 3 dB. Accept that something else will suffer. See dynamic-eq and mid-side-eq."
+  },
+  {
+   "name": "From groups",
+   "change": "Three to six files in place of one, when a single part needs help and the project can't be opened. See stem-mastering."
+  },
+  {
+   "name": "By a service or a script",
+   "change": "Quick and cheap for sketches and a fair test of a mix. See automatic-mastering."
+  }
+ ],
+ "notes": [
+  "What it can mend: dull, thin or boomy overall tone, loose dynamics, uneven levels between songs, too little loudness, clicks and noise. What it can hardly mend: a buried voice, a kick and bass that fight, reverb that is too long, distortion in one sound, a weak arrangement.",
+  "The word is used for two jobs: shaping the sound, and making the files. The second one can't be left out, even when the first turns out to be nothing.",
+  "Tell whoever does it what was intended: a deliberately empty middle or a dark top will otherwise be corrected away. See revisions-and-briefs.",
+  "Work in the direction the mix already points. Assume that what is there was chosen, until a reference or the maker says otherwise.",
+  "Services that play every song at one loudness have taken away much of the reason for extreme level. The tone, the binding and the clean file matter there as before. See streaming.",
+  "A master measured at the average of chart songs, about -8 LUFS, describes what was released. It is no duty and not a sign of quality."
+ ],
+ "sources": [
+  {
+   "name": "Waves: ten tips for equalising in mastering (2017)",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope: interview with Bob Macciochi (2025)",
+   "url": "https://www.izotope.com/en/learn/bob-macciochi",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Waves: eight tips for compression in mastering (2017)",
+   "url": "https://waves.com/8-tips-for-compression-in-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope: loudness of 54 chart songs of 2024",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "order-of-the-chain",
+  "one-hour-master",
+  "back-to-the-mix",
+  "mastering-your-own-mix",
+  "first-listen",
+  "how-loud",
+  "file-for-mastering"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/mix-bus-and-mastering",
+   "title": "Mastering a track"
+  },
+  {
+   "guide": "arrangement",
+   "page": "work/finishing",
+   "title": "Finishing"
+  }
+ ],
+ "terms": [
+  "mastering",
+  "premaster",
+  "master",
+  "sum",
+  "stereo bus",
+  "polish"
+ ]
+}

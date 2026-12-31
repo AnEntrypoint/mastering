@@ -1,0 +1,277 @@
+{
+ "slug": "tame-the-mix-first",
+ "title": "Tame the mix first",
+ "section": "prep",
+ "summary": "Loud masters are made before mastering. If each group gives up its own short peaks and the low end has the right size, the limiter finds an even block and has little to do.",
+ "choose": "Do it when the forecast says more than 4 dB of limiting (see headroom), when a loud club master is wanted, or when the push test shows one sound that ducks the rest. Skip it for acoustic, classical and open music, and when the mix reaches its loudness with 1 to 3 dB of limiting anyway. If you have only a stereo file, use clip-then-limit and lower the target.",
+ "why": "On the sum all peaks fall together: snare on kick, hat on snare, lead on both. The limiter must turn everything down to catch that one stack. If each sound loses its own tip on its own channel, only that sound is changed, and the stack never gets so high. Tips of a few thousandths of a second carry almost no loudness, so the balance stays. The same holds for the lows: a sub that is 3 dB too strong fills the peak room and gives hardly any loudness on the meter or in the ear.",
+ "chains": [
+  {
+   "name": "A mix that was not ready: what it looks like in numbers",
+   "basis": "measured",
+   "start": {
+    "lufs": -21.2,
+    "tp": -6.2
+   },
+   "text": "Our own dance test mix, 142 beats a minute, no treatment of its groups, 15 dB between peak and loudness. It was pushed to a club level all the same. The limiter had to take 9.6 dB at the worst and 4.3 dB on average. That is too much: with this mix one should stop near -11 LUFS or go back to the groups. Bars run from loudness (LUFS) to true peak (dBTP).",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds to -18 LUFS",
+     "does": "starting point",
+     "change": "+2.9 dB",
+     "lufs": -18.3,
+     "tp": -3.3
+    },
+    {
+     "name": "Broad equaliser",
+     "set": "-1 dB wide at 260 Hz, +1 dB shelf from 9 kHz",
+     "does": "tone",
+     "change": "1 dB",
+     "lufs": -18.5,
+     "tp": -3.4
+    },
+    {
+     "name": "Low band compressor",
+     "set": "below 120 Hz only, 2:1, 30 ms, 200 ms",
+     "does": "evens the bass",
+     "change": "1.5 dB off the loudest lows",
+     "lufs": -18.5,
+     "tp": -2.9
+    },
+    {
+     "name": "Bus compressor",
+     "set": "2:1, 20 ms, 150 ms, detector cut below 100 Hz",
+     "does": "binds",
+     "change": "1.5 dB at most",
+     "lufs": -19.3,
+     "tp": -3.5
+    },
+    {
+     "name": "Clipper",
+     "set": "gain up into it, 2 dB knee, 8 times oversampled",
+     "does": "takes the tips",
+     "change": "5 dB off the tips",
+     "lufs": -11.2,
+     "tp": 0.7
+    },
+    {
+     "name": "Limiter",
+     "set": "ceiling -0.3 dBTP, release 60 ms",
+     "does": "club level",
+     "change": "9.6 dB at most, 4.3 dB on average",
+     "lufs": -8.5,
+     "tp": -0.3
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Overdrive a limiter on the mix for a test and note which sound makes the deepest dips. See push-test.",
+  "Low end first. Compare the level below 120 Hz with three references at equal loudness. If yours is more than 1.5 dB over them, turn kick and bass down together in steps of 0.5 dB.",
+  "Cut the lows from everything that has no job there: hats, leads, voices, effects, pads. 12 dB per octave at 80 to 150 Hz, higher as long as nothing is missed.",
+  "Check kick and snare on the same beat. If both attacks add up, give the snare a fade-in of 1 to 3 ms or shift it by a few ms, so that its peak follows the kick's.",
+  "Put a clipper on each drum group, 4 to 8 times oversampled. Lower its threshold until the short tips go and the body of the wave stays round: snare and hats 3 to 5 dB, extra percussion 4 to 6, kick 1 to 4.",
+  "Leads and stabs with hard attacks: 2 to 4 dB of clipping, or a fast limiter. Bass: at most 2 dB, and look whether its wave stays round. Pads and voices: none, use level or slow compression.",
+  "Match every clipper: bypass must not change the loudness of that group by more than 0.3 dB. If it gets quieter, too much was taken.",
+  "Sum again and read the peak to loudness ratio (peak minus loudness). From 15 dB you should arrive at 10 to 12.",
+  "Repeat the push test. The dips should now follow the kick evenly. Then export without anything on the sum."
+ ],
+ "settings": [
+  {
+   "name": "Off the tips of snare and hats",
+   "sweet": "3 to 5 dB",
+   "range": "1 to 7 dB",
+   "below": "they trigger the limiter",
+   "above": "click gone, papery",
+   "moves": "about 5 dB went without a change in loudness in one worked mix",
+   "basis": "once"
+  },
+  {
+   "name": "Off the kick",
+   "sweet": "1 to 4 dB",
+   "range": "0 to 5 dB",
+   "below": "its click ducks all else",
+   "above": "the kick turns into a thud",
+   "moves": "more if a loud click sits on a quieter body, up to the height of the body",
+   "basis": "estimate"
+  },
+  {
+   "name": "Off extra percussion",
+   "sweet": "4 to 6 dB",
+   "range": "1 to 9 dB",
+   "below": "random dips in the limiter",
+   "above": "glassy, dense",
+   "moves": "glitchy, uneven loops take the most",
+   "basis": "estimate"
+  },
+  {
+   "name": "Off leads and stabs",
+   "sweet": "2 to 4 dB",
+   "range": "0 to 6 dB",
+   "below": "single notes choke the drums",
+   "above": "buzz on held notes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Off the bass",
+   "sweet": "0 to 2 dB",
+   "range": "0 to 3 dB",
+   "below": "most basses need none",
+   "above": "growl and a raised low middle",
+   "moves": "change its level or its envelope before you clip",
+   "basis": "estimate"
+  },
+  {
+   "name": "Where peaks are caught",
+   "sweet": "on the channel or its group",
+   "range": "down to the main groups",
+   "below": "many small tools to keep level",
+   "above": "on the sum everything ducks together",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "What triggers the limiter afterwards",
+   "sweet": "kick and bass",
+   "range": "kick alone to kick with snare",
+   "below": "nothing triggers it: the master is open, or the limiter is off",
+   "above": "a hat, a snare or a sharp lead leads the dips",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Lows against references, below 120 Hz",
+   "sweet": "within 1.5 dB",
+   "range": "within 3 dB",
+   "below": "thin",
+   "above": "headroom is gone, no loudness gained",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak to loudness ratio of the summed mix",
+   "sweet": "10 to 12 dB for dance and pop",
+   "range": "9 to 14 dB",
+   "below": "the groups are crushed, nothing left for the master",
+   "above": "too open for a loud master, fine for others",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter depth saved",
+   "sweet": "about 3 dB",
+   "range": "1 to 5 dB",
+   "below": "the wrong sound was treated",
+   "above": "the mix was very spiky, check that its drums still live",
+   "moves": "depends on how spiky the mix was",
+   "basis": "measured"
+  }
+ ],
+ "right": [
+  "The mix sounds the same at equal loudness, and its peaks are 2 to 5 dB lower.",
+  "The limiter's dips are even and follow the beat.",
+  "The wanted loudness comes with 1 to 3 dB of limiting, 4 at the most.",
+  "The kick doesn't change when the snare hits on top of it.",
+  "With a clipper bypassed you notice a peak on the meter and hardly a change of tone."
+ ],
+ "faults": [
+  {
+   "hear": "Drums got small and close",
+   "cause": "too much off every group",
+   "fix": "go back by half, start with the one group that triggers most"
+  },
+  {
+   "hear": "Harsh or fizzy top",
+   "cause": "too little oversampling, or clipping of long sounds",
+   "fix": "8 times, and only on short hits"
+  },
+  {
+   "hear": "The kick loses force on every snare",
+   "cause": "snare or percussion still stacks with it",
+   "fix": "tame that group, or move its attack by 1 to 3 ms"
+  },
+  {
+   "hear": "Still not loud",
+   "cause": "the lows are too strong, or the middle is empty",
+   "fix": "compare with references by range. See low-end and tonal-curve"
+  },
+  {
+   "hear": "The bass buzzes",
+   "cause": "clipper on a long wave",
+   "fix": "take it off, shorten the note or lower it by 1 dB"
+  },
+  {
+   "hear": "All peaks are gone and the limiter still pumps",
+   "cause": "sub alone drives it",
+   "fix": "less sub, or a shorter tail on the kick"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Clip at every level",
+   "change": "A very small clip on each subgroup, group and main group, 0.5 to 2 dB each time. Wins for very loud styles. You choose where the loss happens. Costs time and a clear head for levels."
+  },
+  {
+   "name": "Only the worst channel",
+   "change": "Find it with the push test and treat nothing else. Wins for open mixes: often one tom, stab or crash is all."
+  },
+  {
+   "name": "Shape in place of clipping",
+   "change": "A transient tool with less attack and more sustain, or a short fade-in. Wins when clipping changes the tone. Less exact."
+  },
+  {
+   "name": "Arrangement",
+   "change": "Sounds that don't play at the same moment don't add up. Moving a crash by a sixteenth or thinning a stack saves more than any tool."
+  }
+ ],
+ "notes": [
+  "The deepest limiter reduction fell by about 3 dB in our tests when tips were tamed on the sources, to reach the same loudness. The table stands in low-end. It also shows the limit: a mix with 15 dB between peak and loudness didn't become a good -8.5 LUFS mix by this alone.",
+  "Clipping is loss too. It isn't free loudness, it is loss in the place where it is noticed least.",
+  "Short high sounds take much more clipping than low ones, because their overtones vanish in the top. Judge by the wave: as long as the body stays round, only the tip was hit.",
+  "Some limit nothing and accept a quieter master with more punch. For a piece that is mostly heard on services which even out the level, that is a good choice."
+ ],
+ "sources": [
+  {
+   "name": "Newfangled Audio: when to clip, when to limit, and why the order matters (2026)",
+   "url": "https://www.newfangledaudio.com/post/when-to-clip-vs-when-to-limit-and-why-order-matters",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "push-test",
+  "headroom",
+  "clip-then-limit",
+  "low-end",
+  "loud-and-clean",
+  "back-to-the-mix",
+  "lost-kick",
+  "clipping"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/group-clipping",
+   "title": "Peak control group by group"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "bass/kick-and-bass-fit",
+   "title": "Kick and bass fit"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "drums/snare-processing",
+   "title": "Snare processing"
+  }
+ ],
+ "terms": [
+  "clip to zero",
+  "group clipping",
+  "transients",
+  "peak control",
+  "loudness potential",
+  "density"
+ ]
+}

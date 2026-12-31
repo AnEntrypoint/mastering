@@ -1,0 +1,215 @@
+{
+ "slug": "smaller-than-before",
+ "title": "Louder, but smaller than before",
+ "section": "faults",
+ "summary": "The master is louder than the mix and yet seems flatter, narrower or further away. This page finds which stage took the size away and how far to go back.",
+ "choose": "When the first impression was good and wears off, or when the mix wins as soon as both play equally loud. If only the kick has suffered see lost-kick. If the level moves in time with the beat see pumping. If it is small only in an app see quiet-on-streaming. A master that is small because the mix is small belongs in the mix, see back-to-the-mix.",
+ "why": "Size comes from distance: between a hit and what lies behind it, between a verse and a chorus, between the middle and the sides. A limiter shortens the first, a compressor with a low threshold the second. The loudness that is won hides the loss for as long as you compare unequal levels. On a service that evens the level the gain is taken back and only the loss stays.",
+ "steps": [
+  "Turn the master down to the loudness of the mix, measured over the loudest 30 seconds, and compare again. If the master is now as good or better, nothing is wrong: the shrinking was a matter of level or of habit.",
+  "Read the damage. PLR (true peak minus integrated loudness) of mix and master: 3 to 5 dB less is usual, over 8 dB less explains the fault alone. See peak-to-loudness.",
+  "Limiter off, level matched. If the size comes back, lower the drive in steps of 1 dB until on and off seem equally large. This is the cause most of the time.",
+  "If not, clipper off, then bus compressor off, one at a time, each at matched loudness. See bus-compression for its depth and times.",
+  "Still small with all dynamics off: look at the tone. More than 1 dB taken out at 80 to 400 Hz, or a low cut over 30 Hz, shrinks a mix as surely as a limiter. Bypass the equaliser.",
+  "Fold both versions to mono at equal loudness. If the master is small in stereo and equal in mono, the sides have been lowered. Undo the last move on width.",
+  "Compare the loudest section with the one before it in mix and master, in LUFS short-term (over 3 s). If the step has lost more than 2 LU, the compressor or limiter levels the song. Raise the threshold, or put the step back by hand, see level-rides.",
+  "Add up what is left to do. If you need the lost loudness after all, win it in the groups and not on the sum, see tame-the-mix-first, or share it, see clip-then-limit."
+ ],
+ "settings": [
+  {
+   "name": "First step back",
+   "sweet": "2 dB less drive",
+   "range": "1 to 4 dB",
+   "below": "the same fault, a little weaker",
+   "above": "loudness given away without need",
+   "moves": "1 dB for open music that got only 2 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness that this costs",
+   "sweet": "0.6 to 1.4 LU for 2 dB",
+   "range": "0.3 to 1.6 LU",
+   "below": "the last dB brought nothing anyway",
+   "above": "the limiter was still working cleanly, look elsewhere",
+   "moves": "the harder it worked, the less you lose",
+   "basis": "measured"
+  },
+  {
+   "name": "Loudness per dB of drive at which to stop",
+   "sweet": "0.5 LU",
+   "range": "0.3 to 0.8 LU",
+   "below": "all further drive is damage",
+   "above": "still worth it",
+   "moves": "raise by 1 dB and read, see loud-and-clean",
+   "basis": "estimate"
+  },
+  {
+   "name": "PLR lost from mix to master",
+   "sweet": "3 to 5 dB",
+   "range": "0 to 8 dB",
+   "below": "open master",
+   "above": "small, whatever the meter says",
+   "moves": "more only for club files from a very peaky mix",
+   "basis": "estimate"
+  },
+  {
+   "name": "Deepest dip of all stages together",
+   "sweet": "4 to 7 dB",
+   "range": "0 to 10 dB",
+   "below": "look for the cause in tone or width",
+   "above": "no setting hides it",
+   "moves": "count clipper, compressor and limiter",
+   "basis": "estimate"
+  },
+  {
+   "name": "Step from the section before into the loudest one",
+   "sweet": "kept within 1 LU of the mix",
+   "range": "within 2 LU",
+   "below": "the arc is as it was",
+   "above": "the drop or chorus does not open",
+   "moves": "songs 3 to 6 LU, dance 5 to 9 LU from break to drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low mids and lows taken out, 80 to 400 Hz",
+   "sweet": "up to 1 dB",
+   "range": "up to 2 dB",
+   "below": "body kept",
+   "above": "clear and small",
+   "moves": "give half back and compare",
+   "basis": "estimate"
+  },
+  {
+   "name": "Integrated loudness to go back to",
+   "sweet": "the quieter half of the zone in how-loud",
+   "range": "2 LU either side of that zone",
+   "below": "quiet beside others where nothing is evened",
+   "above": "the next dB costs more than it gives",
+   "moves": "services take back what lies over about -14 LUFS",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At equal loudness the master is at least as large as the mix, twice in a row with names hidden.",
+  "The first bar of the loudest section still feels like an arrival.",
+  "One dB more drive would bring at least 0.5 LU: you stopped before the flat part of the curve.",
+  "At -14 LUFS beside three finished songs it holds its place."
+ ],
+ "faults": [
+  {
+   "hear": "Good for a minute, tiring after five",
+   "cause": "the limiter hardly ever rests, average reduction over 1 dB",
+   "fix": "2 dB less drive, then see gain-reduction-meters"
+  },
+  {
+   "hear": "The drums went back into the mix",
+   "cause": "hits lowered, everything between them raised",
+   "fix": "less limiter, attack of the bus compressor to 30 ms, see punch"
+  },
+  {
+   "hear": "Loud, dense and somehow far away",
+   "cause": "three stages each take 2 dB",
+   "fix": "leave one out. Try without the bus compressor first"
+  },
+  {
+   "hear": "The chorus or drop does not open",
+   "cause": "one level from start to end",
+   "fix": "threshold up until only the loudest part is touched, 0.5 to 1 dB less level before it"
+  },
+  {
+   "hear": "Clear, but no body",
+   "cause": "low mids cut on the mix and again on the master",
+   "fix": "give back 0.5 to 1 dB at 200 to 400 Hz, see boomy-or-thin"
+  },
+  {
+   "hear": "Width went with the loudness",
+   "cause": "middle and sides are limited together and the middle is full",
+   "fix": "less drive first. Only then +0.5 dB of side level, see stereo-width"
+  },
+  {
+   "hear": "Small only beside the reference",
+   "cause": "the reference has less sub and fewer stray peaks, so it needs less limiting",
+   "fix": "compare the band under 60 Hz and the PLR, see low-end"
+  },
+  {
+   "hear": "Small in the app, large in the session",
+   "cause": "the service took the loudness back",
+   "fix": "see quiet-on-streaming"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Keep the loudness, move the work",
+   "change": "Take 2 dB off the limiter and let a clipper take them from the shortest tips. In our dance test the pair was 0.4 to 1.1 LU louder at the same total drive and changed the music less. Wins when drums are the triggers."
+  },
+  {
+   "name": "Keep the loudness, change the mix",
+   "change": "2 to 6 dB off the tips of drums, lead and bass in their groups gave the limiter about 3 dB less to do in our test. Wins whenever the mix can still be opened."
+  },
+  {
+   "name": "Two masters",
+   "change": "An open one at the lower end of the style for streaming, a dense one for DJs. Wins when only the club needs the level."
+  },
+  {
+   "name": "Mix the open one back in",
+   "change": "Not advised: limited and unlimited versions added together lift the peaks over the ceiling again and the limiter has to follow once more."
+  }
+ ],
+ "notes": [
+  "The curve bends early. In our song test the last 4 dB of drive gave 0.6 LU. For the full table see limiter.",
+  "One worked example that went too far is in tame-the-mix-first: a mix with a PLR of 15 pressed to -8.5 LUFS, with 5 dB clipped and nearly 10 dB of limiting on top.",
+  "Listening tests do not show that people reject moderate compression once the levels match. So 1 to 3 dB is no reason to worry. The size goes with the extremes.",
+  "Mastering engineers in one study heard heavy limiting by how little peak was left at the end and not by how many dB were taken. Read the PLR of the file before you blame a meter.",
+  "If your own masters always come out small, look at the reference on the output while you work: a loud preview limiter trains you to a dense sound."
+ ],
+ "sources": [
+  {
+   "name": "Westfall and Condit-Schultz, Georgia Tech (2022): compression and rated mix quality",
+   "url": "https://ccml.gtcmt.gatech.edu/projects/Westfall_DynamicRange.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Ronan and others (2017): can mastering engineers hear heavy compression, abstract",
+   "url": "https://secure.aes.org/forum/pubs/journal/?elib=19176",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Production Advice: why loudness beyond the playback level buys nothing",
+   "url": "https://productionadvice.co.uk/no-lufs-targets/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "limiter",
+  "equal-loudness",
+  "loud-and-clean",
+  "peak-to-loudness",
+  "punch",
+  "lost-kick",
+  "clip-then-limit",
+  "how-loud"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/group-clipping",
+   "title": "Peak control group by group"
+  },
+  {
+   "guide": "arrangement",
+   "page": "form/contrast",
+   "title": "Contrast"
+  }
+ ],
+ "terms": [
+  "flat",
+  "lifeless",
+  "squashed",
+  "crushed",
+  "overcompressed",
+  "no depth",
+  "boxy",
+  "over-limited",
+  "loudness war"
+ ]
+}

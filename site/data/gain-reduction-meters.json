@@ -1,0 +1,200 @@
+{
+ "slug": "gain-reduction-meters",
+ "title": "Gain reduction meters",
+ "section": "measure",
+ "summary": "The display that shows how many dB a compressor or limiter is taking off right now. Its depth, its rhythm and the way back to zero tell what the device does to the music.",
+ "choose": "Watch it whenever something reacts to level: compressor, band compressor, limiter, dynamic equaliser. It shows effort and not quality: at the same 3 dB one setting can be clean and another ruined. For the verdict compare at equal loudness, see equal-loudness, and read what the file has become, see peak-to-loudness. A clipper has no such meter in the usual sense, see clipping.",
+ "why": "Reduction is a gain that moves. A short dip on a hit is heard as a slightly softer hit, a dip that lasts pulls everything else down with it. The deepest value shows the first, the average the second, and the average is what wears a mix out. Because the gain follows whatever is loudest, the pattern of the dips also shows which sound is steering.",
+ "steps": [
+  "Set the display to hold peaks for 1 to 2 s and, if there is a graph, to show the last 5 to 10 s.",
+  "Play the loudest section. Read three things: the deepest dip, how long the needle is away from 0, and whether it comes back to 0 before the next hit.",
+  "Count along. In dance music the dips should fall on the kick, evenly. Dips off the beat mean that another sound is steering.",
+  "Find that sound: mute groups, or listen to the part that is taken away (difference or delta switch, or subtract the output from the input at equal gain). Short ticks are fine, a whole bass note or a voice in there isn't.",
+  "Compute it from files if you have no display: smooth the level of input and output over 1 ms, align them in time, subtract in dB and remove the fixed gain. Take the deepest value, the average, and the share of time over 3 dB.",
+  "Compare with the table. Then change one thing: threshold for the depth, release for the way back, detector filter for the pattern.",
+  "Add up the deepest dips of all stages in a row. Over about 8 dB in total go back to the mix or lower the goal.",
+  "Take the display away and listen at equal loudness. The meter was right only if the ear agrees."
+ ],
+ "settings": [
+  {
+   "name": "Limiter, deepest dip",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "peaks remain, level given away",
+   "above": "hits go flat and all else ducks",
+   "moves": "up to 4 dB is the usual upper line for one stage",
+   "basis": "several"
+  },
+  {
+   "name": "Limiter, average over the loud part",
+   "sweet": "under 1 dB",
+   "range": "0 to 3 dB",
+   "below": "only tips are caught, the aim",
+   "above": "it squeezes all the time",
+   "moves": "rises fast once the deepest passes 6 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter, share of time over 3 dB",
+   "sweet": "under 5 %",
+   "range": "0 to 25 %",
+   "below": "fine",
+   "above": "the music lives under the limiter",
+   "moves": "68 % in our dance piece forced to -9 LUFS",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bus compressor, loudest hits",
+   "sweet": "1 to 2 dB",
+   "range": "0.5 to 4 dB",
+   "below": "no glue, only its colour",
+   "above": "sections and groove flatten",
+   "moves": "see bus-compression",
+   "basis": "published"
+  },
+  {
+   "name": "Low band alone",
+   "sweet": "1 to 2 dB",
+   "range": "0.5 to 4 dB",
+   "below": "uneven bass stays",
+   "above": "the bass loses its drive",
+   "moves": "see low-band-compression",
+   "basis": "estimate"
+  },
+  {
+   "name": "Way back between two kicks",
+   "sweet": "back within 0.5 dB of 0 before the next hit",
+   "range": "half of the dip left",
+   "below": "fine, as fast as the music allows",
+   "above": "reduction adds up over bars, the level sinks and swells",
+   "moves": "423 ms between kicks at 142 beats a minute, 625 ms at 96",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sum over all stages, deepest",
+   "sweet": "4 to 7 dB",
+   "range": "0 to 10 dB",
+   "below": "quiet, open master",
+   "above": "damage that no single stage shows",
+   "moves": "less for a mix that already has little peak",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference signal against the music, equal level",
+   "sweet": "-20 dB or lower",
+   "range": "up to -12 dB",
+   "below": "nothing was changed",
+   "above": "as much as a quarter of the sound is new or missing",
+   "moves": "-18 to -20 with 4 dB into a limiter, -13 to -14 with 8",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The dips follow the kick, or in songs the drums and the loudest words.",
+  "The needle rests at 0 for part of every bar.",
+  "Verses and breaks show little or nothing, the full parts a little more.",
+  "The difference signal is a row of short ticks, not a quieter copy of the song."
+ ],
+ "faults": [
+  {
+   "hear": "The needle never comes back",
+   "cause": "threshold too low or release too long",
+   "fix": "raise the threshold until quiet beats show 0, or halve the release. See pumping"
+  },
+  {
+   "hear": "Dips at moments that follow no beat",
+   "cause": "a ringing tone, a stray hit or lows nobody hears",
+   "fix": "difference switch, then repair in the mix. See push-test"
+  },
+  {
+   "hear": "The display shows 2 dB, the file has lost 4 dB of peak",
+   "cause": "the meter is slow and misses short dips",
+   "fix": "measure input and output peaks yourself"
+  },
+  {
+   "hear": "Hardly any reduction, still it sounds squashed",
+   "cause": "the mix was limited before, or saturation and clipping do the work without a meter",
+   "fix": "read the ratio of peak to loudness stage by stage"
+  },
+  {
+   "hear": "Snare hits dig the deepest holes",
+   "cause": "the snare falls on the kick and both fronts add up",
+   "fix": "soften the front of the snare or clip its group, in the mix"
+  },
+  {
+   "hear": "Left and right show different dips and the picture sways",
+   "cause": "channels work unlinked",
+   "fix": "link them, at least for the slow part"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Input and output wave laid over each other",
+   "change": "Shows which tips are rounded and whether the body of the wave keeps its form. Better than any number for clippers and for short dips."
+  },
+  {
+   "name": "Histogram",
+   "change": "How often each amount of reduction occurs. For a program the 50th and 95th percentile say more than the deepest value alone: for a clean limiter about 0 and 2 dB."
+  },
+  {
+   "name": "Loudness won per dB",
+   "change": "Raise the drive by 1 dB and read how much louder the file gets at the output. Close to 1 LU means that only tips are touched. Under 0.5 LU means that it is time to stop. See loud-and-clean."
+  }
+ ],
+ "notes": [
+  "In a study with 20 mastering engineers, hearing heavy compression depended on how little peak was left in the music and not on the number of dB taken off. So a peaky mix may bear more than a dense one before it shows.",
+  "Deepest and average part ways as you push. At 4 dB past the ceiling our dance mix averaged 0.6 dB, at 8 dB 2.2, at 14 dB 5.4.",
+  "Needles that copy old hardware take 0.1 to 0.3 s to follow. They are good for a bus compressor and useless for a limiter, whose dips last a few ms.",
+  "On a full mix the spikes over the body of the kick are mostly moments when a hat or snare falls on it. A threshold just over the body then touches only those, which is a mild setting.",
+  "A device can change the sound at 0 dB of reduction, through its circuit model or its filters. Bypass it to know."
+ ],
+ "sources": [
+  {
+   "name": "Ronan and others (2017): can mastering engineers hear heavy compression, abstract",
+   "url": "https://secure.aes.org/forum/pubs/journal/?elib=19176",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Waves (2024): limiting tips for mastering",
+   "url": "https://www.waves.com/limiting-tips-for-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Nick Messitte (2025): an introduction to limiters",
+   "url": "https://www.izotope.com/en/learn/an-introduction-to-limiters-and-how-to-use-them",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Waves (2017): tips for compression in mastering",
+   "url": "https://waves.com/8-tips-for-compression-in-mastering",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "limiter",
+  "bus-compression",
+  "limiter-timing",
+  "peak-to-loudness",
+  "push-test",
+  "pumping",
+  "equal-loudness",
+  "detector-filter"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/compression-and-transients",
+   "title": "Compression and transients"
+  }
+ ],
+ "terms": [
+  "gain reduction",
+  "GR",
+  "needle",
+  "delta",
+  "difference signal",
+  "average reduction",
+  "peak hold",
+  "threshold"
+ ]
+}

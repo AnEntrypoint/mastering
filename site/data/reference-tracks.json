@@ -1,0 +1,220 @@
+{
+ "slug": "reference-tracks",
+ "title": "Reference tracks",
+ "section": "listen",
+ "summary": "Finished masters of the same style, turned to the loudness of your work and played beside it. They replace the memory of how such music should sound, which drifts from hour to hour.",
+ "choose": "In every master, before the first move and after the last. Not as a mould: if your piece has no sub on purpose, do not add one because the others have it. When a curve is to be copied by a program, read matching-eq first. For how loud the result should be, compare without matching, see how-loud.",
+ "why": "The ear judges by contrast. After ten minutes with too much bass a right amount seems thin, and the room adds its own bend to all you hear. A finished master played through the same speakers, at the same loudness, carries both errors just like your own piece, so the difference between the two is free of them. Several references keep you from copying the quirks of one.",
+ "steps": [
+  "Choose three to five finished masters: same style, similar tempo, similar parts (voice or none, live or programmed), and ones that hold up in many places. Your own releases mastered by a professional are very good.",
+  "Take lossless files, not a stream. A stream may be turned down or coded.",
+  "Import them on a track that goes past all processing to the listening path.",
+  "Mark the same passages in each: fullest part, thinnest part, and kick with bass alone if there is such a place.",
+  "Turn each down until its fullest part has the loudness of yours, by the meter within 0.5 dB. A finished master against an open mix needs about 8 dB, often more.",
+  "Listen in one round: yours, reference one, yours, reference two. Answer one question per round: lows, voice or lead, top, width, depth, punch.",
+  "Then read: one analyser, same settings, average over the passage. Lay yours over the mean of the references. Mark ranges as wide as an octave that lie more than 2 to 3 dB off.",
+  "Believe a difference if ear and curve agree, and if all references show it. Look for the sound that causes it. If it is one sound, see back-to-the-mix. If it is the whole range, make a move of half the difference, at most 2 dB.",
+  "Read loudness and peak over loudness (PLR) of all of them at their own level. Aim at the middle of the group in both, see peak-to-loudness.",
+  "After the last stage play all once more, first matched, then as they are."
+ ],
+ "settings": [
+  {
+   "name": "Number of references",
+   "sweet": "3 to 5",
+   "range": "1 to 8",
+   "below": "you copy one record with its faults",
+   "above": "you find support for everything",
+   "moves": "the same set for a whole album",
+   "basis": "several"
+  },
+  {
+   "name": "Loudness match",
+   "sweet": "within 0.5 dB on the fullest part",
+   "range": "within 0.2 to 1 dB",
+   "below": "finer than needed for tone",
+   "above": "the louder one is better in everything",
+   "moves": "see equal-loudness",
+   "basis": "estimate"
+  },
+  {
+   "name": "How far a finished master has to come down beside an open mix",
+   "sweet": "about 8 dB",
+   "range": "5 to 14 dB",
+   "below": "it wins by level",
+   "above": "yours wins by level",
+   "moves": "work it out from the two loudness values",
+   "basis": "published"
+  },
+  {
+   "name": "Length of a passage",
+   "sweet": "10 to 20 s",
+   "range": "5 to 40 s",
+   "below": "you hear notes, not balance",
+   "above": "you have forgotten the other one",
+   "moves": "same place in the form: drop with drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference in the curve worth a look",
+   "sweet": "over 2 to 3 dB over an octave",
+   "range": "over 1.5 dB if all references agree",
+   "below": "single notes and keys show up, not faults",
+   "above": "a real fault is passed over",
+   "moves": "under 60 Hz allow 4 dB, the key alone does that",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of the difference to correct",
+   "sweet": "half, at most 2 dB",
+   "range": "a quarter up to all of it",
+   "below": "no change to hear",
+   "above": "the piece loses its own balance",
+   "moves": "over 3 dB belongs in the mix",
+   "basis": "estimate"
+  },
+  {
+   "name": "How often",
+   "sweet": "before the first move, after tone, after dynamics, at the end",
+   "range": "once every 10 to 60 minutes",
+   "below": "the ear drifts",
+   "above": "you chase the other record",
+   "moves": "always after a pause",
+   "basis": "estimate"
+  },
+  {
+   "name": "Average time of the analyser",
+   "sweet": "the whole passage, 10 s or more",
+   "range": "3 s to the whole piece",
+   "below": "jumps with each beat",
+   "above": "quiet parts pull the curve down",
+   "moves": "for peaks per frequency hold the maximum instead",
+   "basis": "estimate"
+  },
+  {
+   "name": "Where the piece should land in loudness and PLR",
+   "sweet": "middle of the group",
+   "range": "within the group",
+   "below": "your record is the soft one of the row",
+   "above": "loud with less movement than any of them",
+   "moves": "if loudness is reached only with less PLR, mend the mix",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "With the names hidden your piece could be one of the group: no one points at it for bass, top or width.",
+  "The curve runs inside the span of the references, except where you know why it does not.",
+  "The same references still tell you the same thing the next day.",
+  "You can name one thing in which your piece is better, and it was not flattened."
+ ],
+ "faults": [
+  {
+   "hear": "Your piece always seems small and dull beside them",
+   "cause": "they are louder",
+   "fix": "match on the fullest part, listen again"
+  },
+  {
+   "hear": "Your piece seems sharp next to one and dull next to the other",
+   "cause": "the references do not agree",
+   "fix": "take their middle, or drop the one that is not of the style"
+  },
+  {
+   "hear": "The curves differ though the ear says fine",
+   "cause": "other key, other parts, or a voice in one of them",
+   "fix": "compare octaves, not peaks, and like with like: kick with kick, full part with full part"
+  },
+  {
+   "hear": "After an hour every reference sounds bad",
+   "cause": "you know them too well or the ears are tired",
+   "fix": "pause, or swap one of them"
+  },
+  {
+   "hear": "A lift at 10 kHz copied from a reference makes yours harsh",
+   "cause": "there is nothing but hats and hiss at this place in your mix",
+   "fix": "the reference has other sounds there. See air"
+  },
+  {
+   "hear": "The reference sounds dull or watery",
+   "cause": "low-rate file or a stream",
+   "fix": "use the lossless file"
+  },
+  {
+   "hear": "It matches in everything and has lost its character",
+   "cause": "corrected too closely",
+   "fix": "take back all moves by half and compare with the plain mix"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Peak fingerprint",
+   "change": "Set the analyser to hold the highest value for ever. Take one picture of kick and bass alone and one of the fullest part for each of several masters, lay them over each other: they form a corridor. Yours should run inside it, kick against kick, hats against hats. Good for dance music, where the same few sounds repeat."
+  },
+  {
+   "name": "One range at a time",
+   "change": "Listen to yours and the reference through the same band filter: below 120 Hz, 120 to 500 Hz, 500 Hz to 4 kHz, above. Each range has its own parts, and a wrong one stands out. The filter sits on the listening path."
+  },
+  {
+   "name": "Your own album",
+   "change": "The finished songs are the reference for the next one. Wins over foreign masters as soon as two songs stand. See album-tone."
+  },
+  {
+   "name": "No reference exists",
+   "change": "Take one record for the lows, one for the voice and one for the space, and say so in the notes. Or compare with the general fall of the spectrum, see tonal-curve."
+  }
+ ],
+ "notes": [
+  "How steep a normal curve is depends on the analyser: published values run from 3 to 5 dB less per octave upwards. Only curves from one analyser with one setting can be compared.",
+  "Dance music dips at about 200 to 500 Hz and at 2 to 5 kHz in many finished records. Music with a voice in front has fuller mids, so an instrumental club record is no guide for it.",
+  "Work on the fullest part first. Sparse sections do not have to match anything.",
+  "A reference from the person who ordered the master says more about their wish than any brief. Ask what they like about it: often it is the drums, not the tone.",
+  "Old records are quieter and have less bass. As guides for tone take what was made in the last ten years, unless the older sound is the aim.",
+  "Write the names, file versions and gain of the references into the session. A later revision needs the same ones."
+ ],
+ "sources": [
+  {
+   "name": "Sonarworks, June 2019: tips for masters that translate, by a mastering engineer",
+   "url": "https://www.sonarworks.com/blog/learn/6-tips-for-creating-masters-that-translate-well-to-all-systems",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "AES 135 (2013): spectrum of 772 number-one singles",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound, March 2012: loud mixes that sound great",
+   "url": "https://www.soundonsound.com/techniques/crafting-loud-mixes-sound-great",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "equal-loudness",
+  "tonal-curve",
+  "matching-eq",
+  "how-loud",
+  "peak-to-loudness",
+  "translation",
+  "first-listen",
+  "tonal-balance"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/reference-listening",
+   "title": "Reference listening"
+  },
+  {
+   "guide": "arrangement",
+   "page": "work/reference-tracks",
+   "title": "Reference tracks for form"
+  }
+ ],
+ "terms": [
+  "reference",
+  "A/B",
+  "commercial master",
+  "comparison",
+  "target curve",
+  "spectrum",
+  "benchmark"
+ ]
+}

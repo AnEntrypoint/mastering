@@ -1,0 +1,362 @@
+{
+ "slug": "classical-master",
+ "title": "Mastering classical music",
+ "section": "styles",
+ "summary": "A concert on a file: from a single flute to the full orchestra, with silence as part of the piece. One gain for the whole work, tone moves of half a dB, clean ends and gaps, and a limiter that is there in case it is needed.",
+ "choose": "For orchestra, chamber music, choir, opera, organ and piano recitals. A score with drums and synthesisers can stay here too, at -16 to -14 LUFS and with 1 to 2 dB in the limiter. If it goes under a picture, see speech-film-and-games first. For jazz trio and songs with guitar take acoustic-and-jazz-master. Does the recording need more than 1 dB of anything all the time? Then go back to the balance of the microphones.",
+ "why": "The loudness is composed. A climax is large because five minutes before it were small, and a chord can be 40 dB over the solo that led to it. Everything that evens levels works against the score. The peaks are of another kind as well: not hits of a few milliseconds but whole chords of brass and drums, so a limiter would press for seconds, and each held note would show it. Level can only be won where a few bars stand alone at the top. Quiet passages reveal the rest: hum of lamps, an edit in the hall sound, the noise of rounding at 16 bit. That is why the time goes into cleaning, joints and ends, and not into loudness.",
+ "chains": [
+  {
+   "name": "Symphony, full range from solo to tutti",
+   "basis": "estimate",
+   "start": {
+    "lufs": -24.0,
+    "tp": -5.5
+   },
+   "text": "18.5 dB between peak and loudness. Two climaxes are lowered by hand over several bars, which wins 1 dB for the whole work. The limiter sees one timpani stroke. LUFS over all movements.",
+   "stages": [
+    {
+     "name": "Subsonic noise",
+     "set": "low cut at 18 Hz, 12 dB per octave, only if traffic or air-conditioning is there",
+     "does": "keeps cones still. Leave it out with a large organ",
+     "change": "under 0.1 dB",
+     "lufs": -24.0,
+     "tp": -5.4
+    },
+    {
+     "name": "Tone",
+     "set": "-0.5 dB at 250 Hz, Q 0.5",
+     "does": "hall and low strings a little clearer",
+     "change": "0.5 dB",
+     "lufs": -24.1,
+     "tp": -5.5
+    },
+    {
+     "name": "Climaxes by hand",
+     "set": "-1 dB over the two loudest passages, ramps of 10 s",
+     "does": "room for one more dB of level",
+     "change": "1 dB there only",
+     "lufs": -24.2,
+     "tp": -6.5
+    },
+    {
+     "name": "One gain",
+     "set": "+6.1 dB for all movements",
+     "does": "playing level",
+     "change": "+6.1 dB",
+     "lufs": -18.1,
+     "tp": -0.4
+    },
+    {
+     "name": "Guard",
+     "set": "limiter at -1 dBTP, release 200 ms",
+     "does": "catches one timpani stroke",
+     "change": "0.6 dB, once",
+     "lufs": -18.1,
+     "tp": -1.0
+    }
+   ]
+  },
+  {
+   "name": "String quartet or piano recital",
+   "basis": "estimate",
+   "start": {
+    "lufs": -21.0,
+    "tp": -6.0
+   },
+   "text": "Even dynamics, close microphones. The highest peak alone sets the gain, no processor touches the level. Four short stages, most of the hour goes into repair and gaps.",
+   "stages": [
+    {
+     "name": "Repair",
+     "set": "breath, page, pedal and bow noise by hand",
+     "does": "only what pulls attention from the music",
+     "change": "single spots",
+     "lufs": -21.0,
+     "tp": -6.0
+    },
+    {
+     "name": "Tone",
+     "set": "+0.5 dB shelf from 7 kHz",
+     "does": "opens a dark hall",
+     "change": "0.5 dB",
+     "lufs": -20.9,
+     "tp": -5.9
+    },
+    {
+     "name": "One gain",
+     "set": "+4.8 dB, taken from the highest true peak of the whole recital",
+     "does": "peak at -1.1 dBTP",
+     "change": "+4.8 dB",
+     "lufs": -16.1,
+     "tp": -1.1
+    },
+    {
+     "name": "Check",
+     "set": "true peak and gaps of the joined programme",
+     "does": "proof",
+     "change": "0 dB",
+     "lufs": -16.1,
+     "tp": -1.1
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Read the score or at least the order of movements. Mark the softest entry and the largest climax. These two places decide everything.",
+  "Join the whole programme with its gaps before you process. From here on it is one file with one setting.",
+  "Listen to the whole at concert level once, no stops, headphones for the soft parts. Note hum, clicks, chairs, coughs, audible edits. Remove what repeats or stands in a silence, leave what a listener in row ten would forgive.",
+  "Look for energy under 25 Hz in the rests, where no instrument plays. Only if there is some, use a gentle low cut below the lowest note: 16 Hz for a large organ pipe, 27.5 Hz for the lowest piano string.",
+  "Tone: at most two moves of half a dB with very wide bands, Q 0.5. Judge with a tutti and with the slow movement. If the need differs from movement to movement, it is the hall or the seating: leave it.",
+  "Compute the highest true peak of the programme. Gain = -1 minus that peak. Look at the result: between -20 and -16 LUFS you are done.",
+  "Under -20: list the places within 3 dB of the peak. If they are few and short, ride them down by 1 to 2 dB with ramps of 5 to 15 s along the phrase, and compute the gain again. If they are many, the piece is so, leave it.",
+  "Put the limiter last as a guard. If it moves more than three times in a work or by more than 1 dB, lower the gain instead.",
+  "End each movement with the hall: let the sound die, then fade the room over 2 to 4 s into the room tone of the gap, not into digital zero, until the last one.",
+  "Render at the recorded rate in 24 bit. For CD convert to 44.1 kHz, then shaped dither to 16 bit, once. Listen to the softest minute of that file loud."
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness, whole work",
+   "sweet": "-20 to -16 LUFS",
+   "range": "-24 to -14 LUFS",
+   "below": "soft passages drown in room noise",
+   "above": "climaxes flatten, the hall comes forward",
+   "moves": "orchestra near -20, chamber and piano near -16. See how-loud",
+   "basis": "published"
+  },
+  {
+   "name": "Peak to loudness ratio",
+   "sweet": "15 to 19 dB",
+   "range": "13 to 24 dB",
+   "below": "something was pressed",
+   "above": "quiet file, right for the piece",
+   "moves": "large orchestra and choir at the top",
+   "basis": "estimate"
+  },
+  {
+   "name": "Steady compression",
+   "sweet": "none",
+   "range": "up to 1 dB",
+   "below": "as it should be",
+   "above": "crescendos lean, hall noise breathes",
+   "moves": "0.5 to 1 dB is the most that a published guide allows. We prefer rides",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rides on climaxes",
+   "sweet": "0 to -1.5 dB, ramps of 5 to 15 s",
+   "range": "to -3 dB",
+   "below": "as played",
+   "above": "the climax arrives already tired",
+   "moves": "follow the phrase, begin before the crescendo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rides on soft passages",
+   "sweet": "0 to +1.5 dB",
+   "range": "to +4 dB",
+   "below": "concert distance",
+   "above": "noise rises, a solo seems near",
+   "moves": "more for a version meant for cars and phones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter",
+   "sweet": "0 to 0.5 dB, up to three times in a work",
+   "range": "0 to 1 dB",
+   "below": "never touched, best",
+   "above": "held chords wobble",
+   "moves": "release 150 to 300 ms, 50 to 200 in print",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tone moves",
+   "sweet": "0.5 dB, Q 0.5, one or two",
+   "range": "0 to 1 dB",
+   "below": "none is common",
+   "above": "violins change their maker",
+   "moves": "1 dB on dark or shrill old recordings",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "none, or 16 to 25 Hz",
+   "range": "none to 30 Hz",
+   "below": "rumble moves cones",
+   "above": "bass drum and organ lose the floor",
+   "moves": "look into the rests to decide",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gap between movements",
+   "sweet": "4 to 8 s, or as the conductor took it",
+   "range": "0 to 12 s",
+   "below": "the ear is still in the last chord",
+   "above": "the listener checks the player",
+   "moves": "attacca passages get none",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ceiling",
+   "sweet": "-1 dBTP",
+   "range": "-3 to -0.3 dBTP",
+   "below": "level given away, harmless here",
+   "above": "coders may pass full scale",
+   "moves": "peaks are rare, so the value costs little",
+   "basis": "published"
+  },
+  {
+   "name": "Dither for 16 bit",
+   "sweet": "shaped, once, as the last step",
+   "range": "plain triangular to strongly shaped",
+   "below": "roughness in the last second of each decay",
+   "above": "noise adds up",
+   "moves": "the one field where the shape can matter, see bit-depth-and-dither",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference between movements",
+   "sweet": "unchanged",
+   "range": "up to 1 dB of correction",
+   "below": "as composed",
+   "above": "the slow movement is as loud as the finale",
+   "moves": "only when a session change made it",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The softest solo can be followed in a quiet room at the volume where the tutti is large but not painful.",
+  "No edit, no change of hall sound at any joint, checked on headphones.",
+  "The limiter's log shows no entry, or two or three single moments.",
+  "The hall ends each movement, not a fade."
+ ],
+ "faults": [
+  {
+   "hear": "The hall swells after every loud chord",
+   "cause": "limiter or compressor with a release that is felt",
+   "fix": "take it out, lower the gain by what it did, use a ride"
+  },
+  {
+   "hear": "The slow movement seems too loud",
+   "cause": "each movement was brought to the same value or to the same peak",
+   "fix": "one gain for the whole work"
+  },
+  {
+   "hear": "Violins are steely",
+   "cause": "close microphones at 3 to 5 kHz",
+   "fix": "-0.5 dB at 4 kHz, Q 0.5, or -0.5 dB from 6 kHz. Compare with a live memory, not with pop"
+  },
+  {
+   "hear": "A buzz in the last seconds of a decay",
+   "cause": "rounding without dither, or lossy preview",
+   "fix": "dither once at 16 bit, check the 24 bit file"
+  },
+  {
+   "hear": "Loud in the hall recording, small as a file",
+   "cause": "one drum stroke holds the peak",
+   "fix": "1 to 3 dB down by hand on that stroke"
+  },
+  {
+   "hear": "The gap falls into a hole",
+   "cause": "digital silence between movements that have room noise",
+   "fix": "fill it with room tone taken from before a first note"
+  },
+  {
+   "hear": "The picture leans to the left",
+   "cause": "first violins are loud, or the main pair is off by 0.5 dB",
+   "fix": "check with a tutti and the woodwinds in the middle before you move the balance. See left-right-balance"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Version for listening on the move",
+   "change": "Soft passages up by 3 to 5 dB with rides of 10 s and longer, climaxes down 2 dB, -16 to -14 LUFS. As a second file with its own name, never in place of the first."
+  },
+  {
+   "name": "Choir and opera",
+   "change": "Peaks come from voices in the 500 to 2000 Hz range, where the spread between soft and loud is widest. Ride phrases, not notes. Applause down 6 dB with long ramps."
+  },
+  {
+   "name": "Radio",
+   "change": "The station levels to its own number (-23 LUFS in Europe). Send the normal master, no special loud one. See speech-film-and-games."
+  },
+  {
+   "name": "Old recordings from tape or disc",
+   "change": "Speed and pitch first, then clicks, then 3 to 6 dB of hiss reduction in the soft parts only. Leave some noise: under it lies the hall."
+  },
+  {
+   "name": "Contemporary with electronics",
+   "change": "If tape or synthesiser parts are pressed already, they set the density. Work toward -18 to -14 LUFS and keep the played instruments free of any limiter."
+  }
+ ],
+ "notes": [
+  "A work at -20 LUFS that peaks at -1 dBTP can't be raised by a service without a limiter, so it will play softer than a pop song. On services with one gain per album the balance between movements stays.",
+  "The integrated value ignores what lies more than 10 LU under the mean, so long soft movements hardly count in it. Two works with the same reading can differ greatly.",
+  "Loudness range of a symphony is often 15 to 25 LU. Quote it on the delivery sheet, so that nobody takes the soft start for a fault.",
+  "Wide side lifts blur the seats of the players. The width was decided by the distance of the main microphones.",
+  "Keep 88.2 or 96 kHz if it was recorded that way. This audience buys such files.",
+  "In print one starting point for classical lies at -18 to -20 dB RMS on average, which fits our zone.",
+  "Log each edit and each ride with bar number. The producer thinks in bars, not in minutes."
+ ],
+ "sources": [
+  {
+   "name": "Sage Audio: mastering dynamic classical music",
+   "url": "https://sageaudio.com/articles/how-to-master-dynamic-classical-music",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Jett Galindo with Jonathan Wyner (2021): how loud should my master be",
+   "url": "https://www.izotope.com/en/learn/how-loud-should-my-master-be",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "AES Loudness Project (2025): what working engineers deliver",
+   "url": "https://aes.org/resources/audio-topics/loudness-project/audio-loudness-in-production-mastering-and-distribution-insights-from-professionals/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Kirchberger and Russo (2016): dynamic range of ten genres",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4753356",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "AES Loudness Project: loudness normalisation",
+   "url": "https://aes.org/resources/audio-topics/loudness-project/loudness-normalization/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "how-loud",
+  "level-rides",
+  "cleaning-and-repair",
+  "bit-depth-and-dither",
+  "gaps-and-fades",
+  "cd-master",
+  "sample-rate",
+  "acoustic-and-jazz-master"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "styles/orchestral-writing",
+   "title": "Orchestral writing"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "space/bowed-and-blown-tones",
+   "title": "Bowed and blown tones"
+  }
+ ],
+ "terms": [
+  "classical",
+  "orchestra",
+  "symphony",
+  "chamber music",
+  "string quartet",
+  "piano",
+  "choir",
+  "opera",
+  "organ",
+  "recital",
+  "dynamic range"
+ ]
+}

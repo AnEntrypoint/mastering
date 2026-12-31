@@ -1,0 +1,295 @@
+{
+ "slug": "streaming",
+ "title": "Streaming services",
+ "section": "outlets",
+ "summary": "What a streaming service does to a finished master: it plays every piece at about the same loudness and sends it as a coded copy. This page says how to judge and prepare a master for that.",
+ "choose": "For every release that people will mostly hear from a phone or a browser. It is no reason to press the music to one number. For the value and habit of each service see service-numbers, for what coding does to the wave see lossy-coding. If the piece is mainly for DJs, start with club-and-dj-files and make the streaming file second.",
+ "why": "The service measures the loudness of the file once, with a gate that skips silence, and stores one gain value. The player then turns the whole piece up or down by that value. Nothing is compressed in the normal mode. Two masters of the same song, one at -14 LUFS and one at -9, therefore leave the speaker equally loud. What differs is what the limiter did before: the louder file arrives 5 dB lower and brings its flattened hits with it, while the room above them stays empty. So past the playback level extra loudness buys nothing here, and the open master keeps its punch.",
+ "steps": [
+  "Choose the loudness from the music, see how-loud. In doubt take the lower half of the zone of your style.",
+  "Measure the rendered file: integrated loudness of the whole piece and true peak, the highest point of the wave between the samples.",
+  "Work out what happens at playback. Gain in dB is the level of the service minus your loudness: -14 minus -9 is -5 dB. A louder file is turned down by that in full.",
+  "For a quieter file take the smaller of two values: -14 minus your loudness, or -1 minus your true peak. A piece at -20 LUFS with peaks at -5 dBTP goes up by 4 dB and not by 6, so it plays at -16. Many services don't raise at all.",
+  "Set the ceiling of the last limiter: -1 dBTP, or -2 dBTP if the file is louder than about -11 LUFS. See ceiling.",
+  "Hear the turned-down result before you send it: gain by the value from step 3, three finished songs of the style treated the same way, all at -14 LUFS. If yours seems small or flat, take 1.5 dB off the limiter's drive and compare again.",
+  "Make coded copies at 256 and 128 kbit/s and play the loudest part and the sparsest. See lossy-coding.",
+  "Deliver one stereo file: 24 bit, at the sample rate of the session, FLAC or WAV. Don't send a 16 bit copy beside it, don't raise the rate.",
+  "For an album or EP set the songs against each other by ear and leave them so. In album play most listeners get one gain for all. See album-loudness.",
+  "On release day play it in the app with level evening on and off, on a phone and on speakers. Note both impressions for the next master."
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness of a streaming master",
+   "sweet": "-14 to -9 LUFS, by style",
+   "range": "-20 to -6 LUFS",
+   "below": "soft where the service doesn't raise it",
+   "above": "turned down by 8 dB, nothing is left of the gain but the flattened hits",
+   "moves": "open acoustic music lower, dense electronic music at the upper end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudest section, moderate school",
+   "sweet": "at most -10 LUFS short-term (over 3 s)",
+   "range": "-16 to -5 LUFS",
+   "below": "fine",
+   "above": "denser but no louder for the listener",
+   "moves": "one engineer in print keeps to it in all styles",
+   "basis": "published"
+  },
+  {
+   "name": "Turn-down you accept",
+   "sweet": "0 to 5 dB",
+   "range": "0 to 8 dB",
+   "below": "it is played as it is or raised",
+   "above": "from 6 dB on that much limiting was for nothing",
+   "moves": "more only when the same file must work in DJ sets",
+   "basis": "published"
+  },
+  {
+   "name": "Peak to loudness ratio (true peak minus integrated loudness)",
+   "sweet": "10 to 13 dB",
+   "range": "7 to 18 dB",
+   "below": "small beside open music at the same level",
+   "above": "over 13 dB a service at -14 LUFS either leaves it quieter or limits it",
+   "moves": "with peaks at -1 dBTP a ratio of 13 is played in full",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ceiling",
+   "sweet": "-1 dBTP",
+   "range": "-2 to -0.5 dBTP",
+   "below": "some level given away",
+   "above": "short clips in the coded copy",
+   "moves": "-2 for files louder than -14 LUFS by the advice of two services, our own line is about -11",
+   "basis": "published"
+  },
+  {
+   "name": "Word length and rate",
+   "sweet": "24 bit at the rate of the session, 44.1 kHz or more",
+   "range": "16 bit only if nothing better exists, up to 192 kHz",
+   "below": "16 bit from a 24 bit master throws detail away",
+   "above": "a raised rate holds nothing new and is barred by some",
+   "moves": "one service takes higher rates and converts them down to 44.1 kHz itself",
+   "basis": "published"
+  },
+  {
+   "name": "Files per song",
+   "sweet": "1 for all services",
+   "range": "1 to 2",
+   "below": "nothing",
+   "above": "mix-ups, and different sound under one name",
+   "moves": "a second one for clubs and shops when the first is quieter than about -10 LUFS",
+   "basis": "published"
+  },
+  {
+   "name": "Silence at the start",
+   "sweet": "0.1 to 0.5 s",
+   "range": "0 to 2 s",
+   "below": "a fade-in by the player can shave the first hit",
+   "above": "the song seems to hesitate, people skip",
+   "moves": "none between songs that run into each other, see gaps-and-fades",
+   "basis": "estimate"
+  },
+  {
+   "name": "Coded copies to check",
+   "sweet": "AAC 256 and AAC or Vorbis 128 kbit/s",
+   "range": "96 to 320 kbit/s",
+   "below": "you miss what free listeners get",
+   "above": "no fault shows at the highest rate alone",
+   "moves": "lower for speech and long mixes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness you should match your references to",
+   "sweet": "-14 LUFS, within 0.2 LU",
+   "range": "-18 to -11 LUFS",
+   "below": "quieter hides hardness",
+   "above": "louder hides missing punch",
+   "moves": "any value will do if all are equal, see equal-loudness",
+   "basis": "estimate"
+  }
+ ],
+ "tests": [
+  {
+   "title": "The same mix as a -14 and as a -9 LUFS master",
+   "text": "Three test mixes of ours, limited to -1 dBTP once at -14 LUFS and once at -9. Then both were turned to -14 LUFS, as a service does. They now read equally loud. The louder one has lost 5 dB of peak for good, and its limiter had far more to do.",
+   "head": [
+    "Mix",
+    "Master",
+    "Deepest reduction",
+    "Peak when played at -14 LUFS"
+   ],
+   "rows": [
+    [
+     "Dance, 142 beats a minute",
+     "-14 LUFS",
+     "4.4 dB",
+     "-1.1 dBTP"
+    ],
+    [
+     "Dance",
+     "-9 LUFS",
+     "15.5 dB",
+     "-6.0 dBTP"
+    ],
+    [
+     "Song, 96 beats a minute",
+     "-14 LUFS",
+     "2.4 dB",
+     "-1.0 dBTP"
+    ],
+    [
+     "Song",
+     "-9 LUFS",
+     "12.3 dB",
+     "-6.0 dBTP"
+    ],
+    [
+     "Quiet pads and bells",
+     "-14 LUFS",
+     "0.2 dB",
+     "-1.1 dBTP"
+    ],
+    [
+     "Quiet pads and bells",
+     "-9 LUFS",
+     "6.6 dB",
+     "-6.1 dBTP"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "At -14 LUFS, beside three finished songs, yours is neither smaller nor harder.",
+  "You can say how many dB each service will take off or add.",
+  "The coded copy at 128 kbit/s crackles nowhere and its true peak stays under about +0.5 dBTP.",
+  "The songs of an album keep the distances that you set."
+ ],
+ "faults": [
+  {
+   "hear": "Quieter in the app than the songs before it",
+   "cause": "its loudness lies under the playback level and it isn't raised, or one lone peak blocks the raise",
+   "fix": "tame that peak, then 1 to 3 dB more. See quiet-on-streaming"
+  },
+  {
+   "hear": "Same level as others but no punch",
+   "cause": "the hits were flattened for loudness that was taken back",
+   "fix": "render again with 2 to 3 dB less drive. See smaller-than-before"
+  },
+  {
+   "hear": "Loud passages crackle in the stream, not in the file",
+   "cause": "coding lifted the peaks past full scale",
+   "fix": "ceiling 1 dB lower or less drive. See lossy-coding"
+  },
+  {
+   "hear": "The soft song of the album is suddenly as loud as the single",
+   "cause": "the listener has it in a mixed list, so it was evened alone",
+   "fix": "nothing to repair. Don't make it quieter to make up for it"
+  },
+  {
+   "hear": "The level seems to move within the song",
+   "cause": "a running level control in the player, on by default for ordinary videos of one service",
+   "fix": "have the upload marked as music or as an official video, or accept it"
+  },
+  {
+   "hear": "In the browser it is much louder than in the app",
+   "cause": "some web players don't even the level",
+   "fix": "expected. Judge in the app with the switch on"
+  },
+  {
+   "hear": "A rejected file",
+   "cause": "the WAV has the extended header that one service refuses",
+   "fix": "send FLAC, or write the WAV with a plain PCM header, see quality-control"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One file for everything",
+   "change": "-1 dBTP and -11 to -9 LUFS. Wins for songs, for small budgets and wherever nobody will keep track of two files."
+  },
+  {
+   "name": "A club file and a streaming file",
+   "change": "Club: upper half of the style's zone, -0.3 dBTP. Streaming: 2 to 4 LU lower with more peak, -1 dBTP. Wins for dance music that also has listeners at home. The second is a new limiter setting, not a gain change."
+  },
+  {
+   "name": "Master to the playback level",
+   "change": "-14 LUFS at -1 dBTP, with hardly any limiting. Two services name it as their advice. Wins for acoustic music, jazz and film music. For dense styles it sits 4 to 6 LU under its neighbours wherever nothing is evened out."
+  }
+ ],
+ "notes": [
+  "Advice and practice part. Two services write -14 LUFS in their help pages, while the songs that chart there average about -8 LUFS. Neither gets a file rejected. Our pick is between them: the lower half of the style's own zone, since the last 2 LU are taken back anyway and are the ones that hurt.",
+  "In our test the louder version of each mix needed about 6 to 11 dB more limiting at its deepest point. On the services this buys nothing.",
+  "Levels are only evened where the listener leaves the switch on. It is on by default in several apps, missing in some web players and in third-party devices, so the file's own level still matters a little.",
+  "One service offers a Loud mode at -11 LUFS. It pushes quieter files into a limiter with 5 ms attack and 100 ms release. A master with a ratio of more than 10 dB is limited there, gently in most cases.",
+  "The advice of the AES to services is to give an album one gain, set by its loudest song, even in playlists. Where that is done, a ballad stays quieter than the single, as you intended.",
+  "Loudness advice changes. The dates of what we read stand in service-numbers. Read those pages again before a large release."
+ ],
+ "sources": [
+  {
+   "name": "Spotify for Artists: loudness normalisation",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Spotify for Artists: audio file formats",
+   "url": "https://support.spotify.com/artists/article/audio-file-formats/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "SoundCloud Help Center: will my track play at the level it is mastered",
+   "url": "https://help.soundcloud.com/hc/en-us/articles/360053660014-Will-SoundCloud-play-my-track-at-the-level-it-s-mastered",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Production Advice: why not to master to a streaming number",
+   "url": "https://productionadvice.co.uk/no-lufs-targets/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (2023): Ian Shepherd on loudness and dynamics",
+   "url": "https://www.soundonsound.com/techniques/ian-shepherd-loudness-dynamics",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "AES: loudness advice for streaming services",
+   "url": "https://aes.org/resources/audio-topics/loudness-project/loudness-normalization/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Ian Stewart (2024): loudness of the global top ten",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "service-numbers",
+  "lossy-coding",
+  "ceiling",
+  "how-loud",
+  "quiet-on-streaming",
+  "album-loudness",
+  "peak-to-loudness",
+  "quality-control"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/streaming-a-set",
+   "title": "Streaming a set"
+  }
+ ],
+ "terms": [
+  "streaming",
+  "normalisation",
+  "normalization",
+  "playback level",
+  "-14 LUFS",
+  "Spotify",
+  "Apple Music",
+  "YouTube",
+  "TIDAL",
+  "turn down",
+  "loudness penalty",
+  "playlist"
+ ]
+}

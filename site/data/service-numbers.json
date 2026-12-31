@@ -1,0 +1,294 @@
+{
+ "slug": "service-numbers",
+ "title": "Loudness numbers by service",
+ "section": "outlets",
+ "summary": "One row for each service: the level it plays at, whether it raises quiet music or only turns loud music down, and who says so. With the file each one takes.",
+ "choose": "Look here when you want to know what a certain service will do with your file. These are playback levels and not targets for a master: for the loudness of the master see how-loud, for what to do with these numbers see streaming. For broadcast, podcasts and games see speech-film-and-games.",
+ "why": "Each service measures files by the same standard, BS.1770, but picks its own playback level, its own rule for quiet music and its own idea of an album. The level decides how many dB a loud master loses. The rule for quiet music decides whether a soft master plays softer than its neighbours. Only some of them publish this. For the rest, testers have uploaded known files and measured what came out, so those numbers are good to about 1 dB and can change without notice.",
+ "steps": [
+  "Find the services that matter for the release. Two or three carry most of the plays.",
+  "Measure your file: integrated loudness L of the whole piece and true peak P (the wave between the samples).",
+  "Louder than the service's level: it loses L minus that level. A file at -9 LUFS loses 5 dB at -14 and 7 dB at -16.",
+  "Quieter: look in the column for quieter files. No raise means it plays at L. Raise means it goes up, but at most until P reaches about -1 dBTP.",
+  "If one service would take off 6 dB or more, ask yourself what the last 2 to 3 dB of limiting are for, and hear the file at that level.",
+  "Check who gave the number. Stated by the service: count on it. Measured by others: allow 1 dB either way. Neither: assume that the file plays as it is.",
+  "Read the service's own page again before a large release, and write the date beside the value.",
+  "Take the file rules from the notes below. The distributor's own sheet comes before all of them."
+ ],
+ "settings": [
+  {
+   "name": "Spotify",
+   "sweet": "-14 LUFS",
+   "range": "-19 (Quiet) to -11 LUFS (Loud), chosen by paying listeners",
+   "below": "raised, but only until the true peak meets -1 dBTP. Loud goes further, with a limiter",
+   "above": "turned down in full",
+   "moves": "stated by the service, read 31 December 2026. One gain for an album played in order, one per song in playlists. No evening in the web player",
+   "basis": "published"
+  },
+  {
+   "name": "Apple Music",
+   "sweet": "about -16 LUFS",
+   "range": "this one level or off",
+   "below": "raised without limiting, as far as the peak allows",
+   "above": "turned down in full",
+   "moves": "number measured by others in March 2022. Apple's own pages name none for music, only for podcasts, and say that an album can share one gain. Read 31 december 2026",
+   "basis": "published"
+  },
+  {
+   "name": "YouTube, main site",
+   "sweet": "-14 LUFS",
+   "range": "this one level",
+   "below": "played as it is, not raised",
+   "above": "turned down in full",
+   "moves": "measured by others, no number from the service. A separate running level control is on by default for ordinary videos, off for official music videos. Read 31 december 2026",
+   "basis": "published"
+  },
+  {
+   "name": "YouTube Music",
+   "sweet": "-7 LUFS",
+   "range": "this level, or a newer switch for even volume",
+   "below": "played as it is",
+   "above": "only what lies over -7 LUFS is taken off",
+   "moves": "measured by others in October 2023. The switch came in April 2025 and nobody has published its level. Read 31 december 2026",
+   "basis": "published"
+  },
+  {
+   "name": "TIDAL",
+   "sweet": "-14 LUFS",
+   "range": "-14, for home systems -18 was proposed",
+   "below": "played as it is",
+   "above": "turned down by the album's gain",
+   "moves": "measured by others in 2016, and named in a study done with the service in 2019. Always one gain per album. Read 31 december 2026",
+   "basis": "published"
+  },
+  {
+   "name": "Amazon Music",
+   "sweet": "-14 LUFS",
+   "range": "this one level or off",
+   "below": "played as it is",
+   "above": "turned down, song by song",
+   "moves": "number from testers. The service only says that a switch exists in its phone apps. Read 31 december 2026",
+   "basis": "published"
+  },
+  {
+   "name": "Deezer",
+   "sweet": "-15 LUFS",
+   "range": "this one level or off",
+   "below": "played as it is, by one tester's table",
+   "above": "turned down, song by song",
+   "moves": "passed on by the service's community lead in December 2019, with the remark that it may change. Read 31 december 2026",
+   "basis": "published"
+  },
+  {
+   "name": "Pandora",
+   "sweet": "-14 LUFS",
+   "range": "this one level",
+   "below": "raised",
+   "above": "turned down, song by song",
+   "moves": "one tester's table without a date. Read 31 december 2026",
+   "basis": "published"
+  },
+  {
+   "name": "SoundCloud",
+   "sweet": "-14 LUFS",
+   "range": "this one level",
+   "below": "not said",
+   "above": "turned down",
+   "moves": "stated by the service as its advice, together with -1 dBTP, or -2 for louder files. That it plays at this level follows from the text but isn't said outright. Read 31 december 2026",
+   "basis": "published"
+  },
+  {
+   "name": "Qobuz",
+   "sweet": "none known, reckon with the level of the file",
+   "range": "unknown",
+   "below": "plays as it is",
+   "above": "plays as it is",
+   "moves": "no page of the service names a level. Some players even it out with gain data per song. Read 31 december 2026",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bandcamp",
+   "sweet": "none known, reckon with the level of the file",
+   "range": "unknown",
+   "below": "plays as it is",
+   "above": "plays as it is",
+   "moves": "its help pages say nothing about it, and nobody has proved it either way. Downloads are always the file you sent. Read 31 december 2026",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shops for DJ files",
+   "sweet": "no evening, the level of the file",
+   "range": "as delivered",
+   "below": "seems weak in a set without automatic gain",
+   "above": "fine until it sounds bad",
+   "moves": "DJ software may even it out itself, see club-and-dj-files",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Every number you quote has a date and a name: the service, or testers.",
+  "You know for your two or three main services how many dB will go off or on.",
+  "A test upload plays within 1 dB of what you worked out.",
+  "No decision about the sound was taken for one service alone."
+ ],
+ "faults": [
+  {
+   "hear": "A service plays it louder or softer than the table says",
+   "cause": "the number is old, or the listener has another mode or none",
+   "fix": "measure it: record the player's output beside a known song, compare, note the date"
+  },
+  {
+   "hear": "One song is much softer on a single service",
+   "cause": "that service doesn't raise quiet files",
+   "fix": "normal for open music. If it disturbs, bring the peak ratio to 13 dB or less. See quiet-on-streaming"
+  },
+  {
+   "hear": "The distributor's sheet asks for -14 LUFS",
+   "cause": "advice from help pages turned into a rule",
+   "fix": "ask whether files are refused. They hardly ever are. Deliver what the music needs"
+  },
+  {
+   "hear": "The same song is far louder in the music app than on the video site",
+   "cause": "two levels in one house: -7 against -14 LUFS",
+   "fix": "nothing to repair"
+  },
+  {
+   "hear": "Two testers give different values",
+   "cause": "one read the peak or the level of a single section",
+   "fix": "trust the one that names BS.1770 and the date, and allow 1 dB"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Group them instead of learning them",
+   "change": "Three kinds cover it: -14 with a raise, -14 or -15 without a raise, -16. A master at -12 to -9 LUFS is turned down by all three, a master at -18 is raised by only some."
+  },
+  {
+   "name": "Use a prediction tool",
+   "change": "Free checkers show the turn-down for a file on each service. Quick, but they carry the same outside measurements as this table."
+  },
+  {
+   "name": "Test it yourself",
+   "change": "Upload a private file with 60 s of music at a known -9 LUFS and one at -20, play both beside a reference in the app, record the output and measure. Wins when a release depends on one service."
+  }
+ ],
+ "notes": [
+  "Files, Spotify: FLAC preferred, WAV with a plain PCM header accepted, 24 bit if the master is 24 bit, 44.1 kHz or more at the session's own rate. Its lossless tier ends at 24 bit and 44.1 kHz, so higher rates are converted by them. Leave them peak room.",
+  "Files, Apple: WAV, FLAC or ALAC, 16 or 24 bit, 44.1 to 192 kHz. The hi-res label needs 24 bit and 88.2 kHz or more from a session at that rate. Its badge for good masters needs a true 24 bit source and a coder input that doesn't clip.",
+  "Files, YouTube: for music videos FLAC or PCM, 24 bit, 48 kHz. Everything is coded again.",
+  "Files, SoundCloud: lossless, up to 4 GB. It suggests 16 bit and 48 kHz with peaks between -1 and -0.5 dBFS on one page and -1 or -2 dBTP on another. Take the stricter.",
+  "Files, Bandcamp: WAV, AIFF or FLAC, 16 or 24 bit, no 32 bit and no MP3. Buyers can download exactly that, so send the 24 bit master. It asks for 0.5 dB or more of room on files above 48 kHz.",
+  "Lossless tiers of others: TIDAL up to 24 bit and 192 kHz, Amazon the same, Qobuz the same.",
+  "The speech and film rules are of another kind. There a wrong number does get a file rejected.",
+  "What a DJ shop wants stands in club-and-dj-files, the bit rates of the coded streams in lossy-coding."
+ ],
+ "sources": [
+  {
+   "name": "Spotify for Artists: loudness normalisation",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "MeterPlugs (March 2022): Apple's change of playback level, measured",
+   "url": "https://www.meterplugs.com/blog/2022/03/23/apple-switch-to-lufs.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Production Advice (October 2023): playback level of YouTube Music, measured",
+   "url": "https://productionadvice.co.uk/youtube-music/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "MeterPlugs: what each service does to the level, a tester's guide",
+   "url": "https://www.meterplugs.com/files/loudness-penalty-guide.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Grimm, AES 147 (2019): loudness of 4.2 million albums, abstract",
+   "url": "https://www.aes.org/e-lib/browse.cfm?elib=20641",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Deezer Community (December 2019): what the volume option does",
+   "url": "https://en.deezercommunity.com/features-feedback-44/how-does-the-normalise-volume-option-work-57025",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Amazon help: loudness normalisation in Amazon Music",
+   "url": "https://digprjsurvey.amazon.com/csad/help/node/TgG1d8mPjGwf885hRP",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "SoundCloud Help Center: will my track play at the level it is mastered",
+   "url": "https://help.soundcloud.com/hc/en-us/articles/360053660014-Will-SoundCloud-play-my-track-at-the-level-it-s-mastered",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "WiiM: loudness levelling with data from the services",
+   "url": "https://faq.wiimhome.com/en/support/solutions/articles/72000637341",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Bandcamp Help Center: uploading higher resolution audio",
+   "url": "https://get.bandcamp.help/en/articles/15263308-can-i-upload-higher-resolution-audio",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Apple Support: when music sounds quiet, Sound Check",
+   "url": "https://support.apple.com/109331",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "YouTube Help: stable volume",
+   "url": "https://support.google.com/youtube/answer/14106294?hl=en",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Spotify for Artists: audio file formats",
+   "url": "https://support.spotify.com/artists/article/audio-file-formats/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Apple: file rules for stereo and hi-res music",
+   "url": "https://help.apple.com/itc/videoaudioassetguide/en.lproj/static.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "YouTube Help: sound files for music videos",
+   "url": "https://support.google.com/youtube/answer/6039860?hl=en",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "SoundCloud Help Center: uploading requirements",
+   "url": "https://help.soundcloud.com/hc/en-us/articles/46020588217499-Uploading-Requirements",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "streaming",
+  "ceiling",
+  "lossy-coding",
+  "how-loud",
+  "quiet-on-streaming",
+  "speech-film-and-games",
+  "club-and-dj-files"
+ ],
+ "terms": [
+  "Spotify LUFS",
+  "Apple Music LUFS",
+  "Sound Check",
+  "YouTube LUFS",
+  "YouTube Music",
+  "TIDAL",
+  "Amazon Music",
+  "Deezer",
+  "SoundCloud",
+  "Qobuz",
+  "Bandcamp",
+  "Pandora",
+  "normalisation level",
+  "-16 LUFS",
+  "-14 LUFS",
+  "file format"
+ ]
+}

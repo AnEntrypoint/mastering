@@ -1,0 +1,217 @@
+{
+ "slug": "boomy-or-thin",
+ "title": "Boomy, muddy or thin",
+ "section": "faults",
+ "summary": "Too much or too little between about 40 and 500 Hz. First find out whether it is the room, the listening level or the file, then which of four ranges it is, then make one small wide move.",
+ "choose": "When the bottom of a master seems too heavy, unclear or without body. If only one note booms see single-resonances. If the lows are strong but have no beat see lost-kick. If it is boomy in one place and right in all others see different-elsewhere. For planned work on the bottom see low-end, for the range above it low-mids.",
+ "why": "These ranges are the hardest to judge. A room can raise or swallow single notes by 10 dB. The ear takes in less bass at low volume. A meter counts deep bass very little, so numbers for loudness do not warn. Boomy and thin are also opposites in one balance: a mix without body at 400 Hz can seem to have too much bass, and one with too much at 300 Hz can seem to have none.",
+ "steps": [
+  "Take the room out. Listen on headphones and to three finished masters at the same loudness, -18 LUFS in the loudest 3 seconds. If the references boom too, it is the place. See room-for-mastering.",
+  "Check the listening level. Turned down by 20 dB, 100 Hz seems about 5 dB weaker against the mids. Judge only at your fixed mark, see listening-level.",
+  "Compute levels against the whole for the fullest 30 seconds, mix, master and references: 20 to 60, 60 to 100, 100 to 150, 150 to 350 and 350 to 800 Hz. Up to 1.5 dB off is taste. More than that is the fault, and it has a name: weight, boom, mud or box.",
+  "Did the master do it? Compare mix and master at equal loudness. If a band moved by more than 0.5 dB without your wish, look at the bus compressor and low band make-up (more lows), a squeezed copy underneath (fewer lows), a low cut set too high (thin), a room correction left on the output.",
+  "Is it always there? Compute the band every beat. Steady: use a wide equaliser. Only on some notes: a dynamic band, or the notes in the mix. Only in one section: the part that plays there.",
+  "Fold to mono. If the lows get weaker, the sides cancel each other and the thinness is a fault of phase, see mono-lows.",
+  "Boomy: -0.5 dB, then -1 dB at 100 to 150 Hz, Q 0.7 to 1. Muddy: the same at 200 to 350 Hz. Thin: +0.5 dB at 400 to 500 Hz, Q 0.7, and only then +0.5 dB with a shelf under 80 Hz.",
+  "Bring the loudness back, compare in and out, then play on a small speaker. If the bass line went away with the boom, halve the move.",
+  "If more than 2 dB would be needed, stop. A shorter tail of the kick or shorter bass notes, or 1 dB less of both, does more in the mix than any shelf here."
+ ],
+ "settings": [
+  {
+   "name": "Cut against boom",
+   "sweet": "-0.5 to -1 dB at 100 to 150 Hz, Q about 1",
+   "range": "-0.25 to -2 dB",
+   "below": "no change to hear",
+   "above": "the kick loses its chest",
+   "moves": "lower for long 808 notes, 60 to 100 Hz",
+   "basis": "published"
+  },
+  {
+   "name": "Cut against mud",
+   "sweet": "-0.5 to -1 dB at 200 to 350 Hz",
+   "range": "-0.25 to -2 dB, 150 to 400 Hz",
+   "below": "nothing clears",
+   "above": "cold, voice without warmth",
+   "moves": "sides only when wide pads cause it",
+   "basis": "published"
+  },
+  {
+   "name": "Lift against thinness",
+   "sweet": "+0.5 dB at 400 to 500 Hz, Q 0.7",
+   "range": "+0.25 to +1.5 dB",
+   "below": "no change to hear",
+   "above": "boxy",
+   "moves": "check first that no cut of your own made it thin",
+   "basis": "published"
+  },
+  {
+   "name": "Lift of the bottom",
+   "sweet": "+0.5 dB shelf under 80 to 100 Hz",
+   "range": "+0.25 to +1.5 dB",
+   "below": "no change to hear",
+   "above": "the limiter gets busy, the whole master seems smaller",
+   "moves": "cut 0.5 dB at 160 to 200 Hz first",
+   "basis": "estimate"
+  },
+  {
+   "name": "Deviation that counts, per band",
+   "sweet": "1.5 to 2 dB against three references",
+   "range": "1 to 3 dB",
+   "below": "taste",
+   "above": "a real fault, find the band",
+   "moves": "up to 4 dB under 60 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change from mix to master without your wish",
+   "sweet": "under 0.3 dB per band",
+   "range": "up to 0.5 dB",
+   "below": "none, as it should be",
+   "above": "find the stage that does it",
+   "moves": "at equal loudness",
+   "basis": "estimate"
+  },
+  {
+   "name": "Band level from kick to kick, below 120 Hz",
+   "sweet": "within 3 dB",
+   "range": "within 6 dB",
+   "below": "very even, fine for dance music",
+   "above": "one note booms, another is missing",
+   "moves": "see low-band-compression",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut that does not thin",
+   "sweet": "20 to 25 Hz, 12 dB per octave",
+   "range": "up to 30 Hz",
+   "below": "no filter, no loss",
+   "above": "lowest notes fade",
+   "moves": "none is needed when nothing lies there",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The bass line can be sung along to, and each kick is a hit and not a cloud.",
+  "Changing to the reference at equal loudness, neither has more bottom.",
+  "It keeps its body on a small speaker and does not drone in a car more than the reference does.",
+  "Five bands lie within 1.5 dB of the mean of the references, or you can say why not."
+ ],
+ "faults": [
+  {
+   "hear": "Boomy everywhere",
+   "cause": "100 to 150 Hz too high, or tails too long",
+   "fix": "-0.5 to -1 dB there. Kick tail and bass notes shorter in the mix"
+  },
+  {
+   "hear": "Boomy only at your seat",
+   "cause": "a room tone",
+   "fix": "move, use headphones, change nothing in the file"
+  },
+  {
+   "hear": "Muddy, voice behind a curtain",
+   "cause": "150 to 350 Hz filled by pads, reverb and bass overtones",
+   "fix": "-0.5 to -1 dB, best in the sides first"
+  },
+  {
+   "hear": "Thin although the sub is strong",
+   "cause": "a hole at 200 to 500 Hz, sub too deep to be heard as tone",
+   "fix": "+0.5 dB at 400 to 500 Hz, a little saturation, see saturation"
+  },
+  {
+   "hear": "Thin since the last session",
+   "cause": "the low cut was raised, or two cuts add up",
+   "fix": "all cuts off, then one at a time"
+  },
+  {
+   "hear": "Boomy and weak at once",
+   "cause": "one note much stronger than the others",
+   "fix": "dynamic band on that note, 1 to 2 dB, or its level in the mix"
+  },
+  {
+   "hear": "Bottom gone after the limiter",
+   "cause": "the lows trigger it and are turned down first",
+   "fix": "less drive, -0.5 dB at the bottom in front of it"
+  },
+  {
+   "hear": "Too much bass in every master of yours",
+   "cause": "you listen too softly, or the room swallows bass",
+   "fix": "fixed level, compare your last five with references"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Move the neighbour",
+   "change": "To make the bottom clearer lower the range just above it: -0.5 dB at 160 to 200 Hz lets a 60 Hz kick come forward with no added peak. Wins when the limiter is already busy."
+  },
+  {
+   "name": "Tilt",
+   "change": "When it is thin and sharp, or boomy and dull, tilt the whole: 0.5 dB down on one side and 0.5 dB up on the other, turning near 800 Hz. One move in place of two."
+  },
+  {
+   "name": "Fix the length, not the level",
+   "change": "With kick and bass as stems: end the kick 20 to 40 ms earlier, or shorten the bass notes by a tenth. The lows fall by roughly half a dB on average, and the hits stay whole."
+  },
+  {
+   "name": "Only while it is too much",
+   "change": "A dynamic band at 100 to 150 Hz, 1 to 2 dB at most, release 100 ms or longer. Wins when verses are right and choruses boom."
+  }
+ ],
+ "notes": [
+  "Compute before you trust a small room. Under about 200 Hz the numbers of the file next to three references are a better judge than any untreated room.",
+  "After a stronger low band the low mids seem fuller too, although nothing changed there. Wait a minute before you cut them.",
+  "A squeezed copy under the mix made our dance test 0.3 to 0.7 dB leaner at 60 to 120 Hz at equal loudness. Soft saturation made its lowest octave 0.1 to 0.5 dB stronger. Small moves nobody ordered.",
+  "Published hits fall away below about 60 Hz. A long shelf under that on a song wins little that people hear and costs headroom.",
+  "The order of cost: a shorter note costs nothing, a cut costs a little body, a lift costs headroom, compression of the lows costs the beat."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio (2017): ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Ian Stewart, iZotope (2022): equal-loudness curves explained",
+   "url": "https://www.izotope.com/en/learn/what-is-fletcher-munson-curve-equal-loudness-curves",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Pestana and others, AES 135 (2013): the spectrum of number-one songs",
+   "url": "https://joshreiss.github.io/documents/2013/Pestana%20Ma%20Reiss%20-%20AES135.pdf",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "low-end",
+  "low-mids",
+  "tonal-balance",
+  "room-for-mastering",
+  "single-resonances",
+  "mono-lows",
+  "broad-eq",
+  "dull-or-sharp"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "drums/kick-tail-and-tuning",
+   "title": "Kick tail and tuning"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/eq-and-masking",
+   "title": "EQ and masking"
+  }
+ ],
+ "terms": [
+  "boom",
+  "mud",
+  "muddy",
+  "too much bass",
+  "no bass",
+  "woolly",
+  "weak low end",
+  "no body",
+  "warmth",
+  "rumble"
+ ]
+}

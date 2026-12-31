@@ -1,0 +1,229 @@
+{
+ "slug": "quiet-on-streaming",
+ "title": "Too quiet on a streaming service",
+ "section": "faults",
+ "summary": "The song plays softer than its neighbours in an app although the file seemed loud enough. Four numbers tell whether the file, one peak, the album or a switch is the reason, and what a new master could change.",
+ "choose": "After a release, or before one with a file you doubt. If the song is equally loud and only seems small see smaller-than-before. For what services do in general see streaming. The level of each stands in service-numbers. Nothing is to be done when the song is meant to be soft: a ballad at -17 LUFS that plays at -17 is doing its job.",
+ "why": "A service stores one gain per song or album. Louder files are turned down to the playback level, so they can not end up softer than others by that alone. A softer file stays soft where the service never raises, and where it does raise, it stops as soon as the highest peak would reach the line. So one drum hit can hold a whole song down. What remains is perception: at the same number a dense, bright or steady song and an open, dark one do not seem equally strong.",
+ "steps": [
+  "Exclude the switch. Is level evening on in the app, and does this app have it at all? Some web players and third-party devices play the file as it is. There only the loudness of the file counts, and most neighbours lie near -8 to -10 LUFS.",
+  "Compare in the same app and in the same way: single song against single song, in a mixed list, not inside an album. In album play all songs share one gain.",
+  "Measure the delivered file, not the session: integrated loudness L of the whole piece and true peak P.",
+  "Work out the level it plays at, for a service at -14 LUFS. L over -14: it plays at -14. L under -14 on a service that does not raise: it plays at L. On one that raises: L plus the smaller of (-14 minus L) and (-1 minus P).",
+  "Read the result. Plays at -14: go to step 7. Plays lower with P at the ceiling: a peak holds it, go to step 6. Plays lower on a service that never raises: the file is softer than the level, raise it by the missing dB if the music allows.",
+  "Find the peak. List the ten highest true peaks with their times. If one to five lie more than 2 dB over the rest, lower just these by hand or with a clipper, and gain that much. If there are hundreds, it is the nature of the mix: 1 to 3 dB of limiting, see limiter.",
+  "It plays at -14 and still seems soft. Compare the loudest 3 seconds and the PLR (true peak minus loudness) with a neighbour at equal playback. A song with long quiet parts is not the reason, its loud parts then play over -14. A pressed song is: it has no hits left. Take 2 to 3 dB off the drive and compare again.",
+  "Render the new file, repeat step 4 on paper, and listen at the computed gain next to three finished songs before you replace anything."
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness that is never softer than others at a -14 service",
+   "sweet": "-14 LUFS or louder",
+   "range": "-16 to -6 LUFS",
+   "below": "softer by what is missing, where nothing is raised",
+   "above": "turned down in full, only the flattened hits stay",
+   "moves": "-13.5 leaves a little for differences between meters",
+   "basis": "estimate"
+  },
+  {
+   "name": "PLR that a -14 service plays in full",
+   "sweet": "up to 13 dB with peaks at -1 dBTP",
+   "range": "7 to 13 dB",
+   "below": "small beside others",
+   "above": "14 or more: held down by its peaks",
+   "moves": "trim the peaks, not the whole",
+   "basis": "estimate"
+  },
+  {
+   "name": "Raise on Spotify",
+   "sweet": "the smaller of -14 minus L and -1 minus P",
+   "range": "0 to that value",
+   "below": "the file is at -14 or its peaks are at the line",
+   "above": "only its Loud mode goes on, with a limiter",
+   "moves": "-20 LUFS with peaks at -5 rises by 4 dB to -16",
+   "basis": "published"
+  },
+  {
+   "name": "Peaks to trim by hand",
+   "sweet": "1 to 5 hits, 1 to 4 dB each",
+   "range": "up to 20 hits, 6 dB",
+   "below": "the peak still holds the song down",
+   "above": "now it is limiting, use a limiter",
+   "moves": "only if they stand over 2 dB above the rest",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference people notice between songs",
+   "sweet": "1 dB",
+   "range": "0.5 to 2 dB",
+   "below": "leave it",
+   "above": "worth a new file from 2 dB up",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiting for a song that is too open",
+   "sweet": "1 to 3 dB at the deepest",
+   "range": "0 to 5 dB",
+   "below": "the raise stays blocked",
+   "above": "the next fault, see smaller-than-before",
+   "moves": "stop as soon as -14 is reached",
+   "basis": "several"
+  },
+  {
+   "name": "Lift of quiet sections",
+   "sweet": "0 to 1 dB",
+   "range": "up to 2 dB",
+   "below": "the song keeps its arc",
+   "above": "the loud parts play softer, since the number rises",
+   "moves": "raises comfort in a car, not the loudness of the song",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudest 3 s over the whole-song value",
+   "sweet": "2 to 4 LU",
+   "range": "1 to 8 LU",
+   "below": "steady, seems loud all the time",
+   "above": "the loud part jumps out at listeners",
+   "moves": "measured songs of 2024 lie at 2 to 4",
+   "basis": "published"
+  },
+  {
+   "name": "Difference worth a replacement",
+   "sweet": "over 2 dB, or a true fault",
+   "range": "1 dB and up",
+   "below": "the change is not worth it",
+   "above": "plays and comments may not carry over, ask the distributor",
+   "moves": "a new master of the same recording usually keeps its ISRC",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The level worked out on paper and the level you hear next to a known song agree within 1 dB.",
+  "P does not stop the raise: PLR is 13 dB or less, or you accept what is missing.",
+  "At equal playback the hits are as strong as those of its neighbours.",
+  "All services you care about have been worked out, not only one."
+ ],
+ "faults": [
+  {
+   "hear": "Soft on one service, right on another",
+   "cause": "one raises soft files and the other does not",
+   "fix": "the file is under -14. Bring it to -14 if the style allows"
+  },
+  {
+   "hear": "Soft everywhere, the file reads -14",
+   "cause": "the neighbour is brighter, denser or has more voice in front",
+   "fix": "not a fault of level. Compare tone and PLR"
+  },
+  {
+   "hear": "Loud file, soft in the app",
+   "cause": "it was turned down, and pressed hits do not carry",
+   "fix": "2 to 3 dB less drive. The loudness will not be missed"
+  },
+  {
+   "hear": "A song with one huge hit is soft",
+   "cause": "that hit reaches the ceiling first",
+   "fix": "trim that hit by 2 to 4 dB"
+  },
+  {
+   "hear": "The ballad is soft beside the single",
+   "cause": "album gain keeps the distance",
+   "fix": "as intended, see album-loudness"
+  },
+  {
+   "hear": "Soft in the browser, fine on the phone",
+   "cause": "no level evening in that player",
+   "fix": "nothing, or a denser file for all"
+  },
+  {
+   "hear": "A video is softer or moves in level",
+   "cause": "the running level control of the video site",
+   "fix": "see service-numbers. Mark the upload as music"
+  },
+  {
+   "hear": "Soft after the chorus was made bigger",
+   "cause": "the loud part raised the whole value, so everything is turned down more",
+   "fix": "expected. Decide by the feel of verse against chorus"
+  },
+  {
+   "hear": "Quieter than its own preview from the distributor",
+   "cause": "the preview plays with no evening",
+   "fix": "compare in the finished app"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Raise the file with plain gain",
+   "change": "If P lies under the ceiling: gain of (-1 minus P) dB, no limiter. A song at -17 LUFS with peaks at -4 dBTP goes to -14 this way, with nothing lost."
+  },
+  {
+   "name": "Trim, then gain",
+   "change": "A song at -17 LUFS, one hit at -1 dBTP, all others under -4: lower that hit by 3 dB, then raise all by 3. Result -14 LUFS, and only one moment was touched."
+  },
+  {
+   "name": "Leave it as it is",
+   "change": "For classical, ambient and quiet songs. The listener has a volume knob, and the open sound is the better part of the bargain."
+  },
+  {
+   "name": "Loud mode in mind",
+   "change": "One service has a mode at -11 LUFS for paying listeners that pushes softer files into a limiter. A master at -11 LUFS or louder with a ceiling of -1 or -2 dBTP passes by it untouched."
+  }
+ ],
+ "notes": [
+  "Lifting quiet parts can backfire. Example worked out: one minute at -20 LUFS and two at -12 read -13.4 together. With the quiet minute at -15 they read -12.8. The service then turns the song down by 0.6 dB more, and the loud part plays that much softer.",
+  "The other way round, a song with contrast has its loud parts over the playback level. That is a gain in impact which costs nothing.",
+  "In our test a master at -9 LUFS played at -14 had its peaks at -6 dBTP. A master made at -14 had them at -1. For the table see streaming.",
+  "Services change their levels and their switches. If the sums do not fit, record the output next to a known song and measure both.",
+  "Deep bass counts little on the meter. Bass-heavy music therefore reads low for its peaks and is turned down less than bright music. See loudness-units.",
+  "A first impression of too quiet on release day is often a comparison of the file with evening off on one side. Check the switch before you write to anyone."
+ ],
+ "sources": [
+  {
+   "name": "Spotify for Artists: loudness normalisation",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "MeterPlugs: what each service does to the level, a tester's guide",
+   "url": "https://www.meterplugs.com/files/loudness-penalty-guide.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Ian Stewart, iZotope (2024): loudness of the global top ten",
+   "url": "https://www.izotope.com/en/learn/mastering-trends",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Production Advice: why not to master to a streaming number",
+   "url": "https://productionadvice.co.uk/no-lufs-targets/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "IFPI: ISRC Handbook, 4th edition (2021), when a new code is needed",
+   "url": "https://www.ifpi.org/wp-content/uploads/2021/02/ISRC_Handbook.pdf",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "streaming",
+  "service-numbers",
+  "peak-to-loudness",
+  "smaller-than-before",
+  "integrated-and-short-term",
+  "album-loudness",
+  "how-loud",
+  "ceiling"
+ ],
+ "terms": [
+  "too quiet",
+  "quieter than other songs",
+  "normalisation",
+  "loudness penalty",
+  "turned down",
+  "Spotify",
+  "Apple Music",
+  "YouTube",
+  "volume",
+  "playlist"
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "slug": "levels-through-the-chain",
+ "title": "Levels through the chain",
+ "section": "dynamics",
+ "summary": "One fixed loudness between all stages of the master. The mix is brought to it once, every stage hands the music on at the same loudness, and only the clipper and limiter at the end make it louder.",
+ "choose": "Do this on every master. It costs one gain per stage, makes each comparison fair and lets you carry settings from one song to the next. You can skip the gain after a stage that moves loudness by less than 0.2 dB, as a small equaliser move does. It doesn't replace room for peaks: how much of that is needed stands in headroom. For fair listening see equal-loudness, for the order itself see order-of-the-chain.",
+ "why": "A compressor, a soft clipper and most colouring tools react to level. The same threshold takes 1 dB from one song and 5 dB from another that comes in 6 dB hotter. If the level is always the same at their input, a threshold means the same thing each time. The ear has the second reason: a change of 0.5 to 1 dB is enough to be noticed, and mostly as better, not as louder. A stage that adds 0.8 dB wins its comparison for that alone.",
+ "chains": [
+  {
+   "name": "Dance mix that comes in hot, level given back after each stage",
+   "basis": "estimate",
+   "start": {
+    "lufs": -14.2,
+    "tp": -1.5
+   },
+   "text": "Integrated loudness over the full part, about 0.7 LU under its loudest 3 seconds. Read the loudness column: it stays put until the last gain, while the peaks tell what each stage did to the wave.",
+   "stages": [
+    {
+     "name": "Start gain",
+     "set": "-4.5 dB, loudest 3 seconds from -13.5 to -18 LUFS",
+     "does": "the same start each time",
+     "change": "-4.5 dB",
+     "lufs": -18.7,
+     "tp": -6.0
+    },
+    {
+     "name": "Broad equaliser",
+     "set": "-1 dB at 250 Hz, Q 0.7; +0.7 dB shelf from 10 kHz",
+     "does": "tone before anything reacts to it",
+     "change": "up to 1 dB",
+     "lufs": -19.0,
+     "tp": -5.9
+    },
+    {
+     "name": "Lows only",
+     "set": "below 120 Hz, 2:1, 30 ms, 200 ms, level of the band restored",
+     "does": "evens kick against bass",
+     "change": "1.5 dB at most",
+     "lufs": -19.0,
+     "tp": -5.5
+    },
+    {
+     "name": "Gain",
+     "set": "+0.3 dB",
+     "does": "back to the line",
+     "change": "+0.3 dB",
+     "lufs": -18.7,
+     "tp": -5.2
+    },
+    {
+     "name": "Bus compressor",
+     "set": "2:1, 30 ms, 150 ms, detector cut below 100 Hz",
+     "does": "binds the parts",
+     "change": "1.5 dB at most",
+     "lufs": -19.6,
+     "tp": -6.0
+    },
+    {
+     "name": "Gain",
+     "set": "+0.9 dB",
+     "does": "gives back what the compressor took",
+     "change": "+0.9 dB",
+     "lufs": -18.7,
+     "tp": -5.1
+    },
+    {
+     "name": "Saturation",
+     "set": "soft curve, peaks 3 dB under its end, matched",
+     "does": "rounds the highest tips",
+     "change": "1 dB off the peaks",
+     "lufs": -18.7,
+     "tp": -6.1
+    },
+    {
+     "name": "Last gain",
+     "set": "+8 dB",
+     "does": "all loudness is made here",
+     "change": "+8 dB",
+     "lufs": -10.7,
+     "tp": 1.9
+    },
+    {
+     "name": "Clipper",
+     "set": "2 dB off the tips, 8 times oversampled",
+     "does": "takes the shortest tips",
+     "change": "2 dB",
+     "lufs": -10.9,
+     "tp": 0.2
+    },
+    {
+     "name": "Limiter",
+     "set": "+2 dB of drive, ceiling -0.3 dBTP, 60 ms",
+     "does": "final loudness and ceiling",
+     "change": "2.5 dB at most",
+     "lufs": -9.3,
+     "tp": -0.3
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Find the loudest section and read its short-term loudness (LUFS, the average over a sliding 3 seconds, weighted like the ear). In code: the highest short-term value of the file, by BS.1770.",
+  "Put one plain gain at the very start: -18 minus that value. A mix with -13.5 LUFS in its loudest 3 seconds gets -4.5 dB. Write the gain down.",
+  "Work with 32 bit float between the stages. Peaks over 0 dBFS do no harm there, except in tools that model hardware.",
+  "Set the first stage. Then read the same loudest section again and put a gain behind the stage that brings it back to -18, within 0.5 dB.",
+  "Do the same after each further stage. Always read the same passage, or a section with other sounds decides the value.",
+  "Switch each stage off and on together with its gain. For a verdict match to 0.2 dB or closer. Turn automatic make-up off if the levels don't agree when you measure them.",
+  "Write a line per stage into a small table: loudness, true peak in dBTP (the height of the wave between the samples too), and the difference of the two.",
+  "Put one gain in front of the clipper or limiter and make all loudness there. It is the only place where the music gets louder.",
+  "Compare that last gain with your usual figure. It lies near 8 to 11 dB for a dance master at -8 to -9 LUFS, and near 4 to 7 dB for an open song. If it is far away from that, look for a wrong level earlier."
+ ],
+ "settings": [
+  {
+   "name": "Loudest 3 seconds at the start of the chain",
+   "sweet": "-18 LUFS",
+   "range": "-23 to -14 LUFS",
+   "below": "modelled tools stay idle, no other harm",
+   "above": "they colour and compress before you ask for it",
+   "moves": "the lower half for very peaky mixes, so that peaks stay under 0 dBFS",
+   "basis": "published"
+  },
+  {
+   "name": "Level on a VU meter in the loudest part",
+   "sweet": "0 VU, with 0 VU at -18 dBFS",
+   "range": "-3 to +2 VU",
+   "below": "tools modelled on hardware do little",
+   "above": "they saturate",
+   "moves": "music heavy in sub reads higher on a VU than in LUFS, so choose one meter and stay with it",
+   "basis": "once"
+  },
+  {
+   "name": "How exactly to hit it",
+   "sweet": "within 0.5 dB",
+   "range": "within 1 dB",
+   "below": "better than 0.2 dB is only needed for a verdict",
+   "above": "thresholds no longer mean the same",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Match between on and off",
+   "sweet": "within 0.2 dB for a verdict, 0.5 dB to work",
+   "range": "0.1 to 1 dB",
+   "below": "takes time for nothing",
+   "above": "the louder one wins",
+   "moves": "see equal-loudness",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gain after an equaliser",
+   "sweet": "0 to 1 dB",
+   "range": "0 to 2 dB",
+   "below": "nothing to give back",
+   "above": "the equaliser is doing the work of a mix",
+   "moves": "up to 2 dB back after a strong cut of the lows",
+   "basis": "once"
+  },
+  {
+   "name": "Gain after a bus compressor",
+   "sweet": "0.5 to 1 dB",
+   "range": "0 to 2 dB",
+   "below": "it hardly worked",
+   "above": "it worked all the time, not only on hits",
+   "moves": "about the average reduction, never the deepest one",
+   "basis": "estimate"
+  },
+  {
+   "name": "Free room under 0 dBFS between stages",
+   "sweet": "6 dB",
+   "range": "3 to 15 dB",
+   "below": "a wide lift may pass full scale in a stage with fixed numbers",
+   "above": "no harm",
+   "moves": "no matter at all in clean 32 bit float",
+   "basis": "estimate"
+  },
+  {
+   "name": "Last gain, into clipper and limiter",
+   "sweet": "8 to 11 dB for dance, 4 to 7 dB for open songs",
+   "range": "0 to 14 dB",
+   "below": "the mix came in dense, or the goal is modest",
+   "above": "peaks far too high for the goal, or a level fault upstream",
+   "moves": "follows from goal minus working level",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stages with their own gain",
+   "sweet": "all that move loudness by 0.3 dB or more",
+   "range": "every stage",
+   "below": "comparisons drift",
+   "above": "more to look after, no harm",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can bypass any stage and the loudness stays, only the sound changes.",
+  "The table of levels has the same loudness in every line until the last gain.",
+  "The threshold of your bus compressor lands within about 3 dB of where it was on the last song.",
+  "The final loudness is what you worked out from the last gain, within 1 LU."
+ ],
+ "faults": [
+  {
+   "hear": "Every stage you add makes it better",
+   "cause": "each one adds a little level",
+   "fix": "a gain behind each stage, matched to 0.2 dB, then judge again"
+  },
+  {
+   "hear": "The compressor does nothing, or far too much, with settings that worked last time",
+   "cause": "the song came in at another level",
+   "fix": "set the start gain first, then the threshold"
+  },
+  {
+   "hear": "A modelled tool sounds thick and rough",
+   "cause": "its input is 6 dB or more over the level it was built for",
+   "fix": "-18 dBFS average going in, make the level up after it"
+  },
+  {
+   "hear": "The limiter suddenly works harder though its gain is the same",
+   "cause": "an equaliser or band stage before it raised the peaks without raising loudness",
+   "fix": "look at true peak in the table, not only at loudness"
+  },
+  {
+   "hear": "Matched by meter, but one version still seems louder",
+   "cause": "the two differ in lows or in their highest hits",
+   "fix": "match over the whole loud section by ear and trust the smaller correction"
+  },
+  {
+   "hear": "A click or a hole when you bypass",
+   "cause": "the gain behind the stage stayed on",
+   "fix": "group stage and gain under one switch"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Match the peaks instead",
+   "change": "The peaks are set equal, not the loudness. Only useful for a hardware input that must not be overrun. It makes a compressed version seem louder, so never judge by it."
+  },
+  {
+   "name": "Level by section",
+   "change": "Songs that change a lot get one gain for the loudest section only. The quiet ones stay as far below as they were. For moving them see level-rides."
+  },
+  {
+   "name": "Album",
+   "change": "Bring the loudest section of every song to the same -18 LUFS before any treatment, so that settings can be carried over. The final levels between the songs are set at the end, see album-loudness."
+  },
+  {
+   "name": "Script",
+   "change": "After each stage: read the loudest 3 s, apply the difference as gain, log loudness, true peak and gain. Stop with an error if any gain between the first and the last is larger than 3 dB."
+  }
+ ],
+ "notes": [
+  "A sine of 997 Hz with peaks at -18 dBFS in both channels reads -18.0 LUFS, so the two ways of saying it agree for a test tone. With music they don't: the loudness meter counts a 50 Hz tone 4.6 dB lower than the same tone at 1 kHz, a VU meter doesn't. A mix full of sub that stands at 0 VU can read -20 LUFS or less.",
+  "If a loudness limiter sat on the mix, its peaks are gone and the last gain comes out smaller. See file-for-mastering.",
+  "In our two worked chains the bus compressor alone, set for 1.5 dB at most, cost 0.8 and 1.0 LU. Without a gain behind it the untouched version would win every comparison by level.",
+  "The threshold you need for a given reduction can be worked out: reduction = height over the threshold times (1 minus 1 divided by the ratio). 1.5 dB at 1.5:1 needs peaks 4.5 dB over it, at 2:1 they need to be 3 dB over.",
+  "One published engineer takes incoming mixes down by 2 to 3 dB before starting. A fixed goal does the same and gives a repeatable result."
+ ],
+ "sources": [
+  {
+   "name": "iZotope: interview with Joe Caithness (2025)",
+   "url": "https://izotope.com/en/learn/joe-caithness",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Produce Like A Pro: mastering in the box with Warren Sokol (2025)",
+   "url": "https://producelikeapro.com/blog/mastering-in-the-box-with-warren-sokol-making-loud-mixes-musical/amp/",
+   "read": "2026-12-31"
+  }
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/levels-and-loudness",
+   "title": "Levels and loudness"
+  }
+ ],
+ "related": [
+  "headroom",
+  "equal-loudness",
+  "order-of-the-chain",
+  "session-setup",
+  "loudness-units",
+  "bus-compression",
+  "limiter",
+  "album-loudness"
+ ],
+ "terms": [
+  "gain staging",
+  "working level",
+  "0 VU",
+  "-18 dBFS",
+  "make-up gain",
+  "level matching",
+  "unity gain"
+ ]
+}

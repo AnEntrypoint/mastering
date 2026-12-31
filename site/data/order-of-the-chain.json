@@ -1,0 +1,406 @@
+{
+ "slug": "order-of-the-chain",
+ "title": "The order of the chain",
+ "section": "basics",
+ "summary": "The stages of a master and why each stands where it does: repair, level, tone, control, binding, colour, clipper, limiter, meter, word length. Each stage hands a calmer signal to the next one, and nothing that changes the sound comes after the limiter.",
+ "choose": "Use this order as the start for every master and leave out each stage that has no job. It is not a list to fill: a good mix may need only level, one equaliser and a limiter. Change the order only for a reason you can name, some are listed below. If a stage has to do more than its row allows, the cure is earlier, see tame-the-mix-first. For a pass with times see one-hour-master.",
+ "why": "A compressor, a clipper and a limiter all react to level, so whatever comes before them decides what they do. Remove a rumble first and the compressor stops ducking to something nobody hears. Lift the top after the limiter and the peaks pass the ceiling again. The rule behind the list: faults out first, then shape, then bind, then loudness, then nothing more. Equal level between the stages has two reasons. Processors modelled on old equipment change their sound with level, and only at equal level can you tell better from louder.",
+ "chains": [
+  {
+   "name": "Club track from a well prepared mix, all stages",
+   "basis": "estimate",
+   "start": {
+    "lufs": -17.5,
+    "tp": -5
+   },
+   "text": "The full order with typical small values. LUFS is loudness as the ear weighs it, dBTP the true peak including the wave between the samples. Leave out any line that your mix doesn't need: the levels of the others hardly change.",
+   "stages": [
+    {
+     "name": "Repair",
+     "set": "trim, offset filter only if the wave sits off the zero line",
+     "does": "no processor should react to a fault",
+     "change": "0 dB",
+     "lufs": -17.5,
+     "tp": -5
+    },
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds to -18 LUFS",
+     "does": "same starting point each time",
+     "change": "-1.3 dB",
+     "lufs": -18.8,
+     "tp": -6.3
+    },
+    {
+     "name": "Broad equaliser",
+     "set": "-1 dB at 250 Hz, Q 0.7; +0.7 dB shelf from 9 kHz",
+     "does": "tone before anything reacts to it",
+     "change": "up to 1 dB",
+     "lufs": -19,
+     "tp": -6.2
+    },
+    {
+     "name": "Sides",
+     "set": "low cut at 100 Hz on the difference between left and right",
+     "does": "firm lows in the middle",
+     "change": "hardly any",
+     "lufs": -19,
+     "tp": -6.3
+    },
+    {
+     "name": "Bus compressor",
+     "set": "2:1, 30 ms, 150 ms, detector cut below 100 Hz, output +0.7 dB",
+     "does": "binds the parts",
+     "change": "1.5 dB at most",
+     "lufs": -19,
+     "tp": -6.2
+    },
+    {
+     "name": "Colour",
+     "set": "soft saturation, output matched",
+     "does": "density, rounds the highest peaks a little",
+     "change": "about 1 dB off the peaks",
+     "lufs": -19,
+     "tp": -7.2
+    },
+    {
+     "name": "Clipper",
+     "set": "8 dB of gain into it, 8 times oversampled",
+     "does": "takes the shortest tips",
+     "change": "1.5 dB off the tips",
+     "lufs": -11.1,
+     "tp": -0.1
+    },
+    {
+     "name": "Limiter",
+     "set": "+3 dB, ceiling -0.3 dBTP, release 60 ms",
+     "does": "final loudness and the ceiling",
+     "change": "3 dB at the loudest hits",
+     "lufs": -8.7,
+     "tp": -0.3
+    },
+    {
+     "name": "Meter and word length",
+     "set": "measure the file; dither only for 16 bit",
+     "does": "proof",
+     "change": "0 dB",
+     "lufs": -8.7,
+     "tp": -0.3
+    }
+   ]
+  },
+  {
+   "name": "Open acoustic song, four stages",
+   "basis": "estimate",
+   "start": {
+    "lufs": -20,
+    "tp": -4.5
+   },
+   "text": "The same order with everything left out that has no job. The bar stays long: the distance between loudness and peak is what keeps it open.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds near -18 LUFS",
+     "does": "starting point",
+     "change": "+1 dB",
+     "lufs": -19,
+     "tp": -3.5
+    },
+    {
+     "name": "Broad equaliser",
+     "set": "-0.7 dB at 250 Hz, Q 0.7; +0.7 dB shelf from 10 kHz",
+     "does": "clears and opens",
+     "change": "under 1 dB",
+     "lufs": -19.2,
+     "tp": -3.4
+    },
+    {
+     "name": "Bus compressor",
+     "set": "1.5:1, 40 ms, 250 ms, detector cut below 80 Hz",
+     "does": "holds the loudest lines",
+     "change": "1 dB at most",
+     "lufs": -19.7,
+     "tp": -3.8
+    },
+    {
+     "name": "Limiter",
+     "set": "+5.5 dB, ceiling -1 dBTP, release 200 ms",
+     "does": "level and guard",
+     "change": "2.7 dB at the highest peak",
+     "lufs": -14.5,
+     "tp": -1
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Listen to the whole piece and write down what each stage would have to do. A stage without a line in that list stays empty.",
+  "Repair first, on the raw file: clicks, clipped peaks, hum, an offset from the zero line. Later stages would make each of them louder. See cleaning-and-repair.",
+  "Set the level: bring the loudest 3 seconds to -18 LUFS short-term (the loudness over a sliding 3 seconds). A script takes the highest short-term value of the file and applies the difference as plain gain.",
+  "Tone: first the cuts of what is too much, then wide lifts. If middle and sides need different things, split into middle and sides here and join them again before the colour stage. See broad-eq and mid-side-eq.",
+  "Control what comes and goes: a dynamic equaliser for a tone that sticks out at times, low-band compression for an uneven bass. Skip it when nothing moves. See dynamic-eq.",
+  "Bind: bus compressor at 1.5:1 to 2:1, 1 to 2 dB at the loudest. Read the loudness after it and give back what it took.",
+  "Colour, if wanted, after the compressor and at matched level. See saturation.",
+  "Loudness: a clipper takes 0.5 to 2 dB off the shortest tips, then the limiter 1 to 3 dB and the ceiling. If the sample rate has to change, convert before this limiter.",
+  "After the limiter only a meter. If the file goes to 16 bit, dither (very quiet noise that keeps rounding from turning into distortion) is the very last act, once.",
+  "Bypass each stage in turn at equal loudness, within 0.5 dB. What isn't missed comes out. Then bypass the whole chain and compare with the mix."
+ ],
+ "settings": [
+  {
+   "name": "Stages in use",
+   "sweet": "4 to 6",
+   "range": "1 to 10",
+   "below": "fine for a finished-sounding mix",
+   "above": "small changes add up, nobody knows any more which one harmed",
+   "moves": "more on a rescue, fewer on your own mix",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level before each stage",
+   "sweet": "loudest section near -18 LUFS short-term",
+   "range": "-23 to -14 LUFS",
+   "below": "modelled processors do nothing",
+   "above": "they distort before they are asked to",
+   "moves": "clean digital processors don't care",
+   "basis": "once"
+  },
+  {
+   "name": "Level brought back after each stage",
+   "sweet": "within 0.5 dB",
+   "range": "within 1 dB",
+   "below": "closer than need be, costs only time",
+   "above": "louder wins every comparison",
+   "moves": "the last clipper and limiter are the exception, match them for the comparison only",
+   "basis": "several"
+  },
+  {
+   "name": "Equaliser against compressor",
+   "sweet": "equaliser first for faults, a second small one after for taste",
+   "range": "either way",
+   "below": "a boom drives the compressor",
+   "above": "a lift before it is partly pressed down again",
+   "moves": "a lift after it keeps its full size",
+   "basis": "several"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "before the compressor, 20 to 30 Hz, only if there is something to cut",
+   "range": "none, or 18 to 40 Hz",
+   "below": "rumble drives every later stage",
+   "above": "the kick softens, and peaks can rise",
+   "moves": "never after the limiter, see low-cut",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clipper against limiter",
+   "sweet": "clipper first, 0.5 to 2 dB",
+   "range": "0 to 3 dB",
+   "below": "the limiter has to do it all",
+   "above": "blurred cymbals, thick bass",
+   "moves": "skip it when the limiter hardly moves",
+   "basis": "published"
+  },
+  {
+   "name": "Rate conversion",
+   "sweet": "before the final limiter",
+   "range": "after it, with a new peak check",
+   "below": "no harm in converting earlier",
+   "above": "the new samples can pass the ceiling",
+   "moves": "none at all when the outlet takes the original rate",
+   "basis": "published"
+  },
+  {
+   "name": "Fades",
+   "sweet": "after compressor and limiter",
+   "range": "before them, for a fade that belongs to the mix",
+   "below": "the falling level releases the reduction and bends the curve",
+   "above": "nothing suffers, a fade adds no peaks",
+   "moves": "see gaps-and-fades",
+   "basis": "published"
+  },
+  {
+   "name": "Dither",
+   "sweet": "once, last, only when going to 16 bit",
+   "range": "0 or 1 time",
+   "below": "rounding follows quiet music as distortion",
+   "above": "noise adds up with each pass",
+   "moves": "harmless and not needed at 24 bit",
+   "basis": "published"
+  }
+ ],
+ "tests": [
+  {
+   "title": "A low cut after the limiter",
+   "text": "Our three test mixes were limited to -1.0 dBTP with their highest peak pushed 4, 8 or 12 dB past the ceiling. Then came a low cut of 12 dB per octave. The table shows the true peak in dBTP afterwards. The cut raises it, because it shifts the lows in time under flattened tops.",
+   "head": [
+    "Cut after the limiter",
+    "4 dB past",
+    "8 dB past",
+    "12 dB past"
+   ],
+   "rows": [
+    [
+     "Dance mix, 20 Hz",
+     "-0.7",
+     "-0.1",
+     "+0.5"
+    ],
+    [
+     "Song, 20 Hz",
+     "+0.5",
+     "+0.7",
+     "+1.2"
+    ],
+    [
+     "Quiet piece, 20 Hz",
+     "+0.1",
+     "+1.1",
+     "+1.4"
+    ],
+    [
+     "Dance mix, 30 Hz",
+     "-0.4",
+     "+0.2",
+     "+0.8"
+    ],
+    [
+     "Song, 30 Hz",
+     "+0.8",
+     "+1.1",
+     "+1.6"
+    ],
+    [
+     "Quiet piece, 30 Hz",
+     "+0.3",
+     "+1.8",
+     "+2.2"
+    ]
+   ]
+  },
+  {
+   "title": "Other small moves after the limiter",
+   "text": "The same limited files at -1.0 dBTP. Even half a dB of tone breaks the ceiling. So the limiter stands last, or it is followed by a second one that only guards.",
+   "head": [
+    "What came after",
+    "True peak then, dBTP"
+   ],
+   "rows": [
+    [
+     "+0.5 dB shelf below 60 Hz",
+     "up to -0.77"
+    ],
+    [
+     "+0.5 dB shelf above 8 kHz",
+     "up to -0.79"
+    ],
+    [
+     "48 to 44.1 kHz",
+     "-0.74 to -1.07"
+    ],
+    [
+     "Sides +2 dB",
+     "up to +0.3 (quiet piece)"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "The file reads at or under the ceiling with no processor after the limiter.",
+  "The loudness before and after every stage up to the clipper differs by less than 1 dB.",
+  "Taking out any one stage is noticed as a loss at equal loudness.",
+  "The reduction meters show the beat, not random dips from a fault that should have been removed before."
+ ],
+ "faults": [
+  {
+   "hear": "The peak meter of the file shows overs though a limiter is on",
+   "cause": "something stands after it: equaliser, width, rate conversion, room correction",
+   "fix": "move it before the limiter, take correction off the master path, see session-setup"
+  },
+  {
+   "hear": "The compressor pumps to something you can't hear",
+   "cause": "rumble or an offset reaches its detector",
+   "fix": "repair and low cut before it, or filter only the detector. See detector-filter"
+  },
+  {
+   "hear": "The low lift after compression booms",
+   "cause": "two stages add warmth in the same place",
+   "fix": "turn down the lows going into the compressor in place of another cut at the end"
+  },
+  {
+   "hear": "The fade ends in a step or gets brighter",
+   "cause": "the fade was made before the limiter",
+   "fix": "draw it after the limiter. See gaps-and-fades"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Clipper last of all",
+   "change": "Some place a clipper at about 0 dB after the limiter as a final wall. It catches samples, but the true peak behind it isn't held: in our test it stood 0.6 to 2.5 dB over the clipper's setting. We keep the true peak limiter last."
+  },
+  {
+   "name": "Compressor before the equaliser",
+   "change": "Wins when a compressor with a tone of its own is there for its sound and you shape what comes out. Then cut the lows of its detector, or remove the fault with a tiny equaliser before it."
+  },
+  {
+   "name": "Middle and sides all the way",
+   "change": "Split after the level stage, joined again just before the clipper and limiter. Wins when centre and width need different tone and different compression. Costs clarity about what you are doing."
+  }
+ ],
+ "notes": [
+  "Set tone, then dynamics, then go back to tone once: compressors that add lows are answered by less low end going in. Endless circling means that a fault was put off.",
+  "Judge tone with the limiter off or matched.",
+  "For a coding agent: build the chain as pure functions from audio to audio, log loudness and true peak after each, and stop with an error if anything but a meter follows the limiter."
+ ],
+ "sources": [
+  {
+   "name": "Newfangled Audio: when to clip, when to limit, and why the order matters (2026)",
+   "url": "https://www.newfangledaudio.com/post/when-to-clip-vs-when-to-limit-and-why-order-matters",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound: the best way to downsample (2015)",
+   "url": "https://www.soundonsound.com/sound-advice/q-whats-best-way-downsample",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sweetwater: fade after processing (2014)",
+   "url": "https://www.sweetwater.com/insync/mastering-tip-fade-after-processing/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope RX 8 help: repairing clipped audio",
+   "url": "https://s3.amazonaws.com/izotopedownloads/docs/rx8/en/de-clip/index.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope: how loud should my master be (2021)",
+   "url": "https://www.izotope.com/en/learn/how-loud-should-my-master-be",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "one-hour-master",
+  "levels-through-the-chain",
+  "limiter",
+  "clip-then-limit",
+  "broad-eq",
+  "bus-compression",
+  "bit-depth-and-dither",
+  "low-cut"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/mix-bus-and-mastering",
+   "title": "Mastering a track"
+  }
+ ],
+ "terms": [
+  "signal flow",
+  "processing order",
+  "chain",
+  "insert order",
+  "gain staging",
+  "premaster"
+ ]
+}

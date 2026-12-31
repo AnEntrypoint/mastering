@@ -1,0 +1,238 @@
+{
+ "slug": "file-for-mastering",
+ "title": "The file for mastering",
+ "section": "prep",
+ "summary": "What a mix file should look like before it is mastered: 24 bit or 32 bit float at the original rate, no loudness limiter on the sum, both ends complete, and a short note on what is intended. Also how to check such a file when you receive it.",
+ "choose": "Follow it for each stereo mix that goes to someone else, to a service or into your own mastering session. If one part is known to be off and can't be mended in time, send groups as well, see stem-mastering. What loudness or peak to aim for matters less than people think, see headroom. For the finished master the rules are different: see quality-control.",
+ "why": "A master is made by processors that react to peaks and to quiet detail. Whatever a limiter on the mix has flattened can't be opened again, and turning the file down afterwards gives back level but no shape. A fine word length and the original sample rate cost only disk space, while each conversion on the way changes peaks a little. The rest is about trust: the person on the other side doesn't know which oddities you love.",
+ "steps": [
+  "Finish the mix and save the project under a new name. No changes after this point without a new version number.",
+  "Look at the output channel. Switch off limiter, maximiser, loudness clipper, room correction, preview chain and dither. A bus compressor, equaliser or colour that you mixed through stays: it is part of the sound.",
+  "Play the loudest part and read the highest peak. Between -6 and -3 dBFS is comfortable, anything under 0 is fine. Too high: turn the output or all groups down together. In 32 bit float even an over survives, yet turn it down.",
+  "Set the range from 2 seconds before the first sound to the point where the last echo has faded to silence, plus 1 to 2 seconds. No fade that you aren't sure of: write it down in place of drawing it.",
+  "Export in one pass: WAV or AIFF, stereo interleaved, the rate of the project (don't convert), 32 bit float or 24 bit, no normalising.",
+  "If you mixed through a limiter, export a second file with it and write 'reference with limiter' in its name.",
+  "Export the small variants while the project is open: voice or lead +0.5 and -0.5 dB, and the version without voice.",
+  "Check the file, not the project: import it into an empty session, listen to all of it, look at both ends, compare its length and peak with the project.",
+  "Name it artist_title_mix03_48k_24bit.wav and add a note: tempo, two or three references, loud or open, what is on purpose, known faults, outlets, deadline."
+ ],
+ "settings": [
+  {
+   "name": "Word length",
+   "sweet": "24 bit or 32 bit float",
+   "range": "24 bit to 64 bit float",
+   "below": "16 bit: noise rises with the level that the master adds",
+   "above": "no use, larger files",
+   "moves": "float if there is any chance of an over",
+   "basis": "published"
+  },
+  {
+   "name": "Sample rate",
+   "sweet": "the rate of the project",
+   "range": "44.1 to 96 kHz",
+   "below": "converting down moves the peaks and can't be undone",
+   "above": "converting up adds nothing",
+   "moves": "a rate of 88.2 or 96 kHz only if the project ran at it",
+   "basis": "published"
+  },
+  {
+   "name": "Highest peak",
+   "sweet": "-6 to -3 dBFS",
+   "range": "-18 to -0.1 dBFS fixed, over 0 only in float",
+   "below": "harmless at 24 bit",
+   "above": "clipped samples in a fixed file",
+   "moves": "never reach it with a limiter",
+   "basis": "published"
+  },
+  {
+   "name": "Peak to loudness ratio of the mix",
+   "sweet": "10 to 14 dB",
+   "range": "8 to 18 dB",
+   "below": "already dense, the master can add little",
+   "above": "single peaks stand out, see tame-the-mix-first",
+   "moves": "dance mixes with controlled groups may come at 9",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudest part, short-term",
+   "sweet": "-18 to -16 LUFS",
+   "range": "-24 to -12 LUFS",
+   "below": "fine, gain is free",
+   "above": "check whether something flattens the sum",
+   "moves": "a sign of how it was made, no condition",
+   "basis": "published"
+  },
+  {
+   "name": "Limiter on the sum",
+   "sweet": "none",
+   "range": "under 1 dB, now and then",
+   "below": "nothing is lost, the master gets its own",
+   "above": "peaks are gone for good",
+   "moves": "send the limited one as a reference only",
+   "basis": "published"
+  },
+  {
+   "name": "Silence before the start",
+   "sweet": "2 seconds",
+   "range": "0.2 to 5 seconds",
+   "below": "the first attack may be cut",
+   "above": "no harm",
+   "moves": "5 seconds of plain background if noise has to be removed",
+   "basis": "published"
+  },
+  {
+   "name": "After the last sound",
+   "sweet": "1 to 2 seconds past silence",
+   "range": "0.5 to 5 seconds",
+   "below": "the tail is cut",
+   "above": "no harm, it is trimmed later",
+   "moves": "fades 1 or 2 seconds longer than you need",
+   "basis": "published"
+  },
+  {
+   "name": "Dither",
+   "sweet": "none for float, any or none at 24 bit",
+   "range": "once, triangular, at 24 bit",
+   "below": "at 24 bit the rounding lies far below the noise of the music",
+   "above": "shaped noise before further processing is raised along with it",
+   "moves": "it belongs at the end of the master, see bit-depth-and-dither",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spare versions",
+   "sweet": "voice or lead +0.5 and -0.5 dB, and without voice",
+   "range": "0 to 5 files",
+   "below": "a new round for half a dB",
+   "above": "nobody listens to them all",
+   "moves": "",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "The file starts and ends in true silence and nothing is cut.",
+  "No flat tops: the highest 100 peaks have different heights. A script counts samples that share the exact maximum, more than three in a row is a clip.",
+  "The spectrum reaches as far as the project's rate allows. A dead end at 16 kHz means that a compressed file was used somewhere.",
+  "Turned to the same level, the file and the project cancel when subtracted.",
+  "The note names at least one thing that must stay as it is."
+ ],
+ "faults": [
+  {
+   "hear": "Flat wave with peaks at -6 dBFS",
+   "cause": "limited first and turned down afterwards",
+   "fix": "ask for a version without the limiter. Turning down gives no room back"
+  },
+  {
+   "hear": "Crackle on the loudest hits",
+   "cause": "clipped at export in a fixed format",
+   "fix": "export again lower, or as float. If no project exists see cleaning-and-repair"
+  },
+  {
+   "hear": "The mix has lost its hold without the limiter",
+   "cause": "it was balanced through it",
+   "fix": "send both. Mend the mix with groups held at the source, see tame-the-mix-first"
+  },
+  {
+   "hear": "File is duller or thinner than the project",
+   "cause": "room correction or a listening chain was printed",
+   "fix": "keep these on their own path. See session-setup"
+  },
+  {
+   "hear": "Start clicks or the first kick is soft",
+   "cause": "range begins on the sound",
+   "fix": "start 2 seconds earlier"
+  },
+  {
+   "hear": "Song plays at the wrong speed or pitch",
+   "cause": "rate in the file and rate of the session differ",
+   "fix": "read the rate from the file and set the session by it"
+  },
+  {
+   "hear": "Two exports of the same mix don't cancel",
+   "cause": "random modulation or free-running effects",
+   "fix": "normal. Choose one and keep to it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "With and without bus processing",
+   "change": "Send both when you are unsure whether your compressor helps. The plain one is the working file, the other shows the aim."
+  },
+  {
+   "name": "Dense dance mix",
+   "change": "Clippers in the groups are part of the sound and stay. Only the last one over everything comes off. A peak to loudness ratio of 9 to 11 dB is normal then."
+  },
+  {
+   "name": "From tape or an old disc",
+   "change": "Send the raw transfer at 24 bit and 88.2 or 96 kHz, with some seconds of plain noise before the music, untouched by any noise reduction."
+  },
+  {
+   "name": "What to do with a file that breaks the rules",
+   "change": "No answer from the maker and only a limited mix at hand: use level, tone and the ceiling, no clipper, and at most 1 dB of limiting."
+  }
+ ],
+ "notes": [
+  "Advice on peaks contradicts itself. Many ask for -6 dBFS, a well known studio says that -1 or an occasional 0 is fine. Our pick: any peak under 0 that no limiter made. The number is a habit that keeps people off the limiter.",
+  "The same for loudness: one studio likes mixes around -12 LUFS and has received files from -28 to -5. Nothing in that range prevents a master, only what was done to get there.",
+  "Check on arrival, for a coding agent: channels = 2, rate, bits, length, sample peak, true peak, integrated loudness, highest short-term loudness, average offset from zero (over 0.1 percent of full scale is worth removing), silence at both ends in ms, longest run of equal maximum samples, correlation of left and right.",
+  "Compressed files such as MP3 or AAC are no basis for a master. If one is all that exists, say so in the hand-over.",
+  "Send a checksum or the exact length in samples along with the file. It ends many doubts later."
+ ],
+ "sources": [
+  {
+   "name": "DJ Mag: a beginner's guide to preparing for mastering (2021)",
+   "url": "https://djmag.com/longreads/beginner-s-guide-preparing-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "DPA Microphones: 32 bit floating point and other conversions",
+   "url": "https://www.dpamicrophones.com/mic-university/technology/32-bit-floating-point-and-other-conversions/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound: Ian Shepherd on loudness and dynamics (2023)",
+   "url": "https://www.soundonsound.com/techniques/ian-shepherd-loudness-dynamics",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Tape Op 68: mastering focus (2008)",
+   "url": "https://tapeop.com/tutorials/68/mastering-focus",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Treelady Studios: questions and answers",
+   "url": "https://treelady.com/faq",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Apple Video and Audio Asset Guide: stereo delivery",
+   "url": "https://help.apple.com/itc/videoaudioassetguide/en.lproj/static.html",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "headroom",
+  "session-setup",
+  "first-listen",
+  "stem-mastering",
+  "tame-the-mix-first",
+  "cleaning-and-repair",
+  "revisions-and-briefs",
+  "archive-and-recall"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "work/project-organisation",
+   "title": "Projects, templates and your own library"
+  }
+ ],
+ "terms": [
+  "premaster",
+  "mixdown",
+  "bounce",
+  "export",
+  "render",
+  "delivery to mastering",
+  "WAV"
+ ]
+}

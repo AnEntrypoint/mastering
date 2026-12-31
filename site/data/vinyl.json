@@ -1,0 +1,349 @@
+{
+ "slug": "vinyl",
+ "title": "Vinyl",
+ "section": "outlets",
+ "summary": "A record is cut, and what can be cut depends on side length, low end in the sides and sharp highs. How to prepare the files (the premaster) so that the cutting room has little to correct.",
+ "choose": "For every release on record. If the budget allows one extra step, make a separate premaster: the tone of the digital master, with no final limiter or hardly any. If not, the digital master turned down can be cut as well, and many records are. Don't try to do the cutter's work: no RIAA curve, no summing of lows by default, no cutting level. The disc for a player with a laser is another matter, see cd-master.",
+ "why": "The groove is a drawing of the wave. Left and right are its two walls, so what both sides share moves the needle sideways, and what differs moves it up and down. Strong lows that differ can lift the cutter out of the disc or throw the needle. Loud lows also need wide grooves, so level and playing time trade against each other. Before cutting the treble is raised and the bass lowered (the RIAA curve), and playback reverses it. That is why sharp esses and hats overload first. Towards the label the groove runs at less than half the speed of the edge, waves get shorter, and highs fade and distort. Limiting doesn't help: the cut is set by energy, not by peaks, so a flattened master has to be cut lower.",
+ "chains": [
+  {
+   "name": "Premaster for a side of songs",
+   "basis": "estimate",
+   "start": {
+    "lufs": -19.7,
+    "tp": -5.8
+   },
+   "text": "The mix of a song, made ready for the cut. It is the digital chain without its last two stages. The gain at the end is plain and the same for the whole side, so the ratio of about 12 dB stays.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "+1.1 dB, loudest 3 s at -18 LUFS",
+     "does": "fixed level for all that follows",
+     "change": "1.1 dB",
+     "lufs": -18.6,
+     "tp": -4.7
+    },
+    {
+     "name": "Broad equaliser",
+     "set": "-1 dB at 220 Hz, +0.7 dB at 3 kHz",
+     "does": "same tone as the digital master",
+     "change": "up to 1 dB",
+     "lufs": -18.7,
+     "tp": -4.7
+    },
+    {
+     "name": "Bus compressor",
+     "set": "2:1, 30 ms, 200 ms, 1 dB at most",
+     "does": "binds",
+     "change": "1 dB",
+     "lufs": -19.3,
+     "tp": -5.1
+    },
+    {
+     "name": "Dynamic equaliser",
+     "set": "6.5 kHz, Q 1.5, 2 dB down on esses and hats",
+     "does": "keeps the cut from spitting",
+     "change": "2 dB on hits",
+     "lufs": -19.3,
+     "tp": -5.2
+    },
+    {
+     "name": "Sides",
+     "set": "low cut 12 dB per octave at 100 Hz, only if the check asks for it",
+     "does": "no lows that lift the cutter",
+     "change": "sides below 100 Hz",
+     "lufs": -19.4,
+     "tp": -5.2
+    },
+    {
+     "name": "Guard limiter",
+     "set": "1.5 dB off stray peaks",
+     "does": "one hit shall not set the level of the side",
+     "change": "1.5 dB, rarely",
+     "lufs": -19.4,
+     "tp": -6.7
+    },
+    {
+     "name": "Gain",
+     "set": "+3.7 dB",
+     "does": "peaks at -3 dBTP",
+     "change": "3.7 dB",
+     "lufs": -15.7,
+     "tp": -3.0
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Settle the format with the plant first: 12, 10 or 7 inch, 33 or 45 turns a minute, longest side.",
+  "Split the running order into sides. Add up songs and gaps for each side and stay under 18 minutes at 33, 12 at 45, for 12 inch. Loud and bright songs first on a side, calm ones last.",
+  "Open the mastering session and take the last limiter and the clipper out. Tone, compression and colour stay. If a single peak sticks out, let a limiter take 1 to 2 dB off it and nothing else.",
+  "Check the lows of the side signal (left minus right). Under 150 Hz it should stay 15 dB or more under the middle and the correlation over 0.8. If a sound breaks this, narrow it, or cut the sides below 100 Hz, 12 dB per octave.",
+  "Check the highs. Find the sharpest esses and hats at 5 to 9 kHz and take 1 to 3 dB off them only when they strike, with a dynamic equaliser. Leave the range above 10 kHz as it is or slightly lower.",
+  "If there is rumble, cut below 20 to 30 Hz.",
+  "Set the level between songs by ear, then turn everything on a side by the same gain until the highest true peak (the wave between the samples) reads about -3 dBTP.",
+  "Render one 24 bit WAV per side at the session's rate, gaps in place. No dither to 16 bit, no raised rate.",
+  "Name the files ARTIST_TITLE_SideA_33rpm_96k24.wav and so on. Write a sheet: start of each song in minutes and seconds, total per side, speed, which gaps are silent, what may not be changed.",
+  "Order a test pressing or a reference cut. Play it on two players, listen to the last song of each side first, and compare with the file at equal loudness."
+ ],
+ "settings": [
+  {
+   "name": "Side of a 12 inch at 33",
+   "sweet": "18 minutes",
+   "range": "8 to 22 minutes, 25 at a very low level",
+   "below": "level to spare",
+   "above": "quieter cut, crackle comes closer",
+   "moves": "plants name 20 to 25 as the end. Calm acoustic music up to 27",
+   "basis": "published"
+  },
+  {
+   "name": "Side of a 12 inch at 45",
+   "sweet": "12 minutes",
+   "range": "5 to 15 minutes",
+   "below": "fine",
+   "above": "same as above",
+   "moves": "the better choice for club music",
+   "basis": "published"
+  },
+  {
+   "name": "Loud club side",
+   "sweet": "10 to 12 minutes at 33, 8 to 9 at 45",
+   "range": "up to 14 at 33, 12 at 45",
+   "below": "one song per side",
+   "above": "2 to 4 dB lost against the loudest cut",
+   "moves": "one song per side is the rule for DJs",
+   "basis": "published"
+  },
+  {
+   "name": "7 inch",
+   "sweet": "4 minutes at 45",
+   "range": "2 to 5 minutes at 45, 5 to 7 at 33",
+   "below": "fine",
+   "above": "quiet, dull, distorted at the end",
+   "moves": "several cutters advise against 33 on this size",
+   "basis": "published"
+  },
+  {
+   "name": "10 inch",
+   "sweet": "8 to 10 minutes at 45, 9 to 14 at 33",
+   "range": "up to these",
+   "below": "fine",
+   "above": "quieter cut",
+   "moves": "plants differ by minutes, ask",
+   "basis": "published"
+  },
+  {
+   "name": "Lows without stereo below",
+   "sweet": "100 to 150 Hz, only where a fault is",
+   "range": "no cut at all, up to 250 Hz",
+   "below": "the needle may jump on strong side lows",
+   "above": "toms and low guitars jump to the middle",
+   "moves": "advice runs from none to 250 Hz, see the notes",
+   "basis": "published"
+  },
+  {
+   "name": "Last limiter",
+   "sweet": "none, or 1 to 2 dB off stray peaks",
+   "range": "0 to 3 dB",
+   "below": "fine",
+   "above": "each dB of limiting costs 1 to 1.5 dB of cutting level",
+   "moves": "clipping counts the same",
+   "basis": "published"
+  },
+  {
+   "name": "True peak of the files",
+   "sweet": "-3 to -1 dBTP",
+   "range": "-6 to -0.5 dBTP",
+   "below": "fine, the cutter sets the level",
+   "above": "nothing won",
+   "moves": "the same gain for the whole side",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak to loudness ratio (true peak minus integrated loudness)",
+   "sweet": "11 to 14 dB",
+   "range": "8 to 18 dB",
+   "below": "a dull, quiet cut",
+   "above": "one hit decides the level of the side",
+   "moves": "about 2 to 4 dB more than the digital master",
+   "basis": "estimate"
+  },
+  {
+   "name": "Taming of esses and hats, 5 to 9 kHz",
+   "sweet": "1 to 3 dB, only when they strike",
+   "range": "0 to 5 dB",
+   "below": "spitting on the inner songs",
+   "above": "voices lisp",
+   "moves": "more for the last song of a side",
+   "basis": "estimate"
+  },
+  {
+   "name": "Top end",
+   "sweet": "as in the digital master",
+   "range": "low-pass 16 to 18 kHz, 18 dB per octave, if the cutter asks",
+   "below": "dull",
+   "above": "what lies above 15 kHz mostly comes back as distortion",
+   "moves": "1 dB less from 10 kHz on dense electronic music",
+   "basis": "published"
+  },
+  {
+   "name": "Files",
+   "sweet": "one 24 bit WAV per side, own rate",
+   "range": "44.1 kHz 16 bit up to 192 kHz",
+   "below": "accepted, not ideal",
+   "above": "nothing gained",
+   "moves": "one plant likes 96 kHz, another wants 44.1 to 48",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "Each side stays under the length agreed with the plant.",
+  "The correlation under 150 Hz stays over 0.8 in the loudest part.",
+  "No ess and no hat jumps out when you play the last song of a side on dull and on bright speakers.",
+  "The sheet and the files show the same times to the second.",
+  "The test pressing plays through without a skip, and its last song is still clear."
+ ],
+ "faults": [
+  {
+   "hear": "The needle skips",
+   "cause": "strong lows in the sides, or lows out of phase",
+   "fix": "sides out below 100 to 150 Hz on the sound that causes it. See mono-lows"
+  },
+  {
+   "hear": "Esses spit and hats fizz",
+   "cause": "too much at 5 to 9 kHz, made worse by the treble lift of the cut",
+   "fix": "dynamic equaliser on that range, 2 dB more on the last songs of a side"
+  },
+  {
+   "hear": "The record is quieter than others",
+   "cause": "side too long, or a dense master that had to be cut low",
+   "fix": "shorter sides, 45 turns, file without limiter"
+  },
+  {
+   "hear": "The last song is dull and rough",
+   "cause": "slow groove near the label, about 3 dB less at 15 kHz",
+   "fix": "put a calm song there, or shorten the side so that it ends further out"
+  },
+  {
+   "hear": "Crackle covers the quiet song",
+   "cause": "side over 22 minutes, level too low",
+   "fix": "move a song, or a second disc"
+  },
+  {
+   "hear": "The plant asks for a paid second cut",
+   "cause": "dense, loud material",
+   "fix": "send the version without limiter in the first place"
+  },
+  {
+   "hear": "Low toms and bass sit in the middle though they were panned",
+   "cause": "sides were summed too high up",
+   "fix": "corner at 100 Hz or none, treat only the sound with the fault"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Digital master turned down",
+   "change": "The same file as for streaming, 24 bit, peaks at -3 dBTP. Works when that master has a ratio of 10 dB or more. Costs level on dense music."
+  },
+  {
+   "name": "Side for DJs",
+   "change": "One song per side at 45 turns, no stereo below 120 Hz, highs a little tamer, ratio 9 to 11 dB."
+  },
+  {
+   "name": "Limit only the lows of the sides",
+   "change": "Split middle and sides, put a limiter with 2 to 4 dB on the side signal below 150 Hz. Better than summing everything."
+  },
+  {
+   "name": "Cassette",
+   "change": "44.1 kHz with 16 bit is enough, 24 bit with 96 kHz welcome. One file per side, about 2 s between songs, normal loudness: they set the level. Balance both sides to within a few seconds. Tape loses bright tops at high level, so tame hats by 1 to 2 dB and don't boost above 10 kHz."
+  }
+ ],
+ "notes": [
+  "Good people disagree on the lows. One plant wants no stereo below 250 Hz, one 150, a tutorial 100, and a cutting engineer in print calls the whole rule a myth, since basses off the centre were cut for decades. Our pick: look for lows that work against each other below 150 Hz, mend those, leave the rest to the cutter. What was summed in the file can't be undone, what the cutter sums can.",
+  "One plant's table for 12 inch, level against a normal side. At 33: 14 minutes +4 dB, 18 minutes +2, 20 minutes +1, 22 minutes 0, 24 minutes -1. At 45: 10 to 12 minutes +4, 14 minutes +2, 16 minutes 0. Every dB less brings the crackle a dB nearer.",
+  "The word vinyl master is used for two things: the files that you send, and the cut disc from which the pressing tools are made. Say which one you mean.",
+  "A recording of the record often shows a higher dynamic range value than the file it was cut from. That is no proof of a separate master: playback makes new peaks.",
+  "Speed at the edge is about 50 cm a second at 33, near the label about 21. At 45 both are a third higher: the main reason for club singles at that speed.",
+  "The RIAA curve moves about 40 dB between 20 Hz and 20 kHz. The cutting machine applies it and the player takes it back. Never put it on the file."
+ ],
+ "sources": [
+  {
+   "name": "Chicago Mastering Service: side lengths for vinyl",
+   "url": "https://chicagomasteringservice.com/?p=29",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Replicat: how to prepare a master for vinyl and CD",
+   "url": "https://replicat.com.au/pages/master-preparation-guidelines",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "United Record Pressing: audio questions",
+   "url": "https://www.urpressing.com/client-resources/faq/audio/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Reverb: a cutting engineer on common faults of vinyl masters",
+   "url": "https://reverb.com/news/what-artists-get-wrong-with-their-vinyl-releases-a-conversation-with-masterdisks-scott-hull",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Kindercore: a guide to mastering for vinyl",
+   "url": "https://www.kindercore.com/frequently-asked-questions/a-guide-to-mastering-for-vinyl",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (March 2015): how mastering differs for vinyl",
+   "url": "https://www.soundonsound.com/sound-advice/q-how-does-mastering-differ-vinyl-and-digital-releases",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope: mastering for vinyl",
+   "url": "https://www.izotope.com/en/learn/mastering-for-vinyl-tips-for-digital-mastering-engineers",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Tuts+: mastering for vinyl",
+   "url": "https://music.tutsplus.com/mastering-for-vinyl--cms-29480t",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Stereophile (March 2009): the RIAA curve",
+   "url": "https://www.stereophile.com/features/cut_and_thrust_riaa_lp_equalization",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "National Audio Company: audio guidelines for cassettes",
+   "url": "https://nationalaudiocompany.com/cassette-duplication/prepare-your-audio-and-your-album-art/audio-guidelines",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "mono-lows",
+  "cd-master",
+  "gaps-and-fades",
+  "track-order",
+  "presence-and-harshness",
+  "dynamic-eq",
+  "alternate-versions",
+  "ceiling"
+ ],
+ "terms": [
+  "record",
+  "LP",
+  "12 inch",
+  "7 inch",
+  "45 rpm",
+  "33 rpm",
+  "premaster",
+  "lacquer",
+  "cutting",
+  "lathe",
+  "RIAA",
+  "elliptical",
+  "side length",
+  "test pressing",
+  "cassette",
+  "tape"
+ ]
+}

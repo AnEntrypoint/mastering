@@ -1,0 +1,241 @@
+{
+ "slug": "lost-kick",
+ "title": "The kick is gone",
+ "section": "faults",
+ "summary": "After mastering the kick is softer, later, duller or simply missing. Six tests separate the limiter, the compressor, filters and the snare from a kick that was weak in the mix.",
+ "choose": "When the kick stood well in the mix and does not in the master. If it is weak in the mix at equal loudness too, no master brings it back: see back-to-the-mix. If kick and everything else sink and swell together see pumping. For building and keeping the hit in general see punch.",
+ "why": "The front of a kick is a few milliseconds long and is the highest peak of most mixes. So every stage that works on peaks works on the kick first. A limiter turns down the front and often the body behind it. A fast compressor takes the front and leaves the body. A filter near the lowest note shifts parts of the wave in time, so that front and weight no longer arrive together. A snare on the same beat adds its peak, and the limiter then takes the sum down with the kick inside.",
+ "steps": [
+  "Match loudness and compare mix and master over 8 bars. Weigh two things: the front (click, 1 to 5 kHz) and the body (weight, 40 to 120 Hz). Which of them is missing?",
+  "Compute it. For 16 kicks in the full part take the highest level in the first 10 ms and the average from 20 to 100 ms after the start, for mix and master at equal loudness. A front that lost more than 1.5 dB against its body is audible damage.",
+  "Is it gone on every beat? Only on 2 and 4: the snare. Only on the first beat after a break: a riser or reversed sound has used the room. Only when a lead plays: the lead is the trigger. Mend these in the mix, see push-test.",
+  "Limiter off, level matched. Kick back: 1 to 2 dB less drive, look-ahead 1 to 2 ms, the maker's own attack shape. If you need the loudness, let a clipper take 1 to 2 dB before it, see clip-then-limit.",
+  "Bus compressor off. Kick back: attack to 30 ms, then depth to 1 dB. See bus-compression.",
+  "Clipper off. Click there but weight gone, or the hit seems smeared: less than 2 dB of clipping, none of it in the body of the kick.",
+  "Band split and low cut off. Kick back: 12 dB per octave at 20 to 25 Hz or no cut at all, no split near the kick. See filter-phase.",
+  "Everything off and still weak at equal loudness: it is the mix. Ask for the kick 1 dB up, or the bass 1 dB down, and start again."
+ ],
+ "settings": [
+  {
+   "name": "Loss of the front against the body, mix to master",
+   "sweet": "under 1 dB",
+   "range": "up to 1.5 dB",
+   "below": "the kick is whole",
+   "above": "the kick pushes and no longer knocks",
+   "moves": "average of 16 hits",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter at the kick",
+   "sweet": "1 to 2 dB",
+   "range": "0 to 4 dB",
+   "below": "kick untouched, less loudness",
+   "above": "the front is gone and the body ducks",
+   "moves": "less when a clipper took the tip",
+   "basis": "several"
+  },
+  {
+   "name": "Look-ahead of the limiter",
+   "sweet": "1 to 2 ms",
+   "range": "0.5 to 5 ms",
+   "below": "it starts to clip",
+   "above": "it rounds the front before it comes",
+   "moves": "longer for soft kicks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack of the bus compressor",
+   "sweet": "30 ms",
+   "range": "20 to 60 ms",
+   "below": "the front goes with the reduction",
+   "above": "no further gain",
+   "moves": "15 to 20 ms only for very tight electronic drums",
+   "basis": "published"
+  },
+  {
+   "name": "Front won by that attack",
+   "sweet": "+0.7 to +0.85 dB at 2 dB of reduction",
+   "range": "0 to +0.9 dB",
+   "below": "at 0.3 ms nothing is won",
+   "above": "the first hit after a pause jumps out",
+   "moves": "table in bus-compression",
+   "basis": "measured"
+  },
+  {
+   "name": "Clipping of the tip",
+   "sweet": "1 to 2 dB",
+   "range": "0 to 3 dB",
+   "below": "the limiter gets the tip",
+   "above": "click left, weight gone",
+   "moves": "kick body must stay round",
+   "basis": "published"
+  },
+  {
+   "name": "Kick over bass at 50 to 80 Hz",
+   "sweet": "1 to 2 dB",
+   "range": "0 to 4 dB",
+   "below": "one rumble, no beat",
+   "above": "bass seems thin",
+   "moves": "measure the lows on hits and between them",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut under the kick",
+   "sweet": "none, or 20 to 25 Hz at 12 dB per octave",
+   "range": "up to 30 Hz",
+   "below": "no filter, no loss",
+   "above": "weight arrives late and thin",
+   "moves": "at most 0.6 times the lowest note",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gap before the first kick after a break",
+   "sweet": "20 to 50 ms of silence",
+   "range": "0 to 100 ms",
+   "below": "the riser holds the limiter down on the first hit",
+   "above": "the hole is heard as a stop",
+   "moves": "longer for a slow release",
+   "basis": "estimate"
+  },
+  {
+   "name": "Help from an equaliser",
+   "sweet": "+0.5 dB at 2 to 4 kHz for the front, -0.5 dB at 160 to 200 Hz for the weight",
+   "range": "up to 1 dB each",
+   "below": "no change to hear",
+   "above": "hats and voice come along",
+   "moves": "only after the dynamics are right",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can tap along to the kick at very low volume.",
+  "Mix and master at equal loudness have the same front within 1 dB.",
+  "The kick on a snare beat is as strong as the one before it.",
+  "The first hit after the break is the strongest or equal, never the weakest."
+ ],
+ "faults": [
+  {
+   "hear": "A thud with no edge",
+   "cause": "the limiter or a fast attack takes the first milliseconds",
+   "fix": "less drive, attack 30 ms, clipper for the tip"
+  },
+  {
+   "hear": "Only click, no chest",
+   "cause": "the limiter turns the body down after the tip has passed, or the lows were cut",
+   "fix": "2 dB less drive before you touch the kick, then look at the low cut"
+  },
+  {
+   "hear": "Weaker on 2 and 4",
+   "cause": "kick and snare peaks add up",
+   "fix": "snare front 1 to 3 ms later or 3 dB lower, in the mix"
+  },
+  {
+   "hear": "First kick of the drop is small",
+   "cause": "the effect before it ends at full level",
+   "fix": "end it 20 to 50 ms earlier or 3 dB lower"
+  },
+  {
+   "hear": "Kick and bass are one long hum",
+   "cause": "the bass fills the gap after the kick, or a low band compressor made both equal",
+   "fix": "kick 1 to 2 dB over the bass, low band off or half as deep, see low-band-compression"
+  },
+  {
+   "hear": "Soft though nothing is reduced",
+   "cause": "a steep low cut or a band split turned the phase",
+   "fix": "remove it and compare"
+  },
+  {
+   "hear": "Kick vanishes only on small speakers",
+   "cause": "no content above 100 Hz",
+   "fix": "a little saturation on the kick in the mix, or +0.5 dB at 2 to 4 kHz"
+  },
+  {
+   "hear": "Kick vanishes only in a DJ mix",
+   "cause": "two dense masters meet a limiter",
+   "fix": "see club-and-dj-files"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Lift the hit instead of protecting it",
+   "change": "A dynamic band that opens by 1 dB on the pitch of the kick, about 45 to 60 Hz, when it hits. Set it by ear, then take back a quarter to a half. Wins when the mix can not be changed and the front is still there."
+  },
+  {
+   "name": "Only the middle",
+   "change": "Do the rescue on the middle alone: half the reduction there, the normal amount on the sides. Wins when wide synths steer the compressor."
+  },
+  {
+   "name": "Slower music",
+   "change": "With 70 to 100 beats a minute the limiter has 600 ms and more to recover. Release 100 to 200 ms, and 1 dB more reduction may pass unnoticed."
+  },
+  {
+   "name": "Kick on its own file",
+   "change": "With kick and rest as two stems, set the rest 0.5 to 1 dB lower on each hit by a side input. It is a mix step, see stem-mastering."
+  }
+ ],
+ "notes": [
+  "Test the kick early. Put a hard limiter on the output while the drums are being mixed: a kick that lives through 6 dB of reduction there lives through any sane master.",
+  "A front that became louder is a fault too. With 2 dB of reduction and 30 ms attack the first hit after a pause can stand 1 dB over all others: lower that one hit by hand.",
+  "The useful edge of a kick lies at 1 to 5 kHz. A lift at 6 to 8 kHz makes hats sharp and helps the kick little, see dull-or-sharp.",
+  "On a dance track the limiter should be triggered mainly by kick and bass. If it is the snare or a lead, the kick pays for a peak that is not its own."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio (2017): tips for compression in mastering",
+   "url": "https://waves.com/8-tips-for-compression-in-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Adam Kagan, Sonarworks (2020): compression in mastering, part 1",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-compression-pt-i",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Newfangled Audio (2026): when to clip and when to limit",
+   "url": "https://www.newfangledaudio.com/post/when-to-clip-vs-when-to-limit-and-why-order-matters",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Ian Stewart, iZotope (2021): dynamic EQ in mastering",
+   "url": "https://www.izotope.com/en/learn/how-to-use-dynamic-eq-in-mastering",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "punch",
+  "limiter",
+  "clip-then-limit",
+  "bus-compression",
+  "push-test",
+  "filter-phase",
+  "pumping",
+  "low-end"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "drums/kick-click-and-punch",
+   "title": "Kick click and punch"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "bass/kick-and-bass-fit",
+   "title": "Fitting kick and bass"
+  },
+  {
+   "guide": "arrangement",
+   "page": "sections/gap-before-the-drop",
+   "title": "The gap before the drop"
+  }
+ ],
+ "terms": [
+  "weak kick",
+  "no punch",
+  "soft kick",
+  "transient",
+  "attack",
+  "click",
+  "buried kick",
+  "kick disappears"
+ ]
+}

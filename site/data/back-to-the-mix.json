@@ -1,0 +1,215 @@
+{
+ "slug": "back-to-the-mix",
+ "title": "When to go back to the mix",
+ "section": "basics",
+ "summary": "Limits that tell you to stop mastering and open the mix again. If a fault belongs to one sound, or a tool on the sum has to pass its normal range, the repair is quicker, cleaner and smaller in the project.",
+ "choose": "Check these limits after the first listen and again when a stage goes past them. Go back when you or the maker still has the project, or when groups can be sent. Stay with the master when only a stereo file exists, when the fault lies evenly on everything, or when the maker calls it intended: then use dynamic-eq, mid-side-eq or stem-mastering and accept a compromise.",
+ "why": "A tool on the sum can't tell sounds apart. It knows frequency, level and side. If a hat is 3 dB too loud, a cut at 8 kHz takes 3 dB from voice, snare and reverb too. In the mix one fader does it. The change also alters every later stage: a kick that peaks 4 dB less lets the limiter rest for the whole song. That is why half an hour in the mix often gives more loudness than any limiter.",
+ "steps": [
+  "Put the notes from the first pass into two columns: one sound, or everything. See first-listen.",
+  "For each fault on one sound ask whether anything else lives in the same range and in the same place, middle or sides. If yes, it goes back.",
+  "Try the repair on the sum for five minutes at the most. Read its size: past 2 dB of equaliser, 3 dB of compression or 4 dB of limiting, stop.",
+  "Run the push test to find peaks that belong to one channel. See push-test.",
+  "Write the request: time, sound, what is wrong, what change you suggest in dB and Hz. At most five lines, the most important first. Example: 'From 2:10 the open hat is too loud, about 2 dB down at 8 kHz, or 1.5 dB on its fader.'",
+  "Ask for the new file under the same conditions: same start, same length, same rate, no limiter on the sum, all else unchanged.",
+  "Check the new file against the old one: same length, and the difference of both (one of them inverted and added) contains only what was asked for.",
+  "Load it into the same session, bring it to the same level, start with the old settings and halve or remove those that worked against the fault. After two rounds of changes finish with what you have."
+ ],
+ "settings": [
+  {
+   "name": "Equaliser move on the sum before you turn back",
+   "sweet": "2 dB",
+   "range": "1 to 3 dB",
+   "below": "normal mastering work",
+   "above": "the mix is wrong, or the reference is",
+   "moves": "wide shelves carry a little more than bells",
+   "basis": "published"
+  },
+  {
+   "name": "Width of the fault",
+   "sweet": "over an octave: stay",
+   "range": "half an octave to the whole range",
+   "below": "one resonance in one sound, go back",
+   "above": "the overall tone is off, which is what a master is for",
+   "moves": "narrow and moving faults need a dynamic tool",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter reduction before you turn back",
+   "sweet": "4 dB at the loudest hits",
+   "range": "3 to 6 dB",
+   "below": "room is left",
+   "above": "single sounds are choking the rest",
+   "moves": "under 1.5 dB on average is a second condition",
+   "basis": "published"
+  },
+  {
+   "name": "Bus compression before you turn back",
+   "sweet": "3 dB",
+   "range": "2 to 4 dB",
+   "below": "binding",
+   "above": "levels of parts are uneven, ride them in the mix",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voice or lead off by",
+   "sweet": "0.5 dB: ask for another version",
+   "range": "0.3 to 1.5 dB",
+   "below": "taste, leave it",
+   "above": "go back in any case",
+   "moves": "0.5 dB up and down are the usual spare versions",
+   "basis": "published"
+  },
+  {
+   "name": "Kick against bass off by",
+   "sweet": "1 dB: go back",
+   "range": "0.5 to 2 dB",
+   "below": "adjust the low shelf",
+   "above": "no tool on the sum separates them",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mending time on the sum",
+   "sweet": "5 minutes a fault",
+   "range": "2 to 15 minutes",
+   "below": "given up too early",
+   "above": "the new mix would be ready by now",
+   "moves": "longer if no project exists",
+   "basis": "estimate"
+  },
+  {
+   "name": "Faults in one request",
+   "sweet": "1 to 5",
+   "range": "1 to 8",
+   "below": "no request, go on",
+   "above": "a new mix is needed, say so",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rounds",
+   "sweet": "1 or 2",
+   "range": "0 to 3",
+   "below": "fine when the first file was right",
+   "above": "the piece loses its drive",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Each line of the request names a time, a sound and a size.",
+  "The new file needs fewer or smaller moves than the old one.",
+  "The limiter reaches the same loudness with at least 1 dB less reduction.",
+  "The difference between old and new file holds the changed sound and nothing else."
+ ],
+ "faults": [
+  {
+   "hear": "The new mix is better in one place and worse in another",
+   "cause": "other things were changed on the way",
+   "fix": "ask for the old version plus the agreed changes only, and check by subtraction"
+  },
+  {
+   "hear": "The maker feels corrected",
+   "cause": "the request judges taste",
+   "fix": "ask what was on purpose, limit yourself to faults that also show against references"
+  },
+  {
+   "hear": "The master falls apart with the new mix",
+   "cause": "the chain was set around the fault",
+   "fix": "set level and equaliser anew, don't only swap the file"
+  },
+  {
+   "hear": "The voice was turned up and the song got smaller",
+   "cause": "the limiter now follows the voice",
+   "fix": "0.5 dB in place of 1, check the push test again"
+  },
+  {
+   "hear": "The mix came back louder and flat",
+   "cause": "a limiter was put on the sum",
+   "fix": "ask for the version without it. See file-for-mastering"
+  },
+  {
+   "hear": "No end to the list",
+   "cause": "the mix isn't finished, or you are looking for work",
+   "fix": "send the three gravest, master the rest as it is"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Small versions beforehand",
+   "change": "Ask with the first delivery for the mix with the voice or lead at +0.5 and -0.5 dB. Saves most rounds."
+  },
+  {
+   "name": "Groups",
+   "change": "Three to six group files answer most requests without a round trip: the bass goes down 1 dB in your session. Costs preparation, see stem-mastering."
+  },
+  {
+   "name": "Patch one passage",
+   "change": "When a fault lasts two bars, take only these bars from a new file or a dynamic tool and join them at a zero crossing with a 5 to 20 ms crossfade."
+  },
+  {
+   "name": "Mend it on the sum after all",
+   "change": "No project left: dynamic equaliser in the middle or on the sides only, 1 to 3 dB, active only while the fault is there."
+  }
+ ],
+ "notes": [
+  "Faults that nearly always go back: voice level, kick against bass, a sharp hat or snare, too much reverb, stereo bass, clicks from edits, distortion in one sound, a part that masks the lead.",
+  "Faults that stay: overall tilt from dark to bright, 1 to 2 dB of boom or mud over the whole piece, loose loud sections, level between sections, loudness.",
+  "If you see too much low end, first ask for kick and bass to be turned down together, by a few tenths up to 1 dB, before anyone changes their tone.",
+  "In our test the limiter had about 3 dB less to do once peaks were tamed on the sources. The full table stands in low-end.",
+  "Sources agree on the direction and differ in the line. Some say 2 dB of equalising, some 3. We take 2 as the moment to ask and 3 as the moment to stop."
+ ],
+ "sources": [
+  {
+   "name": "Waves: ten tips for equalising in mastering (2017)",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sonarworks: stereo equaliser techniques in mastering (2020)",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-stereo-eq-techniques",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Tape Op 68: mastering focus (2008)",
+   "url": "https://tapeop.com/tutorials/68/mastering-focus",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Waves: limiting tips for mastering (2024)",
+   "url": "https://www.waves.com/limiting-tips-for-mastering",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "tame-the-mix-first",
+  "push-test",
+  "first-listen",
+  "file-for-mastering",
+  "stem-mastering",
+  "revisions-and-briefs",
+  "dynamic-eq",
+  "what-mastering-does"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/eq-and-masking",
+   "title": "EQ and masking"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "bass/kick-and-bass-fit",
+   "title": "Kick and bass fit"
+  }
+ ],
+ "terms": [
+  "mix revision",
+  "recall",
+  "remix",
+  "fix it in the mix",
+  "mix feedback"
+ ]
+}

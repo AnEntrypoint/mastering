@@ -1,0 +1,233 @@
+{
+ "slug": "level-rides",
+ "title": "Level rides",
+ "section": "dynamics",
+ "summary": "Slow changes of level by hand, section by section or word by word, drawn before the compressor. They move whole passages without touching the shape of any hit.",
+ "choose": "Take it when a verse is too far under the chorus, when the drop feels no bigger than the build, or when one passage works the limiter much harder than the rest. If the same sound sticks out in every bar, it isn't a job for a ride: see tame-the-mix-first, or dynamic-eq if the mix is closed. If the whole piece has the right shape, leave it as it is. Fades at the end come last, after the limiter, see gaps-and-fades.",
+ "why": "A compressor decides within milliseconds and only knows the level. You know what is coming. If a chorus is 2 dB too loud, a compressor has to work on each hit of it, a ride turns it down once and leaves all hits as they were. It also saves work behind it: compressor and limiter see an even level and need less depth. The ear follows a slow change of up to about 1 dB over some bars without noticing a hand, but it notices contrast at the border between two sections.",
+ "steps": [
+  "Measure the shape. Take the short-term loudness (3 seconds) through the piece and write down one value per section: intro, verse, chorus, break, drop, end.",
+  "Compare with two references of the style. Note the distance of each section from the loudest one, in LU.",
+  "Decide in one sentence what is wrong, for example: second verse sinks by 7 LU, it should be 5.",
+  "Cut the mix at the section borders on the working copy, before the compressor. Give each piece its own gain in steps of 0.25 to 0.5 dB, up to 1 dB.",
+  "Join the pieces at a beat with a crossfade of 5 to 20 ms, right before the hit, not on it. If a tone sounds through the border, ramp over half a bar to two bars.",
+  "For a build, draw a slow fall of 0.5 to 1 dB over its last 4 to 8 bars, then jump back to 0 at the drop. The drop then seems bigger with no peak added.",
+  "Single spots last: a word, a hit, a guitar entry. 0.5 to 2 dB over the length of the event, ramps of 10 to 50 ms.",
+  "Run the chain again and read the limiter in the loudest section. Its deepest dips should be nearly the same in all loud sections.",
+  "Listen through without looking and mark each place where a hand can be felt. Halve the ride there.",
+  "In code: a list of times and gains in dB, joined by straight lines in dB, applied to the 32 bit float mix before the first dynamic stage."
+ ],
+ "settings": [
+  {
+   "name": "Gain of a whole section",
+   "sweet": "0.25 to 1 dB",
+   "range": "0 to 2 dB",
+   "below": "not noticed",
+   "above": "the room and the voice change size at the border",
+   "moves": "over 2 dB ask for another mix",
+   "basis": "published"
+  },
+  {
+   "name": "Size of a step while searching",
+   "sweet": "0.25 to 0.5 dB",
+   "range": "0.1 to 1 dB",
+   "below": "slow work",
+   "above": "the right value is stepped over",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Verse under chorus, songs",
+   "sweet": "3 to 6 LU",
+   "range": "1 to 10 LU",
+   "below": "no lift when the chorus comes",
+   "above": "words vanish in a car",
+   "moves": "small for dance and metal, large for acoustic music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Break under drop, dance",
+   "sweet": "5 to 9 LU",
+   "range": "3 to 14 LU",
+   "below": "the drop doesn't open",
+   "above": "the floor empties, or someone turns the knob up",
+   "moves": "compare with references of the style",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fall before a drop",
+   "sweet": "0.5 to 1 dB over 4 to 8 bars",
+   "range": "0 to 2 dB over 2 to 16 bars",
+   "below": "no effect",
+   "above": "heard as a fade",
+   "moves": "straight line in dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ramp between sections",
+   "sweet": "5 to 20 ms on the beat, or half a bar to 2 bars",
+   "range": "2 ms to 8 bars",
+   "below": "click",
+   "above": "a drift that has no reason",
+   "moves": "long when a tone holds through",
+   "basis": "estimate"
+  },
+  {
+   "name": "Single word or hit",
+   "sweet": "0.5 to 2 dB",
+   "range": "0.25 to 4 dB",
+   "below": "left as it was",
+   "above": "a hole in the music around it",
+   "moves": "everything at that moment moves along",
+   "basis": "estimate"
+  },
+  {
+   "name": "First hit after a break",
+   "sweet": "-0.5 to -1 dB",
+   "range": "0 to -2 dB",
+   "below": "it jumps out of compressor and limiter",
+   "above": "the drop starts weak",
+   "moves": "only if the meter shows a dip twice as deep as on later hits",
+   "basis": "estimate"
+  },
+  {
+   "name": "Number of rides in a song",
+   "sweet": "2 to 6",
+   "range": "0 to 20",
+   "below": "trust the mix",
+   "above": "you are mixing, ask for a new file or stems",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Place in the chain",
+   "sweet": "before the compressor",
+   "range": "first stage or before the limiter",
+   "below": "at the very start all later stages react to it, which is mostly wanted",
+   "above": "after the limiter it breaks the ceiling when it goes up",
+   "moves": "fades alone belong behind it",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Nobody finds the borders by ear.",
+  "The limiter works about as hard in the first chorus as in the last.",
+  "The quietest section can be followed at low volume, the loudest doesn't make you reach for the knob.",
+  "The list of rides fits on five lines and each has a reason."
+ ],
+ "faults": [
+  {
+   "hear": "The background jumps at a section border",
+   "cause": "step on a held note or a tail",
+   "fix": "longer ramp, or move the border to a gap"
+  },
+  {
+   "hear": "The chorus is no louder although it was raised",
+   "cause": "the limiter takes it back",
+   "fix": "lower the other sections instead, by the same amount"
+  },
+  {
+   "hear": "After the ride the verse is dull",
+   "cause": "the compressor behind it now works harder there",
+   "fix": "raise its threshold by the gain of the ride, or accept half the ride"
+  },
+  {
+   "hear": "Tone changes with the level",
+   "cause": "louder passages drive a colouring stage",
+   "fix": "put that stage before the ride, or ride less"
+  },
+  {
+   "hear": "A long song lost its arc",
+   "cause": "all sections were pulled to the same loudness",
+   "fix": "undo half, keep at least 3 LU between low and high"
+  },
+  {
+   "hear": "Hiss comes up in the intro",
+   "cause": "quiet part raised by more than 2 dB",
+   "fix": "1 dB, then clean the noise first. See cleaning-and-repair"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Ride against the limiter",
+   "change": "Turn down only the passages with the deepest dips by 0.5 to 1 dB. No change of shape is meant: the master gets cleaner at the same loudness. The cheapest win in many songs."
+  },
+  {
+   "name": "Tone by section",
+   "change": "A wide equaliser move of 0.5 dB just for one section, for instance 0.5 dB less at 3 kHz in a hard chorus. Same rules as for level."
+  },
+  {
+   "name": "Slow automatic leveller",
+   "change": "A compressor with 1.2:1, attack 200 ms, release 2 to 5 s, 1 to 2 dB. Quick for long live recordings and speech, blind to the music. Seldom better than five rides."
+  },
+  {
+   "name": "Middle and sides",
+   "change": "Sides +0.5 dB in the chorus, 0 in the verse. The chorus opens without more peak in the middle. See stereo-width."
+  },
+  {
+   "name": "Leave it",
+   "change": "One school doesn't automate a master at all: one setting that suits the whole track keeps it in one piece. A good rule for steady dance tracks and for mixes that were ridden well."
+  }
+ ],
+ "notes": [
+  "Good engineers differ. One sets the clip gain of sections in steps of 0.25 to 1 dB on most songs, another splits songs into parts with small changes each, a third avoids any automation in a master. Our pick: none by default, rides when you can name the passage.",
+  "A limiter evens sections as well, without being asked. Our test song had a loudness range of 8.8 LU at -14 LUFS and 3.8 LU at -9. If a loud master has lost its arc, less drive is the cure, not more rides.",
+  "Streaming services measure the whole piece. If you lift quiet sections, the integrated loudness rises and the loud ones are played softer.",
+  "Another working rule: hold the loudest section at -10 LUFS short-term or lower and place everything else under it by ear.",
+  "A level change is noticed from about 0.5 to 1 dB. Rides under 0.5 dB steer the stages behind them, they don't speak to the listener.",
+  "The same thought in the arrangement is stronger than any ride: fewer parts before the drop make it bigger."
+ ],
+ "sources": [
+  {
+   "name": "Produce Like A Pro: mastering in the box with Warren Sokol (2025)",
+   "url": "https://producelikeapro.com/blog/mastering-in-the-box-with-warren-sokol-making-loud-mixes-musical/amp/",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound: interview with Piper Payne (2018)",
+   "url": "https://www.soundonsound.com/people/piper-payne",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound: Ian Shepherd on loudness and dynamics (2023)",
+   "url": "https://www.soundonsound.com/techniques/ian-shepherd-loudness-dynamics",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sweetwater: fade after processing (2014)",
+   "url": "https://www.sweetwater.com/insync/mastering-tip-fade-after-processing/",
+   "read": "2026-12-31"
+  }
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "form/energy-curve",
+   "title": "How energy moves over a track"
+  },
+  {
+   "guide": "arrangement",
+   "page": "form/contrast",
+   "title": "Contrast between sections"
+  }
+ ],
+ "related": [
+  "integrated-and-short-term",
+  "bus-compression",
+  "limiter",
+  "gaps-and-fades",
+  "tame-the-mix-first",
+  "album-loudness",
+  "dynamic-eq",
+  "stem-mastering"
+ ],
+ "terms": [
+  "automation",
+  "clip gain",
+  "fader ride",
+  "section",
+  "verse and chorus",
+  "macro dynamics",
+  "LRA"
+ ]
+}

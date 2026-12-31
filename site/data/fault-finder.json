@@ -1,0 +1,307 @@
+{
+ "slug": "fault-finder",
+ "title": "Fault finder",
+ "section": "faults",
+ "summary": "Start here when a master sounds wrong and you do not know why. Nine quick tests find the place where the fault is made, and a table leads from what you hear or measure to the page that mends it.",
+ "choose": "Whenever something is wrong and the cause is not certain. If you already know the fault, go straight to its page from the table below. It is not for choosing a style of sound: when nothing is wrong and you only want it to be better, compare with finished masters, see reference-tracks. For a mix that nobody has worked on yet, begin with first-listen.",
+ "why": "The same complaint has several causes. A soft kick can come from the limiter, from a snare on the same beat, from a low cut or from the mix itself, and each wants another cure. Guessing adds a processor for each guess. Splitting the way of the sound in two, again and again, needs three or four tests for a chain of ten stages and adds nothing. The order below puts the tests first that take seconds and remove the most suspects.",
+ "steps": [
+  "Same loudness. Bring the master, the mix and one finished reference to the same loudness within 0.5 dB, over the same 20 to 30 seconds. Many complaints change or go away here. See equal-loudness.",
+  "Same file. Play the rendered file and not the session, in a second program. If the fault is gone there, it sits in your player, your listening tools or the settings of the session, see different-elsewhere.",
+  "Is it in the reference too? If a good record shows the same fault on this system, the system or the room makes it. Change nothing in the file.",
+  "Is it in the mix? Listen to the same passage of the mix as it came. Heard there: mend it in the mix, see back-to-the-mix. Not heard there: the chain makes it, go on.",
+  "When does it happen? Always means tone. On every hit means a limiter or compressor. In one section only means a threshold or an arrangement. At one single moment means a click, an edit or a stray peak.",
+  "Halve the chain. Bypass the second half, at matched loudness. Fault gone: it is made there. Still there: it is made in the first half. Repeat until one stage is left. With little time, switch off in this order: limiter, clipper, compressor, equaliser.",
+  "Measure it. Compute for the mix and the master: loudness of the loudest 30 s by BS.1770, true peak, average reduction of the limiter, five band levels (20 to 60, 60 to 250, 250 to 2000, 2000 to 6000, 6000 to 16000 Hz) at equal loudness. The value that moved most points to the stage.",
+  "Mend it once, at the earliest place you can reach, with one move. Take away before you add: less drive, less depth, half of the last boost.",
+  "Go back to step 1 with the new version and the old one, names hidden. If you can not tell which is better, keep the one with less processing."
+ ],
+ "settings": [
+  {
+   "name": "Match before you judge",
+   "sweet": "within 0.5 dB",
+   "range": "0.1 to 1 dB",
+   "below": "slower than a search needs",
+   "above": "you hear level and call it a fault",
+   "moves": "0.1 to 0.2 dB for the last verdict",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tests before you touch a control",
+   "sweet": "4 to 6",
+   "range": "2 to 9",
+   "below": "you guess",
+   "above": "you put off the repair",
+   "moves": "fewer when the table names it at once",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correction per round",
+   "sweet": "one move of 0.5 to 1 dB, or 1 to 2 dB less drive",
+   "range": "0.25 to 2 dB",
+   "below": "no difference to hear",
+   "above": "a second fault covers the first",
+   "moves": "drive in steps of 1 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correction that sends you back to the mix",
+   "sweet": "over 2 to 3 dB of equaliser",
+   "range": "1 to 4 dB",
+   "below": "mend it here",
+   "above": "voice and drums that were right get bent",
+   "moves": "sooner when one sound alone is at fault",
+   "basis": "published"
+  },
+  {
+   "name": "Limiter at the loudest hits",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "not the suspect",
+   "above": "first suspect for anything small, soft or pumping",
+   "moves": "count all stages together",
+   "basis": "several"
+  },
+  {
+   "name": "Limiter on average over the loud part",
+   "sweet": "under 1 dB",
+   "range": "0 to 3 dB",
+   "below": "only tips are caught",
+   "above": "suspect number one",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak to loudness ratio (true peak minus integrated loudness)",
+   "sweet": "8 to 12 dB, club 6 to 8",
+   "range": "5 to 18 dB",
+   "below": "crushed, see smaller-than-before",
+   "above": "stray peaks or an open style",
+   "moves": "lower by 3 to 5 dB from mix to master",
+   "basis": "estimate"
+  },
+  {
+   "name": "Band level against three references",
+   "sweet": "within 1.5 dB per octave",
+   "range": "within 3 dB",
+   "below": "no fault of tone",
+   "above": "boomy, thin, dull or sharp",
+   "moves": "up to 4 dB under 60 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "True peak of the file",
+   "sweet": "at or under -1 dBTP for coded files",
+   "range": "-2 to -0.1 dBTP",
+   "below": "safe",
+   "above": "crackle on some players",
+   "moves": "-0.3 to -0.1 only for lossless club files",
+   "basis": "published"
+  },
+  {
+   "name": "Loudness lost in mono",
+   "sweet": "under 1 LU",
+   "range": "up to 2 LU",
+   "below": "fine",
+   "above": "parts vanish on one speaker, see mono-check",
+   "moves": "ambient loses more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Left against right",
+   "sweet": "within 0.5 dB",
+   "range": "within 1.5 dB",
+   "below": "fine",
+   "above": "the middle leans",
+   "moves": "measure the full part",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time for one fault in the master",
+   "sweet": "5 to 10 minutes",
+   "range": "2 to 15 minutes",
+   "below": "you treat the first cause that comes to mind",
+   "above": "write it down and send it back to the mix",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can name the stage that makes the fault, because it goes when that stage is off.",
+  "The cure took one move, and the value that was out of line has moved back.",
+  "With names hidden you choose the new version twice in a row.",
+  "Nothing that was right before has changed: voice, front of the kick, last tail."
+ ],
+ "faults": [
+  {
+   "hear": "Louder, but smaller, flatter, further away",
+   "cause": "limiter and clipper take too much of the peaks, or both versions were never matched",
+   "fix": "see smaller-than-before"
+  },
+  {
+   "hear": "The kick is soft, late or gone",
+   "cause": "limiter, fast compressor, snare on the same beat",
+   "fix": "see lost-kick"
+  },
+  {
+   "hear": "Everything sinks after each hit and swells back",
+   "cause": "release and depth of a compressor or limiter",
+   "fix": "see pumping"
+  },
+  {
+   "hear": "Crackle, buzz, clicks or grit",
+   "cause": "peaks over full scale, a release that is too short, clipped bass, a bad edit",
+   "fix": "see crackle-and-distortion"
+  },
+  {
+   "hear": "Boomy, muddy, or thin and without weight",
+   "cause": "level of 60 to 500 Hz, or the room",
+   "fix": "see boomy-or-thin"
+  },
+  {
+   "hear": "Dull, veiled, or sharp and tiring",
+   "cause": "level above 2 kHz against the low mids, too much drive",
+   "fix": "see dull-or-sharp"
+  },
+  {
+   "hear": "Too quiet in an app",
+   "cause": "playback level of the service, one lone peak, a switch",
+   "fix": "see quiet-on-streaming"
+  },
+  {
+   "hear": "Fine at the desk, wrong in the car, on the phone or in the club",
+   "cause": "the other system, your room, or something left on the output",
+   "fix": "see different-elsewhere"
+  },
+  {
+   "hear": "It has to be louder and will not go",
+   "cause": "single peaks and heavy lows use up the room",
+   "fix": "see push-test for the sound that does it, then tame-the-mix-first for the cure"
+  },
+  {
+   "hear": "One note or one tone sticks out",
+   "cause": "a resonance or an overtone of the bass",
+   "fix": "see single-resonances"
+  },
+  {
+   "hear": "Esses, hats or a lead hurt now and then",
+   "cause": "narrow and short excess at 2 to 8 kHz",
+   "fix": "see presence-and-harshness"
+  },
+  {
+   "hear": "A part vanishes in mono",
+   "cause": "opposite polarity or a delay between the sides",
+   "fix": "see mono-check"
+  },
+  {
+   "hear": "The bass wanders or is weak on a big system",
+   "cause": "lows in the sides",
+   "fix": "see mono-lows"
+  },
+  {
+   "hear": "The picture leans to one side",
+   "cause": "level or tone differs left and right, or an unlinked limiter",
+   "fix": "see left-right-balance"
+  },
+  {
+   "hear": "Verse and chorus are the same size",
+   "cause": "compression with a low threshold, limiter always at work",
+   "fix": "raise the threshold, then see level-rides"
+  },
+  {
+   "hear": "Clicks, hum or hiss that was in the mix already",
+   "cause": "recording or edit",
+   "fix": "see cleaning-and-repair"
+  },
+  {
+   "hear": "The file reads over the ceiling",
+   "cause": "something stands behind the limiter, or it sees samples only",
+   "fix": "see true-peak, then order-of-the-chain"
+  },
+  {
+   "hear": "Grit at the end of fades",
+   "cause": "rounded to 16 bit without dither",
+   "fix": "see bit-depth-and-dither"
+  },
+  {
+   "hear": "Songs of an album jump in level or tone",
+   "cause": "each was set alone",
+   "fix": "see album-loudness and album-tone"
+  },
+  {
+   "hear": "Nothing is wrong, yet you keep changing it",
+   "cause": "tired ears, no reference",
+   "fix": "stop for the night, then see hearing-the-difference"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Listen to what the chain took",
+   "change": "Subtract the mix from the master at equal loudness and in line to the sample. Short ticks mean peak control. A whole bass line, a voice or a swelling pad in the rest shows what was hurt. A steady copy of the song means only a change of tone."
+  },
+  {
+   "name": "Make it worse",
+   "change": "Turn the suspect up: 6 dB more drive, twice the depth, a boost of 6 dB on the suspected range. If the fault grows with it you have found the cause. If it stays the same, look elsewhere. Then set the control back."
+  },
+  {
+   "name": "For a coding agent",
+   "change": "Keep a table of stage, loudness, true peak, average reduction and the five band levels after each stage of the chain. The first row in which a value jumps by more than was intended names the stage: over 0.5 dB in a band, over 1 dB in peak ratio. Then write what a person should check by ear, since a table finds damage and not taste."
+  },
+  {
+   "name": "Start again from the mix",
+   "change": "When more than two stages are suspects, bypass all, set the level, add only the limiter, and compare with the full chain at equal loudness. If the short chain wins, build up from there, one stage at a time. This is often quicker than repairing."
+  }
+ ],
+ "notes": [
+  "Causes by how often we would expect them: unmatched loudness, too much limiting, the listening place, the mix itself, the compressor, the equaliser, the file format. An estimate, and the reason for the order of the tests.",
+  "Two faults at once are common after a loudness push: a soft kick and a sharp top. Lower the drive first, it often removes both.",
+  "Write down time, sound and direction for each fault. \"1:32, snare, kick goes\" can be tested. \"Lacks life\" can not.",
+  "A fault that you hear only after somebody told you about it may still be real. Test it with names hidden before you act.",
+  "Do not mend the sound of one system. Two systems must agree before the file changes, see translation."
+ ],
+ "sources": [
+  {
+   "name": "Waves Audio, June 2017: ten tips for equalising in mastering",
+   "url": "https://www.waves.com/10-tips-effective-eq-mastering",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sonarworks, November 2020: stereo EQ techniques for mastering",
+   "url": "https://www.sonarworks.com/blog/learn/pro-mastering-tips-stereo-eq-techniques",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Spotify for Artists: loudness normalisation and peak advice",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "first-listen",
+  "equal-loudness",
+  "push-test",
+  "back-to-the-mix",
+  "gain-reduction-meters",
+  "quality-control",
+  "hearing-the-difference",
+  "order-of-the-chain"
+ ],
+ "sister": [
+  {
+   "guide": "arrangement",
+   "page": "work/listening-pass",
+   "title": "The listening pass"
+  }
+ ],
+ "terms": [
+  "troubleshooting",
+  "diagnosis",
+  "what is wrong",
+  "problem",
+  "fault",
+  "bypass",
+  "bisect",
+  "sounds bad",
+  "help"
+ ]
+}

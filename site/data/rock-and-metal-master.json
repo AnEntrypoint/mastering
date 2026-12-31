@@ -1,0 +1,394 @@
+{
+ "slug": "rock-and-metal-master",
+ "title": "Mastering rock and metal",
+ "section": "styles",
+ "summary": "Walls of guitar that never pause, a drum kit played by hand, and a voice in between. The guitars set the density, so the question is how far the snare can still rise out of them, and two schools answer it several dB apart.",
+ "choose": "The first chain is for rock with rooms, dynamics and a played kit, the second for modern metal with doubled, down-tuned guitars and drums made even in the mix. For folk with a band take acoustic-and-jazz-master, for pop with a few guitars pop-and-vocal-master. If the snare can't be found in a full chorus of the mix, ask for more of it: every stage below lowers it further.",
+ "why": "A distorted guitar has hardly any peaks, its loudness lies a few dB under its top. Four of them make a floor that stands right under the drums. The limiter then takes only drums, because only they stick out, and each dB of drive brings the floor one dB closer to the snare. That is why a loud rock master seems smaller although nothing is missing: the hits have gone from peaks to textures. The second effect sits in the cymbals. They are recorded in every microphone, so a limiter that dives for the snare makes the crash dive as well, and it swells back in between. The lower range has its own trap: palm-muted chords throw a burst of 80 to 200 Hz that is louder than the open chords after them.",
+ "chains": [
+  {
+   "name": "Rock band, played drums, 120 beats a minute",
+   "basis": "estimate",
+   "start": {
+    "lufs": -18.5,
+    "tp": -6.5
+   },
+   "text": "Guitars left and right, room microphones, a song that rises. Slow glue, a clipper that sees only the snare, a limiter slow enough for the crashes. For streams and CD in one.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "last chorus to -17 LUFS short-term",
+     "does": "starting point",
+     "change": "+0.3 dB",
+     "lufs": -18.2,
+     "tp": -6.2
+    },
+    {
+     "name": "Tone",
+     "set": "-0.7 dB at 300 Hz, Q 0.7, +0.7 dB shelf from 10 kHz",
+     "does": "room and guitars clear up, cymbals open",
+     "change": "0.7 dB",
+     "lufs": -18.4,
+     "tp": -6.1
+    },
+    {
+     "name": "Bite of the guitars",
+     "set": "-0.5 dB at 3.5 kHz on the sides, Q 0.8",
+     "does": "voice and snare crack get the middle",
+     "change": "0.5 dB",
+     "lufs": -18.5,
+     "tp": -6.2
+    },
+    {
+     "name": "Glue",
+     "set": "1.5:1, 40 ms, 150 ms, detector cut below 80 Hz, output +1 dB",
+     "does": "the kit pulls the band along",
+     "change": "2 dB at most",
+     "lufs": -18.5,
+     "tp": -5.8
+    },
+    {
+     "name": "Clipper",
+     "set": "+6 dB of gain into it, 2 dB knee, 8 times oversampled",
+     "does": "snare",
+     "change": "1.5 dB off the tips",
+     "lufs": -12.7,
+     "tp": -0.9
+    },
+    {
+     "name": "Limiter",
+     "set": "+2.7 dB, ceiling -1 dBTP, release 150 ms, look-ahead 3 ms",
+     "does": "last level and the ceiling",
+     "change": "2.8 dB at the loudest hits",
+     "lufs": -10.6,
+     "tp": -1.0
+    }
+   ]
+  },
+  {
+   "name": "Modern metal, dense, double kick at 180 beats a minute",
+   "basis": "estimate",
+   "start": {
+    "lufs": -14.0,
+    "tp": -4.0
+   },
+   "text": "Drums with samples, guitars tuned to B or lower. The burst of the palm mutes is caught by a dynamic band before anything else sees it. Ends between the two schools.",
+   "stages": [
+    {
+     "name": "Level",
+     "set": "loudest 3 seconds near -17.5 LUFS",
+     "does": "starting point",
+     "change": "-3.9 dB",
+     "lufs": -17.9,
+     "tp": -7.9
+    },
+    {
+     "name": "Palm mutes",
+     "set": "dynamic band 80 to 200 Hz, 5 ms, 80 ms",
+     "does": "bursts of low guitar at the height of the open chords",
+     "change": "2 dB on the mutes",
+     "lufs": -18.0,
+     "tp": -8.1
+    },
+    {
+     "name": "Tone",
+     "set": "-0.7 dB at 400 Hz, Q 0.8, -0.5 dB at 4 kHz, Q 0.8",
+     "does": "box and fizz of stacked amplifiers",
+     "change": "0.7 dB",
+     "lufs": -18.3,
+     "tp": -8.3
+    },
+    {
+     "name": "Sides",
+     "set": "low cut at 130 Hz",
+     "does": "kick and bass alone at the bottom",
+     "change": "hardly any",
+     "lufs": -18.3,
+     "tp": -8.4
+    },
+    {
+     "name": "Glue",
+     "set": "2:1, 25 ms, 90 ms, detector cut below 85 Hz, output +0.8 dB",
+     "does": "tight, back before the next kick",
+     "change": "1 dB at most",
+     "lufs": -18.0,
+     "tp": -7.9
+    },
+    {
+     "name": "Clipper",
+     "set": "+8.6 dB of gain into it, hard, 8 times oversampled",
+     "does": "kick and snare",
+     "change": "2 dB off the tips",
+     "lufs": -9.7,
+     "tp": -0.8
+    },
+    {
+     "name": "Limiter",
+     "set": "+2 dB, ceiling -0.5 dBTP, release 60 ms, look-ahead 2 ms",
+     "does": "last level and the ceiling",
+     "change": "1.7 dB at the loudest hits",
+     "lufs": -8.0,
+     "tp": -0.5
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Choose your school first and write it down. Open: the loudest 3 seconds no higher than about -9 LUFS. Dense: -7 LUFS integrated and up. Everything after this depends on it.",
+  "Measure in the full chorus how far the snare stands over the guitars: peak level of the snare minus the short-term loudness. Under 10 dB before mastering means that the dense school is out of reach without losing it.",
+  "Metal: compare the level from 80 to 200 Hz in a muted riff and in open chords. If the mutes are over 3 dB louder, set a dynamic band there with 5 ms attack until both are within 2 dB.",
+  "Rock: leave the bursts of low guitar alone, but listen for hum and hiss of amplifiers in stops. Clean only the stops.",
+  "Set tone on three places: 250 to 400 Hz (box), 2.5 to 5 kHz (bite and fizz), above 10 kHz (air of the cymbals). Try the cut at 3 to 5 kHz on the sides only, where the guitars are, so that snare and voice keep theirs.",
+  "Glue. For a double kick compute the distance of its hits: at 180 beats a minute with sixteenths it is 83 ms. The release must be near that or shorter, else the compressor stays down and acts as a volume knob.",
+  "Clip the snare and stop at the first change of its tone, 1 to 2 dB. The kick may lose the same.",
+  "Limit while you listen to a crash that rings for 2 seconds. If it wobbles with the snare, lengthen the release or take 1 dB back.",
+  "Compare your master and the mix at equal loudness in the chorus, looking only at the snare. If the mix wins, give back 1.5 dB of drive.",
+  "Check the quiet opening and the clean guitar parts at the final setting. In rock leave them 6 LU and more under the chorus. A ride may lift an intro by 1 dB."
+ ],
+ "settings": [
+  {
+   "name": "Integrated loudness, rock",
+   "sweet": "-11 to -8 LUFS",
+   "range": "-14 to -7 LUFS",
+   "below": "guitars don't push",
+   "above": "snare sinks into the guitars",
+   "moves": "nine chart songs of 2025 averaged -8.1, from -11.9 to -5.1. One engineer names -11 to -9",
+   "basis": "estimate"
+  },
+  {
+   "name": "Integrated loudness, metal",
+   "sweet": "-9 to -7 LUFS",
+   "range": "-11 to -5 LUFS",
+   "below": "punch over density, fine",
+   "above": "kick and guitars fuse into noise",
+   "moves": "the open school keeps the loudest 3 seconds at -9, the dense one asks for -7 to -5 over all",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio after limiting",
+   "sweet": "rock 8.5 to 11 dB, metal 7 to 8.5",
+   "range": "6 to 12 dB",
+   "below": "the kit is a layer of noise",
+   "above": "open, fine for older kinds",
+   "moves": "classic rock is put at 8 to 12 dB between peak and average",
+   "basis": "estimate"
+  },
+  {
+   "name": "Palm-mute band",
+   "sweet": "1 to 2 dB at 80 to 200 Hz",
+   "range": "0 to 4 dB",
+   "below": "riffs boom and steer the limiter",
+   "above": "mutes lose their thump",
+   "moves": "only down-tuned guitars. The place is published, the amount is ours",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clipper",
+   "sweet": "1 to 2 dB on kick and snare",
+   "range": "0 to 3 dB",
+   "below": "the limiter makes the crash wobble",
+   "above": "snare becomes a click",
+   "moves": "0.5 to 1.5 for played kits",
+   "basis": "published"
+  },
+  {
+   "name": "Sides start at",
+   "sweet": "metal 120 to 150 Hz, rock 80 to 100",
+   "range": "none to 200 Hz",
+   "below": "guitars muddy the bass",
+   "above": "guitars get thin",
+   "moves": "doubled guitars left and right carry much there. The metal value is published, the one for rock is ours",
+   "basis": "published"
+  },
+  {
+   "name": "Detector cut of the glue",
+   "sweet": "80 to 85 Hz",
+   "range": "60 to 120 Hz",
+   "below": "double kick pumps the wall",
+   "above": "bass guitar goes unchecked",
+   "moves": "85 Hz is a number in print for metal",
+   "basis": "published"
+  },
+  {
+   "name": "Glue release",
+   "sweet": "rock 120 to 200 ms, metal 80 to 100",
+   "range": "60 to 400 ms",
+   "below": "rattles with the guitars",
+   "above": "never returns under a double kick",
+   "moves": "from the distance of the kicks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Guitar bite",
+   "sweet": "-0.5 to -1 dB at 3 to 5 kHz, sides first",
+   "range": "0 to -2 dB",
+   "below": "tires in one song",
+   "above": "guitars sit behind a curtain",
+   "moves": "with many layers of the same amplifier more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter at the loudest hits",
+   "sweet": "2 to 3 dB",
+   "range": "1 to 4 dB",
+   "below": "fine",
+   "above": "cymbals swell and duck",
+   "moves": "release 100 to 200 ms for rock, 50 to 80 for metal",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ceiling",
+   "sweet": "-1 dBTP, dense metal as a lossless file -0.5 to -0.3",
+   "range": "-2 to -0.3 dBTP",
+   "below": "level given away",
+   "above": "coders clip",
+   "moves": "a guide to metal names -0.3 to -1",
+   "basis": "published"
+  }
+ ],
+ "right": [
+  "In the last chorus the snare can be pointed at with a finger.",
+  "A long crash fades in one line while kick and snare go on.",
+  "Muted and open riffs push equally hard.",
+  "The verse is still quieter than the chorus, by at least 2 LU in rock."
+ ],
+ "faults": [
+  {
+   "hear": "Cymbals swell and duck",
+   "cause": "limiter follows the snare",
+   "fix": "clipper on the snare, release 150 ms and up, 1 dB less drive. See pumping"
+  },
+  {
+   "hear": "Snare has only a tick left",
+   "cause": "body and front were clipped twice",
+   "fix": "1 dB less clipping, +0.5 dB at 200 Hz on the middle, wide. See punch"
+  },
+  {
+   "hear": "Chugging riffs jump forward",
+   "cause": "low burst of the palm mutes",
+   "fix": "dynamic band as above, never a fixed cut, or the open chords get thin"
+  },
+  {
+   "hear": "Harsh from the second minute on",
+   "cause": "guitar layers share 3 to 5 kHz",
+   "fix": "-0.5 to -1 dB there on the sides, then a rest of 5 minutes. See presence-and-harshness"
+  },
+  {
+   "hear": "Wide and hollow, voice lonely in the middle",
+   "cause": "guitars far left and right with nothing between",
+   "fix": "sides -0.5 dB. The cure is a third guitar or the bass in the mix"
+  },
+  {
+   "hear": "Fast double kick turns into a hum",
+   "cause": "each kick arrives while limiter and glue are still down",
+   "fix": "release 60 ms, glue out, lows of the kick shorter in the mix"
+  },
+  {
+   "hear": "Quiet intro full of hiss",
+   "cause": "amplifier noise lifted by 8 dB and more",
+   "fix": "noise reduction of 3 to 6 dB there only, or ride the intro down 1 dB"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Open school",
+   "change": "Loudest 3 seconds at -9 to -10 LUFS, no clipper, one limiter with 1 to 2 dB. On services that play at -14 it keeps 3 dB more of snare than the dense one and sounds as loud. Our pick for everything that is mainly streamed."
+  },
+  {
+   "name": "Dense school",
+   "change": "-7 to -6 LUFS: groups clipped in the mix, 2 dB clipper, two limiters with 1.5 dB each. Wins on players without level evening and beside records of its kind. The price is the snare."
+  },
+  {
+   "name": "Deep and gentle",
+   "change": "1.15:1 with a threshold far down and 4 dB of reduction nearly all the time, then 1 dB of clipping. Thickens a live band without a pump."
+  },
+  {
+   "name": "Old-style and garage",
+   "change": "-12 to -11 LUFS, tape-like saturation of 1.5 dB in place of the clipper, no low cut on the sides, rough top left alone."
+  },
+  {
+   "name": "Live recording",
+   "change": "Audience and spill make the ratio large. Rides between songs, one setting for the whole concert, -12 to -10 LUFS. See continuous-mix."
+  }
+ ],
+ "notes": [
+  "The two schools differ by about 3 dB in the same music. On a levelled service that gap vanishes and only the snare remains different.",
+  "A mix bus compressor belongs to many rock mixes. Ask before you add another one.",
+  "Bass guitar and low guitars are one instrument in this music. Lift neither alone: below 80 Hz you move the bass and kick, from 100 to 250 Hz all three.",
+  "Songs at the same integrated value aren't equally loud here. A fast song without rests at -8 seems louder than a slow one. On an album set them by the snare and the voice.",
+  "For vinyl give out the version without clipper and limiter. Dense masters are cut lower, about 1 to 1.5 dB for each dB of limiting.",
+  "The tuning moves the burst of the mutes: B at 62 Hz has its second partial at 123 Hz, A at 55 Hz at 110."
+ ],
+ "sources": [
+  {
+   "name": "iZotope, Ian Stewart (2025): loudness and tone of charting rock songs",
+   "url": "https://www.izotope.com/en/learn/rock-alternative-analysis",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Nail The Mix (2025): questions on mastering metal",
+   "url": "https://www.nailthemix.com/mastering-faqs",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Ian Shepherd (2019): how to master metal",
+   "url": "https://izotope.com/en/learn/how-to-master-metal.html",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Nail The Mix (2026): how to stop mix bus pumping",
+   "url": "https://www.nailthemix.com/?p=15228",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound (2018): Piper Payne, mastering engineer",
+   "url": "https://www.soundonsound.com/people/piper-payne",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, Jett Galindo with Jonathan Wyner (2021): how loud should my master be",
+   "url": "https://www.izotope.com/en/learn/how-loud-should-my-master-be",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Reverb: conversation with the cutting engineer Scott Hull",
+   "url": "https://reverb.com/news/what-artists-get-wrong-with-their-vinyl-releases-a-conversation-with-masterdisks-scott-hull",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "how-loud",
+  "clip-then-limit",
+  "punch",
+  "dynamic-eq",
+  "mid-side-eq",
+  "compressor-timing",
+  "peak-to-loudness",
+  "album-loudness"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "leads/synth-guitar",
+   "title": "Synth guitar"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "mix/compression-and-transients",
+   "title": "Compression and transients"
+  }
+ ],
+ "terms": [
+  "rock",
+  "metal",
+  "punk",
+  "hard rock",
+  "metalcore",
+  "guitars",
+  "palm mute",
+  "double kick",
+  "snare",
+  "indie",
+  "two schools"
+ ]
+}

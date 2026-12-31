@@ -1,0 +1,290 @@
+{
+ "sections": [
+  [
+   "basics",
+   "What mastering is",
+   "What it can do for a finished mix, in which order, and when to go back"
+  ],
+  [
+   "prep",
+   "Before you start",
+   "The file, the session, the first listen, and what to repair first"
+  ],
+  [
+   "listen",
+   "Hearing it right",
+   "Level, room, headphones, references and fair comparisons"
+  ],
+  [
+   "measure",
+   "Reading the meters",
+   "Loudness, peaks, tone and width in numbers, and what they leave out"
+  ],
+  [
+   "tone",
+   "Tone",
+   "Equalising a whole mix in small, wide moves"
+  ],
+  [
+   "dynamics",
+   "Dynamics",
+   "Compression, low-end control and level moves on the sum"
+  ],
+  [
+   "colour",
+   "Colour and width",
+   "Saturation, oversampling, the stereo picture and mono"
+  ],
+  [
+   "loud",
+   "Loudness",
+   "Clippers, limiters, ceilings, and how loud for what"
+  ],
+  [
+   "outlets",
+   "For streaming, clubs and discs",
+   "What each place does to a master, and the file it wants"
+  ],
+  [
+   "delivery",
+   "Files and hand-over",
+   "Bit depth, sample rate, tags, versions, checks and archives"
+  ],
+  [
+   "album",
+   "Albums and long mixes",
+   "Songs side by side: level, tone, gaps and order"
+  ],
+  [
+   "styles",
+   "Masters by style",
+   "Worked chains with levels, style by style"
+  ],
+  [
+   "faults",
+   "When something is wrong",
+   "From what you hear to what to do"
+  ]
+ ],
+ "start": [
+  [
+   "I have a finished mix and one hour",
+   [
+    "one-hour-master",
+    "file-for-mastering",
+    "order-of-the-chain"
+   ]
+  ],
+  [
+   "It has to be louder",
+   [
+    "how-loud",
+    "tame-the-mix-first",
+    "clip-then-limit",
+    "loud-and-clean"
+   ]
+  ],
+  [
+   "It got louder and worse",
+   [
+    "equal-loudness",
+    "smaller-than-before",
+    "lost-kick",
+    "pumping"
+   ]
+  ],
+  [
+   "It is for streaming",
+   [
+    "streaming",
+    "service-numbers",
+    "ceiling",
+    "quiet-on-streaming"
+   ]
+  ],
+  [
+   "It is for the club",
+   [
+    "club-and-dj-files",
+    "how-loud",
+    "psytrance-master",
+    "techno-and-house-master"
+   ]
+  ],
+  [
+   "I need an album or EP",
+   [
+    "album-loudness",
+    "album-tone",
+    "gaps-and-fades",
+    "track-order"
+   ]
+  ],
+  [
+   "It is going on vinyl or CD",
+   [
+    "vinyl",
+    "cd-master"
+   ]
+  ],
+  [
+   "I can't trust my room",
+   [
+    "room-for-mastering",
+    "headphones-for-mastering",
+    "reference-tracks",
+    "translation"
+   ]
+  ],
+  [
+   "Something sounds wrong",
+   [
+    "fault-finder",
+    "crackle-and-distortion",
+    "boomy-or-thin",
+    "dull-or-sharp"
+   ]
+  ],
+  [
+   "I have to deliver files",
+   [
+    "bit-depth-and-dither",
+    "sample-rate",
+    "tags-and-codes",
+    "quality-control"
+   ]
+  ]
+ ],
+ "pages": {
+  "basics": [
+   "what-mastering-does",
+   "order-of-the-chain",
+   "one-hour-master",
+   "mastering-your-own-mix",
+   "back-to-the-mix",
+   "stem-mastering",
+   "automatic-mastering"
+  ],
+  "prep": [
+   "file-for-mastering",
+   "headroom",
+   "tame-the-mix-first",
+   "push-test",
+   "session-setup",
+   "first-listen",
+   "cleaning-and-repair",
+   "lopsided-waves"
+  ],
+  "listen": [
+   "equal-loudness",
+   "listening-level",
+   "room-for-mastering",
+   "headphones-for-mastering",
+   "reference-tracks",
+   "translation",
+   "mono-check",
+   "hearing-the-difference"
+  ],
+  "measure": [
+   "loudness-units",
+   "integrated-and-short-term",
+   "true-peak",
+   "peak-to-loudness",
+   "tonal-curve",
+   "width-meters",
+   "gain-reduction-meters"
+  ],
+  "tone": [
+   "tonal-balance",
+   "broad-eq",
+   "low-end",
+   "low-mids",
+   "presence-and-harshness",
+   "air",
+   "low-cut",
+   "mid-side-eq",
+   "dynamic-eq",
+   "single-resonances",
+   "filter-phase",
+   "matching-eq"
+  ],
+  "dynamics": [
+   "levels-through-the-chain",
+   "bus-compression",
+   "compressor-timing",
+   "detector-filter",
+   "compressor-kinds",
+   "low-band-compression",
+   "multiband-compression",
+   "parallel-compression",
+   "punch",
+   "level-rides"
+  ],
+  "colour": [
+   "saturation",
+   "oversampling",
+   "stereo-width",
+   "mono-lows",
+   "left-right-balance"
+  ],
+  "loud": [
+   "limiter",
+   "limiter-timing",
+   "clipping",
+   "clip-then-limit",
+   "ceiling",
+   "how-loud",
+   "loud-and-clean"
+  ],
+  "outlets": [
+   "streaming",
+   "service-numbers",
+   "lossy-coding",
+   "club-and-dj-files",
+   "vinyl",
+   "cd-master",
+   "immersive-audio",
+   "speech-film-and-games"
+  ],
+  "delivery": [
+   "bit-depth-and-dither",
+   "sample-rate",
+   "alternate-versions",
+   "tags-and-codes",
+   "quality-control",
+   "archive-and-recall",
+   "revisions-and-briefs"
+  ],
+  "album": [
+   "album-loudness",
+   "album-tone",
+   "gaps-and-fades",
+   "track-order",
+   "continuous-mix"
+  ],
+  "styles": [
+   "psytrance-master",
+   "techno-and-house-master",
+   "trance-master",
+   "drum-and-bass-master",
+   "bass-music-master",
+   "downtempo-and-ambient-master",
+   "hip-hop-master",
+   "pop-and-vocal-master",
+   "rock-and-metal-master",
+   "acoustic-and-jazz-master",
+   "classical-master"
+  ],
+  "faults": [
+   "fault-finder",
+   "smaller-than-before",
+   "lost-kick",
+   "pumping",
+   "crackle-and-distortion",
+   "boomy-or-thin",
+   "dull-or-sharp",
+   "quiet-on-streaming",
+   "different-elsewhere"
+  ]
+ }
+}

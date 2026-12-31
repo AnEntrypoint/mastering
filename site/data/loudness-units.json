@@ -1,0 +1,264 @@
+{
+ "slug": "loudness-units",
+ "title": "Loudness units",
+ "section": "measure",
+ "summary": "What LUFS, LU, dBFS, dBTP and RMS mean, what a loudness meter counts and what it leaves out. With a check to prove that your meter or script is right.",
+ "choose": "Read this before you quote or compare a loudness value, and before you write your own measurement. Which span of the piece to measure stands in integrated-and-short-term, peaks between samples in true-peak, how loud to go in how-loud.",
+ "why": "A peak meter tells how close the wave comes to full scale, and says little about how loud it seems. The ear hardly counts deep bass, counts the range of 2 to 5 kHz strongly, and adds up over some tenths of a second. The loudness meter copies this roughly. It filters each channel with the K curve, a low cut plus a lift of the upper range, takes the mean power, adds the channels and gives one number in LUFS. It is an average over many listeners and kinds of sound, not a measure of quality, and it does not know the level at which you play it.",
+ "steps": [
+  "Take a meter that names BS.1770 or EBU R 128. LUFS and LKFS are two names for the same unit.",
+  "Test it once. A sine of 997 Hz with its peak at -20 dBFS in both channels must read -20.0 LUFS. In one channel only it must read -23.0.",
+  "If both channels read -23, the program takes the mean of the channels instead of their sum. If all values are off by a tenth or two, look at the filter for another sample rate.",
+  "Measure the file, not the output of the session, which may have a gain or a room curve behind it.",
+  "State the span with the number: whole piece (integrated), loudest 3 s (short-term) or 400 ms (momentary).",
+  "Read the true peak beside it in dBTP. Peak minus loudness is the PLR, see peak-to-loudness.",
+  "Work with differences in LU. Turning a file by 3 dB moves its loudness by exactly 3 LU, and any goal can be reached by a sum.",
+  "To put a file at a wanted loudness: gain in dB is the goal minus the reading. Check that true peak plus this gain stays under the ceiling. If not, the rest is work for a limiter, or stays undone.",
+  "Round to 0.1. Anything finer is no information."
+ ],
+ "settings": [
+  {
+   "name": "Reading of the test tone, one channel at 0 dBFS, 997 Hz",
+   "sweet": "-3.0 LUFS",
+   "range": "-3.1 to -2.9 LUFS",
+   "below": "filter or sum is wrong",
+   "above": "filter or sum is wrong",
+   "moves": "both channels together: 0.0",
+   "basis": "published"
+  },
+  {
+   "name": "Agreement of two meters on the same file",
+   "sweet": "0.1 LU",
+   "range": "up to 0.2 LU",
+   "below": "no fault",
+   "above": "different spans, gate or sample rate",
+   "moves": "true peak may differ by 0.3 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sample rate for measuring",
+   "sweet": "44.1 or 48 kHz version",
+   "range": "up to 192 kHz with a meter made for it",
+   "below": "nothing to win",
+   "above": "sound above 24 kHz can lift the reading",
+   "moves": "measure a 48 kHz copy of each high-rate master",
+   "basis": "published"
+  },
+  {
+   "name": "Smallest step worth writing down",
+   "sweet": "0.1 LU",
+   "range": "0.1 to 0.5 LU",
+   "below": "no meaning",
+   "above": "too coarse for matching versions",
+   "moves": "for songs of an album 0.5 is enough",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gain for a wanted loudness",
+   "sweet": "goal minus reading, 1 dB for 1 LU",
+   "range": "as far as the ceiling allows",
+   "below": "never reached if the peak is in the way",
+   "above": "needs a limiter, and the sum no longer holds",
+   "moves": "drive into a limiter gives less than 1 LU per dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change that seems twice as loud",
+   "sweet": "about 10 LU",
+   "range": "6 to 10 LU",
+   "below": "heard as somewhat louder",
+   "above": "heard as another level of force",
+   "moves": "varies with person and sound",
+   "basis": "estimate"
+  },
+  {
+   "name": "Two sounds added",
+   "sweet": "3 LU more if unrelated and equally loud",
+   "range": "0 to 6 LU",
+   "below": "the softer one was masked anyway",
+   "above": "both are the same signal, 6 LU",
+   "moves": "a part 10 LU under the mix adds 0.4 LU",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the work while mastering",
+   "sweet": "-18 LUFS in the fullest part",
+   "range": "-23 to -14 LUFS",
+   "below": "noise of the chain comes up, meters hardly move",
+   "above": "peaks run out of room",
+   "moves": "near 0 VU when 0 VU is -18 dBFS",
+   "basis": "several"
+  }
+ ],
+ "tests": [
+  {
+   "title": "What a tone counts for on the meter",
+   "text": "Pure tones of the same peak level, each compared with 1 kHz on our BS.1770 meter. A tone at 40 Hz has to be 6.3 dB stronger for the same reading, one at 3 kHz may be 3.1 dB weaker. The meter therefore forgives sub and punishes a sharp upper middle.",
+   "head": [
+    "Tone",
+    "Reads against 1 kHz"
+   ],
+   "rows": [
+    [
+     "30 Hz",
+     "-9.0 LU"
+    ],
+    [
+     "40 Hz",
+     "-6.3 LU"
+    ],
+    [
+     "50 Hz",
+     "-4.6 LU"
+    ],
+    [
+     "60 Hz",
+     "-3.6 LU"
+    ],
+    [
+     "100 Hz",
+     "-1.8 LU"
+    ],
+    [
+     "500 Hz",
+     "-0.7 LU"
+    ],
+    [
+     "2 kHz",
+     "+2.4 LU"
+    ],
+    [
+     "5 kHz and up",
+     "+3.3 LU"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "The test tone reads right to 0.1 before the first job with a new meter.",
+  "Every number in your notes has a unit and a span: -9.2 LUFS integrated, -7.8 LUFS loudest 3 s, -1.0 dBTP.",
+  "A gain of 2 dB on a finished file moves the reading by 2.0.",
+  "You can explain a difference between two masters by lows, upper middle or density, and not only by the number."
+ ],
+ "faults": [
+  {
+   "hear": "Two pieces with the same reading, one seems louder",
+   "cause": "the other holds much sub or a long quiet part",
+   "fix": "compare the loudest 3 s, and match by voice or snare. See equal-loudness"
+  },
+  {
+   "hear": "All readings are 3 LU too low",
+   "cause": "channels averaged, or a mono file measured as one channel",
+   "fix": "sum the channels. Play mono files as two equal channels"
+  },
+  {
+   "hear": "The reading rises after a cut in the bass and new gain",
+   "cause": "the cut made room, the gain filled it with sound that counts",
+   "fix": "that is how it works, but check that the weight of the lows is still there"
+  },
+  {
+   "hear": "A bright mix reads loud and yet seems thin",
+   "cause": "2 to 5 kHz counts most",
+   "fix": "see tonal-curve and compare with references"
+  },
+  {
+   "hear": "Values from a tool with RMS do not fit",
+   "cause": "no filter, other span, and in some meters 3 dB added for a sine",
+   "fix": "do not convert. Measure both files again with one meter"
+  },
+  {
+   "hear": "The reading differs between the session and the file",
+   "cause": "a gain, a limiter or a correction behind the meter",
+   "fix": "measure the rendered file"
+  },
+  {
+   "hear": "High-rate file reads louder than its 48 kHz version",
+   "cause": "noise above hearing is counted",
+   "fix": "trust the 48 kHz reading, see sample-rate"
+  }
+ ],
+ "variants": [
+  {
+   "name": "RMS",
+   "change": "Plain average power, no filter. Good for the weight of lows and for old notes. Two sources on the same styles gave RMS and LUFS values with no fixed distance between them."
+  },
+  {
+   "name": "VU meter",
+   "change": "A slow needle, 0 set at -18 dBFS. Reads as an average over 0.3 s, handy for keeping levels alike from stage to stage, see levels-through-the-chain."
+  },
+  {
+   "name": "K-System",
+   "change": "Three scales with 0 at 20, 14 or 12 dB under full scale, tied to a fixed monitor level. The lasting idea is the fixed level, see listening-level. It says nothing about streaming."
+  },
+  {
+   "name": "Loudness range, LRA",
+   "change": "The distance between the soft and the loud sections, from the 10th to the 95th percentile of 3 s values. Tells how much the sections differ, not how punchy it is. Not for pieces under 1 minute."
+  }
+ ],
+ "notes": [
+  "The units in one line each. dBFS: a sample against full scale. dBTP: the wave between the samples against full scale. LUFS: loudness against full scale. LU: a difference between two loudness values. dB SPL: sound in the air. None of them can be turned into dB SPL without knowing the monitor.",
+  "Small equaliser moves change the number little: 1 dB of low shelf at 60 Hz gave 0.12 to 0.19 LU, 1 dB at 3 kHz 0.09 to 0.17 LU, 2 dB cut wide at 250 Hz took off 0.5 to 0.66 LU. The table is in broad-eq.",
+  "The newest edition of the standard is number 6 of December 2026. For stereo at 44.1 or 48 kHz it reads like number 5. New is the advice to keep content above 24 kHz out.",
+  "The filter numbers printed in the standard hold for 48 kHz only. Your own script at 44.1 kHz needs other numbers for the same curve, or converts the file first.",
+  "In 5.1 the surround channels count about 1.5 dB more and the LFE does not count at all.",
+  "Services use this measure to turn music up or down, which is why a dense master ends at the same reading as an open one, see streaming.",
+  "Read more than one meter. LUFS, RMS and dynamic range values each look at another side, most of all in the lows."
+ ],
+ "sources": [
+  {
+   "name": "Recommendation ITU-R BS.1770-6 (December 2026): loudness and true peak",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-6-202612-I!!PDF-E.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "EBU Tech 3342, version 4 (2023): loudness range",
+   "url": "https://tech.ebu.ch/docs/tech/tech3342.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Digital Domain: level practices and the K-System",
+   "url": "https://digido.com/?p=1282",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "Sound On Sound, December 2018: interview with mastering engineer Piper Payne",
+   "url": "https://www.soundonsound.com/people/piper-payne",
+   "read": "2026-12-31"
+  },
+  {
+   "name": "iZotope, December 2025: interview with a mastering engineer on levelling mixes to -18 LUFS first",
+   "url": "https://izotope.com/en/learn/joe-caithness",
+   "read": "2026-12-31"
+  }
+ ],
+ "related": [
+  "integrated-and-short-term",
+  "peak-to-loudness",
+  "true-peak",
+  "how-loud",
+  "equal-loudness",
+  "low-end",
+  "service-numbers",
+  "levels-through-the-chain"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "mix/levels-and-loudness",
+   "title": "Levels and loudness"
+  }
+ ],
+ "terms": [
+  "LUFS",
+  "LKFS",
+  "LU",
+  "dBFS",
+  "dBTP",
+  "RMS",
+  "VU",
+  "K-weighting",
+  "BS.1770",
+  "EBU R 128",
+  "loudness meter"
+ ]
+}

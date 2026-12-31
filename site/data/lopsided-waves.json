@@ -1,0 +1,222 @@
+{
+ "slug": "lopsided-waves",
+ "title": "Lopsided waves and offset",
+ "section": "prep",
+ "summary": "A wave that reaches further down than up, or the other way, meets the ceiling on one side first. What to do about it, and how to tell it from an offset, where the whole wave sits beside the zero line.",
+ "choose": "When one side of the wave stands more than 2 dB above the other in the loud part, and you need the level. For quiet or open masters that never reach the limiter leave it. In dance music with a kick that is already even, a phase turn on the whole mix can cost level instead of winning it, so treat the single part in the mix or leave it. For peaks that are high on both sides see tame-the-mix-first.",
+ "why": "A tone with overtones is the sum of many waves. If they line up in one way, the sum has tall points on one side and round bellies on the other. Voices, brass and bass guitars do this by nature. A limiter, a clipper and full scale look at the taller side only, so the shorter side leaves room that nobody uses. Shift the overtones in time against each other, by a different small amount for each frequency, and the tall points fall apart while the ear hears nearly the same sound. An offset is another thing: a constant added to every sample. It takes room on one side, says nothing to the ear and clicks at each cut.",
+ "steps": [
+  "Measure over the loud part, for each channel: the highest sample, the lowest sample, and the mean of all samples.",
+  "Judge the mean first. Under 0.1 % of full scale (-60 dBFS) there is no offset worth treating. Above it, subtract the mean of the whole file, or use a gentle low cut at 5 Hz. Measure again.",
+  "Now compare top and bottom. Under 1 dB apart: stop, all is well. 1 to 2 dB: note it. Over 2 dB: go on.",
+  "Find the part that leans. In the mix or with stems measure each one, voice and bass first, then brass and distorted leads.",
+  "Turn the phase of that part with an all-pass filter, second order, Q 0.7. Start at 400 Hz for a voice and at 160 Hz for a bass. An all-pass changes no level at any frequency, only the timing.",
+  "Try five corners, for example 60, 100, 160, 250 and 400 Hz, and compute the true peak each time. Keep the lowest. If none wins 0.5 dB, take the filter out.",
+  "Only if there are no stems: do the same on the whole mix and measure kick and drums before and after. If the peak of the kick rises, leave it.",
+  "Compare at equal loudness on headphones, on the attack of the kick and the first letters of words.",
+  "Go on to levels and tone. Put the turn before the first compressor, so that all later stages see the even wave."
+ ],
+ "settings": [
+  {
+   "name": "Top against bottom in the loud part",
+   "sweet": "under 1 dB apart",
+   "range": "up to 3 dB apart",
+   "below": "nothing to win",
+   "above": "the limiter works on one side only",
+   "moves": "voice and bass may lean 3 to 4 dB on their own and still sit well in the sum",
+   "basis": "estimate"
+  },
+  {
+   "name": "Aim before the limiter",
+   "sweet": "both sides even",
+   "range": "within 2 dB",
+   "below": "nothing below it, even is the end",
+   "above": "the taller side meets the ceiling first and room stays unused on the other",
+   "moves": "a mix with an even kick on top hides the lean of the rest",
+   "basis": "several"
+  },
+  {
+   "name": "Mean of the wave (offset)",
+   "sweet": "0, under 0.1 % of full scale",
+   "range": "up to 1 % (-40 dBFS)",
+   "below": "nothing to do",
+   "above": "lost room, clicks at cuts, a clipper that works on one side",
+   "moves": "measure over whole seconds, a short piece of sub looks like an offset",
+   "basis": "estimate"
+  },
+  {
+   "name": "Corner of the phase turn, voice",
+   "sweet": "400 Hz",
+   "range": "150 to 600 Hz",
+   "below": "only the lowest tone moves, little is won",
+   "above": "consonants begin to smear",
+   "moves": "higher for a high voice",
+   "basis": "measured"
+  },
+  {
+   "name": "Corner of the phase turn, bass",
+   "sweet": "160 Hz",
+   "range": "60 to 300 Hz",
+   "below": "the peak stays",
+   "above": "click and tone of the note come apart",
+   "moves": "two to three times the lowest note",
+   "basis": "measured"
+  },
+  {
+   "name": "Steepness",
+   "sweet": "second order, Q 0.7, once",
+   "range": "first order to two in a row",
+   "below": "the tall points hardly fall apart",
+   "above": "a soft chirp before or after each hit",
+   "moves": "less on drums",
+   "basis": "estimate"
+  },
+  {
+   "name": "What it should win",
+   "sweet": "1 to 2 dB of true peak on the part",
+   "range": "0.5 to 4 dB",
+   "below": "not worth a filter",
+   "above": "check that it is the same signal",
+   "moves": "the more the part leans",
+   "basis": "measured"
+  },
+  {
+   "name": "Low cut against offset",
+   "sweet": "5 Hz, 6 dB per octave",
+   "range": "2 to 15 Hz",
+   "below": "takes seconds to settle",
+   "above": "turns the phase of the kick, see low-cut",
+   "moves": "subtracting the mean does no harm to the wave at all",
+   "basis": "estimate"
+  }
+ ],
+ "tests": [
+  {
+   "title": "What a phase turn does to three parts",
+   "text": "Ten seconds of single parts from our own test music, one second-order all-pass with Q 0.7, the best of six corners from 40 to 400 Hz. The sound level stayed the same. Voice and bass lean and gain, the kick is even to begin with and gets worse.",
+   "head": [
+    "Part",
+    "Highest up",
+    "Lowest down",
+    "Best corner",
+    "True peak changes by"
+   ],
+   "rows": [
+    [
+     "Voice-like line",
+     "-15.0 dBFS",
+     "-11.0 dBFS",
+     "400 Hz",
+     "-1.8 dB"
+    ],
+    [
+     "Bass",
+     "-13.3 dBFS",
+     "-10.0 dBFS",
+     "160 Hz",
+     "-0.9 dB"
+    ],
+    [
+     "Kick",
+     "even",
+     "even",
+     "none",
+     "+0.5 dB"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  "Highest and lowest sample of the loud part lie within 1 dB of each other, or the part that leans is known and left on purpose.",
+  "The mean of both channels is under 0.1 % of full scale.",
+  "After the turn the true peak is lower, the loudness is the same to 0.1 LU, and at equal loudness nothing can be told apart.",
+  "On the display the limited wave touches the ceiling at the top and at the bottom about equally often."
+ ],
+ "faults": [
+  {
+   "hear": "The meter shows reduction all the time, though the mix is not loud",
+   "cause": "one side of the wave is much taller",
+   "fix": "find the part that leans, turn its phase or mend its source"
+  },
+  {
+   "hear": "The kick lost its front after the turn",
+   "cause": "the filter sat on the whole mix or on the drums",
+   "fix": "take it off the drums, treat only voice or bass"
+  },
+  {
+   "hear": "A click at each start and stop",
+   "cause": "offset in the file, the silence is at zero and the music is not",
+   "fix": "subtract the mean, then fade 5 ms at the ends"
+  },
+  {
+   "hear": "The bass is louder on the meter and not to the ear after shifting the wave",
+   "cause": "an offset was added to even out the peaks",
+   "fix": "remove it. The next filter or converter does so anyway, and the peak is back"
+  },
+  {
+   "hear": "Lean came back after a compressor or a distortion",
+   "cause": "processes with one-sided curves make new even overtones",
+   "fix": "put the turn after that stage, or choose a curve that treats both sides alike"
+  },
+  {
+   "hear": "Peaks grew after a plain low cut",
+   "cause": "every filter of this kind turns the phase as well",
+   "fix": "cut before the turn, then set the turn last. See filter-phase"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Mend it at the source",
+   "change": "Reset the phase of the oscillator, choose another starting point of the bass wave, or use a distortion with an even curve. Wins every time you own the project."
+  },
+  {
+   "name": "Reverse the polarity",
+   "change": "Turns top and bottom around, changes no peak. It wins nothing for a limiter, only for a stage that treats the two sides differently."
+  },
+  {
+   "name": "Clip only the taller side",
+   "change": "A clipper takes 1 to 2 dB from the tall points of the one part. Wins on drums and rough basses. It adds even overtones, see clipping."
+  },
+  {
+   "name": "Adaptive phase rotation",
+   "change": "Some repair tools search the best turn for each moment. Wins on a bare voice. On a full mix it can make bass and kick meet in another way from bar to bar."
+  }
+ ],
+ "notes": [
+  "Two schools: some shift the wave by a constant until both sides are equal, others turn the phase. The shift looks right on the scope but it is an offset. It is lost at the first low cut, lossy coder or output that blocks it, and the peak returns above the ceiling. We take the phase turn.",
+  "A full mix rarely leans by more than 1 to 2 dB because its parts lean in different ways and the kick covers them.",
+  "The lean does not say that something is broken. A trumpet or a male voice looks like this in a perfect recording.",
+  "Turning one of two microphones or layers alone changes how they add up. Put both through the same filter.",
+  "The gain is small and free of colour. The same 1 to 2 dB from a limiter costs movement, see loud-and-clean."
+ ],
+ "related": [
+  "headroom",
+  "tame-the-mix-first",
+  "low-cut",
+  "filter-phase",
+  "first-listen",
+  "cleaning-and-repair",
+  "clipping",
+  "limiter"
+ ],
+ "sister": [
+  {
+   "guide": "sounddesign",
+   "page": "synthesis/all-pass-dispersion",
+   "title": "All-pass dispersion"
+  },
+  {
+   "guide": "sounddesign",
+   "page": "bass/bass-phase-and-click",
+   "title": "Bass phase and click"
+  }
+ ],
+ "terms": [
+  "asymmetry",
+  "asymmetric waveform",
+  "DC offset",
+  "phase rotation",
+  "all-pass",
+  "polarity"
+ ]
+}
