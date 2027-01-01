@@ -142,7 +142,7 @@ def main():
         if any(x in pages for x in MAP['pages'][sec]): d.mkdir(exist_ok=True)
     for s, p in pages.items(): (ROOT / p['section'] / f'{s}.html').write_text(page(p, pages))
     start = [(q, [s for s in l if s in pages]) for q, l in MAP.get('start', [])]
-    body = ['<h1>Mastering</h1><p class="lead">How to turn a finished mix into a file for streaming, clubs, disc or film: what to do in which order, how far each move can go, and what goes wrong past the ends.</p>' + ('<p>New to this? <a href="videos.html">Twelve short videos</a> take one mix all the way, with before and after to hear.</p>' if FILMS else ''),
+    body = ['<h1>Mastering</h1><p class="lead">How to turn a finished mix into a file for streaming, clubs, disc or film: what to do in which order, how far each move can go, and what goes wrong past the ends.</p>' + ('<p>New to this? <a href="videos.html">Twelve short videos</a> go the whole way, with before and after to hear.</p>' if FILMS else ''),
             '<h2 id="start">Start from what you need</h2><dl class="start">' + ''.join(f'<dt>{e(q)}</dt><dd>' + ', '.join(f'<a href="{WHERE[s]}/{s}.html">{e(pages[s]["title"])}</a>' for s in l) + '</dd>' for q, l in start if l) + '</dl>' if any(l for _, l in start) else '',
             '<p><label for="q">Find a stage, number or fault</label><input id="q" type="search" autocomplete="off" placeholder="limiter, -14 LUFS, harsh, vinyl"></p>',
             '<p class="key">Each value says what it rests on: ' + ' '.join(f'{basis(k)} {v}.' for k, v in BASIS.items()) + ' It counts for the sweet spot. The furthest usable ends are our estimate.</p>']
